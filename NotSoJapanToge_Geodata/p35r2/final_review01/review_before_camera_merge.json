@@ -1,0 +1,110 @@
+{
+  "all_previous_approvals_consumed": true,
+  "code": [
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r2_runtime.py",
+      "sha256": "620f541ffb54da5a7632a2bf7eb10df47e593200b9200a3380146a314c0cb180"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r2_native.ps1",
+      "sha256": "4f4a9977ab4c36679840467bd796ca1c2afab803d9691c378d04dd245c695381"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r2_contract.py",
+      "sha256": "551d44deeb412cfcf79581b729df5bb56026bd46672778dbcdeeba5b003374f9"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r2_collect.py",
+      "sha256": "555d7353f6d38ee6739e8bfa9bf211d61dfde7f986031b0de293b964bc7289fd"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP35R2Integrated.lua",
+      "sha256": "58d8cbefcad076a38262c1ee249c0d22aa526a051cd552cd62cf18cef06f82ac"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p35r2_protocol.py",
+      "sha256": "48dd9fc4d04b59773511cca1ff7643b7662a6c5230081f3ab1c0fad5f8f16164"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p35r2_runtime.py",
+      "sha256": "4e15a560725894212ea83a5ee80d707fbb427f344d761653326c8fd19864a014"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p35r2_lua.py",
+      "sha256": "a935b5621ae8967e02ae4ed0ccee6eece7e7477dc4da08fdf3ec1d009458fe98"
+    }
+  ],
+  "collector_implementation_review": "Collector motion/order patch authored by final reviewer; independently read by p35r2_camera_review at exact final collector/protocol-test hashes, no blocking findings",
+  "contract_sha256": "6431060389ce8ba49dbda87fb8d88070c3c8df8b408711e934319a6e1a5fc14f",
+  "evidence_receipt_sha256": "a00805c49a0f3285ef28bc7b98dcdc65d43815226a4500f4eef9b6a4f6ab5d41",
+  "executable": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+    "sha256": "e3d05c05332676aa0b90c869b61002e9ab0aaee020a93611715ae7871a4c929a"
+  },
+  "fresh_profile_absent": true,
+  "fresh_runtime_evidence_absent": true,
+  "historical_consumed_code_and_native_reference_retained": true,
+  "independent_collector": {
+    "path": "D:\\NotSoJapanToge_Geodata\\p35r2\\final_review01\\collector_review02.json",
+    "sha256": "63806382d9030a331ed1a8f3185da7941b454ec00f84ae3ad88d885d51a46377"
+  },
+  "independent_collector_check_count": 102,
+  "installed_code": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\ge_utils.lua",
+      "sha256": "7f3612dd783c4c5e043ff9b9caa4c3125acda49cdc54ced4783370c1bcc014f3"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\screenshot.lua",
+      "sha256": "8e20874276c62236c56bf14d8f8d60a354111c74363244b6dafd3ee100c1e096"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\camera.lua",
+      "sha256": "a95a24a1d95c98235d7dfa58978c413778e83f129a3abce1f0bc5a0039c168d0"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\server\\commands.lua",
+      "sha256": "c3142c4c9d4f8a0831678df9a921099f23c1099c4f0fe6eb98336463e5c49328"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\input\\actions\\general.json",
+      "sha256": "61d435f3f8dc543c0f834cb30db95404f2f7634abaea2793b3cd63a9d623c13a"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\assetBrowser.lua",
+      "sha256": "4b87afc5253aab2b76d357a16462ea63ea969b9bcbe79923edc13d570a98b47e"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\mcp\\tools\\system.lua",
+      "sha256": "cef5ddaf8f4da58db8b59b57abe598553fc8f8cfde3e344489f9b4623e776e2b"
+    }
+  ],
+  "limitations": [
+    "Driving and view tail plus images in collector/runtime fixtures are explicitly synthetic; frozen native world/ray rows are evidence-derived",
+    "Actual native successor helper not executed in BeamNG; installed APIs and syntax/guards statically checked",
+    "120m/s*dt+20m is an anti-jump heuristic, not contact/physics proof; no maximum telemetry interval is claimed",
+    "Native source/render/contact/traversal/visual quality remains subject to exact renewed approval, capture and human review; planar wheel contact not tested"
+  ],
+  "manifest_sha256": "108426d100b73cb01c9ece9b658bcbaba63fa309cf2c527193be0fa398bf1721",
+  "old_STOP_retained": true,
+  "package_bytes": 584032285,
+  "package_full_member_verification": "Passed actual immutable ZIP member set and SHA256 comparison",
+  "package_sha256": "73e756d2a44d77745a150cc94b70bf42230dce06f4d5555413a33e6cdb7f3b0d",
+  "runtime_branch_check_count": 31,
+  "runtime_branch_review": {
+    "path": "D:\\NotSoJapanToge_Geodata\\p35r2\\final_review01\\runtime_review.json",
+    "sha256": "3818eb199b02f97d3bf05e53ad84e1f9ccaaf730a14cf93bb633c3a5799ac29e"
+  },
+  "schema": "nsjt-p35r2-independent-runtime-review/1",
+  "scope": "Offline successor source/ray protocol, actual collector and runtime gate/collection branches; no staging/game/native acceptance",
+  "source_accepted_pin_count": 15,
+  "staged_or_launched": false,
+  "synthetic_sandbox_scope": "Actual runtime.collect and preflight/approval/prior_bootstrap functions with scope/path/capacity/discovery redirected into owned QA sandbox; actual collector subprocess unmocked",
+  "test_count": 33,
+  "test_result": "33 tests Passed in 40.407s; 0 skipped",
+  "tests": {
+    "path": "D:\\NotSoJapanToge_Geodata\\p35r2\\final_review01\\final_tests.txt",
+    "sha256": "c5d355c4555162be1bf4db02b7b1c567c48b046e7c7f014147bad36844e6b994"
+  },
+  "verdict": "Passed"
+}

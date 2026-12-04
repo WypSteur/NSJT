@@ -1,0 +1,39 @@
+{
+  "active_consumers": [
+    "p24_akina_592a4ef864f355e82a58",
+    "p24_akina_7addbe3d38b4a39c1114"
+  ],
+  "composition": {
+    "actual_triangles": 532866,
+    "maximum_coordinate_snap_m": 9.750812566676861e-09,
+    "new_owner": 280,
+    "old_vertices_unchanged": true,
+    "selected_old_faces": 23432
+  },
+  "fit": {
+    "candidate_passed": true,
+    "conservative_gradient_inradius": 0.9951847266721969,
+    "directions": 32,
+    "facets": 1332,
+    "gradient_vs_crossproduct_error": 3.4620556421671722e-09,
+    "infeasibility_scope": "Conservative polyhedral PL problem only; not all possible L2 surfaces/topologies",
+    "iterations": 1347,
+    "maximum_actual_gradient": 1.0000000000001197,
+    "maximum_actual_slope_degrees": 45.00000000000343,
+    "maximum_allowed_gradient": 1.0,
+    "maximum_bound_residual_m": 0.0,
+    "maximum_constraint_residual": 9.509449228062294e-09,
+    "objective_l1_m": 681.865236643043,
+    "restriction_fraction": 0.004815273327803071,
+    "schema": "nsjt-constrained-facet-fit/1",
+    "solver_status": 0,
+    "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "vertices": 1038
+  },
+  "input": "D:\\NotSoJapanToge_Geodata\\p40r3\\coverage_composition03\\geometry.npz",
+  "input_sha256": "4184315c692d0c1114268ac26b1ca1ba81770ed6fd0582bfca5c48f6a3842724",
+  "native_ready": false,
+  "new_faces": 1332,
+  "qualified": false,
+  "source_changed": false
+}

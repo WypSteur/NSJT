@@ -1,0 +1,22 @@
+{
+  "after_plan": {
+    "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p35r2_runtime01\\review_stop01\\plan.after_status_update.local.json",
+    "sha256": "6b2a835baced89e01bb3face97ad878f6bfe59e992ddd27472a787decce9df57"
+  },
+  "before_plan_reconstructed": {
+    "original_observed_sha256": "b18ead57da90e387d4b929be10494d78a4293b9b94c59fe46d82be436ab20af8",
+    "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p35r2_runtime01\\review_stop01\\plan.before_status_update.local.json",
+    "sha256": "9e64caca1de04771a4ef657e58acd5e9d116e056c9116d07c9749d8b917480ca",
+    "status": "Same parsed prior values; serialized bytes differ"
+  },
+  "human_exact": {
+    "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p35r2_runtime01\\review_stop01\\human_confirmation_exact.local.json",
+    "sha256": "b91603e0fa8b98280db9974a9c01663be3aeb7d6555fdca86d67f1a6a1c45d85"
+  },
+  "independent_review": {
+    "path": "D:\\NotSoJapanToge_Geodata\\p35r2\\native_partial_review01\\result.json",
+    "sha256": "47cf1ae437d21c794387a31390d129f1db6e57c3a8103b464b573cc7e31eaa95"
+  },
+  "mutable_plan_pin": "Review captured a hash of the consumed mutable plan before a status-only JSON update. That original raw serialization was not separately copied. Original recorded hash is preserved; the before-state JSON here is a semantic reconstruction, NOT a byte-identical restoration. Both starts remain consumed; scope and approval bytes unchanged.",
+  "review_sha256": "f8c784b5746a1eb438da709da16ffd86b5fc875abf429ef5d3d7fe8812f81ae0"
+}

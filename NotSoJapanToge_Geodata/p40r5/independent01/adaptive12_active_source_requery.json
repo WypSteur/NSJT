@@ -1,0 +1,47 @@
+{
+  "schema": "independent-finite-source-active-policy-requery/1",
+  "geometry_sha256": "7c5a42de784a92e5c15b6d0216a55e10a4c21428576e635aa4513ac89993e5cb",
+  "scope": "All retained scene consumers selected by actual bound intersection with new facets; excludes collisionNone. Unknown serialized collision remains in scope. All source detail triangles, no active LOD waiver.",
+  "new_facets": 2299,
+  "consumers": [
+    {
+      "consumer": "p35_akina_terrain_planar_v1",
+      "shape": "/levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/20b6808ba7777d44cd191db7f5a28c9ab5895609afed45d4237f59c3691db427.dae",
+      "source_facets": 2,
+      "policy": {
+        "state": "Render and collision enabled",
+        "render_enabled": true,
+        "collision_enabled": true,
+        "serialized_isRenderEnabled": true,
+        "serialized_hidden": "omitted",
+        "serialized_collisionType": "Visible Mesh Final",
+        "current_map_activation_reviewed": true,
+        "runtime_activation": "No source activation by inspected current map controller",
+        "native_render_or_contact": "Unknown; serialized ownership is not native acceptance"
+      },
+      "contact_pairs": 0,
+      "classifications": {}
+    },
+    {
+      "consumer": "p35_akagi_terrain_planar_v1",
+      "shape": "/levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/091b5e5eb70172d3c68544ac78bfce55e72aa51235577bd7b4561767929f5185.dae",
+      "source_facets": 2,
+      "policy": {
+        "state": "Render and collision enabled",
+        "render_enabled": true,
+        "collision_enabled": true,
+        "serialized_isRenderEnabled": true,
+        "serialized_hidden": "omitted",
+        "serialized_collisionType": "Visible Mesh Final",
+        "current_map_activation_reviewed": true,
+        "runtime_activation": "No source activation by inspected current map controller",
+        "native_render_or_contact": "Unknown; serialized ownership is not native acceptance"
+      },
+      "contact_pairs": 0,
+      "classifications": {}
+    }
+  ],
+  "contacts": [],
+  "elapsed_seconds": 0.019479990005493164,
+  "whole_physical_qualified": false
+}

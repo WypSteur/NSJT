@@ -1,0 +1,253 @@
+{
+  "actual_top_height_over_bbox_height": 0.7159493499942408,
+  "all_same_generated_type": true,
+  "evidence_status": "Verified actual geometric intersection reaching original card top; effective alpha footprint/native appearance Unknown",
+  "input_contact_sha256": "fb489ec235fe30362dbcd3aa3432438ea14e0d71d76e1b66696d264700581584",
+  "schema": "nsjt-p40r-independent-new-plant-top-contact-review/1",
+  "smallest_proposed_correction": "Reject/reposition only generated bushes whose actual upper card geometry is buried by generated terrain. Preserve normally embedded roots and all original Forest placements. No automatic existing-source removal.",
+  "source_bounds": [
+    [
+      -2.318297,
+      -2.326894,
+      -0.3575729
+    ],
+    [
+      2.297142,
+      2.270081,
+      0.9012621
+    ]
+  ],
+  "source_geometry_parts": [
+    {
+      "count": 20,
+      "first_triangle": 0,
+      "geometry": "SM_akina_dry_BushA_100_191d75c4_378d2010-mesh",
+      "material_binding": "NSJT_MATERIAL_5443664be5527acb128c1a8b856641790e4a6d8c9190369c3b7c38fb243fceac-material",
+      "material_symbol": "NSJT_MATERIAL_5443664be5527acb128c1a8b856641790e4a6d8c9190369c3b7c38fb243fceac-material",
+      "node": "node_a200",
+      "node_path": [
+        "base00",
+        "start01",
+        "node_a200"
+      ]
+    }
+  ],
+  "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/c985a943219bdc51471e127d779fd2aece1ede1219a99ecd520c94d33a4b4513.dae",
+  "terrain_sha256": "458339bebeab400f88e5c05698d5d3ffca166a00f1a4d725b3d1629d5159bda2",
+  "upper_geometry_candidate_count": 47,
+  "worst_example": {
+    "contact_height_fraction_of_plant_height": 0.7159493499942763,
+    "evidence": {
+      "above_root_burial_samples": 0,
+      "above_root_contact_pairs": 9,
+      "above_root_contact_witnesses": [
+        {
+          "above_root_m": 0.7352725181312962,
+          "contact_point": [
+            -7312.059930772852,
+            2501.3417633900945,
+            607.2931454446802
+          ],
+          "height_axis": "original_plant_local_up",
+          "source_triangle": 0,
+          "terrain_triangle": 132505
+        },
+        {
+          "above_root_m": 0.2994224563375383,
+          "contact_point": [
+            -7313.2441778829625,
+            2501.6011495888893,
+            606.8572953828865
+          ],
+          "height_axis": "original_plant_local_up",
+          "source_triangle": 1,
+          "terrain_triangle": 132505
+        },
+        {
+          "above_root_m": 0.39878132586591164,
+          "contact_point": [
+            -7313.140654227426,
+            2501.1080741625087,
+            606.9566542524149
+          ],
+          "height_axis": "original_plant_local_up",
+          "source_triangle": 2,
+          "terrain_triangle": 132505
+        },
+        {
+          "above_root_m": 0.44648850621706515,
+          "contact_point": [
+            -7313.330117245663,
+            2500.2477726380434,
+            607.004361432766
+          ],
+          "height_axis": "original_plant_local_up",
+          "source_triangle": 3,
+          "terrain_triangle": 132505
+        },
+        {
+          "above_root_m": 0.21142936189141892,
+          "contact_point": [
+            -7313.5277638786,
+            2501.5374981356636,
+            606.7693022884404
+          ],
+          "height_axis": "original_plant_local_up",
+          "source_triangle": 4,
+          "terrain_triangle": 132505
+        },
+        {
+          "above_root_m": 0.3465147073244452,
+          "contact_point": [
+            -7313.71520371388,
+            2500.011494323516,
+            606.9043876338734
+          ],
+          "height_axis": "original_plant_local_up",
+          "source_triangle": 7,
+          "terrain_triangle": 132505
+        },
+        {
+          "above_root_m": 0.33332238875186704,
+          "contact_point": [
+            -7312.791802916489,
+            2502.5202402357377,
+            606.8911953153008
+          ],
+          "height_axis": "original_plant_local_up",
+          "source_triangle": 8,
+          "terrain_triangle": 132505
+        },
+        {
+          "above_root_m": 0.3411149327358771,
+          "contact_point": [
+            -7313.4347482124695,
+            2500.784148058762,
+            606.8989878592848
+          ],
+          "height_axis": "original_plant_local_up",
+          "source_triangle": 11,
+          "terrain_triangle": 132505
+        },
+        {
+          "above_root_m": 0.47138386791266385,
+          "contact_point": [
+            -7312.5643453759485,
+            2502.053081347061,
+            607.0292567944616
+          ],
+          "height_axis": "original_plant_local_up",
+          "source_triangle": 19,
+          "terrain_triangle": 132505
+        }
+      ],
+      "above_root_examples": [
+        {
+          "source_triangle": 0,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 1,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 2,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 3,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 4,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 7,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 8,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 11,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 19,
+          "terrain_triangle": 132505
+        }
+      ],
+      "burial_examples": [],
+      "burial_sample_count": 0,
+      "contact_examples": [
+        {
+          "source_triangle": 0,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 1,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 2,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 3,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 4,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 5,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 7,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 8,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 9,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 11,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 12,
+          "terrain_triangle": 132505
+        },
+        {
+          "source_triangle": 13,
+          "terrain_triangle": 132505
+        }
+      ],
+      "degenerate_candidate_pairs": 0,
+      "max_burial_sample_depth_m": 0.0,
+      "maximum_contact_height_above_root_m": 0.7352725181312962,
+      "root_band_m": 0.15,
+      "surface_contact_pairs": 17,
+      "xy_triangle_aabb_pairs": 46,
+      "z_qualified_pairs": 42
+    },
+    "generated": "NSJT_P40_FOREST_b990a5e9ab34efa50e0bed75.forest4.json:335",
+    "interpretation": "Dimension-relative review aid only; no automatic removal of normally embedded roots/trunk bases",
+    "kind": "terrain_above_root",
+    "other": "generated_terrain",
+    "position": [
+      -7313.9815875089635,
+      2501.9778792891448,
+      606.557872926549
+    ],
+    "proposed_contact_zone": "upper_geometry_candidate"
+  }
+}

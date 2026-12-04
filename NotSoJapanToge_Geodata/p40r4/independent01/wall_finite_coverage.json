@@ -1,0 +1,2171 @@
+{
+  "schema": "nsjt-p40r4-original-wall-finite-coverage/1",
+  "source_sha256": "ec27b68dbf60285169164f6fc18775b3748931f6e88b3e67e880438f79d708a0",
+  "generated_sha256": "4184315c692d0c1114268ac26b1ca1ba81770ed6fd0582bfca5c48f6a3842724",
+  "metric_tolerance_m": 1e-07,
+  "source_wall_edge_coverage": [
+    {
+      "wall": 44439,
+      "edge_local": 0,
+      "edge_xyz": [
+        [
+          -7355.72095167284,
+          2186.360504033026,
+          648.791
+        ],
+        [
+          -7355.72095167284,
+          2186.360504033026,
+          673.791
+        ]
+      ],
+      "length_m": 25.0,
+      "neighbor_intervals": [
+        {
+          "facet": 44440,
+          "interval": [
+            0.9999999928206686,
+            1.0
+          ],
+          "original_wall": true
+        }
+      ],
+      "union": [
+        [
+          0.9999999928206686,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 24.999999820516717
+    },
+    {
+      "wall": 44439,
+      "edge_local": 1,
+      "edge_xyz": [
+        [
+          -7355.72095167284,
+          2186.360504033026,
+          673.791
+        ],
+        [
+          -7372.3634522599805,
+          2188.39288544581,
+          648.802
+        ]
+      ],
+      "length_m": 30.092416337011016,
+      "neighbor_intervals": [
+        {
+          "facet": 44440,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "original_wall": true
+        }
+      ],
+      "union": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 0.0
+    },
+    {
+      "wall": 44439,
+      "edge_local": 2,
+      "edge_xyz": [
+        [
+          -7372.3634522599805,
+          2188.39288544581,
+          648.802
+        ],
+        [
+          -7355.72095167284,
+          2186.360504033026,
+          648.791
+        ]
+      ],
+      "length_m": 16.766142102463697,
+      "neighbor_intervals": [
+        {
+          "facet": 44440,
+          "interval": [
+            0.0,
+            7.179331447793799e-09
+          ],
+          "original_wall": true
+        },
+        {
+          "facet": 44741,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "original_wall": false
+        }
+      ],
+      "union": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 0.0
+    },
+    {
+      "wall": 44440,
+      "edge_local": 0,
+      "edge_xyz": [
+        [
+          -7355.72095167284,
+          2186.360504033026,
+          673.791
+        ],
+        [
+          -7372.3634522599805,
+          2188.39288544581,
+          673.802
+        ]
+      ],
+      "length_m": 16.766142102463697,
+      "neighbor_intervals": [
+        {
+          "facet": 43757,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "original_wall": false
+        },
+        {
+          "facet": 44439,
+          "interval": [
+            0.0,
+            7.179331447793799e-09
+          ],
+          "original_wall": true
+        }
+      ],
+      "union": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 0.0
+    },
+    {
+      "wall": 44440,
+      "edge_local": 1,
+      "edge_xyz": [
+        [
+          -7372.3634522599805,
+          2188.39288544581,
+          673.802
+        ],
+        [
+          -7372.3634522599805,
+          2188.39288544581,
+          648.802
+        ]
+      ],
+      "length_m": 25.0,
+      "neighbor_intervals": [
+        {
+          "facet": 44439,
+          "interval": [
+            0.9999999928206686,
+            1.0
+          ],
+          "original_wall": true
+        },
+        {
+          "facet": 44441,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "original_wall": false
+        },
+        {
+          "facet": 44442,
+          "interval": [
+            0.9999999929412346,
+            1.0
+          ],
+          "original_wall": false
+        }
+      ],
+      "union": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 0.0
+    },
+    {
+      "wall": 44440,
+      "edge_local": 2,
+      "edge_xyz": [
+        [
+          -7372.3634522599805,
+          2188.39288544581,
+          648.802
+        ],
+        [
+          -7355.72095167284,
+          2186.360504033026,
+          673.791
+        ]
+      ],
+      "length_m": 30.092416337011016,
+      "neighbor_intervals": [
+        {
+          "facet": 44439,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "original_wall": true
+        }
+      ],
+      "union": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 0.0
+    },
+    {
+      "wall": 45851,
+      "edge_local": 0,
+      "edge_xyz": [
+        [
+          -8771.216532060664,
+          1184.1779831305003,
+          1007.02
+        ],
+        [
+          -8758.278086908134,
+          1194.6795705359848,
+          1006.65
+        ]
+      ],
+      "length_m": 16.668041306645506,
+      "neighbor_intervals": [
+        {
+          "facet": 45852,
+          "interval": [
+            0.9999999928618107,
+            1.0
+          ],
+          "original_wall": true
+        }
+      ],
+      "union": [
+        [
+          0.9999999928618107,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 16.66804118766587
+    },
+    {
+      "wall": 45851,
+      "edge_local": 1,
+      "edge_xyz": [
+        [
+          -8758.278086908134,
+          1194.6795705359848,
+          1006.65
+        ],
+        [
+          -8771.216532060664,
+          1184.1779831305003,
+          982.02
+        ]
+      ],
+      "length_m": 29.73757893642387,
+      "neighbor_intervals": [
+        {
+          "facet": 45852,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "original_wall": true
+        }
+      ],
+      "union": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 0.0
+    },
+    {
+      "wall": 45851,
+      "edge_local": 2,
+      "edge_xyz": [
+        [
+          -8771.216532060664,
+          1184.1779831305003,
+          982.02
+        ],
+        [
+          -8771.216532060664,
+          1184.1779831305003,
+          1007.02
+        ]
+      ],
+      "length_m": 25.0,
+      "neighbor_intervals": [
+        {
+          "facet": 45849,
+          "interval": [
+            0.9999999928853318,
+            1.0
+          ],
+          "original_wall": false
+        },
+        {
+          "facet": 45850,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "original_wall": false
+        },
+        {
+          "facet": 45852,
+          "interval": [
+            0.0,
+            7.138189262577934e-09
+          ],
+          "original_wall": true
+        }
+      ],
+      "union": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 0.0
+    },
+    {
+      "wall": 45852,
+      "edge_local": 0,
+      "edge_xyz": [
+        [
+          -8771.216532060664,
+          1184.1779831305003,
+          982.02
+        ],
+        [
+          -8758.278086908134,
+          1194.6795705359848,
+          1006.65
+        ]
+      ],
+      "length_m": 29.73757893642387,
+      "neighbor_intervals": [
+        {
+          "facet": 45851,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "original_wall": true
+        }
+      ],
+      "union": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 0.0
+    },
+    {
+      "wall": 45852,
+      "edge_local": 1,
+      "edge_xyz": [
+        [
+          -8758.278086908134,
+          1194.6795705359848,
+          1006.65
+        ],
+        [
+          -8758.278086908134,
+          1194.6795705359848,
+          981.65
+        ]
+      ],
+      "length_m": 25.0,
+      "neighbor_intervals": [
+        {
+          "facet": 45851,
+          "interval": [
+            0.0,
+            7.138189262577934e-09
+          ],
+          "original_wall": true
+        },
+        {
+          "facet": 45853,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "original_wall": true
+        },
+        {
+          "facet": 45854,
+          "interval": [
+            0.9999999928721641,
+            1.0
+          ],
+          "original_wall": true
+        }
+      ],
+      "union": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 0.0
+    },
+    {
+      "wall": 45852,
+      "edge_local": 2,
+      "edge_xyz": [
+        [
+          -8758.278086908134,
+          1194.6795705359848,
+          981.65
+        ],
+        [
+          -8771.216532060664,
+          1184.1779831305003,
+          982.02
+        ]
+      ],
+      "length_m": 16.668041306645506,
+      "neighbor_intervals": [
+        {
+          "facet": 45667,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "original_wall": false
+        },
+        {
+          "facet": 45851,
+          "interval": [
+            0.9999999928618107,
+            1.0
+          ],
+          "original_wall": true
+        }
+      ],
+      "union": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 0.0
+    },
+    {
+      "wall": 45853,
+      "edge_local": 0,
+      "edge_xyz": [
+        [
+          -8758.278086908134,
+          1194.6795705359848,
+          1006.65
+        ],
+        [
+          -8745.760615155814,
+          1205.7227393262292,
+          1006.27
+        ]
+      ],
+      "length_m": 16.696798375735675,
+      "neighbor_intervals": [
+        {
+          "facet": 45854,
+          "interval": [
+            0.9999999928721641,
+            1.0
+          ],
+          "original_wall": true
+        }
+      ],
+      "union": [
+        [
+          0.9999999928721641,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 16.696798256723635
+    },
+    {
+      "wall": 45853,
+      "edge_local": 1,
+      "edge_xyz": [
+        [
+          -8745.760615155814,
+          1205.7227393262292,
+          1006.27
+        ],
+        [
+          -8758.278086908134,
+          1194.6795705359848,
+          981.65
+        ]
+      ],
+      "length_m": 29.74530342759962,
+      "neighbor_intervals": [
+        {
+          "facet": 45854,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "original_wall": true
+        }
+      ],
+      "union": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 0.0
+    },
+    {
+      "wall": 45853,
+      "edge_local": 2,
+      "edge_xyz": [
+        [
+          -8758.278086908134,
+          1194.6795705359848,
+          981.65
+        ],
+        [
+          -8758.278086908134,
+          1194.6795705359848,
+          1006.65
+        ]
+      ],
+      "length_m": 25.0,
+      "neighbor_intervals": [
+        {
+          "facet": 45851,
+          "interval": [
+            0.9999999928618107,
+            1.0
+          ],
+          "original_wall": true
+        },
+        {
+          "facet": 45852,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "original_wall": true
+        },
+        {
+          "facet": 45854,
+          "interval": [
+            0.0,
+            7.12783595312739e-09
+          ],
+          "original_wall": true
+        }
+      ],
+      "union": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 0.0
+    },
+    {
+      "wall": 45854,
+      "edge_local": 0,
+      "edge_xyz": [
+        [
+          -8758.278086908134,
+          1194.6795705359848,
+          981.65
+        ],
+        [
+          -8745.760615155814,
+          1205.7227393262292,
+          1006.27
+        ]
+      ],
+      "length_m": 29.74530342759962,
+      "neighbor_intervals": [
+        {
+          "facet": 45853,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "original_wall": true
+        }
+      ],
+      "union": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 0.0
+    },
+    {
+      "wall": 45854,
+      "edge_local": 1,
+      "edge_xyz": [
+        [
+          -8745.760615155814,
+          1205.7227393262292,
+          1006.27
+        ],
+        [
+          -8745.760615155814,
+          1205.7227393262292,
+          981.27
+        ]
+      ],
+      "length_m": 25.0,
+      "neighbor_intervals": [
+        {
+          "facet": 45853,
+          "interval": [
+            0.0,
+            7.12783595312739e-09
+          ],
+          "original_wall": true
+        },
+        {
+          "facet": 47326,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "original_wall": false
+        },
+        {
+          "facet": 47327,
+          "interval": [
+            0.9999999928520268,
+            1.0
+          ],
+          "original_wall": false
+        }
+      ],
+      "union": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 0.0
+    },
+    {
+      "wall": 45854,
+      "edge_local": 2,
+      "edge_xyz": [
+        [
+          -8745.760615155814,
+          1205.7227393262292,
+          981.27
+        ],
+        [
+          -8758.278086908134,
+          1194.6795705359848,
+          981.65
+        ]
+      ],
+      "length_m": 16.696798375735675,
+      "neighbor_intervals": [
+        {
+          "facet": 45669,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "original_wall": false
+        },
+        {
+          "facet": 45853,
+          "interval": [
+            0.9999999928721641,
+            1.0
+          ],
+          "original_wall": true
+        }
+      ],
+      "union": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "uncovered_length_m": 0.0
+    }
+  ],
+  "generated_free_edges_in_finite_wall_bounds": [
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10278,
+        10279
+      ],
+      "edge_xyz": [
+        [
+          -8758.2780869,
+          1194.6795705,
+          1006.6499999987859
+        ],
+        [
+          -8758.829675137498,
+          1194.231869725,
+          1006.6657737384861
+        ]
+      ],
+      "length_m": 0.7105873475838832,
+      "finite_wall_endpoint_distances_m": [
+        3.306621643162089e-08,
+        2.3113853053757794e-08
+      ],
+      "covered_intervals": [
+        {
+          "facet": 45851,
+          "interval": [
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "facet": 45852,
+          "interval": [
+            0.0,
+            1.4588717165135854e-07
+          ]
+        }
+      ],
+      "covered_length_m": 0.7105873475838832,
+      "uncovered_length_m": 0.0
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10278,
+        10727
+      ],
+      "edge_xyz": [
+        [
+          -8758.2780869,
+          1194.6795705,
+          1006.6499999987859
+        ],
+        [
+          -8757.2436095625,
+          1195.5922074999999,
+          1006.6185957842538
+        ]
+      ],
+      "length_m": 1.3798680662513645,
+      "finite_wall_endpoint_distances_m": [
+        3.306621643162089e-08,
+        3.117236269112311e-08
+      ],
+      "covered_intervals": [
+        {
+          "facet": 45853,
+          "interval": [
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "covered_length_m": 1.3798680662513645,
+      "uncovered_length_m": 0.0
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10279,
+        10281
+      ],
+      "edge_xyz": [
+        [
+          -8758.829675137498,
+          1194.231869725,
+          1006.6657737384861
+        ],
+        [
+          -8759.381263374999,
+          1193.78416895,
+          1006.6815474766091
+        ]
+      ],
+      "length_m": 0.7105873475502846,
+      "finite_wall_endpoint_distances_m": [
+        2.3113853053757794e-08,
+        1.3160343925733287e-08
+      ],
+      "covered_intervals": [
+        {
+          "facet": 45851,
+          "interval": [
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "covered_length_m": 0.7105873475502846,
+      "uncovered_length_m": 0.0
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10281,
+        10284
+      ],
+      "edge_xyz": [
+        [
+          -8759.381263374999,
+          1193.78416895,
+          1006.6815474766091
+        ],
+        [
+          -8759.932851612499,
+          1193.336468175,
+          1006.697321214732
+        ]
+      ],
+      "length_m": 0.7105873475504254,
+      "finite_wall_endpoint_distances_m": [
+        1.3160343925733287e-08,
+        3.2070106570358803e-09
+      ],
+      "covered_intervals": [
+        {
+          "facet": 45851,
+          "interval": [
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "covered_length_m": 0.7105873475504254,
+      "uncovered_length_m": 0.0
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10284,
+        10286
+      ],
+      "edge_xyz": [
+        [
+          -8759.932851612499,
+          1193.336468175,
+          1006.697321214732
+        ],
+        [
+          -8760.484439849999,
+          1192.8887674,
+          1006.7130949528549
+        ]
+      ],
+      "length_m": 0.7105873475502822,
+      "finite_wall_endpoint_distances_m": [
+        3.2070106570358803e-09,
+        6.746499359167046e-09
+      ],
+      "covered_intervals": [
+        {
+          "facet": 45851,
+          "interval": [
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "covered_length_m": 0.7105873475502822,
+      "uncovered_length_m": 0.0
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10286,
+        10303
+      ],
+      "edge_xyz": [
+        [
+          -8760.484439849999,
+          1192.8887674,
+          1006.7130949528549
+        ],
+        [
+          -8761.0360280875,
+          1192.441066625,
+          1006.728868690978
+        ]
+      ],
+      "length_m": 0.7105873475502846,
+      "finite_wall_endpoint_distances_m": [
+        6.746499359167046e-09,
+        1.6700008487191553e-08
+      ],
+      "covered_intervals": [
+        {
+          "facet": 45851,
+          "interval": [
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "covered_length_m": 0.7105873475502846,
+      "uncovered_length_m": 0.0
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10303,
+        10305
+      ],
+      "edge_xyz": [
+        [
+          -8761.0360280875,
+          1192.441066625,
+          1006.728868690978
+        ],
+        [
+          -8761.587616325,
+          1191.99336585,
+          1006.7446424291008
+        ]
+      ],
+      "length_m": 0.7105873475504254,
+      "finite_wall_endpoint_distances_m": [
+        1.6700008487191553e-08,
+        2.665334175588896e-08
+      ],
+      "covered_intervals": [
+        {
+          "facet": 45851,
+          "interval": [
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "covered_length_m": 0.7105873475504254,
+      "uncovered_length_m": 0.0
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10305,
+        10308
+      ],
+      "edge_xyz": [
+        [
+          -8761.587616325,
+          1191.99336585,
+          1006.7446424291008
+        ],
+        [
+          -8762.1392045625,
+          1191.545665075,
+          1006.7604161672239
+        ]
+      ],
+      "length_m": 0.7105873475502846,
+      "finite_wall_endpoint_distances_m": [
+        2.665334175588896e-08,
+        3.6606850883913467e-08
+      ],
+      "covered_intervals": [
+        {
+          "facet": 45851,
+          "interval": [
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "covered_length_m": 0.7105873475502846,
+      "uncovered_length_m": 0.0
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10308,
+        10310
+      ],
+      "edge_xyz": [
+        [
+          -8762.1392045625,
+          1191.545665075,
+          1006.7604161672239
+        ],
+        [
+          -8762.6907928,
+          1191.0979643,
+          1006.777788627173
+        ]
+      ],
+      "length_m": 0.7106246337194195,
+      "finite_wall_endpoint_distances_m": [
+        3.6606850883913467e-08,
+        0.0015983278861955769
+      ],
+      "covered_intervals": [
+        {
+          "facet": 45851,
+          "interval": [
+            0.0,
+            6.256541891819555e-05
+          ]
+        }
+      ],
+      "covered_length_m": 4.4460527902244757e-05,
+      "uncovered_length_m": 0.7105801731915173
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10310,
+        10636
+      ],
+      "edge_xyz": [
+        [
+          -8762.6907928,
+          1191.0979643,
+          1006.777788627173
+        ],
+        [
+          -8763.75648755,
+          1190.2323415625,
+          1006.807440048805
+        ]
+      ],
+      "length_m": 1.3732760941113287,
+      "finite_wall_endpoint_distances_m": [
+        0.0015983278861955769,
+        0.0009139589236502702
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 1.3732760941113287
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10349,
+        10350
+      ],
+      "edge_xyz": [
+        [
+          -8745.7602189,
+          1205.7217378,
+          1006.2679999979113
+        ],
+        [
+          -8746.820731225002,
+          1204.786469975,
+          1006.3007876726379
+        ]
+      ],
+      "length_m": 1.41438584819437,
+      "finite_wall_endpoint_distances_m": [
+        0.0010131809390152569,
+        0.000759891407556168
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 1.41438584819437
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10349,
+        10387
+      ],
+      "edge_xyz": [
+        [
+          -8745.7602189,
+          1205.7217378,
+          1006.2679999979113
+        ],
+        [
+          -8743.320164175002,
+          1208.054324275,
+          1006.1815110378021
+        ]
+      ],
+      "length_m": 3.3767302327196256,
+      "finite_wall_endpoint_distances_m": [
+        0.0010131809390152569,
+        3.375216935706527
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 3.3767302327196256
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10350,
+        10352
+      ],
+      "edge_xyz": [
+        [
+          -8746.820731225002,
+          1204.786469975,
+          1006.3007876726379
+        ],
+        [
+          -8747.88124355,
+          1203.85120215,
+          1006.3335753448561
+        ]
+      ],
+      "length_m": 1.4143858481348577,
+      "finite_wall_endpoint_distances_m": [
+        0.000759891407556168,
+        0.0005066018773023373
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 1.4143858481348577
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10352,
+        10355
+      ],
+      "edge_xyz": [
+        [
+          -8747.88124355,
+          1203.85120215,
+          1006.3335753448561
+        ],
+        [
+          -8748.941755875,
+          1202.915934325,
+          1006.3663630170741
+        ]
+      ],
+      "length_m": 1.414385848134855,
+      "finite_wall_endpoint_distances_m": [
+        0.0005066018773023373,
+        0.0002533123470476184
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 1.414385848134855
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10355,
+        10357
+      ],
+      "edge_xyz": [
+        [
+          -8748.941755875,
+          1202.915934325,
+          1006.3663630170741
+        ],
+        [
+          -8750.0022682,
+          1201.9806665,
+          1006.3991506892924
+        ]
+      ],
+      "length_m": 1.4143858481362217,
+      "finite_wall_endpoint_distances_m": [
+        0.0002533123470476184,
+        0.00038431851222807064
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 1.4143858481362217
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10357,
+        10771
+      ],
+      "edge_xyz": [
+        [
+          -8750.0022682,
+          1201.9806665,
+          1006.3991506892924
+        ],
+        [
+          -8751.0367455375,
+          1201.0680295000002,
+          1006.4301704873593
+        ]
+      ],
+      "length_m": 1.3798593708932858,
+      "finite_wall_endpoint_distances_m": [
+        0.00038431851222807064,
+        2.400931720103472e-08
+      ],
+      "covered_intervals": [
+        {
+          "facet": 45853,
+          "interval": [
+            0.9997397990036632,
+            1.0
+          ]
+        }
+      ],
+      "covered_length_m": 0.0003590407831111507,
+      "uncovered_length_m": 1.3795003301101747
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10435,
+        10436
+      ],
+      "edge_xyz": [
+        [
+          -8771.2163508,
+          1184.1729824,
+          1007.0150000005242
+        ],
+        [
+          -8772.895571000001,
+          1182.9198914125,
+          1007.0581250002073
+        ]
+      ],
+      "length_m": 2.0956806218134387,
+      "finite_wall_endpoint_distances_m": [
+        0.005004014484936425,
+        2.0984327595499725
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 2.0956806218134387
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10435,
+        10651
+      ],
+      "edge_xyz": [
+        [
+          -8771.2163508,
+          1184.1729824,
+          1007.0150000005242
+        ],
+        [
+          -8770.150656049998,
+          1185.0386051374999,
+          1006.9853485785976
+        ]
+      ],
+      "length_m": 1.3732760941191005,
+      "finite_wall_endpoint_distances_m": [
+        0.005004014484936425,
+        0.003497340681936967
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 1.3732760941191005
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10636,
+        10637
+      ],
+      "edge_xyz": [
+        [
+          -8763.75648755,
+          1190.2323415625,
+          1006.807440048805
+        ],
+        [
+          -8764.8221823,
+          1189.3667188250001,
+          1006.8370914704371
+        ]
+      ],
+      "length_m": 1.3732760941127429,
+      "finite_wall_endpoint_distances_m": [
+        0.0009139589236502702,
+        0.0009992069368456313
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 1.3732760941127429
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10637,
+        10639
+      ],
+      "edge_xyz": [
+        [
+          -8764.8221823,
+          1189.3667188250001,
+          1006.8370914704371
+        ],
+        [
+          -8765.887877050001,
+          1188.5010960875002,
+          1006.8667428920693
+        ]
+      ],
+      "length_m": 1.3732760941127429,
+      "finite_wall_endpoint_distances_m": [
+        0.0009992069368456313,
+        0.001498833684876466
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 1.3732760941127429
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10639,
+        10641
+      ],
+      "edge_xyz": [
+        [
+          -8765.887877050001,
+          1188.5010960875002,
+          1006.8667428920693
+        ],
+        [
+          -8766.9535718,
+          1187.63547335,
+          1006.8963943137013
+        ]
+      ],
+      "length_m": 1.373276094111472,
+      "finite_wall_endpoint_distances_m": [
+        0.001498833684876466,
+        0.0019984604342297985
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 1.373276094111472
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10641,
+        10646
+      ],
+      "edge_xyz": [
+        [
+          -8766.9535718,
+          1187.63547335,
+          1006.8963943137013
+        ],
+        [
+          -8768.01926655,
+          1186.7698506124998,
+          1006.9260457353334
+        ]
+      ],
+      "length_m": 1.3732760941114743,
+      "finite_wall_endpoint_distances_m": [
+        0.0019984604342297985,
+        0.002498087183583575
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 1.3732760941114743
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10646,
+        10648
+      ],
+      "edge_xyz": [
+        [
+          -8768.01926655,
+          1186.7698506124998,
+          1006.9260457353334
+        ],
+        [
+          -8769.0849613,
+          1185.9042278749998,
+          1006.9556971569655
+        ]
+      ],
+      "length_m": 1.3732760941113287,
+      "finite_wall_endpoint_distances_m": [
+        0.002498087183583575,
+        0.00299771393276016
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 1.3732760941113287
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10648,
+        10651
+      ],
+      "edge_xyz": [
+        [
+          -8769.0849613,
+          1185.9042278749998,
+          1006.9556971569655
+        ],
+        [
+          -8770.150656049998,
+          1185.0386051374999,
+          1006.9853485785976
+        ]
+      ],
+      "length_m": 1.3732760941113311,
+      "finite_wall_endpoint_distances_m": [
+        0.00299771393276016,
+        0.003497340681936967
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 1.3732760941113311
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10727,
+        10730
+      ],
+      "edge_xyz": [
+        [
+          -8757.2436095625,
+          1195.5922074999999,
+          1006.6185957842538
+        ],
+        [
+          -8756.209132225,
+          1196.5048445,
+          1006.5871915681047
+        ]
+      ],
+      "length_m": 1.3798680662883152,
+      "finite_wall_endpoint_distances_m": [
+        3.117236269112311e-08,
+        2.997846482166722e-08
+      ],
+      "covered_intervals": [
+        {
+          "facet": 45853,
+          "interval": [
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "covered_length_m": 1.3798680662883152,
+      "uncovered_length_m": 0.0
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10730,
+        10737
+      ],
+      "edge_xyz": [
+        [
+          -8756.209132225,
+          1196.5048445,
+          1006.5871915681047
+        ],
+        [
+          -8755.1746548875,
+          1197.4174815000001,
+          1006.5557873519556
+        ]
+      ],
+      "length_m": 1.3798680662883152,
+      "finite_wall_endpoint_distances_m": [
+        2.997846482166722e-08,
+        2.8784567174255926e-08
+      ],
+      "covered_intervals": [
+        {
+          "facet": 45853,
+          "interval": [
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "covered_length_m": 1.3798680662883152,
+      "uncovered_length_m": 0.0
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10737,
+        10739
+      ],
+      "edge_xyz": [
+        [
+          -8755.1746548875,
+          1197.4174815000001,
+          1006.5557873519556
+        ],
+        [
+          -8754.14017755,
+          1198.3301185,
+          1006.5243831358065
+        ]
+      ],
+      "length_m": 1.3798680662881648,
+      "finite_wall_endpoint_distances_m": [
+        2.8784567174255926e-08,
+        2.7590839835056613e-08
+      ],
+      "covered_intervals": [
+        {
+          "facet": 45853,
+          "interval": [
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "covered_length_m": 1.3798680662881648,
+      "uncovered_length_m": 0.0
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10739,
+        10765
+      ],
+      "edge_xyz": [
+        [
+          -8754.14017755,
+          1198.3301185,
+          1006.5243831358065
+        ],
+        [
+          -8753.1057002125,
+          1199.2427555,
+          1006.4929789196574
+        ]
+      ],
+      "length_m": 1.3798680662881648,
+      "finite_wall_endpoint_distances_m": [
+        2.7590839835056613e-08,
+        2.639711293994651e-08
+      ],
+      "covered_intervals": [
+        {
+          "facet": 45853,
+          "interval": [
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "covered_length_m": 1.3798680662881648,
+      "uncovered_length_m": 0.0
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10765,
+        10768
+      ],
+      "edge_xyz": [
+        [
+          -8753.1057002125,
+          1199.2427555,
+          1006.4929789196574
+        ],
+        [
+          -8752.071222875,
+          1200.1553925,
+          1006.4615747035084
+        ]
+      ],
+      "length_m": 1.3798680662883125,
+      "finite_wall_endpoint_distances_m": [
+        2.639711293994651e-08,
+        2.5203214626401405e-08
+      ],
+      "covered_intervals": [
+        {
+          "facet": 45853,
+          "interval": [
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "covered_length_m": 1.3798680662883125,
+      "uncovered_length_m": 0.0
+    },
+    {
+      "region": "lowercliff",
+      "free_edge_vertex_ids": [
+        10768,
+        10771
+      ],
+      "edge_xyz": [
+        [
+          -8752.071222875,
+          1200.1553925,
+          1006.4615747035084
+        ],
+        [
+          -8751.0367455375,
+          1201.0680295000002,
+          1006.4301704873593
+        ]
+      ],
+      "length_m": 1.3798680662883152,
+      "finite_wall_endpoint_distances_m": [
+        2.5203214626401405e-08,
+        2.400931720103472e-08
+      ],
+      "covered_intervals": [
+        {
+          "facet": 45853,
+          "interval": [
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "covered_length_m": 1.3798680662883152,
+      "uncovered_length_m": 0.0
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68441,
+        68442
+      ],
+      "edge_xyz": [
+        [
+          -7357.2589090125,
+          2188.49365718125,
+          672.8466324662664
+        ],
+        [
+          -7357.039200825,
+          2188.1889210125,
+          672.9815421145021
+        ]
+      ],
+      "length_m": 0.3991696799433435,
+      "finite_wall_endpoint_distances_m": [
+        1.9309924358901438,
+        1.6551363684666562
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 0.3991696799433435
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68442,
+        68457
+      ],
+      "edge_xyz": [
+        [
+          -7357.039200825,
+          2188.1889210125,
+          672.9815421145021
+        ],
+        [
+          -7356.8194926375,
+          2187.88418484375,
+          673.1164517627377
+        ]
+      ],
+      "length_m": 0.3991696799433435,
+      "finite_wall_endpoint_distances_m": [
+        1.6551363684666562,
+        1.3792803010431685
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 0.3991696799433435
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68457,
+        68464
+      ],
+      "edge_xyz": [
+        [
+          -7356.8194926375,
+          2187.88418484375,
+          673.1164517627377
+        ],
+        [
+          -7356.70963854375,
+          2187.731816759375,
+          673.1839065868556
+        ]
+      ],
+      "length_m": 0.19958483997188378,
+      "finite_wall_endpoint_distances_m": [
+        1.3792803010431685,
+        1.241352267331199
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 0.19958483997188378
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68464,
+        68465
+      ],
+      "edge_xyz": [
+        [
+          -7356.70963854375,
+          2187.731816759375,
+          673.1839065868556
+        ],
+        [
+          -7356.59978445,
+          2187.579448675,
+          673.2513614109735
+        ]
+      ],
+      "length_m": 0.1995848399714982,
+      "finite_wall_endpoint_distances_m": [
+        1.241352267331199,
+        1.1034242336196807
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 0.1995848399714982
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68465,
+        68518
+      ],
+      "edge_xyz": [
+        [
+          -7356.59978445,
+          2187.579448675,
+          673.2513614109735
+        ],
+        [
+          -7356.48993035625,
+          2187.4270805906253,
+          673.3188162350912
+        ]
+      ],
+      "length_m": 0.1995848399714598,
+      "finite_wall_endpoint_distances_m": [
+        1.1034242336196807,
+        0.9654961999081624
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 0.1995848399714598
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68518,
+        68519
+      ],
+      "edge_xyz": [
+        [
+          -7356.48993035625,
+          2187.4270805906253,
+          673.3188162350912
+        ],
+        [
+          -7356.3800762625,
+          2187.27471250625,
+          673.3862710592091
+        ]
+      ],
+      "length_m": 0.19958483997188378,
+      "finite_wall_endpoint_distances_m": [
+        0.9654961999081624,
+        0.8275681661961929
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 0.19958483997188378
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68519,
+        68525
+      ],
+      "edge_xyz": [
+        [
+          -7356.3800762625,
+          2187.27471250625,
+          673.3862710592091
+        ],
+        [
+          -7356.27022216875,
+          2187.122344421875,
+          673.453725883327
+        ]
+      ],
+      "length_m": 0.19958483997188378,
+      "finite_wall_endpoint_distances_m": [
+        0.8275681661961929,
+        0.6896401324842233
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 0.19958483997188378
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68525,
+        68529
+      ],
+      "edge_xyz": [
+        [
+          -7356.27022216875,
+          2187.122344421875,
+          673.453725883327
+        ],
+        [
+          -7356.215295121874,
+          2187.0461603796875,
+          673.487453295386
+        ]
+      ],
+      "length_m": 0.09979241998601861,
+      "finite_wall_endpoint_distances_m": [
+        0.6896401324842233,
+        0.6206761156285193
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 0.09979241998601861
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68529,
+        68530
+      ],
+      "edge_xyz": [
+        [
+          -7356.215295121874,
+          2187.0461603796875,
+          673.487453295386
+        ],
+        [
+          -7356.1603680749995,
+          2186.9699763375,
+          673.5211807074448
+        ]
+      ],
+      "length_m": 0.09979241998547958,
+      "finite_wall_endpoint_distances_m": [
+        0.6206761156285193,
+        0.5517120987727051
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 0.09979241998547958
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68530,
+        68552
+      ],
+      "edge_xyz": [
+        [
+          -7356.1603680749995,
+          2186.9699763375,
+          673.5211807074448
+        ],
+        [
+          -7356.105441028125,
+          2186.893792295313,
+          673.5549081195036
+        ]
+      ],
+      "length_m": 0.09979241998544117,
+      "finite_wall_endpoint_distances_m": [
+        0.5517120987727051,
+        0.4827480819168909
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 0.09979241998544117
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68552,
+        68553
+      ],
+      "edge_xyz": [
+        [
+          -7356.105441028125,
+          2186.893792295313,
+          673.5549081195036
+        ],
+        [
+          -7356.050513981249,
+          2186.8176082531254,
+          673.5886355315625
+        ]
+      ],
+      "length_m": 0.09979241998601861,
+      "finite_wall_endpoint_distances_m": [
+        0.4827480819168909,
+        0.4137840650611869
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 0.09979241998601861
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68553,
+        68556
+      ],
+      "edge_xyz": [
+        [
+          -7356.050513981249,
+          2186.8176082531254,
+          673.5886355315625
+        ],
+        [
+          -7355.995586934374,
+          2186.741424210938,
+          673.6223629436215
+        ]
+      ],
+      "length_m": 0.09979241998601861,
+      "finite_wall_endpoint_distances_m": [
+        0.4137840650611869,
+        0.34482004820548295
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 0.09979241998601861
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68556,
+        68557
+      ],
+      "edge_xyz": [
+        [
+          -7355.995586934374,
+          2186.741424210938,
+          673.6223629436215
+        ],
+        [
+          -7355.940659887499,
+          2186.66524016875,
+          673.6560903556806
+        ]
+      ],
+      "length_m": 0.0997924199859036,
+      "finite_wall_endpoint_distances_m": [
+        0.34482004820548295,
+        0.2758560313492173
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 0.0997924199859036
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68557,
+        68565
+      ],
+      "edge_xyz": [
+        [
+          -7355.940659887499,
+          2186.66524016875,
+          673.6560903556806
+        ],
+        [
+          -7355.885732840625,
+          2186.5890561265624,
+          673.6898177677394
+        ]
+      ],
+      "length_m": 0.09979241998582676,
+      "finite_wall_endpoint_distances_m": [
+        0.2758560313492173,
+        0.20689201449295172
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 0.09979241998582676
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68565,
+        68566
+      ],
+      "edge_xyz": [
+        [
+          -7355.885732840625,
+          2186.5890561265624,
+          673.6898177677394
+        ],
+        [
+          -7355.83080579375,
+          2186.512872084375,
+          673.7235451797982
+        ]
+      ],
+      "length_m": 0.09979241998544117,
+      "finite_wall_endpoint_distances_m": [
+        0.20689201449295172,
+        0.1379279976371375
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 0.09979241998544117
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68566,
+        68569
+      ],
+      "edge_xyz": [
+        [
+          -7355.83080579375,
+          2186.512872084375,
+          673.7235451797982
+        ],
+        [
+          -7355.775878746876,
+          2186.4366880421876,
+          673.757272591857
+        ]
+      ],
+      "length_m": 0.09979241998547958,
+      "finite_wall_endpoint_distances_m": [
+        0.1379279976371375,
+        0.06896398078132329
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 0.09979241998547958
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68569,
+        68570
+      ],
+      "edge_xyz": [
+        [
+          -7355.775878746876,
+          2186.4366880421876,
+          673.757272591857
+        ],
+        [
+          -7355.7209517,
+          2186.360504,
+          667.0692927495486
+        ]
+      ],
+      "length_m": 6.688639275658873,
+      "finite_wall_endpoint_distances_m": [
+        0.06896398078132329,
+        3.607438067205199e-08
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 6.688639275658873
+    },
+    {
+      "region": "sample1822",
+      "free_edge_vertex_ids": [
+        68570,
+        68727
+      ],
+      "edge_xyz": [
+        [
+          -7355.7209517,
+          2186.360504,
+          667.0692927495486
+        ],
+        [
+          -7355.733219335938,
+          2186.269378067188,
+          648.791
+        ]
+      ],
+      "length_m": 18.278524017784402,
+      "finite_wall_endpoint_distances_m": [
+        3.607438067205199e-08,
+        0.09194105792579031
+      ],
+      "covered_intervals": [],
+      "covered_length_m": 0.0,
+      "uncovered_length_m": 18.278524017784402
+    }
+  ],
+  "interpretation": [
+    "Walls are actual original finite25m sheets, never replacementcliffs.",
+    "A full-wall rim is required only where a generated/source region attaches; world-level manifoldness across unrelated sheets is not required.",
+    "Uncovered finite boundary segments at differing heights are not automatically25m holes: exact source ownership and exposed interface remain explicit."
+  ],
+  "native_ready": false
+}

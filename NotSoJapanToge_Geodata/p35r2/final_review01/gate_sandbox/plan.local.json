@@ -1,0 +1,30 @@
+{
+  "allowed_identical_byte_ini": "none",
+  "approval": {
+    "path": "D:\\NotSoJapanToge_Geodata\\p35r2\\final_review01\\gate_sandbox\\synthetic_approval.json",
+    "sha256": "bccf7dad70d0104bb0ce5f8a7dcbbb59f69d0beee6b0276bcb514a97a9aa54b5"
+  },
+  "authorization": {
+    "Bootstrap": false,
+    "Integrated": true
+  },
+  "discovery": "D:\\NotSoJapanToge_Geodata\\p35r2\\final_review01\\gate_sandbox\\discovery.json",
+  "effective_userpath": "D:\\NotSoJapanToge_Geodata\\p35r2\\final_review01\\gate_sandbox\\synthetic_active\\current",
+  "launch_budget": {
+    "Bootstrap": 0,
+    "Integrated": 1
+  },
+  "preparation_protected_snapshot": "D:\\NotSoJapanToge_Geodata\\p35r2\\final_review01\\gate_sandbox\\bootstrap\\protected_after.local.json",
+  "reviews": {
+    "Bootstrap": {
+      "log_sha256": "e0a4d41d959ae9a8ea7e7d766b74783721ad0ad8de0a4afa8ef13fade01a064c",
+      "protected_snapshot": "D:\\NotSoJapanToge_Geodata\\p35r2\\final_review01\\gate_sandbox\\bootstrap\\protected_after.local.json",
+      "protected_snapshot_sha256": "9979c686d4f4ef4af012e250578c75eaa6f8e60ae5e6f3780f58a2db5169a267",
+      "verified": true
+    }
+  },
+  "sessions": {
+    "Bootstrap": "D:\\NotSoJapanToge_Geodata\\p35r2\\final_review01\\gate_sandbox\\bootstrap",
+    "Integrated": "D:\\NotSoJapanToge_Geodata\\p35r2\\final_review01\\gate_sandbox\\never_created"
+  }
+}

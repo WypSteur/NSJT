@@ -1,0 +1,22 @@
+{
+  "schema": "nsjt-p34-offline-footprint-difference/1",
+  "package_sha256": "a21106817e6729684eff288b0fb211553fd8b3c8dce8d53731ba1756284d5bfa",
+  "rows": [
+    {
+      "stage": "akina",
+      "yaw_degrees": -0.2147142705823267,
+      "nominal_grid_span_m": 3584,
+      "max_corner_displacement_due_to_yaw_m": 18.99419785618728,
+      "symmetric_difference_of_finite_flat_footprints_m2": 96092.97994618863,
+      "scope": "Same-origin finite planar geometry only; not measured native rendering/collision"
+    },
+    {
+      "stage": "akagi",
+      "yaw_degrees": -0.7209316360563326,
+      "nominal_grid_span_m": 3584,
+      "max_corner_displacement_due_to_yaw_m": 63.77515468501742,
+      "symmetric_difference_of_finite_flat_footprints_m2": 321232.36052569613,
+      "scope": "Same-origin finite planar geometry only; not measured native rendering/collision"
+    }
+  ]
+}

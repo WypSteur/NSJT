@@ -1,0 +1,28 @@
+{
+  "command": [
+    "D:\\NotSoJapanToge_Tools\\p32_geo_env\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_p40*.py",
+    "-v"
+  ],
+  "exit_code": 0,
+  "log_sha256": "aa6fa7f2831870ceca9590c33cf631cfe0e23bd1cbc5cc05ff1b2a1287c8d072",
+  "seconds": 32.51857790001668,
+  "test_pins": {
+    "tests\\test_p40r6_composition.py": "20abea319855277ea85994af287e6480c8dc6f6093adf54b3870c75178b1d9ea",
+    "tests\\test_p40r6_independent.py": "da57a66e343646c1acd9c6e16c813b3809013be556f1aafde434b03c10aa246e",
+    "tests\\test_p40r6_interfaces.py": "40c9f551f27c7cec0635d04f7aef2cba1bcfde4a81c2c25d9dd8f8fe3618a2fb",
+    "tests\\test_p40r6_joint.py": "2a144d3a39a1b63aa41ea4fb289f18ec45774d3bbb9b4b88a42d4d90bf3f660c"
+  },
+  "tool_pins": {
+    "tools\\p40r6_composition.py": "a5a3958df86b2228d535335aff76cfe2bf3e16dcaaaacfa5500a44a11b86cb7e",
+    "tools\\p40r6_interfaces.py": "c0654f7986dc49186ea2e980654c6ea6083fd43ea7821706750127274f524d15",
+    "tools\\p40r6_joint.py": "e7273bd053f88bea92846e1764cefa94fef29be36890246ff11403e0450572fe"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "check": "terrain_all_original_generated_faces_exact_once",
+      "coordinate_matching_quantization_m": 1e-07,
+      "cyclic_rotation_preserves_winding": true,
+      "extra_faces": 0,
+      "missing_faces": 0,
+      "passed": true,
+      "serialized_triangles": 75824,
+      "source_triangles": 75824
+    },
+    {
+      "check": "foundation_all_original_generated_faces_exact_once",
+      "coordinate_matching_quantization_m": 1e-07,
+      "cyclic_rotation_preserves_winding": true,
+      "extra_faces": 0,
+      "missing_faces": 0,
+      "passed": true,
+      "serialized_triangles": 60016,
+      "source_triangles": 60016
+    },
+    {
+      "check": "all_terrain_and_foundation_upward_nonzero_winding",
+      "minimum_xy_signed_double_area": 0.00011851981595766497,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "reviewed_overlay_manifest_sha256": "b738b18830f3cd5937329898a69f16709a66ae5085f5e9620ee94937472f686c",
+  "schema": "nsjt-p40-independent-serialized-topology-review/1",
+  "scope": "All actual serialized terrain/foundation triangles. Road numeric/topologytext alreadycomparedin mainreview. Generated-only allowed4mmfoundationvisualoffset applied; sourcegeometriesunchanged."
+}

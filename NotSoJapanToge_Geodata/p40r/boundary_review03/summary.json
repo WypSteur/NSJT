@@ -1,0 +1,40 @@
+{
+  "actual_repair": {
+    "generated3Dcollars": 4,
+    "input": "D:\\NotSoJapanToge_Geodata\\p40r\\terrain_seed03",
+    "input_sha256": "aa7b06176801c148d79c8f258e4765a51a91ad9a9da9648638cca651b0664855",
+    "input_triangles": 440308,
+    "native_ready": false,
+    "original_source_changed": false,
+    "output_triangles": 440314,
+    "physical_road_changed": false,
+    "refusal_reasons": {
+      "Adjacent first-hit source edges have no proven different-height ownership": 3,
+      "No actual original vertical facet spans both source branches": 36,
+      "No exact generated source-boundary corner": 4
+    },
+    "refused": 43,
+    "schema": "nsjt-p40r-actual-source-cliff-fan-repair/1"
+  },
+  "boundary": "D:\\NotSoJapanToge_Geodata\\p40r\\boundaries07",
+  "boundary_manifest_sha256": "6fd44c5fe441ceca58a8b1a7706ca27c5057e54896981e133b934de13a06bb88",
+  "independent_root_nearest_policy_qa": {
+    "boundary_code_sha256": "ca3a5089228c0239e8cd98d636e12f6f84790068f2be33243412d7e55ad3fa52",
+    "cases": [],
+    "cases_above_height_screen": 0,
+    "input_sha256": "958da020a1f648eb1a2e1816b449d979565a678efe61124d7c6f878db871b0ed",
+    "max_height_difference_m": 0.0,
+    "queries": 2790,
+    "root_code_sha256": "65d850fdfefadcba811b98bff7bc3bd55e77e7702a1ff2c1a4b315dc7b2a3e2e",
+    "schema": "nsjt-p40r-nearest-boundary-policy-qa/1",
+    "source_constraints": 483,
+    "strict_unqualified_multivalue_rejected": true
+  },
+  "native_render_collision": "Unknown",
+  "repeat_all_byte_identical": true,
+  "root_seed_interpolation": "Blocked; actual source/road multi-Z persists",
+  "scope": "D:\\NotSoJapanToge_Geodata\\p40r\\boundary_scope03\\scope.json",
+  "scope_sha256": "176c76ccde8de925672b4f26b035a74989a678e04727f44d9bc6b8ec07ac80ab",
+  "source_road_projected_crossings": 12,
+  "test_exit_code": 0
+}

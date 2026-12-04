@@ -1,0 +1,91 @@
+{
+  "schema": "nsjt-p40r6-independent-final-pipeline-protocol/1",
+  "reviewed_code": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_pipeline.py": "f9ed45920223d9074472bbf6db59b6e10e64e330f9fdf0d5c7428dd0a250bb26",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_build.py": "aa9d442fd8bbc200092e9161d2d2fd647644b4c9e154ccc04ca376018b37c579",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_verify.py": "265040f1596ac756acbef9a8f07f688f705c1ddea2ac72d84a8760211b97fca6",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_surface.py": "533a990eade5d7ce0a7f8af1f17971e60bfba8b857d2f75bb09a0dfb41b3f59e",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r_visibility.py": "e3c7da9ae3e7980ecb96427dc512b16e7af24abc6db23a149c915752d0e5a3ae",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_refine.py": "e5dae7e8b013efbf28b74accad2a770cc12e3d2e5267f993b5cf2a49130378a9",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r4_roots.py": "8a8f77e3fb081719b86404839e3abb2520e182f6a7576eba922c1e10d8b0f809",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r4_infrastructure.py": "63eae4f5910cf6f00ac580ebe79df7df99be913d7b860f6f55647e2b6b108104",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r5_verify.py": "d360092e8dc16317d2403c39c6fab9dc4f44262ef7e24d75dd67cb9a4a2290dc"
+  },
+  "ordered_operations": [
+    {
+      "call": "p40r2_pipeline.prepare_geometry(composition, seed05, prepared)",
+      "premises": [
+        "composition manifest output_hashes.geometry.npz binds actual final mesh",
+        "complete contiguous chunk ranges exactly cover owner-sorted faces",
+        "source collision mask delegation has hash-bound collision_ownership ledger with actual new face IDs",
+        "all actual facets nondegenerate; <=600000 unchanged triangle cap"
+      ],
+      "result": "prepared geometry with geographic metadata; engineering preparation only"
+    },
+    {
+      "call": "p40r2_refine.screen(v,t,roles,reconstructed_field(seed05),source_constraints,road_constraints)",
+      "premises": [
+        "use screen only; do not mutate qualified geometry by calling refine.run",
+        "reference field dependencies match historical build receipt"
+      ],
+      "result": "meaningful role0 near/middle/far finite interpolation errors; other roles need explicit actual construction qualification"
+    },
+    {
+      "call": "p40r5_verify.run(final_geometry, fresh_contact_output) plus p40r4_roots.build(fresh_roots, final_geometry, actual_contacts)",
+      "premises": [
+        "finite actual combined geometry",
+        "all retained22 consumers requery; any additional source consumer newly touched by sample1822 included by separate finite broadphase query",
+        "root141 actual source collision shell/source ground unchanged; all physical generated soil under finite footprint supplied"
+      ],
+      "result": "contact ledger and root functional contour; counts alone never physical compatibility"
+    },
+    {
+      "call": "p40r_visibility.analyze(actual_combined_layers,frames,actual_coverage,output,expected_surface=reconstructed_field(seed05),provenance=...)",
+      "premises": [
+        "do not append superseded foundation",
+        "do not use generic reference_field fallback from prepared folder lacking constraints",
+        "disabled _soko is not active visual/collision support",
+        "collision-only source proxies are not asserted actual render geometry",
+        "replay all nine frozen expected_ground missing witnesses on final generated mesh"
+      ],
+      "result": "bounded sampled driver-view coverage; no native visual acceptance"
+    },
+    {
+      "call": "p40r2_pipeline.update_environment(qualified06,prepared,geometry_review,env)",
+      "premises": [
+        "seven GEOMETRY_GATES Passed and hash-bound to prepared regional_geometry",
+        "HybridSampler uses upward soil roles0,2,3,4; role1 excluded deliberately",
+        "root Z changes and generated-only parcel clipping retained in update ledger"
+      ],
+      "result": "reused deterministic generated plants/parcels updated onto actual qualified soil"
+    },
+    {
+      "call": "p40r2_build.build(prepared,env,patch)",
+      "premises": [
+        "immutable canonical reference qualified06, source BASE pin, road appearance inherited",
+        "exact delegated collision ledger indices and fields",
+        "same generated Forest aliases retained"
+      ],
+      "result": "incremental patch, no complete ZIP or runtime authorization"
+    },
+    {
+      "call": "p40r2_pipeline.package(patch,full_review,release)",
+      "premises": [
+        "all old MANDATORY Passed and exact patch_manifest_sha256",
+        "separately enforce visibility as R6 mandatory gate; old readiness rejects unknown key and omits visibility",
+        "full evidence hashes bind prepared geometry, environment, compiler inputs, registry, scene, mapping, code",
+        "independent resource/registry closure, one authored level and deterministic reconstruction",
+        "no staging/native launch/installation/cleanup/P5"
+      ],
+      "result": "standalone experimental ZIP only after all gates; native assessment remains unknown"
+    }
+  ],
+  "final_gate_status": "Protocol review only; no geometry gates promoted",
+  "physical_limits": [
+    "full finite support interval does not establish indexed conformance",
+    "LP convergence and row residuals do not establish source/Forest/root clearance",
+    "contact pair count is not defect count",
+    "test pass count is not a world-readiness gate",
+    "static geometry cannot prove native tire contact or visual rendering"
+  ]
+}

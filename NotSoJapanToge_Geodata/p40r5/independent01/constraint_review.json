@@ -1,0 +1,22 @@
+{
+  "schema": "nsjt-p40r5-independent-constraint-review/1",
+  "reviewed_code_sha256": "b6b8e9665336feabbbe71498d5552a7e39ebf4dafbf2f051bc2b7731e5bf5f97",
+  "independent_tests_sha256": "468cd748e3ffca328c68f3b35e74365decd9ec9aaf248e48ce096d52f7452ebe",
+  "log_sha256": "605042d444ffe799cd622813a9717499bd622992c3e415315a4c6df9069cb184",
+  "tests_passed": 5,
+  "verified_contracts": [
+    "Finiteaffinefacetgradientsmatchactualcrossproduct,windingindependent.",
+    "32halfplanepolygonisinscribedinL2unitdisk; worstrestriction1-cos(pi/32)=0.004815273.",
+    "AnactualL2feasiblesurfacecanspecificallyfailconservativeformulation; no broadgeometricinfeasibilityclaim.",
+    "Typedbarycentriccapsretainedthroughaltitudeorigintranslation.",
+    "Emptydomainrejected.",
+    "SuccessrequiresHiGHSconvergenceplusfullmatrix/bound/actualfacetgradientresidualverification."
+  ],
+  "current_blockers": [],
+  "scope_limits": [
+    "Actualadaptivegeometrynotyetavailable/reviewed.",
+    "Determinantthresholdscreensprojectedarea, notconditionnumber.",
+    "No physicalroadcontact/nativeacceptance.",
+    "Boundaryselection/stageprotectionandwholecompositionmustbecheckedseparately."
+  ]
+}

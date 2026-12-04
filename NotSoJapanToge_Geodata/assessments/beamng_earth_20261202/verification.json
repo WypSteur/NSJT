@@ -1,0 +1,1094 @@
+{
+  "revision": "b33769b0d5ecc6f021c9debab0eb4ec8bb73f38f",
+  "scope": "Read-only blob hashes, AST syntax, pinned report links, frozen project retention; no upstream tests/import/build/game execution",
+  "cached_source_copies": 107,
+  "unique_upstream_paths": 97,
+  "python_syntax_checks": 64,
+  "pinned_report_links": 38,
+  "p4_frozen_files_checked": 53,
+  "checks": [
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\LICENSE",
+      "upstream_path": "LICENSE",
+      "bytes": 1067,
+      "sha256": "b0b2c2421303d00198f2193a89d6a50682b1da4b1e37097f7ad2d65748e53016",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\mod\\beamng_earth\\lua\\ge\\extensions\\beamngEarth\\farfield.lua",
+      "upstream_path": "mod/beamng_earth/lua/ge/extensions/beamngEarth/farfield.lua",
+      "bytes": 81342,
+      "sha256": "9f9c9976b74a64cf7c924dcb380b179d91404f57a562ca63dad9ed2f3829154f",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\mod\\beamng_earth\\lua\\ge\\extensions\\beamngEarth\\terrain.lua",
+      "upstream_path": "mod/beamng_earth/lua/ge/extensions/beamngEarth/terrain.lua",
+      "bytes": 31728,
+      "sha256": "e95ae76b9119c06ae33ca716868e27dd51e86f1f04ec55eabc40f9b8a08de135",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\mod\\beamng_earth\\lua\\ge\\extensions\\beamngEarth\\terrainpatch.lua",
+      "upstream_path": "mod/beamng_earth/lua/ge/extensions/beamngEarth/terrainpatch.lua",
+      "bytes": 11699,
+      "sha256": "527f961e729d836278cc2301943bbefb9104d4bf97936479a9a9d4c3d104e9ef",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\mod\\tests\\test_farfield.lua",
+      "upstream_path": "mod/tests/test_farfield.lua",
+      "bytes": 48167,
+      "sha256": "f4ded78ab8cce4ea44d0bfd0f6d6265357c5389bcb4af60ed5379b973c78541d",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\mod\\tests\\test_terrain_swap.lua",
+      "upstream_path": "mod/tests/test_terrain_swap.lua",
+      "bytes": 7728,
+      "sha256": "c34f2b4ffecc527ac06dfd9010a3fff6cd9b2b0071883dedbcacf32aaf37093d",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\mod\\tests\\test_terrainpatch.lua",
+      "upstream_path": "mod/tests/test_terrainpatch.lua",
+      "bytes": 8085,
+      "sha256": "ce6c73f61afdf92e9f22bebf2dc6759e628b2fb6bf555ceb6777bd51a75d0acb",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\native\\earthfast\\Cargo.toml",
+      "upstream_path": "native/earthfast/Cargo.toml",
+      "bytes": 5565,
+      "sha256": "9ea021424813f30f36ae41b7b3393814b2c9e97e725838269607a3d5d3b0d600",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\native\\earthfast\\src\\cdaez.rs",
+      "upstream_path": "native/earthfast/src/cdaez.rs",
+      "bytes": 7685,
+      "sha256": "a52c86d70301ae9a042fe536e330042a5674ed43fe4b876300170bddfd687339",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\native\\earthfast\\src\\deckground.rs",
+      "upstream_path": "native/earthfast/src/deckground.rs",
+      "bytes": 29960,
+      "sha256": "c29bbfb50c09b247610c839c5c6c58eba2bad3bbd7786b985f3e8a8841db34ee",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\native\\earthfast\\src\\gradebins.rs",
+      "upstream_path": "native/earthfast/src/gradebins.rs",
+      "bytes": 49789,
+      "sha256": "29c5b97e5764f89062e440c64b8f9228e5eb124aed117904048dc723c03e286a",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\native\\earthfast\\src\\gridinterp.rs",
+      "upstream_path": "native/earthfast/src/gridinterp.rs",
+      "bytes": 3545,
+      "sha256": "11334ba4ae983b8c3a16d3c9755b0bcf1fbd59c0eb09df17c5440e88fcc10dd3",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\native\\earthfast\\src\\lib.rs",
+      "upstream_path": "native/earthfast/src/lib.rs",
+      "bytes": 321844,
+      "sha256": "02fd7bf39c5256da4759544b50943de5a0fa0fc1e8a7032b0116739fcc25ab1f",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\native\\earthfast\\src\\planset.rs",
+      "upstream_path": "native/earthfast/src/planset.rs",
+      "bytes": 60604,
+      "sha256": "94ab363ace16d0a38e121ea11c0be5115055bd0b2c8c42088f092a7f5036b6df",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\server\\cdae.py",
+      "upstream_path": "server/cdae.py",
+      "bytes": 35819,
+      "sha256": "69f771598544b80a239575fb9955325998adf6e4602352e14d21aabe31dd70c3",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\server\\dmath.py",
+      "upstream_path": "server/dmath.py",
+      "bytes": 1937,
+      "sha256": "c8c5735a1cb57359a028b37c23d5f4362448cc8f81cb058f31355de925d82cd4",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\server\\dnp.py",
+      "upstream_path": "server/dnp.py",
+      "bytes": 12030,
+      "sha256": "98ee91f6dea32b280927295cbadbb281370abf6e3fc3e6d534a42b5575ec7b9f",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\server\\farfield.py",
+      "upstream_path": "server/farfield.py",
+      "bytes": 75655,
+      "sha256": "e7ba30153558d28b9ea3613a0c07eac9bab1468ec14fb1dff92c023d297ea8fc",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\server\\fast.py",
+      "upstream_path": "server/fast.py",
+      "bytes": 16224,
+      "sha256": "f66d1f272cd381249f7a38bbe13f6b102c4d81284af699012c4904542aba05b9",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\server\\grading.py",
+      "upstream_path": "server/grading.py",
+      "bytes": 488091,
+      "sha256": "92eb4e69de29f3d3955f707d480d5189d530136db37459cdda92815b5daeb36a",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\server\\heightmap.py",
+      "upstream_path": "server/heightmap.py",
+      "bytes": 24118,
+      "sha256": "b70fce215e3c93dea1311043bdda4f46d9c2ffc364a778238c3396136f39f77d",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\server\\requirements.txt",
+      "upstream_path": "server/requirements.txt",
+      "bytes": 969,
+      "sha256": "20912874347c851e792040da99e89185f7e07343e6fbbf524363b7556ff495ba",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\server\\roadapproaches.py",
+      "upstream_path": "server/roadapproaches.py",
+      "bytes": 2566,
+      "sha256": "71840246c85c486394bb251740165593c4813a9812fc3061281aabd3ef6f6acb",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\server\\sampler.py",
+      "upstream_path": "server/sampler.py",
+      "bytes": 4971,
+      "sha256": "d1f6c22cfbd0af9f0845840ce24ed59317a25b1ba7229c6c08b50eaf12365cdb",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\server\\terrainpatch.py",
+      "upstream_path": "server/terrainpatch.py",
+      "bytes": 5943,
+      "sha256": "4aefa23fc8aefcd8bbfed6fc8784ca8352390c6265d5bc29bf4770adbf1a8f6b",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\server\\terraintex.py",
+      "upstream_path": "server/terraintex.py",
+      "bytes": 4614,
+      "sha256": "2addbea755e2813903102d85d3ee4bb28545810abd968b1f16f2ad76d522af84",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\server\\tests\\test_cdae.py",
+      "upstream_path": "server/tests/test_cdae.py",
+      "bytes": 15945,
+      "sha256": "fc9a9d24dc8adf6f47bcf0f4da6c7a0ed5b8524dae268d2c59f14505e6aca3b5",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\server\\tests\\test_farfield.py",
+      "upstream_path": "server/tests/test_farfield.py",
+      "bytes": 32054,
+      "sha256": "9f8b6e571016586bdab7f0ec35dd1c75c664057cfec5a1455f325fcef226cdfb",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\server\\tests\\test_grading.py",
+      "upstream_path": "server/tests/test_grading.py",
+      "bytes": 101724,
+      "sha256": "17a829dc1074941848deecbfc7d5a0ffd2b4121047c1dadfa068b701d7750bc7",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\server\\tests\\test_terrainpatch.py",
+      "upstream_path": "server/tests/test_terrainpatch.py",
+      "bytes": 3862,
+      "sha256": "0a3daa81c2bfb15f15044a97b287c1d5aca945f0d4449a9d3221e52745435a56",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p4\\server\\tests\\test_terraintex.py",
+      "upstream_path": "server/tests/test_terraintex.py",
+      "bytes": 2845,
+      "sha256": "0765a3c8d08a2519275dd1b3f9704511eeb3d025f4728f9dbaee929485ee7ac0",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\docs\\BRIDGE_CLEARANCE.md",
+      "upstream_path": "docs/BRIDGE_CLEARANCE.md",
+      "bytes": 3274,
+      "sha256": "b18d95a65b7066d118d00c9b6ea59db91bd8717c09b62ab2a3811e55963ca734",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\docs\\CARRIAGEWAY_SOLVER.md",
+      "upstream_path": "docs/CARRIAGEWAY_SOLVER.md",
+      "bytes": 7289,
+      "sha256": "33407ada3e591452d5f5df798f1cac6f8131b0808b51e3f2247ffebef32b2864",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\native\\earthfast\\Cargo.toml",
+      "upstream_path": "native/earthfast/Cargo.toml",
+      "bytes": 5565,
+      "sha256": "9ea021424813f30f36ae41b7b3393814b2c9e97e725838269607a3d5d3b0d600",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\native\\earthfast\\src\\approach.rs",
+      "upstream_path": "native/earthfast/src/approach.rs",
+      "bytes": 16573,
+      "sha256": "63b36ef635bf6212afa92f116de5bf5e8f35a2e9b4cba4bc64ead8d3d5bed9db",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\native\\earthfast\\src\\carriageway_solver.rs",
+      "upstream_path": "native/earthfast/src/carriageway_solver.rs",
+      "bytes": 12612,
+      "sha256": "99b1d70c590387ab2ee467a8eff30c07e7e6dfe50e7628c54a85bf096d8a10d0",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\native\\earthfast\\src\\carriageways.rs",
+      "upstream_path": "native/earthfast/src/carriageways.rs",
+      "bytes": 5542,
+      "sha256": "78504b16055bd4cdc440161fd9c36ac97fdc789152a4925102e398d8da076e70",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\native\\earthfast\\src\\gradesep.rs",
+      "upstream_path": "native/earthfast/src/gradesep.rs",
+      "bytes": 40162,
+      "sha256": "bdf7e1f52ad82caca583252918d081356d8792db02aa43204412d689f2de4604",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\native\\earthfast\\src\\junctions.rs",
+      "upstream_path": "native/earthfast/src/junctions.rs",
+      "bytes": 52388,
+      "sha256": "e841173a92cd6bdc2fbfdde99478ef55801ed10e3393fdd882478fe67bade89a",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\native\\earthfast\\src\\roadlanes.rs",
+      "upstream_path": "native/earthfast/src/roadlanes.rs",
+      "bytes": 20020,
+      "sha256": "916c0c46f6c72e0092bdc3ca603cfef5981972c1394a55558504078ca4bb6c5e",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\native\\earthfast\\src\\roadsmooth.rs",
+      "upstream_path": "native/earthfast/src/roadsmooth.rs",
+      "bytes": 48095,
+      "sha256": "6a3d407b20938be7aacdb343fda1d1d1684c2ab3c7838ce097d59bf463fccee0",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\bridgetypes.py",
+      "upstream_path": "server/bridgetypes.py",
+      "bytes": 72928,
+      "sha256": "e9b936ebebe89763c0264cb7f09654c6bc608c73b61523cd3afd0b57a796b4d8",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\carriageways.py",
+      "upstream_path": "server/carriageways.py",
+      "bytes": 13929,
+      "sha256": "5e84c61191179fe77ec1223269c703d457d9f7c30112ad15ad7109e6a44ae3c1",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\gradesep.py",
+      "upstream_path": "server/gradesep.py",
+      "bytes": 21975,
+      "sha256": "4bc2e22db514bf2f03704ebee198ca4850f1d300c31d61e7e247ca697bb0a534",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\grading.py",
+      "upstream_path": "server/grading.py",
+      "bytes": 488091,
+      "sha256": "92eb4e69de29f3d3955f707d480d5189d530136db37459cdda92815b5daeb36a",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\junctions.py",
+      "upstream_path": "server/junctions.py",
+      "bytes": 16267,
+      "sha256": "c4df3d7a2b3204bb88c43cb33080ac7cbd6154ad2c53491f58a01bf52a5792f9",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\roadapproaches.py",
+      "upstream_path": "server/roadapproaches.py",
+      "bytes": 2566,
+      "sha256": "71840246c85c486394bb251740165593c4813a9812fc3061281aabd3ef6f6acb",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\roadcorners.py",
+      "upstream_path": "server/roadcorners.py",
+      "bytes": 28540,
+      "sha256": "79212beb7c673b888734316752a7aba1e1b746ff588e2ac9da8967844c7e9fb9",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\roadlanes.py",
+      "upstream_path": "server/roadlanes.py",
+      "bytes": 12176,
+      "sha256": "a25ee191418305bd5b71d89ed9b4ed7b1a4f1d72b3c191f94667a9d4b7bac8ae",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\roadmesh.py",
+      "upstream_path": "server/roadmesh.py",
+      "bytes": 158604,
+      "sha256": "4b523c62534ffb827ee6ee616537c708c90e497c75f49fe3b8887236bebcc3c7",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\roads.py",
+      "upstream_path": "server/roads.py",
+      "bytes": 741034,
+      "sha256": "5323037ac1ce5d7aba00ccc5de7db8ef8598a582bae9afa1f2b4371f8b8e416f",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\roadsmooth.py",
+      "upstream_path": "server/roadsmooth.py",
+      "bytes": 19875,
+      "sha256": "58fafc316438be1f077775198d352fa93024e2948ea5c10a146749dcd75c8cf3",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\roadwidth.py",
+      "upstream_path": "server/roadwidth.py",
+      "bytes": 31693,
+      "sha256": "2f0b48c893b07828667fece36c98ce971a14ee73d90720ada83b9f144aa8aad2",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\tests\\test_approaches.py",
+      "upstream_path": "server/tests/test_approaches.py",
+      "bytes": 30345,
+      "sha256": "452cf620aa3a5fac54aee50975035c1e90970456fb3cb40eda69f141a0daeb19",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\tests\\test_bridge_clearance.py",
+      "upstream_path": "server/tests/test_bridge_clearance.py",
+      "bytes": 9948,
+      "sha256": "4be7c8e903e95534659f17cdef5d55594b0be9e679b4a7ba1ca6420c5a9cf438",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\tests\\test_carriageway_solver.py",
+      "upstream_path": "server/tests/test_carriageway_solver.py",
+      "bytes": 10245,
+      "sha256": "44fbb0068721e1c6c85add384e893ac05c9f8f7ef585974366484ae41932d170",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\tests\\test_carriageways.py",
+      "upstream_path": "server/tests/test_carriageways.py",
+      "bytes": 7035,
+      "sha256": "1daf03317816af17503820485ee754f826965a696eba6beed2fb3da9f77dc694",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\tests\\test_crossings.py",
+      "upstream_path": "server/tests/test_crossings.py",
+      "bytes": 4199,
+      "sha256": "66003e60abd5e05f5219514296d2d6e8065bad55cc6b3735993e7c376952186c",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\tests\\test_gradesep.py",
+      "upstream_path": "server/tests/test_gradesep.py",
+      "bytes": 23713,
+      "sha256": "23cc72a5915738aecf490a809032eb6f855e7d5077cf0f49b9a3a44fe1dcebc1",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\tests\\test_junction_corridor.py",
+      "upstream_path": "server/tests/test_junction_corridor.py",
+      "bytes": 8976,
+      "sha256": "03a06ce547155b8a877d27de18a8f0552b066ec5c43874e9ac1fef6b5073c0d7",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\tests\\test_road_seams.py",
+      "upstream_path": "server/tests/test_road_seams.py",
+      "bytes": 8009,
+      "sha256": "8db68e2be861a792546ad9153845e5a7eed57a7accf9651501774babfa68a4ff",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\tests\\test_roadcorners.py",
+      "upstream_path": "server/tests/test_roadcorners.py",
+      "bytes": 19375,
+      "sha256": "bee550fe3afeee114c37c833d30b77e83dd90e3b37792edc4d5656c49782c1f7",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\tests\\test_roadlanes.py",
+      "upstream_path": "server/tests/test_roadlanes.py",
+      "bytes": 12679,
+      "sha256": "de6db84d0d0ad9724b78ef4cd709614bdfe6d1d42571c28b6cd9c8b8a9620f38",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\tests\\test_roadmesh.py",
+      "upstream_path": "server/tests/test_roadmesh.py",
+      "bytes": 50750,
+      "sha256": "7a5cd2e4d1e373f3a3642fdbb000df3059f3a61a616a69c6cec27cc8ad2bccf6",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\tests\\test_roadsmooth.py",
+      "upstream_path": "server/tests/test_roadsmooth.py",
+      "bytes": 22568,
+      "sha256": "e7bda1edab1818ac767938759d203eb00a95a1b3d896b084447abc603760bfe4",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\p5\\server\\tests\\test_roadwidth.py",
+      "upstream_path": "server/tests/test_roadwidth.py",
+      "bytes": 14071,
+      "sha256": "a9044b01c3b05c728aa6e60d03d1cadac09142bb4f3c700de9bd3e877751e410",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\CREDITS.md",
+      "upstream_path": "CREDITS.md",
+      "bytes": 76017,
+      "sha256": "ce1fc38c4d16a51a950d03a4b42107e21bca5afb084a063f06d47520b737f551",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\LICENSE",
+      "upstream_path": "LICENSE",
+      "bytes": 1067,
+      "sha256": "b0b2c2421303d00198f2193a89d6a50682b1da4b1e37097f7ad2d65748e53016",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\mod\\beamng_earth\\levels\\beamng_earth\\art\\shapes\\beamngEarth\\regional_signs\\TOWN-FONTS-NOTICE.md",
+      "upstream_path": "mod/beamng_earth/levels/beamng_earth/art/shapes/beamngEarth/regional_signs/TOWN-FONTS-NOTICE.md",
+      "bytes": 4025,
+      "sha256": "69635ce61a5db0a46f4c6a4ec37ebb0b1ddca64599c7a8613eab7bdda16f0970",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\mod\\beamng_earth\\levels\\beamng_earth\\art\\shapes\\beamngEarth\\regional_signs\\Typoroute-LICENSE.md",
+      "upstream_path": "mod/beamng_earth/levels/beamng_earth/art/shapes/beamngEarth/regional_signs/Typoroute-LICENSE.md",
+      "bytes": 4409,
+      "sha256": "ee14451d5196145a4b07d2ee40bf430d64f83c48069e58d70327dd6aba53311f",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\mod\\beamng_earth\\lua\\ge\\extensions\\beamngEarth\\core.lua",
+      "upstream_path": "mod/beamng_earth/lua/ge/extensions/beamngEarth/core.lua",
+      "bytes": 219111,
+      "sha256": "3d0bcec65db918d65425df938c28f33d23ff9a2d0f5613b2279c2e79c98f3d59",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\mod\\beamng_earth\\lua\\ge\\extensions\\beamngEarth\\gasstations.lua",
+      "upstream_path": "mod/beamng_earth/lua/ge/extensions/beamngEarth/gasstations.lua",
+      "bytes": 16111,
+      "sha256": "bbb413dd9cc271328e6053c56e200724aa7e756b160a9ea6b6766cff15f6b2c2",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\mod\\beamng_earth\\lua\\ge\\extensions\\beamngEarth\\navgraph.lua",
+      "upstream_path": "mod/beamng_earth/lua/ge/extensions/beamngEarth/navgraph.lua",
+      "bytes": 76749,
+      "sha256": "679c53d33300b9057bc70395981162709d904e7affb3d3f228d2f94afbe1e06b",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\mod\\beamng_earth\\lua\\ge\\extensions\\beamngEarth\\parking.lua",
+      "upstream_path": "mod/beamng_earth/lua/ge/extensions/beamngEarth/parking.lua",
+      "bytes": 26115,
+      "sha256": "608e1a3c1ffabe56c356076dcce9651396bb7a8335d84405ba3ee288ef9569fe",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\mod\\beamng_earth\\lua\\ge\\extensions\\beamngEarth\\rebase.lua",
+      "upstream_path": "mod/beamng_earth/lua/ge/extensions/beamngEarth/rebase.lua",
+      "bytes": 13997,
+      "sha256": "9487a34e4cc3b826a67b6ebde4a26b5f18f5292c0ca7c80d9ec349b428271965",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\mod\\tests\\test_gasstations.lua",
+      "upstream_path": "mod/tests/test_gasstations.lua",
+      "bytes": 14916,
+      "sha256": "423c2e0f96a44938a0c5b4a1260a778b14593ed20a6141ed67a4194d706edd65",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\mod\\tests\\test_parking.lua",
+      "upstream_path": "mod/tests/test_parking.lua",
+      "bytes": 16071,
+      "sha256": "a896151be2586ed8ab1483620f4150afddd55a311881b05a1a0f9166ded5352e",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\mod\\tests\\test_trafficvisuals.lua",
+      "upstream_path": "mod/tests/test_trafficvisuals.lua",
+      "bytes": 21703,
+      "sha256": "39c25c30a349ca9996b01e75b5991e5567f4e8d6c39fa677ec33c388e95ee5d5",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\native\\earthfast\\Cargo.toml",
+      "upstream_path": "native/earthfast/Cargo.toml",
+      "bytes": 5565,
+      "sha256": "9ea021424813f30f36ae41b7b3393814b2c9e97e725838269607a3d5d3b0d600",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\native\\earthfast\\src\\cdaez.rs",
+      "upstream_path": "native/earthfast/src/cdaez.rs",
+      "bytes": 7685,
+      "sha256": "a52c86d70301ae9a042fe536e330042a5674ed43fe4b876300170bddfd687339",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\README.md",
+      "upstream_path": "README.md",
+      "bytes": 70124,
+      "sha256": "fef7132e898176969271b509708d16c8a1d291f44ae59fdaa0e914a66818e8ae",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\buildings.py",
+      "upstream_path": "server/buildings.py",
+      "bytes": 447886,
+      "sha256": "ca1497bdb3ad6d333c34cbd6254d08bae6098ad2a061f9899ea24e85805cbbe3",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\cdae.py",
+      "upstream_path": "server/cdae.py",
+      "bytes": 35819,
+      "sha256": "69f771598544b80a239575fb9955325998adf6e4602352e14d21aabe31dd70c3",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\data\\sign_systems.json",
+      "upstream_path": "server/data/sign_systems.json",
+      "bytes": 3670,
+      "sha256": "4fa6f5ff07200f68442d10a4d592faa47e9e29da934edd0007f68c17f71dec1a",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\fast.py",
+      "upstream_path": "server/fast.py",
+      "bytes": 16224,
+      "sha256": "f66d1f272cd381249f7a38bbe13f6b102c4d81284af699012c4904542aba05b9",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\francehouses.py",
+      "upstream_path": "server/francehouses.py",
+      "bytes": 14619,
+      "sha256": "fe4257e0357587bbd6e884f69f7b51a83451f0d89bc339a36a2c03fe9ac96d9a",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\furniture.py",
+      "upstream_path": "server/furniture.py",
+      "bytes": 82240,
+      "sha256": "a70adc41b854b887b815e845cc5efdd1571da2b0b27c0377aa024fc9ec95bc5c",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\gasstations.py",
+      "upstream_path": "server/gasstations.py",
+      "bytes": 109856,
+      "sha256": "e78a17e1f35c8cb317bd0525c20e93e6ac60fc826ba95b902a8803e6fdd3bf02",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\house_regions.py",
+      "upstream_path": "server/house_regions.py",
+      "bytes": 2419,
+      "sha256": "3e6223f85f2565a0c07b1555337517ebe9a6e5adb6cf477c4424bb49869f8e45",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\navgraph.py",
+      "upstream_path": "server/navgraph.py",
+      "bytes": 77702,
+      "sha256": "c66441d4419fa0af017b4def8fc8fdd14fd7c4a578b7b0337a8e0f9e9af63b94",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\osmfuel.py",
+      "upstream_path": "server/osmfuel.py",
+      "bytes": 8225,
+      "sha256": "79391570fe782a63a5f15aa6ba03eda9e18c5d7819d84072cbd0e7190d8df0cb",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\parking.py",
+      "upstream_path": "server/parking.py",
+      "bytes": 29649,
+      "sha256": "c82907d64c3bb7fd887f3465d08f2129ec2c53821182ac898a9ceddceb1c4019",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\requirements.txt",
+      "upstream_path": "server/requirements.txt",
+      "bytes": 969,
+      "sha256": "20912874347c851e792040da99e89185f7e07343e6fbbf524363b7556ff495ba",
+      "git_blob_matches": true
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\roadsigns.py",
+      "upstream_path": "server/roadsigns.py",
+      "bytes": 20928,
+      "sha256": "63887b2c2fdb3b4dc9963ce3e617278e396b6b73897ce998aaf6d1a52f250b24",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\streetparking.py",
+      "upstream_path": "server/streetparking.py",
+      "bytes": 16408,
+      "sha256": "e022e0e09f2303e54309e07c16caea26bfb158c1d184b6f226670b25a34d2ba7",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\tests\\test_cdae.py",
+      "upstream_path": "server/tests/test_cdae.py",
+      "bytes": 15945,
+      "sha256": "fc9a9d24dc8adf6f47bcf0f4da6c7a0ed5b8524dae268d2c59f14505e6aca3b5",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\tests\\test_furniture.py",
+      "upstream_path": "server/tests/test_furniture.py",
+      "bytes": 41853,
+      "sha256": "07300e6d5acaf343b3e3a7bc5e3ba36b4602921d3c8b834c7d593bb645f91276",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\tests\\test_gasstations.py",
+      "upstream_path": "server/tests/test_gasstations.py",
+      "bytes": 99862,
+      "sha256": "5f1a721c8dc3964427491a78783512437bf44ff1a25d42e93cbfbc63afcbafa9",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\tests\\test_navgraph.py",
+      "upstream_path": "server/tests/test_navgraph.py",
+      "bytes": 65324,
+      "sha256": "02d0b606e91897fe8be107e57a18c34d40d4c0555e388984b77d1b6bd97e1139",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\tests\\test_osmfuel.py",
+      "upstream_path": "server/tests/test_osmfuel.py",
+      "bytes": 9522,
+      "sha256": "b844de39179bcbb478e52428175b8380d336ead34738aee1278c09eaafd128b6",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\tests\\test_parking.py",
+      "upstream_path": "server/tests/test_parking.py",
+      "bytes": 14038,
+      "sha256": "9dec9e2674a84f2ef8469747d76c62c5b4e22768fa18d7e0e5c5d9e263a058bf",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\tests\\test_roadsigns.py",
+      "upstream_path": "server/tests/test_roadsigns.py",
+      "bytes": 18179,
+      "sha256": "0ae537652bbc00db18b56394ed23583114eb68bbbedc4ac1d69286ae0f826441",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\tests\\test_traffic.py",
+      "upstream_path": "server/tests/test_traffic.py",
+      "bytes": 6447,
+      "sha256": "8ef4ecc20810982458d40f6ea649dced4013ae5c6bd3d01bb9c432b5fe3f1ba2",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\tests\\test_vegetation.py",
+      "upstream_path": "server/tests/test_vegetation.py",
+      "bytes": 40373,
+      "sha256": "089c736dd93e29a6fbc0b9294c779d9139c88fe8c38e95d7a630dda87662fa49",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\traffic.py",
+      "upstream_path": "server/traffic.py",
+      "bytes": 8150,
+      "sha256": "94f2dcf369bbc0e40ca1dd11ff8581d0d9699137ef1e904d450fe012deff0f0e",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\server\\vegetation.py",
+      "upstream_path": "server/vegetation.py",
+      "bytes": 109999,
+      "sha256": "1f481247fc5881b5f48c2fbdda64cd638997fd5736ca67fa04d5019cd8b05a0f",
+      "git_blob_matches": true,
+      "syntax": "passed"
+    },
+    {
+      "cache": "D:\\NotSoJapanToge_Geodata\\assessments\\beamng_earth_20261202\\source\\SOURCES.md",
+      "upstream_path": "SOURCES.md",
+      "bytes": 25802,
+      "sha256": "22abd10ed708951baec201333989a0ee5ffd487c71258e0f6c2fec61bfd7f41f",
+      "git_blob_matches": true
+    }
+  ],
+  "retention": [
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\AGENTS.md",
+      "sha256": "57b781bc898c8516835793ed1a9a5832e190182f2fa61185f0f0c8ef29dedd16",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\CURRENT_STATUS.md",
+      "sha256": "2c864bd4322d2526e9ae639dfaad104f80506d20edaf9b0963623e36acdf7277",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\P4_0R2_IMPLEMENTATION.md",
+      "sha256": "22f576d8f6c330190e7b55b337262c6d300406bcd195c1bfacffd3e7e31e109e",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\P4_0R2_VERIFICATION.md",
+      "sha256": "b38ad68d24dcad03561f08c7695d7a45a5788277ca89ee21be5fdf29e8a074da",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\ROADMAP.md",
+      "sha256": "83af8e57138e794bbe4e3b40d5ac23dd451188627a26265cf70e8c49fe6bd287",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\configs\\p40r2_world.json",
+      "sha256": "41082066c648fb9b4616c461ac04e691730719ca5fc7a6717e0117da363bb70e",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_build.py",
+      "sha256": "08e8c9697d80e9f00f7ad7c066bf4579f43b1e09ca05544815e74778c5fa69df",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_composition.py",
+      "sha256": "c7b57592aa6ce589d9cd99ef6dca618186b64e943a7e0f8f8fa7c72dbb673261",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_coverage.py",
+      "sha256": "8f60f443e31582c6596e791bba3629f89782398c20594c357c8595fe780f5b17",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_harmonic.py",
+      "sha256": "5d645e53b04da37d940f2105dfeffef3374ef93b13c4571a55ed0756217f15f9",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_ownership.py",
+      "sha256": "8b10faba548f6f7494322ff722cec8c3cb040900484fad7eff895d41f0caef4f",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_pipeline.py",
+      "sha256": "d2bd56d73934ab276c7d6779423de303cbc3ec93ff47fc4a4668e1cf9a51cc90",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_refine.py",
+      "sha256": "a32652dc9d7cb4d3adfc6d2cd81ca5a7dc342d6df9c6a7e29dda9d72e563bad5",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_scenery.py",
+      "sha256": "427364cf6b3d6decd5fe4dffa9578101f624e2f6a7399eb7b65605dce6fb0cbb",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_surface.py",
+      "sha256": "b94f7acd9115f4106a252399ab3a7199879d6abd8ef4210e058827b40da82f02",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_verify.py",
+      "sha256": "90c387dd584df392abcc2c8c37db71ef69af8e4546f76ac5ec0c9ac602906e9c",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_build.py",
+      "sha256": "aa9d442fd8bbc200092e9161d2d2fd647644b4c9e154ccc04ca376018b37c579",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_composition.py",
+      "sha256": "d765b33bdc318165241436caf340021dc03948d69e6cdc11e73b0aefc43f3aa3",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_coverage.py",
+      "sha256": "df31bf30a86c99ca370a2eca65d722713b23c89daf212555dff246a6816010a9",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_harmonic.py",
+      "sha256": "25ed3c349bdf8013c6195cf3b901160dcd02b58c0c1f60a7944efce33a64fd25",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_ownership.py",
+      "sha256": "f07d1e4b07bd3eded879e1949814a9cb5cf48c022e54d2c2e3bd3187d65b68a5",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_pipeline.py",
+      "sha256": "f9ed45920223d9074472bbf6db59b6e10e64e330f9fdf0d5c7428dd0a250bb26",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_preview.py",
+      "sha256": "9ae54f48cb18f04d8d9336aeb6d6f126b8241d45508240905bdfb2d87521dc92",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_refine.py",
+      "sha256": "e5dae7e8b013efbf28b74accad2a770cc12e3d2e5267f993b5cf2a49130378a9",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_scenery.py",
+      "sha256": "69a7d9adb8adb1eca2181865323ed1b9a14b10e46f7f946efe7336576b3b1e1f",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_surface.py",
+      "sha256": "533a990eade5d7ce0a7f8af1f17971e60bfba8b857d2f75bb09a0dfb41b3f59e",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_verify.py",
+      "sha256": "265040f1596ac756acbef9a8f07f688f705c1ddea2ac72d84a8760211b97fca6",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p35r\\integrated01\\not_so_japan_toge.zip",
+      "sha256": "73e756d2a44d77745a150cc94b70bf42230dce06f4d5555413a33e6cdb7f3b0d",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\composition02\\manifest.json",
+      "sha256": "5d43539978b2ab1725337757eab8ab114b5e349bf6325b5925be56511a73daef",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\coverage01\\manifest.json",
+      "sha256": "cb9a2a68dfc3f3e8ee2b077ab39eafad879be0cf6ce706f6136d984d3fd1819a",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\coverage_clearance01\\result.json",
+      "sha256": "1e810657260ce7b8fc8f1227637b32c0a02a4e0e6a0c184b3ffbe0847a1aa4d5",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\coverage_composition_freeze01\\receipt.json",
+      "sha256": "f9ad4d24683dfff31379d9085a580c639e068653d00fc2c500cdafb0c30635b0",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\coverage_visibility01\\report.json",
+      "sha256": "57f036fafef39cde0e9263b2b8ab64598ecf5a1db2c31dcfaff5656b372e642d",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\crossing02_search01\\bounded_search_disposition.json",
+      "sha256": "b1c1132fce8d155383a4bf01f4381e1db1d9bef29542445613b61aa884dae88d",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\final_fact_review_boundary01\\fact_review.json",
+      "sha256": "1b6041b6585918227982395f2f5010e1684f9fbda7795907a51920427b166d58",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\historical_samples01\\before_after.json",
+      "sha256": "1ac05068a67a8a125b6767b89325eeb73200eae2e842507b99146214bc7cd530",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\independent_composition02_01\\review.json",
+      "sha256": "94ce1238b30f9487f30ef84f2c4ffcb953a8349bae1da329e403172f58c09341",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\independent_layered03_local01\\review.json",
+      "sha256": "ac71c6a95c5ff76e59ad5ca89d0a712188727376fcc29fc1a6090e6e274fa60c",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\independent_root_tooling_review02\\lane_before_after.json",
+      "sha256": "25f7d709bb0b02dbc67d64f615ea1c67c23d4139f04c6dac76d607d6aa7ba089",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\independent_root_tooling_review02\\review.json",
+      "sha256": "29395d0da8b419f23f1b9a4c031f5aec6879c88b41a4ac97b01669153504a46a",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\independent_root_tooling_review02_supplement01\\review.json",
+      "sha256": "84f4f1c951fd2ed53a4e9102373ca874a0157bb1dceaf5a4e504131a9e62830e",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\independent_scenery_owner08_01\\review.json",
+      "sha256": "5e0358cba1a9715c66dd30c8c12f9599af6d6d650a00dd408c7d3c73fee111f3",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\layered_ownership03\\ownership_manifest.json",
+      "sha256": "63e51fd101f2ecf25978abc40a1c81320a86d9b0574ca6bdded715b5c9f0d7d1",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\numerical_lane_snap01\\report.json",
+      "sha256": "8af415167190018ef45e94c449ff1361827cf9ca6a8752802c7aa995311a0ab9",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\ordinary_after_band01\\report.json",
+      "sha256": "b031f252d6a3aaa11b181703303be57da5c523f27580f2870fd109f1abc43d86",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\ordinary_refinement01\\report.json",
+      "sha256": "80c17a837d1c21001a992c55fb6e74c099a18911ba4053e7e1faafb546b088cf",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\ownership04\\ownership_manifest.json",
+      "sha256": "884ab50fa7857a73e21407891cc451c40b857ffd3fbfae2d4a97b00f4f45da34",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\retention_start01\\receipt.json",
+      "sha256": "146d5272acd62bad41b01cf7d1001b32e5896e0f00cf3791a6dfcfadf6202c9e",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\scenery_collision_owner08\\collision_ownership.json",
+      "sha256": "57f2a07b8c8d6694cdfa10348227d49f0b1ee37e72a4bfc38e47b3c8903e4793",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\scenery_region_priority02\\regions.json",
+      "sha256": "18b061d118be88181fe07bb20a4d335507669322e45efa26d5ebb363dc133dcf",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\source_band01\\report.json",
+      "sha256": "32ebc54f825cfeb36efd537431ad38089da095b2be27cb88faaddd63baef34d5",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\source_band01_strong_consumer_review01\\review.json",
+      "sha256": "d6c9dac27a4d9aab4b588189f1f0261000688bb8882aee080ecc19bb3f1f7718",
+      "matches_frozen_receipt": true
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\tests_final_20261202.txt",
+      "sha256": "46ec3c311ab58ce5ed5b5316573a6e961f190ef35167a1f2f6b7f607bb8a2c76",
+      "matches_frozen_receipt": true
+    }
+  ],
+  "report_sha256": "1567ff3a12738d0d3281be0a4e78c7684edb6b408b14291cef28ef96cc8d5810",
+  "errors": [],
+  "passed": true
+}

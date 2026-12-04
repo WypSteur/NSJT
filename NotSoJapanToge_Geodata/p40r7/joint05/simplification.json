@@ -1,0 +1,52 @@
+{
+  "faces_removed": 0,
+  "flips": [
+    {
+      "faces": [
+        604,
+        605
+      ],
+      "minimum_new_twice_area_m2": 3.1038668540251013e-06,
+      "new_diagonal": [
+        34106,
+        293121
+      ],
+      "old_diagonal": [
+        34104,
+        293123
+      ],
+      "projected_coverage_difference_m2": 0.0
+    }
+  ],
+  "qualified": false,
+  "reason": "No coverage/orientation-preserving unlocked strip diagonal improves remaining cells",
+  "remaining_small_faces": [
+    {
+      "actual_points": [
+        [
+          -7681.591772407005,
+          2154.5950694133685,
+          675.475261827613
+        ],
+        [
+          -7681.591772280134,
+          2154.595069285126,
+          675.4753429548231
+        ],
+        [
+          -7681.591772292425,
+          2154.5950692943284,
+          675.4752618274981
+        ]
+      ],
+      "face": 603,
+      "twice_area_m2": 1.3404219324711877e-11,
+      "vertex_ids": [
+        293123,
+        292922,
+        293121
+      ]
+    }
+  ],
+  "vertices_moved": 0
+}

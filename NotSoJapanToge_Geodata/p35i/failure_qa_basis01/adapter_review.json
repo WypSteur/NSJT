@@ -1,0 +1,52 @@
+{
+  "additional_independent_actual_source_comparisons": {
+    "DecalRoad": 11,
+    "PointLight": 2,
+    "SFXEmitter": 2,
+    "SFXSpace": 6,
+    "SpawnSphere": 4,
+    "SpotLight": 16,
+    "TSStatic": 2354
+  },
+  "all_nonorientation_fields_identical_to_frozen_dispatcher": true,
+  "automated_suite": {
+    "command": "D:\\NotSoJapanToge_Tools\\p32_geo_env\\Scripts\\python.exe -B -m unittest discover -s tests -p test_p35r_transform.py -v",
+    "failures": 0,
+    "tests": 6
+  },
+  "class_specific_defaults": {
+    "SFXSpace:rotationMatrix": 3,
+    "TSStatic:position": 1264,
+    "TSStatic:rotationMatrix": 1270
+  },
+  "code_hashes": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p35r_transform.py": "bb52dc15bd4a9c0e2a078cbbf5c93790f6448336bf60c705f9d74125040d549d",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r_transform.py": "9291f70bd0db8b888bca59a6359ab94431056c83aa573ae63088a0cf0e6ecd96"
+  },
+  "frozen_input_integrity": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP25Diagnostic2.lua": true,
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP31r406Connector.lua": true,
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP35Integrated.lua": true,
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p32_stage.py": true,
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35_world.py": true,
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35i_collect.py": true,
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35i_contract.py": true,
+    "D:\\Initial D The Arcade Map Ports\\gameproject_akagi.zip": true,
+    "D:\\Initial D The Arcade Map Ports\\gameproject_akina_day_dry.zip": true,
+    "D:\\NotSoJapanToge_Geodata\\p33\\engineering03\\haruna_akagi_3_7500_3301\\candidate.json": true,
+    "D:\\NotSoJapanToge_Geodata\\p35i\\release01\\runtime_contract.json": true,
+    "D:\\NotSoJapanToge_Geodata\\p35i\\release01\\source_disposition.json": true,
+    "D:\\NotSoJapanToge_RuntimeEvidence\\p35i_runtime01\\session_integrated01\\diagnostic_collection\\result.json": true,
+    "D:\\NotSoJapanToge_RuntimeEvidence\\p35i_runtime01\\session_integrated01\\runtime\\beamng.log": true
+  },
+  "limits": [
+    "No integrated compiler migration performed or validated here.",
+    "No forest JSON serialization conclusion from scene adapter.",
+    "Source asymmetric-basis spatial caches must be requalified.",
+    "No material definitions changed by adapter; material diagnostic API remains separate.",
+    "No native runtime, contact, rendering or junction acceptance established.",
+    "Tests depend on preserved local third-party archives and frozen QA artifacts."
+  ],
+  "max_mathematical_basis_error": 0,
+  "verdict": "PassedBoundedSceneAdapter"
+}

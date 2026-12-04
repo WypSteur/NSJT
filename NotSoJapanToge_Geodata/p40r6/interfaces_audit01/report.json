@@ -1,0 +1,48 @@
+{
+  "boundary_dispositions": {
+    "Exact inherited exterior": 106,
+    "Finite active support": 421,
+    "Introduced unsupported boundary; closure required": 12,
+    "Reheighted inherited exterior; closure required": 153,
+    "Retained support; conformance required": 3
+  },
+  "critical_contacts": 22,
+  "geometry": "D:\\NotSoJapanToge_Geodata\\p40r6\\interfaces12\\geometry.npz",
+  "geometry_sha256": "2428c4429418dac65e4bae8331783c7416dbb141678066755962df7a371db863",
+  "input_geometry": "D:\\NotSoJapanToge_Geodata\\p40r3\\coverage_composition03\\geometry.npz",
+  "input_sha256": "4184315c692d0c1114268ac26b1ca1ba81770ed6fd0582bfca5c48f6a3842724",
+  "native_ready": false,
+  "new_faces": 1332,
+  "new_free_edges": 695,
+  "original_vertex_prefix_preserved": true,
+  "qualified": false,
+  "required_changed_boundary_closed": false,
+  "road_prism_pairs": 317,
+  "schema": "nsjt-p40r6-sample1822-finite-audit/1",
+  "scope": "Actual finite branch diagnostic; no global impossibility claim and no source-equivalent cliff inferred from generated height gaps.",
+  "source_or_road_changed": false,
+  "source_policies": {
+    "p24_akina_592a4ef864f355e82a58": {
+      "collision_enabled": true,
+      "current_map_activation_reviewed": true,
+      "native_render_or_contact": "Unknown; serialized ownership is not native acceptance",
+      "render_enabled": false,
+      "runtime_activation": "No source activation by inspected current map controller",
+      "serialized_collisionType": "Visible Mesh Final",
+      "serialized_hidden": "omitted",
+      "serialized_isRenderEnabled": false,
+      "state": "Collision only"
+    },
+    "p24_akina_7addbe3d38b4a39c1114": {
+      "collision_enabled": true,
+      "current_map_activation_reviewed": true,
+      "native_render_or_contact": "Unknown; serialized ownership is not native acceptance",
+      "render_enabled": false,
+      "runtime_activation": "No source activation by inspected current map controller",
+      "serialized_collisionType": "Visible Mesh Final",
+      "serialized_hidden": "omitted",
+      "serialized_isRenderEnabled": false,
+      "state": "Collision only"
+    }
+  }
+}

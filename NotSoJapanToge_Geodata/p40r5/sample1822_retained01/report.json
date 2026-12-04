@@ -1,0 +1,221 @@
+{
+  "complete_retained_support_edges": 0,
+  "geometry_sha256": "a3918bc12d78d6d991ec048905169eb45e830859f24d75384ebe7a14c0e6e80a",
+  "native_ready": false,
+  "rows": [
+    {
+      "coverage": [
+        [
+          0.0,
+          9.76932704154032e-07
+        ]
+      ],
+      "edge": [
+        60720,
+        292820
+      ],
+      "length_m": 0.10240795180905642,
+      "status": "Incomplete finite retained collision support",
+      "support": [
+        {
+          "face": 105158,
+          "interval": [
+            0.0,
+            9.76932704154032e-07
+          ]
+        }
+      ],
+      "world_segment": [
+        [
+          -7360.860781107812,
+          2148.1810401453126,
+          648.791
+        ],
+        [
+          -7360.87444429613,
+          2148.0795477521065,
+          648.791
+        ]
+      ]
+    },
+    {
+      "coverage": [
+        [
+          0.0,
+          6.39633709137099e-08
+        ],
+        [
+          0.9999999360346498,
+          1.0
+        ]
+      ],
+      "edge": [
+        62974,
+        65432
+      ],
+      "length_m": 1.5633965398010532,
+      "status": "Incomplete finite retained collision support",
+      "support": [
+        {
+          "face": 109417,
+          "interval": [
+            0.0,
+            6.39633709137099e-08
+          ]
+        },
+        {
+          "face": 114107,
+          "interval": [
+            0.9999999360346498,
+            1.0
+          ]
+        }
+      ],
+      "world_segment": [
+        [
+          -7359.275394804688,
+          2159.957539609375,
+          648.7910000000008
+        ],
+        [
+          -7359.066807542187,
+          2161.506958885938,
+          648.7910000000021
+        ]
+      ]
+    },
+    {
+      "coverage": [],
+      "edge": [
+        65404,
+        67519
+      ],
+      "length_m": 5.754186959626556,
+      "status": "Incomplete finite retained collision support",
+      "support": [],
+      "world_segment": [
+        [
+          -7358.673500757812,
+          2164.428503414062,
+          648.7910000084988
+        ],
+        [
+          -7357.905781178124,
+          2170.13124610625,
+          648.7910000241661
+        ]
+      ]
+    },
+    {
+      "coverage": [
+        [
+          0.9999999897143743,
+          1.0
+        ]
+      ],
+      "edge": [
+        67009,
+        69166
+      ],
+      "length_m": 9.722382799408717,
+      "status": "Incomplete finite retained collision support",
+      "support": [
+        {
+          "face": 121134,
+          "interval": [
+            0.9999999897143743,
+            1.0
+          ]
+        }
+      ],
+      "world_segment": [
+        [
+          -7357.790966310937,
+          2170.984108646875,
+          648.7910000000243
+        ],
+        [
+          -7356.4938127640635,
+          2180.6195702328123,
+          648.7910000000003
+        ]
+      ]
+    },
+    {
+      "coverage": [],
+      "edge": [
+        69899,
+        69899
+      ],
+      "status": "Degenerate edge; not support"
+    },
+    {
+      "coverage": [],
+      "edge": [
+        292817,
+        292818
+      ],
+      "length_m": 25.0,
+      "status": "Incomplete finite retained collision support",
+      "support": [],
+      "world_segment": [
+        [
+          -7372.3634522599805,
+          2188.39288544581,
+          673.802
+        ],
+        [
+          -7372.3634522599805,
+          2188.39288544581,
+          648.802
+        ]
+      ]
+    },
+    {
+      "coverage": [],
+      "edge": [
+        292818,
+        292819
+      ],
+      "length_m": 38.65785948549138,
+      "status": "Incomplete finite retained collision support",
+      "support": [],
+      "world_segment": [
+        [
+          -7372.3634522599805,
+          2188.39288544581,
+          648.802
+        ],
+        [
+          -7375.997705048788,
+          2149.9062344266963,
+          648.802
+        ]
+      ]
+    },
+    {
+      "coverage": [],
+      "edge": [
+        292819,
+        292820
+      ],
+      "length_m": 15.233184860691898,
+      "status": "Incomplete finite retained collision support",
+      "support": [],
+      "world_segment": [
+        [
+          -7375.997705048788,
+          2149.9062344266963,
+          648.802
+        ],
+        [
+          -7360.87444429613,
+          2148.0795477521065,
+          648.791
+        ]
+      ]
+    }
+  ],
+  "schema": "nsjt-p40r5-sample1822-retained-support/1",
+  "scope": "New reference boundary only; source-only support is separately retained in interfaces03"
+}

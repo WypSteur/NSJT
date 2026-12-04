@@ -1,0 +1,386 @@
+{
+  "all_match_serialized_chunks_2e5": true,
+  "classes": {
+    "SFXEmitter": 2,
+    "SFXSpace": 6,
+    "SpawnSphere": 4,
+    "SpotLight": 16,
+    "TSStatic": 2356
+  },
+  "counterexample": {
+    "chunk_error": 1.1586952064490674e-08,
+    "class": "TSStatic",
+    "expected_world_basis_error": 0.007494924496389296,
+    "id": "p24_akina_002b5a553105d73e4af2",
+    "serialized": [
+      [
+        0.999992978238872,
+        0.0037474622013934956,
+        0.0
+      ],
+      [
+        -0.0037474622013934956,
+        0.999992978238872,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "world_basis_observed": [
+      [
+        0.99999296665192,
+        -0.0037474622949958,
+        0.0
+      ],
+      [
+        0.0037474622949958,
+        0.99999296665192,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "expected_world_mismatches_2e5": 2380,
+  "formula": "Native M = reshape(serialized,3,3).T; desired M_new=R_yaw @ M_source; serialized_new=reshape((R_yaw @ reshape(source,3,3).T).T)=reshape(source,3,3) @ R_yaw.T",
+  "junctions": {
+    "end": {
+      "consumer": {
+        "canonical_name": "p25_akagi_0ff40a8a8096f59cedfd",
+        "canonical_shape": "/levels/not_so_japan_toge/art/canonical/mesh/1dc4ca6cc1e6549b1bb14f48ba1fbe147565502bf516942127fdfbf58d93e966.dae",
+        "collisionType": "Visible Mesh Final",
+        "material_slots": [
+          "MI_akagi_dry_road_00",
+          "MI_akagi_dry_road_02"
+        ],
+        "scene_line": 1143,
+        "scene_member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+        "shape_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+        "shape_sha256": "1b6cfe481204adc3563215adfe034136de765d33359dd9e4f248c99eea16834e"
+      },
+      "effective_identity_from_P34_TSStatic_witness": true,
+      "source_matrix_exact_identity": false,
+      "source_position": null,
+      "source_rotationMatrix": null,
+      "source_scale": null,
+      "stage": "akagi"
+    },
+    "start": {
+      "consumer": {
+        "canonical_name": "p24_akina_7addbe3d38b4a39c1114",
+        "canonical_shape": "/levels/not_so_japan_toge/art/canonical/mesh/85f5ee03f6aaf5d2768c378c8484591cce2830ba86f391cc3834fc565a23d863.dae",
+        "collisionType": "Visible Mesh Final",
+        "material_slots": [
+          "MI_akina_dry_road_00"
+        ],
+        "scene_line": 732,
+        "scene_member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+        "shape_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_59_0a4b6e1d_01ad46b0.dae",
+        "shape_sha256": "5815487090f6f67a410c684762ad3b441a0a4543b67601e42e7ad126ce673396"
+      },
+      "effective_identity_from_P34_TSStatic_witness": true,
+      "source_matrix_exact_identity": false,
+      "source_position": null,
+      "source_rotationMatrix": null,
+      "source_scale": null,
+      "stage": "akina"
+    }
+  },
+  "limits": [
+    "Native forest instance bases were not enumerated; forest serialization convention remains unverified by this session.",
+    "Screenshot tree identity is unknown. Relative stage road and transformed tree-position discrepancy is consistent with the visible intrusion, not individual tree attribution.",
+    "Old P25/P31 helpers do not inspect source-object matrix columns; prior successful yaw0 tests did not establish nonzero-yaw serialization.",
+    "A source nonidentity matrix must be preserved in native-column semantics; transposing the previously emitted R @ source is generally incorrect."
+  ],
+  "matrix_objects": 2384,
+  "max_errors": {
+    "chunk_error": 2.9795070077831554e-08,
+    "expected_world_basis_error": 1.999992978238872,
+    "position_error_m": 0.0004882595421804581,
+    "scale_error": 4.9930000134423835e-09
+  },
+  "native_exit": 0,
+  "objects": 2410,
+  "source_qualified_stats": {
+    "akagi": {
+      "active_source_TSStatics": 1350,
+      "actual_vs_source_preserving_rigid_max_error": 0.02516459708268956,
+      "actual_vs_source_preserving_rigid_mismatches_2e5": 1350,
+      "examples": [
+        {
+          "corrected_serialized_chunks": [
+            [
+              -0.6507976804802492,
+              0.7387070550563352,
+              -0.175425887
+            ],
+            [
+              -0.7494172515229247,
+              -0.6620535446060751,
+              -0.00766493473
+            ],
+            [
+              -0.12180348307236434,
+              0.12647886990790222,
+              0.984462798
+            ]
+          ],
+          "id": "p25_akagi_b6616decfc2281c1d82f",
+          "naive_transpose_previous_error": 1.4713713366509364,
+          "source": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json:2",
+          "source_matrix_chunks": [
+            [
+              -0.660040796,
+              0.730460048,
+              -0.175425887
+            ],
+            [
+              -0.741027772,
+              -0.671430528,
+              -0.00766493473
+            ],
+            [
+              -0.123385236,
+              0.12493629,
+              0.984462798
+            ]
+          ]
+        },
+        {
+          "corrected_serialized_chunks": [
+            [
+              -0.0324905979716652,
+              -0.9972761172213,
+              -0.0662161708
+            ],
+            [
+              0.9993999785194196,
+              -0.03321231246004821,
+              0.00982756447
+            ],
+            [
+              -0.011999991912560208,
+              -0.06585713858497949,
+              0.997756898
+            ]
+          ],
+          "id": "p25_akagi_6c2b2522d22f3060a5ef",
+          "naive_transpose_previous_error": 1.9971866216844025,
+          "source": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json:3",
+          "source_matrix_chunks": [
+            [
+              -0.01994,
+              -0.997605979,
+              -0.0662161708
+            ],
+            [
+              0.999738753,
+              -0.0206349343,
+              0.00982756447
+            ],
+            [
+              -0.0111704078,
+              -0.0660029128,
+              0.997756898
+            ]
+          ]
+        },
+        {
+          "corrected_serialized_chunks": [
+            [
+              -0.09395789892131862,
+              -0.9895603714991906,
+              -0.109280862
+            ],
+            [
+              0.9955030971174046,
+              -0.09471346908135066,
+              0.00173238991
+            ],
+            [
+              -0.012064669247409983,
+              -0.10862666164172571,
+              0.994009376
+            ]
+          ],
+          "id": "p25_akagi_c37ddc9417f9fecaa26f",
+          "naive_transpose_previous_error": 1.9871229363913503,
+          "source": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json:4",
+          "source_matrix_chunks": [
+            [
+              -0.081499517,
+              -0.990664244,
+              -0.109280862
+            ],
+            [
+              0.996616006,
+              -0.0821802542,
+              0.00173238991
+            ],
+            [
+              -0.0106969411,
+              -0.108769864,
+              0.994009376
+            ]
+          ]
+        }
+      ],
+      "old_output_R_times_source_max_error": 0.0,
+      "opposite_yaw_displacement_per_1000m_m": 25.164597428947125,
+      "source_asymmetric_matrix_2e5": 776,
+      "source_identity_matrix_2e5": 574,
+      "source_yaw_degrees": -0.7209316360563327
+    },
+    "akina": {
+      "active_source_TSStatics": 1004,
+      "actual_vs_source_preserving_rigid_max_error": 0.00749492450158195,
+      "actual_vs_source_preserving_rigid_mismatches_2e5": 1000,
+      "examples": [
+        {
+          "corrected_serialized_chunks": [
+            [
+              -0.9929688534948063,
+              0.09675291592149686,
+              0.0682053864
+            ],
+            [
+              -0.0969787503164502,
+              -0.9952865844635008,
+              -1.1876391e-09
+            ],
+            [
+              0.0678838942725816,
+              -0.006614474163127453,
+              0.997671306
+            ]
+          ],
+          "id": "p24_akina_9b25a9665773c9b81839",
+          "naive_transpose_previous_error": 0.18627808579059366,
+          "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:136",
+          "source_matrix_chunks": [
+            [
+              -0.993324459,
+              0.0930311233,
+              0.0682053864
+            ],
+            [
+              -0.0932482705,
+              -0.99564302,
+              -1.1876391e-09
+            ],
+            [
+              0.0679082051,
+              -0.00636003539,
+              0.997671306
+            ]
+          ]
+        },
+        {
+          "corrected_serialized_chunks": [
+            [
+              -0.7400462094776223,
+              0.6718426537159319,
+              0.0309694372
+            ],
+            [
+              -0.6701744562090076,
+              -0.7405151152772685,
+              0.0500364564
+            ],
+            [
+              0.056549961948874995,
+              0.016274365229811502,
+              0.998267114
+            ]
+          ],
+          "id": "p24_akina_c0714472acda3353fdc7",
+          "naive_transpose_previous_error": 1.3364499547017643,
+          "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:137",
+          "source_matrix_chunks": [
+            [
+              -0.742558718,
+              0.669064641,
+              0.0309694372
+            ],
+            [
+              -0.667394698,
+              -0.743021369,
+              0.0500364564
+            ],
+            [
+              0.0564885773,
+              0.0164861698,
+              0.998267114
+            ]
+          ]
+        },
+        {
+          "corrected_serialized_chunks": [
+            [
+              -0.9227147780132718,
+              -0.3853138078282459,
+              0.0114330258
+            ],
+            [
+              -0.3853942176517342,
+              0.9214575915183827,
+              -0.0488586538
+            ],
+            [
+              0.00829086456663304,
+              -0.04948882200026692,
+              -0.998740256
+            ]
+          ],
+          "id": "p24_akina_202f31f1eee73227084f",
+          "naive_transpose_previous_error": 0.0029589849950643517,
+          "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:138",
+          "source_matrix_chunks": [
+            [
+              -0.92126435,
+              -0.388768941,
+              0.0114330258
+            ],
+            [
+              -0.388844639,
+              0.920006871,
+              -0.0488586538
+            ],
+            [
+              0.00847626384,
+              -0.0494574048,
+              -0.998740256
+            ]
+          ]
+        }
+      ],
+      "old_output_R_times_source_max_error": 0.0,
+      "opposite_yaw_displacement_per_1000m_m": 7.4949244027869915,
+      "source_asymmetric_matrix_2e5": 303,
+      "source_identity_matrix_2e5": 697,
+      "source_yaw_degrees": -0.2147142705823267
+    }
+  },
+  "unchanged_inputs": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP25Diagnostic2.lua": true,
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP31r406Connector.lua": true,
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP35Integrated.lua": true,
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p32_stage.py": true,
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35_world.py": true,
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35i_collect.py": true,
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35i_contract.py": true,
+    "D:\\Initial D The Arcade Map Ports\\gameproject_akagi.zip": true,
+    "D:\\Initial D The Arcade Map Ports\\gameproject_akina_day_dry.zip": true,
+    "D:\\NotSoJapanToge_Geodata\\p33\\engineering03\\haruna_akagi_3_7500_3301\\candidate.json": true,
+    "D:\\NotSoJapanToge_Geodata\\p35i\\release01\\runtime_contract.json": true,
+    "D:\\NotSoJapanToge_Geodata\\p35i\\release01\\source_disposition.json": true,
+    "D:\\NotSoJapanToge_RuntimeEvidence\\p35i_runtime01\\session_integrated01\\diagnostic_collection\\result.json": true,
+    "D:\\NotSoJapanToge_RuntimeEvidence\\p35i_runtime01\\session_integrated01\\runtime\\beamng.log": true
+  }
+}

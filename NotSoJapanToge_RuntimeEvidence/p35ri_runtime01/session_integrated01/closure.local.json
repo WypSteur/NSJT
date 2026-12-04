@@ -1,0 +1,36 @@
+﻿{
+    "TestFailures":  [
+                         "Diagnostic collector process failed",
+                         "Read-only native diagnostic did not pass",
+                         "Diagnostic: Incomplete or duplicated start/finish protocol",
+                         "Diagnostic: Native logger refused/stopped",
+                         "Diagnostic: Finite-footprint/control mismatch: akina_outside",
+                         "Diagnostic: Finite-footprint/control mismatch: akina_unrotated_only",
+                         "Diagnostic: Missing/unexpected/duplicate camera evidence",
+                         "Diagnostic: Delayed effective camera mismatch: akagi_whole",
+                         "Diagnostic: Delayed effective camera mismatch: akagi_edge",
+                         "Diagnostic: Delayed effective camera mismatch: akina_whole",
+                         "Diagnostic: Delayed effective camera mismatch: akina_edge",
+                         "Diagnostic: Missing/unexpected/duplicate camera_return evidence",
+                         "Diagnostic: Camera return after all four views not established",
+                         "Diagnostic: Ordered traversal checkpoints incomplete",
+                         "Diagnostic: Initial/final vehicle records missing/duplicated/unexpected",
+                         "Diagnostic: Initial/final vehicle identity not retained",
+                         "Diagnostic: Stock vehicle configuration not established",
+                         "Diagnostic: Stock vehicle configuration not established",
+                         "Diagnostic: Missing/unexpected/duplicate traversal evidence",
+                         "Diagnostic: Traversal continuity guard failed/unavailable",
+                         "Diagnostic: Traversal checkpoint/time summary unavailable",
+                         "Diagnostic: Fewer than four required local images: requested camera evidence incomplete"
+                     ],
+    "CollectionErrors":  [
+
+                         ],
+    "Launched":  true,
+    "Failure":  null,
+    "Staged":  true,
+    "Phase":  "Integrated",
+    "ExitCode":  0,
+    "Acceptance":  "Unknown pending coordinator and visual review",
+    "FurtherStartAuthorized":  false
+}

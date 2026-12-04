@@ -1,0 +1,60 @@
+{
+  "crossings": 12,
+  "generated_prototypes": 0,
+  "input_hashes": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r_boundaries.py": "b43d773bf4fa41b8bfcba5a877174e5a3a0c4f535a7cffc7b6e9b480932c39d5",
+    "D:\\NotSoJapanToge_Geodata\\p33\\engineering03\\haruna_akagi_3_7500_3301\\candidate.json": "b65191d1196b2cdcf2418ead46e4a4b2aa6d438d04f38226564420a63a10d93f",
+    "D:\\NotSoJapanToge_Geodata\\p35r\\integrated01\\not_so_japan_toge.zip": "73e756d2a44d77745a150cc94b70bf42230dce06f4d5555413a33e6cdb7f3b0d",
+    "D:\\NotSoJapanToge_Geodata\\p40\\context01\\boundaries.npz": "ec27b68dbf60285169164f6fc18775b3748931f6e88b3e67e880438f79d708a0",
+    "D:\\NotSoJapanToge_Geodata\\p40r\\boundaries07\\upper_exterior_constraints.npz": "db74d19d369eb7d2c02519d5387c35791897a09243c473413b38dc8c66d184ff"
+  },
+  "native_ready": false,
+  "original_source_changed": false,
+  "physical_road_changed": false,
+  "profile": {
+    "along_interval_mode": "containing_frozen_edge",
+    "along_road_half_length_m": 8.0,
+    "along_step_m": 4.0,
+    "contact_qualification_m": 0.025,
+    "maximum_landscape_slope_degrees": 45.0,
+    "maximum_target_drop_m": 150.0,
+    "outward_bearings_degrees": [
+      0.0,
+      -15.0,
+      15.0,
+      -30.0,
+      30.0,
+      -45.0,
+      45.0,
+      -60.0,
+      60.0,
+      -75.0,
+      75.0,
+      -85.0,
+      85.0
+    ],
+    "outward_distances_m": [
+      16.0,
+      32.0,
+      48.0,
+      64.0,
+      96.0,
+      128.0,
+      192.0,
+      256.0,
+      384.0
+    ],
+    "schema": "nsjt-p40r-road-edge-collar/1",
+    "seed": 4001,
+    "surface_step_m": 4.0,
+    "target_policy": "First actual outward3Dtriangle contact from immutable road edge at declared probe grade, no skipped occluder. Original source normals preserved; generated terrain may meet an authored cliff at hard edge. Vertical source columns retained.",
+    "target_probe_mode": "first_outward_3d_contact"
+  },
+  "rejected": 1,
+  "runtime_package_emitted": false,
+  "schema": "nsjt-p40r-road-collar-prototypes/1",
+  "selected_crossing_indices": [
+    2
+  ],
+  "source_triangles": 122127
+}

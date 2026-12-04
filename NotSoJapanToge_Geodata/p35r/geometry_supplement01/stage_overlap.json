@@ -1,0 +1,44 @@
+{
+  "coverage": {
+    "excluded_shells": 8,
+    "forest": 69337,
+    "hidden_noncolliders": 4,
+    "scene_records": 2448,
+    "terrain_replaced_by_planes": 2,
+    "tsstatic": 2362,
+    "unsupported": []
+  },
+  "examples": [],
+  "forest_native_rotation": "Unknown; two-hypothesis envelope is not native orientation verification",
+  "raw_bounds_candidate_pairs": 26661,
+  "remaining_candidate_pairs": 0,
+  "schema": "nsjt-p35r-stage-overlap/1",
+  "sky_triangle_bounds_discharged": 26661,
+  "stage_bounds_m": {
+    "akagi": [
+      [
+        -2745.9595170987095,
+        1461.096787215934,
+        588.008350025001
+      ],
+      [
+        888.086010896056,
+        5884.632134093222,
+        1339.943050025001
+      ]
+    ],
+    "akina": [
+      [
+        -2064982.2093320023,
+        -2054758.1377511593,
+        -2046941.7912584199
+      ],
+      [
+        2046336.9307722244,
+        2056561.379081129,
+        2049061.0163584198
+      ]
+    ]
+  },
+  "status": "Verified conservative stage separation under both admitted Forest conventions"
+}

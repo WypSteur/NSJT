@@ -1,0 +1,22 @@
+{
+  "actual_engine_prefix_repr": "' 74.74136|I|GELua.nsjtP35Integrated.P35I| '",
+  "checks": {
+    "actual_engine_prefix_positive": true,
+    "console_echo_cannot_satisfy_protocol": true,
+    "distance_only_physics_not_full_acceptance": true,
+    "inconsistent_quaternion_forward_rejected": true,
+    "invalid_mandatory_ray_rejected": true,
+    "missing_traversal_checkpoint_rejected": true,
+    "narrow_camera_fov_rejected": true,
+    "negative_collision_control_hit_rejected": true,
+    "same_frame_camera_rejected": true,
+    "unretained_yaw_rejected": true,
+    "unstable_camera_rejected": true,
+    "wrong_consumer_shape_rejected": true
+  },
+  "code_sha256": "7dc4768a44b463a1a92003980d0764b7a26781baed2dc48abd764fd112aed097",
+  "contract_sha256": "46ed9ce3f32a1ddf54e68e196cfcfc472677f4f504c65fab559e0c6d8d2dd65b",
+  "positive_failures": [],
+  "scope": "Synthetic observations generated from actual immutable contract; no native runtime acceptance.",
+  "verdict": "Passed"
+}

@@ -1,0 +1,581 @@
+{
+  "active_adoption_approved": false,
+  "blockers": [
+    "Explicit source-representation adoption approval",
+    "Native import/render/material/collision/contact test",
+    "Source terrain-query role audit and any essential behavior preservation",
+    "Original terrain projection/visual equivalence unresolved"
+  ],
+  "canonical_library_copied": false,
+  "classification": "Experimental OFFLINE alternative, not active replacement or runtime release",
+  "dependencies": [
+    {
+      "bytes": 516,
+      "provider": "accepted immutable canonical package",
+      "sha256": "e25371ff5c356eba09046e1646e2449c22051c7f4f449db6b4cac4efe4dd795c",
+      "virtual_path": "/levels/not_so_japan_toge/art/canonical/texture/c823a725a1c7a90bd1904de84b0c1e04fc5c0c5f7bd9d914a6ceef2f277ceec0.dds"
+    },
+    {
+      "bytes": 516,
+      "provider": "accepted immutable canonical package",
+      "sha256": "e25371ff5c356eba09046e1646e2449c22051c7f4f449db6b4cac4efe4dd795c",
+      "virtual_path": "/levels/not_so_japan_toge/art/canonical/texture/87c4ed3345f7f8babaec882f2ae987796e9419b84c2ac5f63366b5fbe4b36e55.dds"
+    }
+  ],
+  "files": {
+    "levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/091b5e5eb70172d3c68544ac78bfce55e72aa51235577bd7b4561767929f5185.dae": {
+      "bytes": 3637,
+      "relative_file": "resources/levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/091b5e5eb70172d3c68544ac78bfce55e72aa51235577bd7b4561767929f5185.dae",
+      "sha256": "df770dd3ba875aeb5a051e3d1379d185971051f1a3f97f8c098d46c3b6acd806"
+    },
+    "levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/20b6808ba7777d44cd191db7f5a28c9ab5895609afed45d4237f59c3691db427.dae": {
+      "bytes": 3637,
+      "relative_file": "resources/levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/20b6808ba7777d44cd191db7f5a28c9ab5895609afed45d4237f59c3691db427.dae",
+      "sha256": "1378848f26512d66e91322dc3a27a6c468e6917e46c4b8705827416b5f120132"
+    },
+    "levels/not_so_japan_toge/art/canonical/material/840e4bdc4d5134e797faa486d685fa6d2fa4c3dbea13482d1e474642e8e0e038.materials.json": {
+      "bytes": 657,
+      "relative_file": "resources/levels/not_so_japan_toge/art/canonical/material/840e4bdc4d5134e797faa486d685fa6d2fa4c3dbea13482d1e474642e8e0e038.materials.json",
+      "sha256": "0d307878106a272e3d4196b1641198c8f00fe12711a69473a39796240e2c58f2"
+    },
+    "levels/not_so_japan_toge/art/canonical/material/dc44276ca709aad104dd5f822514ab24512d071654588bf56d4993ca1a8a99b9.materials.json": {
+      "bytes": 657,
+      "relative_file": "resources/levels/not_so_japan_toge/art/canonical/material/dc44276ca709aad104dd5f822514ab24512d071654588bf56d4993ca1a8a99b9.materials.json",
+      "sha256": "c06ecce289d4fe245ebf410358920739a8cc46dbaaed0e36412132abb054987b"
+    }
+  },
+  "inputs": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p31_lod_fix\\release01\\not_so_japan_toge.zip": "77fd6c91836803652e8bdb70140bb14896c12e0c1f79af3785c39beeac1d5de3",
+    "D:\\Initial D The Arcade Map Ports\\gameproject_akagi.zip": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+    "D:\\Initial D The Arcade Map Ports\\gameproject_akina_day_dry.zip": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+    "D:\\NotSoJapanToge_Geodata\\p33\\engineering03\\haruna_akagi_3_7500_3301\\placements.json": "4835309d293a870dc3e357afc3601124d628d9529e2d6dd7e1907f7148a6002e",
+    "D:\\NotSoJapanToge_Geodata\\p33\\resources_landscape01\\registry.json": "b63c4d393907e858711bcc42f7163a36960cbec18ef5046beddbab59eb7885f9",
+    "D:\\NotSoJapanToge_RuntimeEvidence\\p34_terrain02\\recovery_diagnostic01\\observations.local.json": "5cd14ad4b8a5db995e5ff1fcb1a90d50bf15fc4b47086e98a2399d744c620deb"
+  },
+  "native_ready": false,
+  "prior_3570_footprint_clearance": "Not inherited: native finite3584extent requires separate source-wide role/clearance evaluation",
+  "registry": {
+    "new_resources": 4,
+    "previous_resources": 1975,
+    "prior_entries_unchanged": true,
+    "relative_file": "registry.json"
+  },
+  "road_support_floor": false,
+  "scenes": [
+    {
+      "__parent": "MissionGroup",
+      "class": "TSStatic",
+      "collisionType": "Visible Mesh Final",
+      "decalType": "None",
+      "isRenderEnabled": true,
+      "name": "p35_akina_terrain_planar_v1",
+      "persistentId": "8aefbb6c-3442-5daa-8c30-05355fff47f7",
+      "position": [
+        -10180.646782888256,
+        3253.9373130765844,
+        0.0
+      ],
+      "rotationMatrix": [
+        0.999992978238872,
+        0.0037474622013934956,
+        0.0,
+        -0.0037474622013934956,
+        0.999992978238872,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "shapeName": "/levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/20b6808ba7777d44cd191db7f5a28c9ab5895609afed45d4237f59c3691db427.dae"
+    },
+    {
+      "__parent": "MissionGroup",
+      "class": "TSStatic",
+      "collisionType": "Visible Mesh Final",
+      "decalType": "None",
+      "isRenderEnabled": true,
+      "name": "p35_akagi_terrain_planar_v1",
+      "persistentId": "38fd1636-d544-5592-9be0-37be9e71122f",
+      "position": [
+        -2649.743032055994,
+        5893.4594521488925,
+        533.008350025001
+      ],
+      "rotationMatrix": [
+        0.999920839746357,
+        0.012582298714473562,
+        0.0,
+        -0.012582298714473562,
+        0.999920839746357,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "shapeName": "/levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/091b5e5eb70172d3c68544ac78bfce55e72aa51235577bd7b4561767929f5185.dae"
+    }
+  ],
+  "schema": "nsjt-p35-planar/1",
+  "source_binaries_modified": false,
+  "stages": {
+    "akagi": {
+      "canonical_terrain": {
+        "member": "levels/not_so_japan_toge/art/canonical/terrain_derivative/a62bd2a40cb447653c2e61bb1a9a669fe3405668f4261f15dfaae08ec1c505a1.ter",
+        "retained_unchanged": true,
+        "sha256": "963256394db0bb4244aa61fc317d871a1d8750cccd9733230925929ec9d6ead7"
+      },
+      "footprint_resolution": {
+        "discarded_255_interval_span_m": 3570.0,
+        "grid_samples": 256,
+        "intervals": 256,
+        "native_extent_tolerance_m": 0.003,
+        "native_observed_extents_m": [
+          [
+            3583.9995117188,
+            3584,
+            0
+          ],
+          [
+            3583.9995117188,
+            3583.9995117188,
+            0
+          ]
+        ],
+        "nominal_span_m": 3584.0,
+        "scope": "Finite native-observed bounds; native collision/visual footprint not established",
+        "source_basis_preserved": [
+          [
+            0.999999881,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.999999821,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.999999881
+          ]
+        ],
+        "source_position_m": [
+          -752.116699,
+          3202.08301,
+          -155.0
+        ],
+        "square_size_m": 14.0
+      },
+      "material_id": "res_840e4bdc4d5134e797faa486d685fa6d2fa4c3dbea13482d1e474642e8e0e038",
+      "material_mapping": {
+        "candidate_definition": {
+          "Stages": [
+            {
+              "baseColorMap": "/levels/not_so_japan_toge/art/canonical/texture/87c4ed3345f7f8babaec882f2ae987796e9419b84c2ac5f63366b5fbe4b36e55.dds",
+              "metallicFactor": 0,
+              "roughnessFactor": 1
+            }
+          ],
+          "class": "Material",
+          "groundType": "ASPHALT",
+          "mapTo": "NSJT_MATERIAL_840e4bdc4d5134e797faa486d685fa6d2fa4c3dbea13482d1e474642e8e0e038",
+          "name": "NSJT_MATERIAL_840e4bdc4d5134e797faa486d685fa6d2fa4c3dbea13482d1e474642e8e0e038",
+          "persistentId": "771828d0-0e8d-5bb5-9099-ad480a480d79",
+          "version": 1.5
+        },
+        "ground_association": "Source groundmodelName ASPHALT -> candidate groundType ASPHALT; native contact unverified",
+        "mapping_status": "Proposed mesh PBR material, not source TerrainMaterial shader equivalence",
+        "source_definition": {
+          "class": "TerrainMaterial",
+          "diffuseMap": "/levels/not_so_japan_toge/art/canonical/texture/87c4ed3345f7f8babaec882f2ae987796e9419b84c2ac5f63366b5fbe4b36e55.dds",
+          "groundmodelName": "ASPHALT",
+          "internalName": "NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b",
+          "name": "NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b",
+          "persistentId": "d1c64e74-3b67-5194-ab04-69057685907a"
+        },
+        "source_definition_member": "levels/not_so_japan_toge/art/terrain/akagi.materials.json",
+        "texture_dependency": {
+          "bytes": 516,
+          "provider": "accepted immutable canonical package",
+          "sha256": "e25371ff5c356eba09046e1646e2449c22051c7f4f449db6b4cac4efe4dd795c",
+          "virtual_path": "/levels/not_so_japan_toge/art/canonical/texture/87c4ed3345f7f8babaec882f2ae987796e9419b84c2ac5f63366b5fbe4b36e55.dds"
+        },
+        "tiling_equivalence": "Unknown",
+        "uv_policy": "One0..1 repeat over finite authored plane; original missing diffuseSize/default projection unresolved"
+      },
+      "mesh_id": "res_091b5e5eb70172d3c68544ac78bfce55e72aa51235577bd7b4561767929f5185",
+      "scene": {
+        "__parent": "MissionGroup",
+        "class": "TSStatic",
+        "collisionType": "Visible Mesh Final",
+        "decalType": "None",
+        "isRenderEnabled": true,
+        "name": "p35_akagi_terrain_planar_v1",
+        "persistentId": "38fd1636-d544-5592-9be0-37be9e71122f",
+        "position": [
+          -2649.743032055994,
+          5893.4594521488925,
+          533.008350025001
+        ],
+        "rotationMatrix": [
+          0.999920839746357,
+          0.012582298714473562,
+          0.0,
+          -0.012582298714473562,
+          0.999920839746357,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "shapeName": "/levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/091b5e5eb70172d3c68544ac78bfce55e72aa51235577bd7b4561767929f5185.dae"
+      },
+      "source_record": {
+        "__parent": "Level_objects",
+        "_line": 5,
+        "_member": "levels/gameproject_akagi/main/missiongroup/level_objects/items.level.json",
+        "class": "TerrainBlock",
+        "maxHeight": 0,
+        "name": "theTerrain",
+        "numDrops": "0",
+        "position": [
+          -752.116699,
+          3202.08301,
+          -155
+        ],
+        "rotationMatrix": [
+          0.999999881,
+          0,
+          0,
+          0,
+          0.999999821,
+          0,
+          0,
+          0,
+          0.999999881
+        ],
+        "squareSize": 14,
+        "terrainFile": "/levels/gameproject_akagi/terrain.ter",
+        "volume": "0"
+      },
+      "source_terrain": {
+        "archive": "D:\\Initial D The Arcade Map Ports\\gameproject_akagi.zip",
+        "member": "levels/gameproject_akagi/terrain.ter",
+        "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104"
+      },
+      "stage_transform": {
+        "scale": 1,
+        "schema": "nsjt-geographic-stage-placement/2",
+        "source_anchor_xy_m": [
+          0,
+          0
+        ],
+        "translation_xyz_m": [
+          -1937.9754357450165,
+          2682.166562877188,
+          688.008350025001
+        ],
+        "yaw_degrees": -0.7209316360563326
+      },
+      "verification": {
+        "boundary_edges": 4,
+        "bounds_world_m": [
+          [
+            -2649.743032055994,
+            5848.3644989225195,
+            533.008350025001
+          ],
+          [
+            979.0677816533876,
+            9477.17510031462,
+            533.008350025001
+          ]
+        ],
+        "collision_contact_equivalence": "Unknown",
+        "collision_mode": "Visible Mesh Final",
+        "corners_world_m": [
+          [
+            -2649.743032055994,
+            5893.4594521488925,
+            533.008350025001
+          ],
+          [
+            933.9728311327117,
+            5848.3644989225195,
+            533.008350025001
+          ],
+          [
+            979.0677816533876,
+            9432.080147088247,
+            533.008350025001
+          ],
+          [
+            -2604.648081535318,
+            9477.17510031462,
+            533.008350025001
+          ]
+        ],
+        "finite_footprint_status": "Exact four corners, two-triangle complete convex quadrilateral, no extension",
+        "float32_simulation_max_corner_error_m": 0.00032410199880328984,
+        "geometry_status": "Verified by offline serialized-DAE comparison",
+        "material_equivalence": "Unknown",
+        "plane_normal_world": [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "plane_offset_m": -533.008350025001,
+        "plane_residual_m": 0.0,
+        "serialized_max_corner_deviation_m": 9.094947017729282e-13,
+        "source_area_m2": 12845052.172173586,
+        "surface_area_m2": 12845052.172173588,
+        "surface_closed_volume": false,
+        "terrain_query_API_equivalence": "Not provided by TSStatic; adoption blocked if essential source query required",
+        "triangles": 2,
+        "vertices": 4,
+        "visual_equivalence": "Unknown"
+      }
+    },
+    "akina": {
+      "canonical_terrain": {
+        "member": "levels/not_so_japan_toge/art/canonical/terrain/804147c175a8afa568b0596481f9ac8aad0c3e7030676c0f7705ab109b3dfd0e.ter",
+        "retained_unchanged": true,
+        "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104"
+      },
+      "footprint_resolution": {
+        "discarded_255_interval_span_m": 3570.0,
+        "grid_samples": 256,
+        "intervals": 256,
+        "native_extent_tolerance_m": 0.003,
+        "native_observed_extents_m": [
+          [
+            3583.9995117188,
+            3583.9990234375,
+            0
+          ],
+          [
+            3583.9995117188,
+            3583.9992675781,
+            0
+          ]
+        ],
+        "nominal_span_m": 3584.0,
+        "scope": "Finite native-observed bounds; native collision/visual footprint not established",
+        "source_basis_preserved": [
+          [
+            0.999999881,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.999999821,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.999999881
+          ]
+        ],
+        "source_position_m": [
+          -752.116699,
+          3202.08301,
+          0.0
+        ],
+        "square_size_m": 14.0
+      },
+      "material_id": "res_dc44276ca709aad104dd5f822514ab24512d071654588bf56d4993ca1a8a99b9",
+      "material_mapping": {
+        "candidate_definition": {
+          "Stages": [
+            {
+              "baseColorMap": "/levels/not_so_japan_toge/art/canonical/texture/c823a725a1c7a90bd1904de84b0c1e04fc5c0c5f7bd9d914a6ceef2f277ceec0.dds",
+              "metallicFactor": 0,
+              "roughnessFactor": 1
+            }
+          ],
+          "class": "Material",
+          "groundType": "ASPHALT",
+          "mapTo": "NSJT_MATERIAL_dc44276ca709aad104dd5f822514ab24512d071654588bf56d4993ca1a8a99b9",
+          "name": "NSJT_MATERIAL_dc44276ca709aad104dd5f822514ab24512d071654588bf56d4993ca1a8a99b9",
+          "persistentId": "61b25575-ff5c-5df0-a037-287172c19b3e",
+          "version": 1.5
+        },
+        "ground_association": "Source groundmodelName ASPHALT -> candidate groundType ASPHALT; native contact unverified",
+        "mapping_status": "Proposed mesh PBR material, not source TerrainMaterial shader equivalence",
+        "source_definition": {
+          "class": "TerrainMaterial",
+          "diffuseMap": "/levels/not_so_japan_toge/art/canonical/texture/c823a725a1c7a90bd1904de84b0c1e04fc5c0c5f7bd9d914a6ceef2f277ceec0.dds",
+          "groundmodelName": "ASPHALT",
+          "internalName": "ASPHALT",
+          "name": "NSJT_TERRAIN_MATERIAL_474b228d5874adc9c7c44a67423f6606427bdb9801586303a254c87a7816f7bb",
+          "persistentId": "51011c0e-adbb-44f0-8f9e-6d4592296b43"
+        },
+        "source_definition_member": "levels/not_so_japan_toge/art/terrain/main.materials.json",
+        "texture_dependency": {
+          "bytes": 516,
+          "provider": "accepted immutable canonical package",
+          "sha256": "e25371ff5c356eba09046e1646e2449c22051c7f4f449db6b4cac4efe4dd795c",
+          "virtual_path": "/levels/not_so_japan_toge/art/canonical/texture/c823a725a1c7a90bd1904de84b0c1e04fc5c0c5f7bd9d914a6ceef2f277ceec0.dds"
+        },
+        "tiling_equivalence": "Unknown",
+        "uv_policy": "One0..1 repeat over finite authored plane; original missing diffuseSize/default projection unresolved"
+      },
+      "mesh_id": "res_20b6808ba7777d44cd191db7f5a28c9ab5895609afed45d4237f59c3691db427",
+      "scene": {
+        "__parent": "MissionGroup",
+        "class": "TSStatic",
+        "collisionType": "Visible Mesh Final",
+        "decalType": "None",
+        "isRenderEnabled": true,
+        "name": "p35_akina_terrain_planar_v1",
+        "persistentId": "8aefbb6c-3442-5daa-8c30-05355fff47f7",
+        "position": [
+          -10180.646782888256,
+          3253.9373130765844,
+          0.0
+        ],
+        "rotationMatrix": [
+          0.999992978238872,
+          0.0037474622013934956,
+          0.0,
+          -0.0037474622013934956,
+          0.999992978238872,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ],
+        "shapeName": "/levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/20b6808ba7777d44cd191db7f5a28c9ab5895609afed45d4237f59c3691db427.dae"
+      },
+      "source_record": {
+        "__parent": "Level_objects",
+        "_line": 5,
+        "_member": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/items.level.json",
+        "class": "TerrainBlock",
+        "locked": true,
+        "maxHeight": 0,
+        "name": "theTerrain",
+        "numDrops": "0",
+        "position": [
+          -752.116699,
+          3202.08301,
+          0
+        ],
+        "rotationMatrix": [
+          0.999999881,
+          0,
+          0,
+          0,
+          0.999999821,
+          0,
+          0,
+          0,
+          0.999999881
+        ],
+        "squareSize": 14,
+        "terrainFile": "/levels/gameproject_akina_day_dry/terrain.ter",
+        "volume": "0"
+      },
+      "source_terrain": {
+        "archive": "D:\\Initial D The Arcade Map Ports\\gameproject_akina_day_dry.zip",
+        "member": "levels/gameproject_akina_day_dry/terrain.ter",
+        "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104"
+      },
+      "stage_transform": {
+        "scale": 1,
+        "schema": "nsjt-geographic-stage-placement/2",
+        "source_anchor_xy_m": [
+          0,
+          0
+        ],
+        "translation_xyz_m": [
+          -9440.535050117756,
+          49.0582584380536,
+          0
+        ],
+        "yaw_degrees": -0.2147142705823267
+      },
+      "verification": {
+        "boundary_edges": 4,
+        "bounds_world_m": [
+          [
+            -10180.646782888256,
+            3240.5064101450675,
+            0.0
+          ],
+          [
+            -6583.241473247482,
+            6837.911505553206,
+            0.0
+          ]
+        ],
+        "collision_contact_equivalence": "Unknown",
+        "collision_mode": "Visible Mesh Final",
+        "corners_world_m": [
+          [
+            -10180.646782888256,
+            3253.9373130765844,
+            0.0
+          ],
+          [
+            -6596.672375373144,
+            3240.5064101450675,
+            0.0
+          ],
+          [
+            -6583.241473247482,
+            6824.480602621689,
+            0.0
+          ],
+          [
+            -10167.215880762593,
+            6837.911505553206,
+            0.0
+          ]
+        ],
+        "finite_footprint_status": "Exact four corners, two-triangle complete convex quadrilateral, no extension",
+        "float32_simulation_max_corner_error_m": 0.000504259988063614,
+        "geometry_status": "Verified by offline serialized-DAE comparison",
+        "material_equivalence": "Unknown",
+        "plane_normal_world": [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "plane_offset_m": -0.0,
+        "plane_residual_m": 0.0,
+        "serialized_max_corner_deviation_m": 2.033691978340166e-12,
+        "source_area_m2": 12845052.172173588,
+        "surface_area_m2": 12845052.172173582,
+        "surface_closed_volume": false,
+        "terrain_query_API_equivalence": "Not provided by TSStatic; adoption blocked if essential source query required",
+        "triangles": 2,
+        "vertices": 4,
+        "visual_equivalence": "Unknown"
+      }
+    }
+  }
+}

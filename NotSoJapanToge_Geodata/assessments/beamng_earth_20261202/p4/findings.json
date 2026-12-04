@@ -1,0 +1,129 @@
+{
+  "revision": "b33769b0d5ecc6f021c9debab0eb4ec8bb73f38f",
+  "status": "Read-only source assessment; no upstream tests or native code executed",
+  "local_context": [
+    "P4_0R2_IMPLEMENTATION.md",
+    "P4_0R2_VERIFICATION.md"
+  ],
+  "conclusion": "No inspected component resolves the present immutable multivalued connected-sheet ownership conflict. Do not insert a scalar gradering or hidden collision patch as its fix. Preserve current P4.0R2 construction and gates.",
+  "matrix": [
+    {
+      "component": "grading.Plan / PlanPack / grade_points / GradedDem",
+      "classification": "Reusable through an adapter for generated-only ordinary terrain; algorithm/reference for current P4.0R2 blocker",
+      "priority": "P5; P4 reference only",
+      "effort": "High for wholesale module; medium for isolated explicit-array kernel adapter",
+      "evidence": [
+        "server/grading.py:1-26 module contract",
+        "server/grading.py:782-802 Plan",
+        "server/grading.py:7092-7207 arrays + Rust call",
+        "server/grading.py:8047-8076 DEM wrappers",
+        "native/earthfast/src/gradebins.rs:134-176 state produces one output height"
+      ],
+      "contract": "XY points + one base height per query + fixed road-plan segments/target heights/width/bank/rank/abutment/cut => one graded height per point. Smooth profiles preserve endpoints; blend/taper applies only to generated land.",
+      "dependencies": "numpy, dmath/dnp native deterministic math, fast/earthfast; full module imports roads, railways, mapcells, seatiles, bumps and regional PlanStore dependencies. PlanPack native>=283, binned kernel>=216, older bucket kernel>=181; current application MIN_VERSION305.",
+      "tests": "test_grading.py covers constant-grade/end-height preservation21-55, batch exactness314-330, deterministic junctions345-354, bridge fill390-429; inspected only.",
+      "limits": "Rank-separated roads and deck/tunnel exclusions do not construct vertical/multiple sheets, weld immutable source facets or resolve 9.147843m conflicting source/road controls. Default ROAD_LIFT=.04m and synthetic terrain_bumps must not touch frozen road."
+    },
+    {
+      "component": "roadapproaches.Context",
+      "classification": "Reusable through an adapter",
+      "priority": "P5 roadside/approach context, not P4 terrain",
+      "effort": "Low-to-medium",
+      "evidence": [
+        "server/roadapproaches.py:11-58"
+      ],
+      "contract": "Road tuples(fid,spec,line,metadata); point(index,signed_station) traverses up to32 unambiguous endpoint continuations and returns position/tangent or None. Spatial2m bins,1.5mjoin,alignment>.55,ambiguity margin.12.",
+      "dependencies": "numpy,dnp(native),furniture._arclen/_at; no standalone test file found in pinned tree.",
+      "limits": "Not road earthwork/bridge-approach generator despite filename. Does not create synthetic roads or solve terrain."
+    },
+    {
+      "component": "terrainpatch.py",
+      "classification": "Algorithm/reference only; dynamic remote-car-island subsystem incompatible as-is",
+      "priority": "P5/P10 only after measured collision-load need",
+      "effort": "Low for batching idea; high for subsystem",
+      "evidence": [
+        "server/terrainpatch.py:1-24,43-50,66-107",
+        "native/earthfast/src/lib.rs:5540-5575"
+      ],
+      "contract": "ENU frame+elev(lat,lon)+box => 128m collision-only .cdae pieces; default8m grid; localXY float32 geometry via Rust46.",
+      "dependencies": "numpy,dnp,fast.grid_mesh,cdae,staging; Lua terrainpatch expects server collisionfoci request lifecycle.",
+      "tests": "test_terrainpatch.py snap/grid winding/small-piece writing/ENU curvature15-70; Lua mocked server/object/rebuild lifecycle tests inspected; not run.",
+      "limits": "A hidden generic support layer would violate project road acceptance and not model source branches. Upstream claims engine/Windows collision performance are their observations, not verified here."
+    },
+    {
+      "component": "heightmap exact lattice + farfield.surface_at / grid_triangles",
+      "classification": "Directly reusable small NumPy helpers under MIT in suitable regular-grid domain; full generation requires adapter",
+      "priority": "P4 reference now, future ordinary terrain tests",
+      "effort": "Low for selected helpers; medium for integrating different coordinate contracts",
+      "evidence": [
+        "server/heightmap.py:1-24,95-136,376-405",
+        "server/farfield.py:274-291,1157-1189,1220-1268"
+      ],
+      "contract": "World-locked integer lattice, common height quantum and parity-correct piecewise triangle sampling; shared DEM samples feed both visual/physics consumers.",
+      "dependencies": "Small surface_at/grid_triangles use numpy only; full heightmap uses staging/Pillow and geographic frame; farfield imports fast,dnp,dmath,DEM,imagery,cdae.",
+      "tests": "test_farfield.py378-402 checks shared edges and quantized terrain samples,404-419 measured valley sink,583-591 actual adaptive surface; inspected only.",
+      "limits": "Our accepted irregular multi-sheet mesh must retain actual facets; cannot replace with bilinear/one-height sampling. gridinterp.rs extrapolates outside nearest grid cell, incompatible with our no-unqualified-extrapolation policy unless adapter rejects out-of-domain."
+    },
+    {
+      "component": "farfield RTIN / skirt / LOD",
+      "classification": "Reusable through adapter for generated distant single-valued terrain; algorithm/reference Lua",
+      "priority": "P10 or measured P4 far-domain optimization after ownership fixed",
+      "effort": "Medium-to-high",
+      "evidence": [
+        "server/farfield.py:113-134,1220-1296",
+        "native/earthfast/src/lib.rs:5750-5856",
+        "mod/beamng_earth/lua/ge/extensions/beamngEarth/farfield.lua:431-467,898-913,1101-1142,1398-1590"
+      ],
+      "contract": "(2^k+1)^2 regular scalar height array + max error => conforming RTIN triangles, reconstructed grid surface,worst grid error; visual skirts and hysteretic quadtree tile swaps.",
+      "dependencies": "Native rtin>=51; current full native305; Lua server messages, material manager, per-frame governor, anchors, collision-disabled TSStatic tiles.",
+      "tests": "test_farfield.py562-595 flat/rough whole upward mesh and reconstructed-surface tests; mod/test_farfield mocked scene/swap tests inspected, no native compatibility run.",
+      "limits": "Skirts mask rendering cracks, not source collision/branch closure. fine mesh mode can double tolerance to meet60000vertices—cannot silently substitute our .1/.5/2m gates. No runtime server/rebase migration. Existing accepted source LODs immutable."
+    },
+    {
+      "component": "terraintex.convert / terrain.lua material looks",
+      "classification": "Directly reusable isolated conversion algorithm for project-authored/generated textures; runtime manager incompatible as-is",
+      "priority": "Later material authoring, no immediate P4 blocker benefit",
+      "effort": "Low conversion, medium material adapter",
+      "evidence": [
+        "server/terraintex.py:1-10,47-97",
+        "mod/beamng_earth/lua/ge/extensions/beamngEarth/terrain.lua:50-86,205-237,414-436"
+      ],
+      "contract": "DDS bytes => Pillow RGBPNG, BC5 reconstruct positiveZ sqrt(max(1-x²-y²,0)),resize1024; ensure reads player's stocktileable.zip and writes user temp. Terrain looks configure TerrainMaterial masks/physicalgroundmodels.",
+      "dependencies": "numpy,Pillow; ensure uses local game archive; terrain.lua expects beamngEarth material names/lattice/current block.",
+      "tests": "test_terraintex.py29-58 normal reconstruction,tempgamearchive,material paths; inspected only.",
+      "limits": "Do not transform original canonical DDS or claim stock asset redistribution permission. MIT code license does not license BeamNG stock payloads. P4 uses mesh Material definitions, not these TerrainMaterialSet slots."
+    },
+    {
+      "component": "cdae.py + cdaez.rs",
+      "classification": "Reusable through adapter for new generated assets; insufficient project-version verification; not replacement of canonical source-preserving DAE importer",
+      "priority": "Measured P10 load/storage optimization",
+      "effort": "Medium-to-high including golden/native validation",
+      "evidence": [
+        "server/cdae.py:1-36,453-489,640-678,723-751",
+        "native/earthfast/src/cdaez.rs",
+        "server/tests/test_cdae.py:1-9,178-215,251-281"
+      ],
+      "contract": "Positions, triangles,normals,UV0/1,colors,materialindices,optionalLOD/collisionpieces => TSShape31 .cdae bytes; 0x007C001F exporter/version, msgpackbody, optionalzstd. Parts and collisions/LODs constrained combinations.",
+      "dependencies": "numpy,fast native first_use/normals>=74,tangents>=1,compressed body>=145; staging atomicwrite; shells via write(). Current native application requirement305. Cargo pyo3 .30,numpy .30,zstd .13 and wider crate graph.",
+      "tests": "Golden engine-written fixtures compared structurally/numerically, material pruning, Colmesh+null visible detail, split collision, parts, compressed roundtrip,LOD; inspected source, fixtures not downloaded and tests not run.",
+      "limits": "write(close=True) can add skirts/caps via shells; would change protected source geometry. Float32/reorder/UVwinding conversions not source-bytepreserving; no animations(sequences count0). engine_version explicitly prefers DAE on version mismatch. Do not adopt now to fix geometry ownership."
+    },
+    {
+      "component": "Lua terrain.lua / terrainpatch.lua",
+      "classification": "Incompatible wholesale with fixed authored-world offline build; algorithm/reference only",
+      "priority": "No current adoption",
+      "effort": "High and unnecessary",
+      "evidence": [
+        "mod/beamng_earth/lua/ge/extensions/beamngEarth/terrain.lua:1-18,397-436,439 onward",
+        "mod/tests/test_terrain_swap.lua:15-104",
+        "mod/tests/test_terrainpatch.lua:14-129"
+      ],
+      "contract": "Runtime mutable TerrainBlock creation/reimport/swap/player-follow, runtime surface material creation, server-supplied current terrain and remote collision islands.",
+      "dependencies": "beamngEarth modules,lattice,stopwatch,server request protocol,generateduserfiles,native engine object mutations.",
+      "tests": "Lua mock tests verify setters/state/rollback/materialprep and collision-rebuild readiness. These are not proof for current BeamNG0.40.6 native semantics.",
+      "limits": "Not adoptable without violating no mandatory server/no floatingorigin migration/current immutable ownership. Does not establish multiple TerrainBlock collision semantics for our context."
+    }
+  ],
+  "license": "Root LICENSE is MIT Copyright(c)2026 TecnaGamer; retain full notice on copied/substantial adapted code. Cargo dependency license graph broader (pyo3/numpy,libm,zstd,clarabel etal); audit selected transitive subset if vendoring. No implication of source-map/BeamNG/data/image rights.",
+  "recommendation": "Immediate P4: use the upstream shared-authority and batch-independent test patterns as review criteria, preserving actual irregular facets and branch identities. No proven component warrants immediate upstream code adoption for crossing02/sourcefloor reconstruction. Next selective reuse should be P5 constrained profile/grade-separated network adapter (parent agent reviews), while only generated single-valued land may use grading. Keep .cdae,RTIN,streaming deferred until measured need and explicit engine-version/native acceptance."
+}

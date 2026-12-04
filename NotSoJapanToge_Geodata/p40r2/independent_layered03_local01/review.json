@@ -1,0 +1,62 @@
+{
+  "actual_3D_contact_pairs": 4218,
+  "actual_collar_facets": 10441,
+  "actual_regional_facets": 533185,
+  "classification_counts": {
+    "SAT contact without stable point witness": 41,
+    "shared boundary contact": 4177
+  },
+  "critical_contact_examples": [],
+  "critical_contact_pair_count": 0,
+  "degenerate_candidate_pairs": 0,
+  "four_face_examples": [
+    {
+      "collar_coplanar_normal_cosine": 1.0,
+      "edge": [
+        80105,
+        80110
+      ],
+      "facets": [
+        141624,
+        535795,
+        535798,
+        141625
+      ],
+      "incidence": 4,
+      "parent_facets": [
+        141501,
+        2481,
+        2481,
+        141501
+      ],
+      "regional_coplanar_normal_cosine": 1.0000000000000002,
+      "roles": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "status": "Unqualified explicit layer junction; independent actual-plane/contact review required",
+      "world_xyz": [
+        [
+          -7095.687531867889,
+          2167.571798647943,
+          666.0641048082683
+        ],
+        [
+          -7095.687577776909,
+          2167.571789538774,
+          666.064104609569
+        ]
+      ]
+    }
+  ],
+  "geometry_sha256": "2e50a49ddc81be72edce51aaed6d7acbc014cb520ff45f6f425422cf6831dcd3",
+  "indexed_junction_categories": {
+    "four-face crossing requires ownership qualification": 1,
+    "regional-to-continuous-collar T-junction": 196
+  },
+  "schema": "nsjt-p40r2-independent-layered-local-contact/1",
+  "source_changed": false,
+  "status": "Actual contact geometry screen; explicitTjunction/multilayer ownership not native acceptance"
+}

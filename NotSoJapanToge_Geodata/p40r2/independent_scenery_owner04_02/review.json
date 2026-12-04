@@ -1,0 +1,134 @@
+{
+  "active_masks_have_empty_override": true,
+  "actual_3d_area_delta_m2": 0.0,
+  "actual_source_ownership_checks": [
+    {
+      "consumer": "p24_akina_e4e9712cbb408139ee92",
+      "generated_triangle": 76984,
+      "maximum_plane_error_m": 1.1368683772161603e-13,
+      "original_collisionType": "Visible Mesh Final",
+      "original_isRenderEnabled": false,
+      "outside_original_projected_area_m2": 0.0,
+      "projected_area_m2": 0.00010914918529776758,
+      "source_facets": [
+        507
+      ]
+    },
+    {
+      "consumer": "p24_akina_e4e9712cbb408139ee92",
+      "generated_triangle": 76985,
+      "maximum_plane_error_m": 1.1368683772161603e-13,
+      "original_collisionType": "Visible Mesh Final",
+      "original_isRenderEnabled": false,
+      "outside_original_projected_area_m2": 0.0,
+      "projected_area_m2": 0.18158853129284794,
+      "source_facets": [
+        507
+      ]
+    },
+    {
+      "consumer": "p24_akina_e4e9712cbb408139ee92",
+      "generated_triangle": 76986,
+      "maximum_plane_error_m": 1.1368683772161603e-13,
+      "original_collisionType": "Visible Mesh Final",
+      "original_isRenderEnabled": false,
+      "outside_original_projected_area_m2": 0.0,
+      "projected_area_m2": 0.36276504429436046,
+      "source_facets": [
+        507
+      ]
+    }
+  ],
+  "all_original_generated_vertices_retained_exactly": true,
+  "claimed_total_actual_area_m2": 0.5444627247725061,
+  "delegated_generated_facets": 3,
+  "delegated_masks_have_nonempty_qualified_consumer": true,
+  "existing_noncolliding_facets": 207850,
+  "input_hashes": {
+    "D:\\NotSoJapanToge_Geodata\\p40r2\\scenery_collision_owner04\\collision_ownership.json": "44235c5a4b20f5ec4d60b66c9c1968b0512d5d918e28768e6d12e19e1861d3cc",
+    "D:\\NotSoJapanToge_Geodata\\p40r2\\scenery_collision_owner04\\geometry.npz": "c31b64bfcf18988f3dedb01abcd0bea1af0460db167ea14b54cb718ae3905b98",
+    "D:\\NotSoJapanToge_Geodata\\p40r\\terrain_seed05\\regional_geometry.npz": "458339bebeab400f88e5c05698d5d3ffca166a00f1a4d725b3d1629d5159bda2"
+  },
+  "interior_free_edges": [
+    {
+      "distance_to_expected_boundary_m": 0.047467155054841524,
+      "edge": [
+        281098,
+        281099
+      ],
+      "length_m": 11.45770515560073,
+      "midpoint": [
+        -7578.724908064051,
+        1958.709965494824,
+        665.5436999999998
+      ],
+      "xyz": [
+        [
+          -7580.477294375771,
+          1964.1642201710074,
+          665.5436999999998
+        ],
+        [
+          -7576.972521752332,
+          1953.2557108186406,
+          665.5436999999998
+        ]
+      ]
+    },
+    {
+      "distance_to_expected_boundary_m": 0.038383510117430526,
+      "edge": [
+        281098,
+        281101
+      ],
+      "length_m": 4.857389326837487,
+      "midpoint": [
+        -7579.734386223445,
+        1961.8519387769452,
+        665.5436999999998
+      ],
+      "xyz": [
+        [
+          -7580.477294375771,
+          1964.1642201710074,
+          665.5436999999998
+        ],
+        [
+          -7578.991478071119,
+          1959.539657382883,
+          665.5436999999998
+        ]
+      ]
+    },
+    {
+      "distance_to_expected_boundary_m": 0.054152107883046086,
+      "edge": [
+        281099,
+        281101
+      ],
+      "length_m": 6.600315828763241,
+      "midpoint": [
+        -7577.981999911725,
+        1956.3976841007618,
+        665.5436999999998
+      ],
+      "xyz": [
+        [
+          -7576.972521752332,
+          1953.2557108186406,
+          665.5436999999998
+        ],
+        [
+          -7578.991478071119,
+          1959.539657382883,
+          665.5436999999998
+        ]
+      ]
+    }
+  ],
+  "maximum_generated_parent_plane_error_m": 4.062579717079018e-10,
+  "original_source_and_native_contact": "Immutable baseline source read only; native selection/contact remainsUnknown",
+  "schema": "nsjt-p40r2-independent-source-collision-review/1",
+  "unintended_interior_free_edges": 3,
+  "verdict": "Blocked: exactcoplanarownerboundedproofholds but generatedintegrationT-seam remains; transversesourcecontactsseparate"
+}

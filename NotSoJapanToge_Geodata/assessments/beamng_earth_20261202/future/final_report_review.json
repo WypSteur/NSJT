@@ -1,0 +1,26 @@
+{
+  "schema": "nsjt-upstream-assessment-review/1",
+  "review_date": "2026-12-02",
+  "reviewer": "earth_future_license",
+  "scope": "Independent read-only factual review of licensing/dependencies, future features/Japan, classifications and execution claims; no terrain/solver mathematical acceptance",
+  "report": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\BEAMNG_EARTH_REUSE_ASSESSMENT.md",
+  "sha256": "54a6e825f4261499267610ff84b39d6d8d3b2cb6d70dafe709f574a332b91029",
+  "upstream_revision": "b33769b0d5ecc6f021c9debab0eb4ec8bb73f38f",
+  "status": "Passed within reviewed scope",
+  "required_corrections": [],
+  "checks": {
+    "mit_scope_distinct_from_datasets_fonts_stock_assets": true,
+    "native_earthfast_requirement_not_false_python_fallback": true,
+    "japan_east_asia_generic_and_france_regions_scoped": true,
+    "ordinary_signs_no_JP_confirmed": true,
+    "future_adapters_not_implemented_or_native_accepted": true,
+    "no_upstream_test_execution_claimed": true,
+    "runtime_server_origin_patching_not_recommended": true,
+    "accepted_DAE_and_original_placements_preserved_by_recommendations": true
+  },
+  "limitations": [
+    "CDAE version fallback is a policy/choice around engine_version, not acceptance on our installed game",
+    "No functional upstream tests or Rust/native game code executed",
+    "P4 terrain and P5 solver-specific mathematics reviewed by the other independent scopes"
+  ]
+}

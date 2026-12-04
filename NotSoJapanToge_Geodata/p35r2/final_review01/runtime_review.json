@@ -1,0 +1,237 @@
+{
+  "checks": [
+    {
+      "detail": {
+        "acceptance": "Unknown pending coordinator evidence and human driving/visual review",
+        "native_exit_code": 0,
+        "phase": "Integrated",
+        "test_failures": []
+      },
+      "passed": true,
+      "test": "complete_runtime_disposition"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "complete_preserve_actual_exit"
+    },
+    {
+      "detail": {
+        "exit_code": 0,
+        "stderr": "",
+        "stdout": "{\"collection_status\": \"Complete\", \"diagnostic_verdict\": \"PassedAutomatedEvidence\", \"full_acceptance\": \"UnknownPendingHumanReview\"}\n"
+      },
+      "passed": true,
+      "test": "complete_actual_collector_process"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "complete_no_physical_acceptance"
+    },
+    {
+      "detail": {
+        "acceptance": "Unknown pending coordinator evidence and human driving/visual review",
+        "native_exit_code": 0,
+        "phase": "Integrated",
+        "test_failures": [
+          "Diagnostic collector process failed",
+          "Automated native evidence did not pass",
+          "Diagnostic: Native Forest orientation mismatch: akina_1"
+        ]
+      },
+      "passed": true,
+      "test": "wrong_forest_runtime_disposition"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "wrong_forest_preserve_actual_exit"
+    },
+    {
+      "detail": {
+        "exit_code": 1,
+        "stderr": "",
+        "stdout": "{\"collection_status\": \"Complete\", \"diagnostic_verdict\": \"Failed\", \"full_acceptance\": \"Failed\"}\n"
+      },
+      "passed": true,
+      "test": "wrong_forest_actual_collector_process"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "wrong_forest_no_physical_acceptance"
+    },
+    {
+      "detail": {
+        "acceptance": "Unknown pending coordinator evidence and human driving/visual review",
+        "native_exit_code": 0,
+        "phase": "Integrated",
+        "test_failures": [
+          "Diagnostic collector process failed",
+          "Automated native evidence did not pass",
+          "Diagnostic: Initial/final and meaningful retained vehicle samples required"
+        ]
+      },
+      "passed": true,
+      "test": "no_motion_runtime_disposition"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "no_motion_preserve_actual_exit"
+    },
+    {
+      "detail": {
+        "exit_code": 1,
+        "stderr": "",
+        "stdout": "{\"collection_status\": \"Complete\", \"diagnostic_verdict\": \"Failed\", \"full_acceptance\": \"Failed\"}\n"
+      },
+      "passed": true,
+      "test": "no_motion_actual_collector_process"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "no_motion_no_physical_acceptance"
+    },
+    {
+      "detail": {
+        "acceptance": "Unknown pending coordinator evidence and human driving/visual review",
+        "native_exit_code": 0,
+        "phase": "Integrated",
+        "test_failures": [
+          "Diagnostic collector process failed",
+          "Automated native evidence did not pass",
+          "Diagnostic: Incomplete or duplicated start/finish protocol"
+        ]
+      },
+      "passed": true,
+      "test": "incomplete_runtime_disposition"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "incomplete_preserve_actual_exit"
+    },
+    {
+      "detail": {
+        "exit_code": 1,
+        "stderr": "",
+        "stdout": "{\"collection_status\": \"Complete\", \"diagnostic_verdict\": \"Failed\", \"full_acceptance\": \"Failed\"}\n"
+      },
+      "passed": true,
+      "test": "incomplete_actual_collector_process"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "incomplete_no_physical_acceptance"
+    },
+    {
+      "detail": {
+        "acceptance": "Unknown pending coordinator evidence and human driving/visual review",
+        "native_exit_code": 1,
+        "phase": "Integrated",
+        "test_failures": [
+          "Native exit nonzero or unknown",
+          "Diagnostic collector process failed",
+          "Automated native evidence did not pass",
+          "Diagnostic: Native exit nonzero: 1"
+        ]
+      },
+      "passed": true,
+      "test": "native_crash_runtime_disposition"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "native_crash_preserve_actual_exit"
+    },
+    {
+      "detail": {
+        "exit_code": 1,
+        "stderr": "",
+        "stdout": "{\"collection_status\": \"Complete\", \"diagnostic_verdict\": \"Failed\", \"full_acceptance\": \"Failed\"}\n"
+      },
+      "passed": true,
+      "test": "native_crash_actual_collector_process"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "native_crash_no_physical_acceptance"
+    },
+    {
+      "detail": {
+        "acceptance": "Unknown pending coordinator evidence and human driving/visual review",
+        "native_exit_code": 0,
+        "phase": "Integrated",
+        "test_failures": [
+          "Diagnostic collector process failed",
+          "Diagnostic collection not Complete",
+          "Automated native evidence did not pass"
+        ]
+      },
+      "passed": true,
+      "test": "collection_error_runtime_disposition"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "collection_error_preserve_actual_exit"
+    },
+    {
+      "detail": {
+        "exit_code": 2,
+        "stderr": "",
+        "stdout": "{\"collection_status\": \"Error\", \"diagnostic_verdict\": \"Unknown\", \"full_acceptance\": \"Unknown\"}\n"
+      },
+      "passed": true,
+      "test": "collection_error_actual_collector_process"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "collection_error_no_physical_acceptance"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "reviewed_bootstrap_conditional_preflight"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "unapproved_cannot_use_conditional_start"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "exact_local_approval_passes_only_readonly_branch"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "stale_bootstrap_log_refused"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "stale_bootstrap_protected_receipt_refused"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "actual_integrated_session_uncreated"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "actual_runtime_profile_absent"
+    }
+  ],
+  "scope": "Actual runtime functions/collector process, patched exact-path scope only for owned synthetic sandbox; no game/native start/staging",
+  "test_count": 31,
+  "verdict": "Passed"
+}

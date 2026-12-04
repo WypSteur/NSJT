@@ -1,0 +1,482 @@
+{
+  "status": "Rejected overbroad independent check",
+  "check": "every historical registry resource serialized at canonical output",
+  "reason": "Inherited inactive source/provenance resources need explicit disposition; strict active and new output closure remains required",
+  "missing_inherited_resources": [
+    {
+      "canonical_id": "res_0ff7a3dedbfdc82abfe87a4beabdd84f92294d76dedd3356e17335b68b1a1adf",
+      "canonical_output_path": "art/canonical/terrain_material/0ff7a3dedbfdc82abfe87a4beabdd84f92294d76dedd3356e17335b68b1a1adf.json",
+      "canonical_runtime_name": "NSJT_TERRAIN_MATERIAL_0ff7a3dedbfdc82abfe87a4beabdd84f92294d76dedd3356e17335b68b1a1adf",
+      "dependencies": {},
+      "equivalence_policy": "unique",
+      "identity": {
+        "content_sha256": "ae774282e8d392f7fecbd797f3db6af6753886c7b34530c0951f22c07f8a3bb1",
+        "equivalence": "unique",
+        "extension": ".json",
+        "policy": "nsjt-canonical-v1",
+        "resource_type": "terrain_material",
+        "semantic_fingerprint": "681e5d712b95a644ce1aa8ffbf39b606d333f994bd322fae565f27edd7d37ad2",
+        "source_id": "src_c2d79432e7d44a430ed2e16d3668c7d4792c561518cf7051c85ed65e2a79f640"
+      },
+      "output_path": "art/canonical/terrain_material/0ff7a3dedbfdc82abfe87a4beabdd84f92294d76dedd3356e17335b68b1a1adf.json",
+      "resource_type": "terrain_material",
+      "runtime_name": "NSJT_TERRAIN_MATERIAL_0ff7a3dedbfdc82abfe87a4beabdd84f92294d76dedd3356e17335b68b1a1adf",
+      "semantic_fingerprint": "681e5d712b95a644ce1aa8ffbf39b606d333f994bd322fae565f27edd7d37ad2",
+      "semantics": {
+        "context": {},
+        "dependencies": {},
+        "runtime_role": "",
+        "value": {
+          "class": "TerrainMaterial",
+          "diffuseMap": "unavailable://2c388f9cb5c908f245a63658888f4859fc745afde469b004b5adb15f4394e9a8",
+          "groundmodelName": "ASPHALT",
+          "persistentId": "51011c0e-adbb-44f0-8f9e-6d4592296b43"
+        }
+      },
+      "source_aliases": [
+        "src_c2d79432e7d44a430ed2e16d3668c7d4792c561518cf7051c85ed65e2a79f640"
+      ]
+    },
+    {
+      "canonical_id": "res_16b64a5f9e996a332e3b0fc0f1d04d6387672cfc737a2a43139e7c0181f51a6e",
+      "canonical_output_path": "art/canonical/terrain_material/16b64a5f9e996a332e3b0fc0f1d04d6387672cfc737a2a43139e7c0181f51a6e.json",
+      "canonical_runtime_name": "NSJT_TERRAIN_MATERIAL_16b64a5f9e996a332e3b0fc0f1d04d6387672cfc737a2a43139e7c0181f51a6e",
+      "dependencies": {},
+      "equivalence_policy": "unique",
+      "identity": {
+        "content_sha256": "ae774282e8d392f7fecbd797f3db6af6753886c7b34530c0951f22c07f8a3bb1",
+        "equivalence": "unique",
+        "extension": ".json",
+        "policy": "nsjt-canonical-v1",
+        "resource_type": "terrain_material",
+        "semantic_fingerprint": "681e5d712b95a644ce1aa8ffbf39b606d333f994bd322fae565f27edd7d37ad2",
+        "source_id": "src_3d8547dd22c7f538449cc88ca2ee5d27ce7d943d37c6aafe1e1e0a423aa56eb2"
+      },
+      "output_path": "art/canonical/terrain_material/16b64a5f9e996a332e3b0fc0f1d04d6387672cfc737a2a43139e7c0181f51a6e.json",
+      "resource_type": "terrain_material",
+      "runtime_name": "NSJT_TERRAIN_MATERIAL_16b64a5f9e996a332e3b0fc0f1d04d6387672cfc737a2a43139e7c0181f51a6e",
+      "semantic_fingerprint": "681e5d712b95a644ce1aa8ffbf39b606d333f994bd322fae565f27edd7d37ad2",
+      "semantics": {
+        "context": {},
+        "dependencies": {},
+        "runtime_role": "",
+        "value": {
+          "class": "TerrainMaterial",
+          "diffuseMap": "unavailable://2c388f9cb5c908f245a63658888f4859fc745afde469b004b5adb15f4394e9a8",
+          "groundmodelName": "ASPHALT",
+          "persistentId": "51011c0e-adbb-44f0-8f9e-6d4592296b43"
+        }
+      },
+      "source_aliases": [
+        "src_3d8547dd22c7f538449cc88ca2ee5d27ce7d943d37c6aafe1e1e0a423aa56eb2"
+      ]
+    },
+    {
+      "canonical_id": "res_3fd81e6ac50fba9dcf4e5ad703dd425f1ff1203977aba3b771372623694301c1",
+      "canonical_output_path": "art/canonical/generated_connector_mesh/3fd81e6ac50fba9dcf4e5ad703dd425f1ff1203977aba3b771372623694301c1.dae",
+      "canonical_runtime_name": "NSJT_GENERATED_CONNECTOR_MESH_3fd81e6ac50fba9dcf4e5ad703dd425f1ff1203977aba3b771372623694301c1",
+      "dependencies": {
+        "material_definitions": "res_b4f9962edcb7571d061365089c55627c2383515a83b443c1ceeaab6752604fef"
+      },
+      "equivalence_policy": "exact",
+      "identity": {
+        "content_sha256": "48d8b826bd598d5ea68da66d54d682010244ca65ba8b06a653157a8d8bc88070",
+        "equivalence": "exact",
+        "extension": ".dae",
+        "policy": "nsjt-canonical-v1",
+        "resource_type": "generated_connector_mesh",
+        "semantic_fingerprint": "581013fd63fbcb232101fd81156443c7e808395c24c2dd6931ab78458c3bc3de"
+      },
+      "output_path": "art/canonical/generated_connector_mesh/3fd81e6ac50fba9dcf4e5ad703dd425f1ff1203977aba3b771372623694301c1.dae",
+      "resource_type": "generated_connector_mesh",
+      "runtime_name": "NSJT_GENERATED_CONNECTOR_MESH_3fd81e6ac50fba9dcf4e5ad703dd425f1ff1203977aba3b771372623694301c1",
+      "semantic_fingerprint": "581013fd63fbcb232101fd81156443c7e808395c24c2dd6931ab78458c3bc3de",
+      "semantics": {
+        "context": {},
+        "dependencies": {
+          "material_definitions": "res_b4f9962edcb7571d061365089c55627c2383515a83b443c1ceeaab6752604fef"
+        },
+        "runtime_role": "project_generated_connector",
+        "value": {
+          "repair": "positive LOD300; numerical geometry unchanged",
+          "role": "viaduct_support.dae"
+        }
+      },
+      "source_aliases": [
+        "src_af74774d72b596d2cadefca493778e17789a41d940f4cdd1d42d99dd48396304"
+      ]
+    },
+    {
+      "canonical_id": "res_473f657813cc70d8da8660e60055e68e7f6d2b60d7b06ee5870e40d271d8c9d7",
+      "canonical_output_path": "art/canonical/generated_connector_mesh/473f657813cc70d8da8660e60055e68e7f6d2b60d7b06ee5870e40d271d8c9d7.dae",
+      "canonical_runtime_name": "NSJT_GENERATED_CONNECTOR_MESH_473f657813cc70d8da8660e60055e68e7f6d2b60d7b06ee5870e40d271d8c9d7",
+      "dependencies": {
+        "material_definitions": "res_b4f9962edcb7571d061365089c55627c2383515a83b443c1ceeaab6752604fef"
+      },
+      "equivalence_policy": "exact",
+      "identity": {
+        "content_sha256": "2b7cf3fb658d38c93a6f5206eebcebcbdfd31bcae95e1c044b0432a131b8f375",
+        "equivalence": "exact",
+        "extension": ".dae",
+        "policy": "nsjt-canonical-v1",
+        "resource_type": "generated_connector_mesh",
+        "semantic_fingerprint": "0c6605a0a1aa95501382d9569136f1f172d0398a3be4cbfa1dbfd09abcc4e1cf"
+      },
+      "output_path": "art/canonical/generated_connector_mesh/473f657813cc70d8da8660e60055e68e7f6d2b60d7b06ee5870e40d271d8c9d7.dae",
+      "resource_type": "generated_connector_mesh",
+      "runtime_name": "NSJT_GENERATED_CONNECTOR_MESH_473f657813cc70d8da8660e60055e68e7f6d2b60d7b06ee5870e40d271d8c9d7",
+      "semantic_fingerprint": "0c6605a0a1aa95501382d9569136f1f172d0398a3be4cbfa1dbfd09abcc4e1cf",
+      "semantics": {
+        "context": {},
+        "dependencies": {
+          "material_definitions": "res_b4f9962edcb7571d061365089c55627c2383515a83b443c1ceeaab6752604fef"
+        },
+        "runtime_role": "project_generated_connector",
+        "value": {
+          "repair": "positive LOD300; numerical geometry unchanged",
+          "role": "deck.dae"
+        }
+      },
+      "source_aliases": [
+        "src_d856e397a55eedead28d5d0f3cb3947693d9f64a6378c049386641fbaf4a5cb7"
+      ]
+    },
+    {
+      "canonical_id": "res_620d0fa5f5b98c1c93aee7f0ff82d5a8a83a1ea9796afda10da954c0c5701192",
+      "canonical_output_path": "art/canonical/generated_connector_mesh/620d0fa5f5b98c1c93aee7f0ff82d5a8a83a1ea9796afda10da954c0c5701192.dae",
+      "canonical_runtime_name": "NSJT_GENERATED_CONNECTOR_MESH_620d0fa5f5b98c1c93aee7f0ff82d5a8a83a1ea9796afda10da954c0c5701192",
+      "dependencies": {
+        "material_definitions": "res_b4f9962edcb7571d061365089c55627c2383515a83b443c1ceeaab6752604fef"
+      },
+      "equivalence_policy": "exact",
+      "identity": {
+        "content_sha256": "efb9d0b9a7a17ed045db4cfcdf927ab28f0b47d42f1a84169066ae6bf9c1c28c",
+        "equivalence": "exact",
+        "extension": ".dae",
+        "policy": "nsjt-canonical-v1",
+        "resource_type": "generated_connector_mesh",
+        "semantic_fingerprint": "64ff4dedec4463da3bd789011c70748f5a446e26267c5cf4aa344ea31bb16f4b"
+      },
+      "output_path": "art/canonical/generated_connector_mesh/620d0fa5f5b98c1c93aee7f0ff82d5a8a83a1ea9796afda10da954c0c5701192.dae",
+      "resource_type": "generated_connector_mesh",
+      "runtime_name": "NSJT_GENERATED_CONNECTOR_MESH_620d0fa5f5b98c1c93aee7f0ff82d5a8a83a1ea9796afda10da954c0c5701192",
+      "semantic_fingerprint": "64ff4dedec4463da3bd789011c70748f5a446e26267c5cf4aa344ea31bb16f4b",
+      "semantics": {
+        "context": {},
+        "dependencies": {
+          "material_definitions": "res_b4f9962edcb7571d061365089c55627c2383515a83b443c1ceeaab6752604fef"
+        },
+        "runtime_role": "project_generated_connector",
+        "value": {
+          "design_candidate": "conn_5e0e1e56d7608c906504",
+          "role": "viaduct_support.dae"
+        }
+      },
+      "source_aliases": [
+        "src_4854e023c032ea1e647914b7d40af99a391d88f57028e44eed40461a1f83c970"
+      ]
+    },
+    {
+      "canonical_id": "res_6d5757a7106842c91e5ba1ca987947c0045aae94e6576bd4be215d471d4e6c0a",
+      "canonical_output_path": "art/canonical/generated_rural_mesh/6d5757a7106842c91e5ba1ca987947c0045aae94e6576bd4be215d471d4e6c0a.dae",
+      "canonical_runtime_name": "NSJT_GENERATED_RURAL_MESH_6d5757a7106842c91e5ba1ca987947c0045aae94e6576bd4be215d471d4e6c0a",
+      "dependencies": {
+        "surface_material": "res_c74da8affec444ff457bcc392a07ece15ec993691bb15a454322097971912100"
+      },
+      "equivalence_policy": "exact",
+      "identity": {
+        "content_sha256": "dc3cd4f69d1487464e787596889fbbfeb9ab16582de65b1f13b016596c7e2ec2",
+        "equivalence": "exact",
+        "extension": ".dae",
+        "policy": "nsjt-canonical-v1",
+        "resource_type": "generated_rural_mesh",
+        "semantic_fingerprint": "01bb815cfe866c286da16fdbc74bcdad71b402765dc7869633a706364546247f"
+      },
+      "output_path": "art/canonical/generated_rural_mesh/6d5757a7106842c91e5ba1ca987947c0045aae94e6576bd4be215d471d4e6c0a.dae",
+      "resource_type": "generated_rural_mesh",
+      "runtime_name": "NSJT_GENERATED_RURAL_MESH_6d5757a7106842c91e5ba1ca987947c0045aae94e6576bd4be215d471d4e6c0a",
+      "semantic_fingerprint": "01bb815cfe866c286da16fdbc74bcdad71b402765dc7869633a706364546247f",
+      "semantics": {
+        "context": {},
+        "dependencies": {
+          "surface_material": "res_c74da8affec444ff457bcc392a07ece15ec993691bb15a454322097971912100"
+        },
+        "runtime_role": "",
+        "value": {
+          "origin": [
+            -7358.29243569724,
+            2167.2900066637317,
+            668.01685
+          ],
+          "role": "closed generated road",
+          "source_candidate": "8aa0535e4198d99bcf298e740a1fdd9991bf7d5781462e3481cd5a4463e50e8e"
+        }
+      },
+      "source_aliases": [
+        "src_ea5f6ced82d469075d9d024220a47c0c24b2dd8ce9e5c71c1da1f363f7d774ba"
+      ]
+    },
+    {
+      "canonical_id": "res_732980c933be65a5eaf1fd6d439c1f5da4ac10da9665312faccd8515ccd40ba7",
+      "canonical_output_path": "art/canonical/generated_rural_mesh/732980c933be65a5eaf1fd6d439c1f5da4ac10da9665312faccd8515ccd40ba7.dae",
+      "canonical_runtime_name": "NSJT_GENERATED_RURAL_MESH_732980c933be65a5eaf1fd6d439c1f5da4ac10da9665312faccd8515ccd40ba7",
+      "dependencies": {
+        "surface_material": "res_c74da8affec444ff457bcc392a07ece15ec993691bb15a454322097971912100"
+      },
+      "equivalence_policy": "exact",
+      "identity": {
+        "content_sha256": "f43795d276998348ff506d9ebfd82846ed73b6f45c8bd5a79a9772cc1935bb24",
+        "equivalence": "exact",
+        "extension": ".dae",
+        "policy": "nsjt-canonical-v1",
+        "resource_type": "generated_rural_mesh",
+        "semantic_fingerprint": "b8f1322636057e947bd1e7f68b71e885a45d5721e6bce5b7cd1fd2db0a01119b"
+      },
+      "output_path": "art/canonical/generated_rural_mesh/732980c933be65a5eaf1fd6d439c1f5da4ac10da9665312faccd8515ccd40ba7.dae",
+      "resource_type": "generated_rural_mesh",
+      "runtime_name": "NSJT_GENERATED_RURAL_MESH_732980c933be65a5eaf1fd6d439c1f5da4ac10da9665312faccd8515ccd40ba7",
+      "semantic_fingerprint": "b8f1322636057e947bd1e7f68b71e885a45d5721e6bce5b7cd1fd2db0a01119b",
+      "semantics": {
+        "context": {},
+        "dependencies": {
+          "surface_material": "res_c74da8affec444ff457bcc392a07ece15ec993691bb15a454322097971912100"
+        },
+        "runtime_role": "",
+        "value": {
+          "origin": [
+            -7358.29243569724,
+            2167.2900066637317,
+            668.01685
+          ],
+          "role": "closed generated road",
+          "source_candidate": "f6a021dbb39c734547ce8198e506e7235d3528ce22e32c04f2ba6097ab71a94f"
+        }
+      },
+      "source_aliases": [
+        "src_e6b67f6085615272d6db236ac676bea4c48640ff67c14cda354781f624cb5564"
+      ]
+    },
+    {
+      "canonical_id": "res_b4f9962edcb7571d061365089c55627c2383515a83b443c1ceeaab6752604fef",
+      "canonical_output_path": "art/canonical/generated_connector_materials/b4f9962edcb7571d061365089c55627c2383515a83b443c1ceeaab6752604fef.materials.json",
+      "canonical_runtime_name": "NSJT_GENERATED_CONNECTOR_MATERIALS_b4f9962edcb7571d061365089c55627c2383515a83b443c1ceeaab6752604fef",
+      "dependencies": {},
+      "equivalence_policy": "exact",
+      "identity": {
+        "content_sha256": "479dcc5165432909d2ed1d4c589b8681bf3b1aa7f32cfa4f626c5280183a2574",
+        "equivalence": "exact",
+        "extension": ".materials.json",
+        "policy": "nsjt-canonical-v1",
+        "resource_type": "generated_connector_materials",
+        "semantic_fingerprint": "bb4664fa062a3bf7104965a4105daaf93659f310c97c2d9b0ad2d40f266a30b1"
+      },
+      "output_path": "art/canonical/generated_connector_materials/b4f9962edcb7571d061365089c55627c2383515a83b443c1ceeaab6752604fef.materials.json",
+      "resource_type": "generated_connector_materials",
+      "runtime_name": "NSJT_GENERATED_CONNECTOR_MATERIALS_b4f9962edcb7571d061365089c55627c2383515a83b443c1ceeaab6752604fef",
+      "semantic_fingerprint": "bb4664fa062a3bf7104965a4105daaf93659f310c97c2d9b0ad2d40f266a30b1",
+      "semantics": {
+        "context": {},
+        "dependencies": {},
+        "runtime_role": "project_generated_connector",
+        "value": {
+          "definitions": {
+            "NSJT_P30_ASPHALT_V1": {
+              "Stages": [
+                {
+                  "baseColorFactor": [
+                    0.18,
+                    0.18,
+                    0.18,
+                    1
+                  ],
+                  "metallicFactor": 0,
+                  "roughnessFactor": 0.95
+                }
+              ],
+              "class": "Material",
+              "groundType": "ASPHALT_OLD",
+              "mapTo": "NSJT_P30_ASPHALT_V1",
+              "name": "NSJT_P30_ASPHALT_V1",
+              "persistentId": "6aa56f2a-25bf-5604-a4d2-604ea8d71d7a",
+              "version": 1.5
+            },
+            "NSJT_P30_CONCRETE_V1": {
+              "Stages": [
+                {
+                  "baseColorFactor": [
+                    0.45,
+                    0.45,
+                    0.42,
+                    1
+                  ],
+                  "metallicFactor": 0,
+                  "roughnessFactor": 0.95
+                }
+              ],
+              "class": "Material",
+              "groundType": "CONCRETE",
+              "mapTo": "NSJT_P30_CONCRETE_V1",
+              "name": "NSJT_P30_CONCRETE_V1",
+              "persistentId": "fc738dd1-9bd6-5407-82ff-fa8e2fe126b9",
+              "version": 1.5
+            },
+            "NSJT_P30_EARTH_V1": {
+              "Stages": [
+                {
+                  "baseColorFactor": [
+                    0.27,
+                    0.2,
+                    0.12,
+                    1
+                  ],
+                  "metallicFactor": 0,
+                  "roughnessFactor": 0.95
+                }
+              ],
+              "class": "Material",
+              "groundType": "DIRT",
+              "mapTo": "NSJT_P30_EARTH_V1",
+              "name": "NSJT_P30_EARTH_V1",
+              "persistentId": "5474a9ab-70c9-5824-9699-6f67dd583c5b",
+              "version": 1.5
+            }
+          }
+        }
+      },
+      "source_aliases": [
+        "src_6e6ae8e2d87662b16577e967f7596db8c2bb29877ab7396694b683f8dc287199"
+      ]
+    },
+    {
+      "canonical_id": "res_c2c5e4331ced2f1129fbc286246dc4d97df7481ad56ab663f6ccb6a9bff47892",
+      "canonical_output_path": "art/canonical/generated_connector_mesh/c2c5e4331ced2f1129fbc286246dc4d97df7481ad56ab663f6ccb6a9bff47892.dae",
+      "canonical_runtime_name": "NSJT_GENERATED_CONNECTOR_MESH_c2c5e4331ced2f1129fbc286246dc4d97df7481ad56ab663f6ccb6a9bff47892",
+      "dependencies": {
+        "material_definitions": "res_b4f9962edcb7571d061365089c55627c2383515a83b443c1ceeaab6752604fef"
+      },
+      "equivalence_policy": "exact",
+      "identity": {
+        "content_sha256": "f68a21f99f63140cdcfe6155613481d5db8f53962b745abe43862bf9af4655ec",
+        "equivalence": "exact",
+        "extension": ".dae",
+        "policy": "nsjt-canonical-v1",
+        "resource_type": "generated_connector_mesh",
+        "semantic_fingerprint": "5505dacfa61fdc8a3e6d233a7174362a79d2ba867e0ae69625a93e07893c59b4"
+      },
+      "output_path": "art/canonical/generated_connector_mesh/c2c5e4331ced2f1129fbc286246dc4d97df7481ad56ab663f6ccb6a9bff47892.dae",
+      "resource_type": "generated_connector_mesh",
+      "runtime_name": "NSJT_GENERATED_CONNECTOR_MESH_c2c5e4331ced2f1129fbc286246dc4d97df7481ad56ab663f6ccb6a9bff47892",
+      "semantic_fingerprint": "5505dacfa61fdc8a3e6d233a7174362a79d2ba867e0ae69625a93e07893c59b4",
+      "semantics": {
+        "context": {},
+        "dependencies": {
+          "material_definitions": "res_b4f9962edcb7571d061365089c55627c2383515a83b443c1ceeaab6752604fef"
+        },
+        "runtime_role": "project_generated_connector",
+        "value": {
+          "design_candidate": "conn_5e0e1e56d7608c906504",
+          "role": "deck.dae"
+        }
+      },
+      "source_aliases": [
+        "src_f037b3028d96ee8f9b851d5e02969bd75831bd2718877f9bd697839c12db47ee"
+      ]
+    },
+    {
+      "canonical_id": "res_d830e1f133980f0e2869c16639b89b73017e04b235e667e0ccc7901fa8496b54",
+      "canonical_output_path": "art/canonical/material/d830e1f133980f0e2869c16639b89b73017e04b235e667e0ccc7901fa8496b54.materials.json",
+      "canonical_runtime_name": "NSJT_MATERIAL_d830e1f133980f0e2869c16639b89b73017e04b235e667e0ccc7901fa8496b54",
+      "dependencies": {
+        "Stages/0/normalMap": "res_700f0cc1295dce49e39f3df63f4a8cae11e1edd99f0f130bd68c52a2bdd1377c"
+      },
+      "equivalence_policy": "semantic",
+      "identity": {
+        "equivalence": "semantic",
+        "extension": ".materials.json",
+        "policy": "nsjt-canonical-v1",
+        "resource_type": "material",
+        "semantic_fingerprint": "26e92c0acdf143e8999627790c25fa847e7705876bb921bd590833ad50ed07ef"
+      },
+      "output_path": "art/canonical/material/d830e1f133980f0e2869c16639b89b73017e04b235e667e0ccc7901fa8496b54.materials.json",
+      "resource_type": "material",
+      "runtime_name": "NSJT_MATERIAL_d830e1f133980f0e2869c16639b89b73017e04b235e667e0ccc7901fa8496b54",
+      "semantic_fingerprint": "26e92c0acdf143e8999627790c25fa847e7705876bb921bd590833ad50ed07ef",
+      "semantics": {
+        "context": {},
+        "dependencies": {
+          "Stages/0/normalMap": "res_700f0cc1295dce49e39f3df63f4a8cae11e1edd99f0f130bd68c52a2bdd1377c"
+        },
+        "runtime_role": "",
+        "value": {
+          "Stages": [
+            {
+              "baseColorMap": "unavailable://320c5fec9ffba2f97b5a49e8d2420aabcedf2c52669f1eb1b29e68558bb771c2",
+              "normalMap": "canonical://res_700f0cc1295dce49e39f3df63f4a8cae11e1edd99f0f130bd68c52a2bdd1377c",
+              "opacityMap": "unavailable://6b3d37d4ee5824313f7f7ebddab8885adcd8ca246ece53760d949f3e74ea16c3"
+            },
+            {},
+            {},
+            {}
+          ],
+          "class": "Material",
+          "materialTag0": "unrealEngine",
+          "materialTag1": "car_killer",
+          "materialTag2": "unrealConv",
+          "translucentBlendOp": "None",
+          "version": 1.5
+        }
+      },
+      "source_aliases": [
+        "src_43fd56eaf74987421f9ddc126287a64f54193e9e47a9a5b4eb7e0b9c13d2abb6"
+      ]
+    },
+    {
+      "canonical_id": "res_fa61eb547330a544dc9f2f219f7bc1b8431c6133cc17ee1220fbe3e2e5890348",
+      "canonical_output_path": "art/canonical/material/fa61eb547330a544dc9f2f219f7bc1b8431c6133cc17ee1220fbe3e2e5890348.materials.json",
+      "canonical_runtime_name": "NSJT_MATERIAL_fa61eb547330a544dc9f2f219f7bc1b8431c6133cc17ee1220fbe3e2e5890348",
+      "dependencies": {
+        "Stages/0/normalMap": "res_700f0cc1295dce49e39f3df63f4a8cae11e1edd99f0f130bd68c52a2bdd1377c"
+      },
+      "equivalence_policy": "semantic",
+      "identity": {
+        "equivalence": "semantic",
+        "extension": ".materials.json",
+        "policy": "nsjt-canonical-v1",
+        "resource_type": "material",
+        "semantic_fingerprint": "e675696aa359ed329ac290037d01ea8f5ba37962e72fcdd437da3cbb07c3e633"
+      },
+      "output_path": "art/canonical/material/fa61eb547330a544dc9f2f219f7bc1b8431c6133cc17ee1220fbe3e2e5890348.materials.json",
+      "resource_type": "material",
+      "runtime_name": "NSJT_MATERIAL_fa61eb547330a544dc9f2f219f7bc1b8431c6133cc17ee1220fbe3e2e5890348",
+      "semantic_fingerprint": "e675696aa359ed329ac290037d01ea8f5ba37962e72fcdd437da3cbb07c3e633",
+      "semantics": {
+        "context": {},
+        "dependencies": {
+          "Stages/0/normalMap": "res_700f0cc1295dce49e39f3df63f4a8cae11e1edd99f0f130bd68c52a2bdd1377c"
+        },
+        "runtime_role": "",
+        "value": {
+          "Stages": [
+            {
+              "baseColorMap": "unavailable://6c1f07a584a1b0e4e8a6cc5aec2b203132ed4005f3490bd65afe28628301a1b8",
+              "normalMap": "canonical://res_700f0cc1295dce49e39f3df63f4a8cae11e1edd99f0f130bd68c52a2bdd1377c",
+              "opacityMap": "unavailable://be2f82633f78434367de091c6552bf7c3ba9ef639aa8feedde631d55519adf57"
+            },
+            {},
+            {},
+            {}
+          ],
+          "class": "Material",
+          "materialTag0": "unrealEngine",
+          "materialTag1": "car_killer",
+          "materialTag2": "unrealConv",
+          "translucentBlendOp": "None",
+          "version": 1.5
+        }
+      },
+      "source_aliases": [
+        "src_1fa9a3213a2bac5fd9d975cf7468a661f0dde255f83190b2a9711bdecc4b833b"
+      ]
+    }
+  ]
+}

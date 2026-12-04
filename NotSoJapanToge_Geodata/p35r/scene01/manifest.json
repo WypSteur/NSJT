@@ -1,0 +1,167 @@
+{
+  "base_package": "D:\\NotSoJapanToge_Geodata\\p35i\\release01\\not_so_japan_toge.zip",
+  "base_package_sha256": "978115181dff3dc3ce8587fab612113d4641341f30e19b1028a6dc1c8e1b9660",
+  "blockers": [
+    "Forest JSON source/candidate native bases require a bounded witness",
+    "Source/corridor clearance must use independently requalified geometry",
+    "Corrected integrated native rendering/contact/traversal untested"
+  ],
+  "canonical_registry_changed": false,
+  "class_counts": {
+    "ApprovedOptionBPlane": 2,
+    "DecalRoad": 11,
+    "PointLight": 2,
+    "SFXEmitter": 2,
+    "SFXSpace": 6,
+    "SiteParking": 97,
+    "SpawnSphere": 4,
+    "SpotLight": 16,
+    "TSStatic": 2354
+  },
+  "corner_markers": [
+    {
+      "collisionType": "None",
+      "name": "p35i_akina_corner_0",
+      "old_delta_m": 0.0,
+      "position_m": [
+        -10180.646782888256,
+        3253.9373130765844,
+        0.2
+      ]
+    },
+    {
+      "collisionType": "None",
+      "name": "p35i_akina_corner_1",
+      "old_delta_m": 4.547473508864641e-13,
+      "position_m": [
+        -6596.672375373144,
+        3240.506410145068,
+        0.2
+      ]
+    },
+    {
+      "collisionType": "None",
+      "name": "p35i_akina_corner_2",
+      "old_delta_m": 0.0,
+      "position_m": [
+        -6583.241473247482,
+        6824.480602621689,
+        0.2
+      ]
+    },
+    {
+      "collisionType": "None",
+      "name": "p35i_akina_corner_3",
+      "old_delta_m": 2.033691978340166e-12,
+      "position_m": [
+        -10167.215880762595,
+        6837.911505553207,
+        0.2
+      ]
+    },
+    {
+      "collisionType": "None",
+      "name": "p35i_akagi_corner_0",
+      "old_delta_m": 4.547473508864641e-13,
+      "position_m": [
+        -2649.7430320559943,
+        5893.4594521488925,
+        533.2083500250011
+      ]
+    },
+    {
+      "collisionType": "None",
+      "name": "p35i_akagi_corner_1",
+      "old_delta_m": 4.547473508864641e-13,
+      "position_m": [
+        933.9728311327112,
+        5848.3644989225195,
+        533.2083500250011
+      ]
+    },
+    {
+      "collisionType": "None",
+      "name": "p35i_akagi_corner_2",
+      "old_delta_m": 9.094947017729282e-13,
+      "position_m": [
+        979.0677816533866,
+        9432.080147088247,
+        533.2083500250011
+      ]
+    },
+    {
+      "collisionType": "None",
+      "name": "p35i_akagi_corner_3",
+      "old_delta_m": 4.547473508864641e-13,
+      "position_m": [
+        -2604.6480815353184,
+        9477.17510031462,
+        533.2083500250011
+      ]
+    }
+  ],
+  "files": {
+    "levels/not_so_japan_toge/akagi.city.sites.json": "6f547bda56be7c669b315b9a0446c05b762d4eb786741af88c0c1eaf404f7689",
+    "levels/not_so_japan_toge/city.sites.json": "dc3843bd4c13cc51c939d52871eb7ee241d74031a38bca836cb575ba98cac9b2",
+    "levels/not_so_japan_toge/main/MissionGroup/P33GeneratedCorridors/items.level.json": "512d7604c5f66c6811483c348bfed21fe8a653fcdb1f147b2f4b6d2e46046d9f",
+    "levels/not_so_japan_toge/main/MissionGroup/P35IntegratedDiagnostics/items.level.json": "85616eb9d1565316a493dd56d31757626be5385f894ffe575f27eeabbe54f344",
+    "levels/not_so_japan_toge/main/MissionGroup/PlayerDropPoints/items.level.json": "cbea91a9e38aa44c49ac6f40a9d755672eaf7dffa7ac8bf47870297cc8c503a5",
+    "levels/not_so_japan_toge/main/MissionGroup/items.level.json": "d3e360e9bc897ddb60b49d56eeb686a8700917babb032d20771fa56ad64c92ab",
+    "levels/not_so_japan_toge/main/MissionGroup/p24_akina_01fd30944152402c7202/items.level.json": "36c9fe647ee720ba041d9e05a94d8c84d3ce2db28e972bc0e3f842b0d1023afd",
+    "levels/not_so_japan_toge/main/MissionGroup/p24_akina_213040de7abc222cfe03/items.level.json": "9ba93262d3c44bb75a09144b121b5c923196d4a8394a24d947ca0d264b0b2d4c",
+    "levels/not_so_japan_toge/main/MissionGroup/p24_akina_36271996676704437fa5/items.level.json": "b4fbfa3e1e9eb88dd536044c9acff645d2fa517d329f8225696bbcb26017e1f3",
+    "levels/not_so_japan_toge/main/MissionGroup/p24_akina_46daa74683445e4cbbaf/p24_akina_8fd1dcd5d0f09b97740c/items.level.json": "9321ed8ac829af0edeea7853459f79c8d1c3934c17b35440b1d1abb97e140d1e",
+    "levels/not_so_japan_toge/main/MissionGroup/p24_akina_546cee357fe0f65b8d62/items.level.json": "943c158fe1cd0b22140125a023d93188a30f7f54c68f6ea9ae97233a4d31f270",
+    "levels/not_so_japan_toge/main/MissionGroup/p25_akagi_a7c8120e32031b651d44/items.level.json": "0e5f90f50ac911bb4251f619e2afa1c4786d68066294fa616fc96cc518c0b2f1",
+    "levels/not_so_japan_toge/main/MissionGroup/p25_akagi_a7c8120e32031b651d44/p25_akagi_3e5466cac7829f900712/items.level.json": "50ca1c3a1a93ab06f50e411f95a1a119cc8188a91d134be81e6bcead0c9ee674",
+    "levels/not_so_japan_toge/main/MissionGroup/p25_akagi_a7c8120e32031b651d44/p25_akagi_52ba065a412e7a6511af/items.level.json": "78281dd2899091a2cc29b732a7dd6e4b5313d2cb44772562cfe3783c41cfb937",
+    "levels/not_so_japan_toge/main/MissionGroup/p25_akagi_a7c8120e32031b651d44/p25_akagi_b2997d1fc791bb81ae8a/items.level.json": "ddf173c7aadc58cd8096316caf48014e73d20b1061fd9d320da2b4ce71e7c2e2",
+    "levels/not_so_japan_toge/main/MissionGroup/p25_akagi_a7c8120e32031b651d44/p25_akagi_c59c584b77d5d205b343/items.level.json": "b84b1b27880d1e312cdec48dba7c7ad0cdee4d4bec8a2d98fb3e1746d2f3269b",
+    "levels/not_so_japan_toge/main/MissionGroup/p25_akagi_a7c8120e32031b651d44/p25_akagi_cd97805fc6d980e003b0/p25_akagi_24e006294d66ac5be0af/items.level.json": "edcbbe2c7e3357070916493890adc0de67a257986a0488954c4de5bdffb431df"
+  },
+  "forest_files_modified": 0,
+  "forest_orientation_accepted": false,
+  "forest_placements_retained": 69337,
+  "full_integrated_package_built": false,
+  "generated_P33_payloads_changed": false,
+  "geometry_material_texture_payloads_modified": 0,
+  "level": "not_so_japan_toge",
+  "native_transform_contract": "nsjt-native-scene-transform/2",
+  "original_zip_runtime_dependencies": [],
+  "runtime_ready": false,
+  "schema": "nsjt-p35r-scene-recovery/2",
+  "source_TSStatic": 2354,
+  "source_dispositions_retained": 2448,
+  "source_records": 2448,
+  "stage_placements": {
+    "akagi": {
+      "scale": 1,
+      "schema": "nsjt-geographic-stage-placement/2",
+      "source_anchor_xy_m": [
+        0,
+        0
+      ],
+      "translation_xyz_m": [
+        -1937.9754357450165,
+        2682.166562877188,
+        688.008350025001
+      ],
+      "yaw_degrees": -0.7209316360563326
+    },
+    "akina": {
+      "scale": 1,
+      "schema": "nsjt-geographic-stage-placement/2",
+      "source_anchor_xy_m": [
+        0,
+        0
+      ],
+      "translation_xyz_m": [
+        -9440.535050117756,
+        49.0582584380536,
+        0
+      ],
+      "yaw_degrees": -0.2147142705823267
+    }
+  },
+  "transform_ledger_records": 2494
+}

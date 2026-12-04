@@ -1,0 +1,17 @@
+{
+  "blockers": [
+    "New forest4 payload is pretty-printed multiline JSON objects rather than one complete object per line; first nonempty line is an isolated { and strict retained forest parser rejects it.",
+    "Six generated_forest_type canonical output paths absent though activecontainer entries exist.",
+    "Parent scene groups and child files not supplied by initialoverlay01."
+  ],
+  "forest_payload": {
+    "first_line": "{",
+    "member": "levels/not_so_japan_toge/forest/NSJT_GENERATED_FOREST_TYPE_1feb4d02a09be09363c68e5e5bc7c9277bbb667e5b7d681957789f78b2eb9730.forest4.json",
+    "sha256": "c534ea9c383a2a4953cac388fb97bd0a340cf8eca829ade7a8a7b0139e5f2cbc"
+  },
+  "native_status": "Not staged or launched",
+  "reviewed_manifest_sha256": "5b3740a5bd712cf2f8676fca1c108af9045f06ee130f2030c8618381f4837ba6",
+  "schema": "nsjt-p40-independent-canonical-overlay/1",
+  "scope": "Early QA reached concrete mandatory forestserialization andclosure failures; fullnumericreview notcompleted",
+  "status": "Blocked"
+}

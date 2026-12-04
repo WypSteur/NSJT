@@ -1,0 +1,97 @@
+{
+  "schema": "nsjt-p40r4-independent-obstruction-preview/1",
+  "reviewed_images": [
+    "crossing02_3d.png",
+    "fixed_rim_3d.png",
+    "finite_sections.png"
+  ],
+  "actual_section_endpoint_checks": [
+    {
+      "section": "crossing02",
+      "layer": "envelope",
+      "finite_segment_count": 12,
+      "maximum_endpoint_to_finite_facet_m": 2.0397572519925689e-13
+    },
+    {
+      "section": "crossing02",
+      "layer": "inset",
+      "finite_segment_count": 72,
+      "maximum_endpoint_to_finite_facet_m": 2.5575539410213593e-13
+    },
+    {
+      "section": "crossing02",
+      "layer": "retained",
+      "finite_segment_count": 91,
+      "maximum_endpoint_to_finite_facet_m": 3.9832026565989054e-13
+    },
+    {
+      "section": "crossing02",
+      "layer": "ring",
+      "finite_segment_count": 23,
+      "maximum_endpoint_to_finite_facet_m": 1.9331939342523072e-13
+    },
+    {
+      "section": "crossing02",
+      "layer": "road",
+      "finite_segment_count": 24,
+      "maximum_endpoint_to_finite_facet_m": 2.0397572519925689e-13
+    },
+    {
+      "section": "crossing02",
+      "layer": "source",
+      "finite_segment_count": 1,
+      "maximum_endpoint_to_finite_facet_m": 1.3322676295501878e-13
+    },
+    {
+      "section": "fixed_rim",
+      "layer": "envelope",
+      "finite_segment_count": 5,
+      "maximum_endpoint_to_finite_facet_m": 1.5044215873061262e-13
+    },
+    {
+      "section": "fixed_rim",
+      "layer": "retained",
+      "finite_segment_count": 24,
+      "maximum_endpoint_to_finite_facet_m": 2.3266111259800937e-13
+    },
+    {
+      "section": "fixed_rim",
+      "layer": "ring",
+      "finite_segment_count": 24,
+      "maximum_endpoint_to_finite_facet_m": 7.424616477180734e-13
+    },
+    {
+      "section": "fixed_rim",
+      "layer": "road",
+      "finite_segment_count": 10,
+      "maximum_endpoint_to_finite_facet_m": 1.5044215873061262e-13
+    },
+    {
+      "section": "fixed_rim",
+      "layer": "source",
+      "finite_segment_count": 1,
+      "maximum_endpoint_to_finite_facet_m": 9.225953334635051e-14
+    }
+  ],
+  "all_finite_section_endpoints_within1e-7m": true,
+  "source_annotation_consumer_matches": true,
+  "involved_generated_outer_controls": 45,
+  "involved_protected_road_controls": 2,
+  "all51_include_generated_outer_control": true,
+  "worst_necessary_extra_xy_run_m": 0.3948203160485789,
+  "claims_verified": [
+    "The51actualedgeobstructions eachincludeageneratedoutercontrol:43outerouter and8roadouter.",
+    "45generatedoutercontrols+2protectedroadcontrolsinvolved; keeproadfixed.",
+    "0.394820316m extra run isnecessaryforworstfixedpaironly, notsufficientrepairdomainwidth/globalfeasibility.",
+    "Bluegeometryisactualtopdeck+3mdesignboundary, notmeasuredvehicle orfullclearanceacceptance.",
+    "Displayedsourcefacets arefinitegeometricreferences, notnativevisible/collisionproof."
+  ],
+  "geometry_or_release_gate": "Blocked",
+  "evidence_sha256": {
+    "crossing02_3d.png": "18cb2d92523f788caaecaf3385be1ad74d95e22a6f851578b34a0a9043bb476a",
+    "finite_sections.json": "7d6e254ef4d1e2398f56ff78428e36ec75668fbcbc21c5ab511443d33dea5189",
+    "finite_sections.png": "6d5cf692c738b7ebbad3aefb1ec11529be59272400c31945486ee4ca48575fda",
+    "fixed_rim_3d.png": "7ce66e9baaee125808ecc4a0826f82ff3815dfb98f6c65fe1aaaa2e212cc8e0d",
+    "obstruction.json": "fddfdc6140302c152560ae0eafce9d49cff9fe2b3db02b8d1426dbb14edb91e0"
+  }
+}

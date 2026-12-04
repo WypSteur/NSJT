@@ -1,0 +1,182 @@
+{
+  "repository": "https://github.com/TecnaGamer/BeamNG.Earth",
+  "revision": "b33769b0d5ecc6f021c9debab0eb4ec8bb73f38f",
+  "mode": "Read-only selective pinned source retrieval; no upstream code executed",
+  "files": [
+    {
+      "path": "docs/BRIDGE_CLEARANCE.md",
+      "bytes": 3274,
+      "sha256": "b18d95a65b7066d118d00c9b6ea59db91bd8717c09b62ab2a3811e55963ca734"
+    },
+    {
+      "path": "docs/CARRIAGEWAY_SOLVER.md",
+      "bytes": 7289,
+      "sha256": "33407ada3e591452d5f5df798f1cac6f8131b0808b51e3f2247ffebef32b2864"
+    },
+    {
+      "path": "native/earthfast/Cargo.toml",
+      "bytes": 5565,
+      "sha256": "9ea021424813f30f36ae41b7b3393814b2c9e97e725838269607a3d5d3b0d600"
+    },
+    {
+      "path": "native/earthfast/src/approach.rs",
+      "bytes": 16573,
+      "sha256": "63b36ef635bf6212afa92f116de5bf5e8f35a2e9b4cba4bc64ead8d3d5bed9db"
+    },
+    {
+      "path": "native/earthfast/src/carriageway_solver.rs",
+      "bytes": 12612,
+      "sha256": "99b1d70c590387ab2ee467a8eff30c07e7e6dfe50e7628c54a85bf096d8a10d0"
+    },
+    {
+      "path": "native/earthfast/src/carriageways.rs",
+      "bytes": 5542,
+      "sha256": "78504b16055bd4cdc440161fd9c36ac97fdc789152a4925102e398d8da076e70"
+    },
+    {
+      "path": "native/earthfast/src/gradesep.rs",
+      "bytes": 40162,
+      "sha256": "bdf7e1f52ad82caca583252918d081356d8792db02aa43204412d689f2de4604"
+    },
+    {
+      "path": "native/earthfast/src/junctions.rs",
+      "bytes": 52388,
+      "sha256": "e841173a92cd6bdc2fbfdde99478ef55801ed10e3393fdd882478fe67bade89a"
+    },
+    {
+      "path": "native/earthfast/src/roadlanes.rs",
+      "bytes": 20020,
+      "sha256": "916c0c46f6c72e0092bdc3ca603cfef5981972c1394a55558504078ca4bb6c5e"
+    },
+    {
+      "path": "native/earthfast/src/roadsmooth.rs",
+      "bytes": 48095,
+      "sha256": "6a3d407b20938be7aacdb343fda1d1d1684c2ab3c7838ce097d59bf463fccee0"
+    },
+    {
+      "path": "server/bridgetypes.py",
+      "bytes": 72928,
+      "sha256": "e9b936ebebe89763c0264cb7f09654c6bc608c73b61523cd3afd0b57a796b4d8"
+    },
+    {
+      "path": "server/carriageways.py",
+      "bytes": 13929,
+      "sha256": "5e84c61191179fe77ec1223269c703d457d9f7c30112ad15ad7109e6a44ae3c1"
+    },
+    {
+      "path": "server/gradesep.py",
+      "bytes": 21975,
+      "sha256": "4bc2e22db514bf2f03704ebee198ca4850f1d300c31d61e7e247ca697bb0a534"
+    },
+    {
+      "path": "server/grading.py",
+      "bytes": 488091,
+      "sha256": "92eb4e69de29f3d3955f707d480d5189d530136db37459cdda92815b5daeb36a"
+    },
+    {
+      "path": "server/junctions.py",
+      "bytes": 16267,
+      "sha256": "c4df3d7a2b3204bb88c43cb33080ac7cbd6154ad2c53491f58a01bf52a5792f9"
+    },
+    {
+      "path": "server/roadapproaches.py",
+      "bytes": 2566,
+      "sha256": "71840246c85c486394bb251740165593c4813a9812fc3061281aabd3ef6f6acb"
+    },
+    {
+      "path": "server/roadcorners.py",
+      "bytes": 28540,
+      "sha256": "79212beb7c673b888734316752a7aba1e1b746ff588e2ac9da8967844c7e9fb9"
+    },
+    {
+      "path": "server/roadlanes.py",
+      "bytes": 12176,
+      "sha256": "a25ee191418305bd5b71d89ed9b4ed7b1a4f1d72b3c191f94667a9d4b7bac8ae"
+    },
+    {
+      "path": "server/roadmesh.py",
+      "bytes": 158604,
+      "sha256": "4b523c62534ffb827ee6ee616537c708c90e497c75f49fe3b8887236bebcc3c7"
+    },
+    {
+      "path": "server/roads.py",
+      "bytes": 741034,
+      "sha256": "5323037ac1ce5d7aba00ccc5de7db8ef8598a582bae9afa1f2b4371f8b8e416f"
+    },
+    {
+      "path": "server/roadsmooth.py",
+      "bytes": 19875,
+      "sha256": "58fafc316438be1f077775198d352fa93024e2948ea5c10a146749dcd75c8cf3"
+    },
+    {
+      "path": "server/roadwidth.py",
+      "bytes": 31693,
+      "sha256": "2f0b48c893b07828667fece36c98ce971a14ee73d90720ada83b9f144aa8aad2"
+    },
+    {
+      "path": "server/tests/test_approaches.py",
+      "bytes": 30345,
+      "sha256": "452cf620aa3a5fac54aee50975035c1e90970456fb3cb40eda69f141a0daeb19"
+    },
+    {
+      "path": "server/tests/test_bridge_clearance.py",
+      "bytes": 9948,
+      "sha256": "4be7c8e903e95534659f17cdef5d55594b0be9e679b4a7ba1ca6420c5a9cf438"
+    },
+    {
+      "path": "server/tests/test_carriageway_solver.py",
+      "bytes": 10245,
+      "sha256": "44fbb0068721e1c6c85add384e893ac05c9f8f7ef585974366484ae41932d170"
+    },
+    {
+      "path": "server/tests/test_carriageways.py",
+      "bytes": 7035,
+      "sha256": "1daf03317816af17503820485ee754f826965a696eba6beed2fb3da9f77dc694"
+    },
+    {
+      "path": "server/tests/test_crossings.py",
+      "bytes": 4199,
+      "sha256": "66003e60abd5e05f5219514296d2d6e8065bad55cc6b3735993e7c376952186c"
+    },
+    {
+      "path": "server/tests/test_gradesep.py",
+      "bytes": 23713,
+      "sha256": "23cc72a5915738aecf490a809032eb6f855e7d5077cf0f49b9a3a44fe1dcebc1"
+    },
+    {
+      "path": "server/tests/test_junction_corridor.py",
+      "bytes": 8976,
+      "sha256": "03a06ce547155b8a877d27de18a8f0552b066ec5c43874e9ac1fef6b5073c0d7"
+    },
+    {
+      "path": "server/tests/test_road_seams.py",
+      "bytes": 8009,
+      "sha256": "8db68e2be861a792546ad9153845e5a7eed57a7accf9651501774babfa68a4ff"
+    },
+    {
+      "path": "server/tests/test_roadcorners.py",
+      "bytes": 19375,
+      "sha256": "bee550fe3afeee114c37c833d30b77e83dd90e3b37792edc4d5656c49782c1f7"
+    },
+    {
+      "path": "server/tests/test_roadlanes.py",
+      "bytes": 12679,
+      "sha256": "de6db84d0d0ad9724b78ef4cd709614bdfe6d1d42571c28b6cd9c8b8a9620f38"
+    },
+    {
+      "path": "server/tests/test_roadmesh.py",
+      "bytes": 50750,
+      "sha256": "7a5cd2e4d1e373f3a3642fdbb000df3059f3a61a616a69c6cec27cc8ad2bccf6"
+    },
+    {
+      "path": "server/tests/test_roadsmooth.py",
+      "bytes": 22568,
+      "sha256": "e7bda1edab1818ac767938759d203eb00a95a1b3d896b084447abc603760bfe4"
+    },
+    {
+      "path": "server/tests/test_roadwidth.py",
+      "bytes": 14071,
+      "sha256": "a9044b01c3b05c728aa6e60d03d1cadac09142bb4f3c700de9bd3e877751e410"
+    }
+  ]
+}

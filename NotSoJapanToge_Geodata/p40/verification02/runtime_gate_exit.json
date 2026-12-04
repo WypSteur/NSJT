@@ -1,0 +1,7 @@
+{
+  "exit_code": 2,
+  "expected_exit_code": 2,
+  "stdout": "{\"engineering_serialization\": \"Passed\", \"runtime_readiness\": \"Blocked\", \"overlay_bytes\": 35670310, \"source_boundary_conflicts\": 21}\n",
+  "stderr": "",
+  "meaning": "Engineering report succeeds; mandatory runtime-readiness guard correctly rejects"
+}

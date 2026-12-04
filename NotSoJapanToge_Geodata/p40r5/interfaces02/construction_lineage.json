@@ -1,0 +1,164 @@
+{
+  "sample_fold": {
+    "added_vertices": 2,
+    "geometry_role": "Finite source-owned endcap/interface; vertical facets require actual source-wall role and clearance, not ordinary terrain slope exemption.",
+    "independent_source_and_generated_contact_requery": "Required before complete acceptance",
+    "native_ready": false,
+    "new_face_indices": [
+      119954,
+      119955,
+      120360,
+      120361
+    ],
+    "old_incident_faces": [
+      119954,
+      120359
+    ],
+    "original_vertices_changed": 0,
+    "schema": "nsjt-p40r4-source-fold-interface/1",
+    "seams": [
+      {
+        "coverage": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "generated_edge": [
+          68569,
+          292815
+        ],
+        "source_intervals": [
+          {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "source_facet": 43757
+          }
+        ]
+      },
+      {
+        "coverage": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "generated_edge": [
+          292815,
+          68570
+        ],
+        "source_intervals": [
+          {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "source_facet": 44439
+          },
+          {
+            "interval": [
+              0.0,
+              2.6702038696555147e-08
+            ],
+            "source_facet": 44440
+          }
+        ]
+      },
+      {
+        "coverage": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "generated_edge": [
+          68570,
+          292816
+        ],
+        "source_intervals": [
+          {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "source_facet": 44439
+          }
+        ]
+      },
+      {
+        "coverage": [
+          [
+            0.0,
+            1.0
+          ]
+        ],
+        "generated_edge": [
+          292816,
+          68727
+        ],
+        "source_intervals": [
+          {
+            "interval": [
+              0.0,
+              1.0
+            ],
+            "source_facet": 44742
+          }
+        ]
+      }
+    ],
+    "source_crease_vertices": [
+      [
+        -7355.72095167284,
+        2186.360504033026,
+        673.791
+      ],
+      [
+        -7355.72095167284,
+        2186.360504033026,
+        648.791
+      ]
+    ]
+  },
+  "x": {
+    "boundary_disposition": "The exterior protrusion is clipped to the already complete collar. No enclosed hole or new free edge is created.",
+    "collar_opposite_side_cosine": -1.0,
+    "edge_length_m": 4.6804428606556857e-05,
+    "full_source_clearance": "Requires complete composition requery",
+    "gate": "Passed finite local construction only",
+    "maximum_below_collar_plane_m": 5.1140272698003984e-05,
+    "native_ready": false,
+    "new_T_edge": [
+      80105,
+      80110
+    ],
+    "new_exterior_edges": [],
+    "old_exterior_two_edge_chain": [
+      [
+        80039,
+        80110
+      ],
+      [
+        80039,
+        80105
+      ]
+    ],
+    "removed_finite_area_m2": 1.431149366668226e-09,
+    "removed_input_face": 141624,
+    "removed_triangle_vertex_ids": [
+      80039,
+      80110,
+      80105
+    ],
+    "retained_collar_faces": [
+      535818,
+      535821
+    ],
+    "retained_regional_face": 141625,
+    "schema": "nsjt-p40r4-finite-junction-trim/1",
+    "unchanged_retained_face_payloads": true,
+    "vertices_changed": 0
+  }
+}

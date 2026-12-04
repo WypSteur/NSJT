@@ -1,0 +1,569 @@
+{
+  "conclusion": "No new credible terrain-specific yaw mechanism established. Generic setters do not establish terrain support; proceed to exact planar candidate, not another unchanged native diagnostic.",
+  "files": [
+    {
+      "matching_contexts": [
+        {
+          "context": [
+            "  -- {path=\"/levels/gridmap/ter.png\", selected=false},",
+            "}",
+            "terrainImpExp.applyTransform = im.BoolPtr(false)",
+            "-- change values based on terrain size",
+            "-- 1/2 * terrain width, 1/2 * terrain height"
+          ],
+          "line": 103
+        },
+        {
+          "context": [
+            "-- meshes to import alongside terrain (TSStatic objects)",
+            "terrainImpExp.meshes = {",
+            "  -- {path=\"\", name=\"\", position={x,y,z}, rotation={x,y,z}, scale={x,y,z}, useRelativePosition=false, selected=false}",
+            "}",
+            ""
+          ],
+          "line": 115
+        },
+        {
+          "context": [
+            "var.brushSegments = 50",
+            "var.brushRatio = 1",
+            "var.brushRotation = 0",
+            "var.currentBrushType = nil",
+            ""
+          ],
+          "line": 169
+        },
+        {
+          "context": [
+            "      z = im.FloatPtr(0)",
+            "    },",
+            "    rotation = {",
+            "      x = im.FloatPtr(0),",
+            "      y = im.FloatPtr(0),"
+          ],
+          "line": 341
+        },
+        {
+          "context": [
+            "",
+            "    if preset.pos then",
+            "      terrainImpExp.applyTransform[0] = true",
+            "      terrainImpExp.transformPos.x[0] = preset.pos.x",
+            "      terrainImpExp.transformPos.y[0] = preset.pos.y"
+          ],
+          "line": 582
+        },
+        {
+          "context": [
+            "          mesh.position.z[0] = meshData.position.z or 0",
+            "        end",
+            "        if meshData.rotation then",
+            "          mesh.rotation.x[0] = meshData.rotation.x or 0",
+            "          mesh.rotation.y[0] = meshData.rotation.y or 0"
+          ],
+          "line": 601
+        },
+        {
+          "context": [
+            "        end",
+            "        if meshData.rotation then",
+            "          mesh.rotation.x[0] = meshData.rotation.x or 0",
+            "          mesh.rotation.y[0] = meshData.rotation.y or 0",
+            "          mesh.rotation.z[0] = meshData.rotation.z or 0"
+          ],
+          "line": 602
+        },
+        {
+          "context": [
+            "        if meshData.rotation then",
+            "          mesh.rotation.x[0] = meshData.rotation.x or 0",
+            "          mesh.rotation.y[0] = meshData.rotation.y or 0",
+            "          mesh.rotation.z[0] = meshData.rotation.z or 0",
+            "        end"
+          ],
+          "line": 603
+        },
+        {
+          "context": [
+            "          mesh.rotation.x[0] = meshData.rotation.x or 0",
+            "          mesh.rotation.y[0] = meshData.rotation.y or 0",
+            "          mesh.rotation.z[0] = meshData.rotation.z or 0",
+            "        end",
+            "        if meshData.scale then"
+          ],
+          "line": 604
+        },
+        {
+          "context": [
+            "        textureSet:setFileName(var.levelPath .. matFilePath)",
+            "        textureSet.canSave = true",
+            "        textureSet:registerObject(var.detectedTextureSetName)",
+            "      end",
+            "    end"
+          ],
+          "line": 754
+        },
+        {
+          "context": [
+            "          z = mesh.position.z[0]",
+            "        },",
+            "        rotation = {",
+            "          x = mesh.rotation.x[0],",
+            "          y = mesh.rotation.y[0],"
+          ],
+          "line": 1201
+        },
+        {
+          "context": [
+            "        },",
+            "        rotation = {",
+            "          x = mesh.rotation.x[0],",
+            "          y = mesh.rotation.y[0],",
+            "          z = mesh.rotation.z[0]"
+          ],
+          "line": 1202
+        },
+        {
+          "context": [
+            "        rotation = {",
+            "          x = mesh.rotation.x[0],",
+            "          y = mesh.rotation.y[0],",
+            "          z = mesh.rotation.z[0]",
+            "        },"
+          ],
+          "line": 1203
+        },
+        {
+          "context": [
+            "          x = mesh.rotation.x[0],",
+            "          y = mesh.rotation.y[0],",
+            "          z = mesh.rotation.z[0]",
+            "        },",
+            "        scale = {"
+          ],
+          "line": 1204
+        },
+        {
+          "context": [
+            "    terrBlock = TerrainBlock()",
+            "    terrBlock:setName(terrBlockName)",
+            "    terrBlock:registerObject(terrBlockName)",
+            "    if terrainImpExp.applyTransform[0] == true then",
+            "      terrBlock:setPosition(vec3(terrainImpExp.transformPos.x[0], terrainImpExp.transformPos.y[0], terrainImpExp.transformPos.z[0]))"
+          ],
+          "line": 1248
+        },
+        {
+          "context": [
+            "    terrBlock:setName(terrBlockName)",
+            "    terrBlock:registerObject(terrBlockName)",
+            "    if terrainImpExp.applyTransform[0] == true then",
+            "      terrBlock:setPosition(vec3(terrainImpExp.transformPos.x[0], terrainImpExp.transformPos.y[0], terrainImpExp.transformPos.z[0]))",
+            "    end"
+          ],
+          "line": 1249
+        },
+        {
+          "context": [
+            "    terrBlock:registerObject(terrBlockName)",
+            "    if terrainImpExp.applyTransform[0] == true then",
+            "      terrBlock:setPosition(vec3(terrainImpExp.transformPos.x[0], terrainImpExp.transformPos.y[0], terrainImpExp.transformPos.z[0]))",
+            "    end",
+            "    terrBlock:setTerrFileLvlFolder(\"/levels/\".. (true and getCurrentLevelIdentifier() or \"\") )"
+          ],
+          "line": 1250
+        },
+        {
+          "context": [
+            "        end",
+            "",
+            "        -- Get rotation and scale values",
+            "        local rotX = mesh.rotation.x[0]",
+            "        local rotY = mesh.rotation.y[0]"
+          ],
+          "line": 1335
+        },
+        {
+          "context": [
+            "",
+            "        -- Get rotation and scale values",
+            "        local rotX = mesh.rotation.x[0]",
+            "        local rotY = mesh.rotation.y[0]",
+            "        local rotZ = mesh.rotation.z[0]"
+          ],
+          "line": 1336
+        },
+        {
+          "context": [
+            "        -- Get rotation and scale values",
+            "        local rotX = mesh.rotation.x[0]",
+            "        local rotY = mesh.rotation.y[0]",
+            "        local rotZ = mesh.rotation.z[0]",
+            "        local scaleX = mesh.scale.x[0]"
+          ],
+          "line": 1337
+        },
+        {
+          "context": [
+            "        local rotX = mesh.rotation.x[0]",
+            "        local rotY = mesh.rotation.y[0]",
+            "        local rotZ = mesh.rotation.z[0]",
+            "        local scaleX = mesh.scale.x[0]",
+            "        local scaleY = mesh.scale.y[0]"
+          ],
+          "line": 1338
+        },
+        {
+          "context": [
+            "        local scaleY = mesh.scale.y[0]",
+            "        local scaleZ = mesh.scale.z[0]",
+            "        local hasRotation = rotX ~= 0 or rotY ~= 0 or rotZ ~= 0",
+            "        local hasNonDefaultScale = scaleX ~= 1 or scaleY ~= 1 or scaleZ ~= 1",
+            ""
+          ],
+          "line": 1342
+        },
+        {
+          "context": [
+            "        if existingObj then",
+            "          -- Update existing object's transform",
+            "          existingObj:setPosition(vec3(posX, posY, posZ))",
+            "          -- Only set rotation if non-zero (avoids floating point errors from Euler conversion)",
+            "          if hasRotation then"
+          ],
+          "line": 1347
+        },
+        {
+          "context": [
+            "          -- Update existing object's transform",
+            "          existingObj:setPosition(vec3(posX, posY, posZ))",
+            "          -- Only set rotation if non-zero (avoids floating point errors from Euler conversion)",
+            "          if hasRotation then",
+            "            local q = quatFromEuler(math.rad(rotZ), math.rad(rotX), math.rad(rotY))"
+          ],
+          "line": 1348
+        },
+        {
+          "context": [
+            "          existingObj:setPosition(vec3(posX, posY, posZ))",
+            "          -- Only set rotation if non-zero (avoids floating point errors from Euler conversion)",
+            "          if hasRotation then",
+            "            local q = quatFromEuler(math.rad(rotZ), math.rad(rotX), math.rad(rotY))",
+            "            existingObj:setField(\"rotation\", 0, string.format(\"%f %f %f %f\", q.x, q.y, q.z, q.w))"
+          ],
+          "line": 1349
+        },
+        {
+          "context": [
+            "          if hasRotation then",
+            "            local q = quatFromEuler(math.rad(rotZ), math.rad(rotX), math.rad(rotY))",
+            "            existingObj:setField(\"rotation\", 0, string.format(\"%f %f %f %f\", q.x, q.y, q.z, q.w))",
+            "          else",
+            "            -- Reset to identity quaternion"
+          ],
+          "line": 1351
+        },
+        {
+          "context": [
+            "          else",
+            "            -- Reset to identity quaternion",
+            "            existingObj:setField(\"rotation\", 0, \"0 0 0 1\")",
+            "          end",
+            "          if hasNonDefaultScale then"
+          ],
+          "line": 1354
+        },
+        {
+          "context": [
+            "          local obj = createObject('TSStatic')",
+            "          obj:setField('shapeName', 0, meshPath)",
+            "          obj:setPosition(vec3(posX, posY, posZ))",
+            "          -- Only set rotation if non-zero (avoids floating point errors from Euler conversion)",
+            "          if hasRotation then"
+          ],
+          "line": 1366
+        },
+        {
+          "context": [
+            "          obj:setField('shapeName', 0, meshPath)",
+            "          obj:setPosition(vec3(posX, posY, posZ))",
+            "          -- Only set rotation if non-zero (avoids floating point errors from Euler conversion)",
+            "          if hasRotation then",
+            "            local q = quatFromEuler(math.rad(rotZ), math.rad(rotX), math.rad(rotY))"
+          ],
+          "line": 1367
+        },
+        {
+          "context": [
+            "          obj:setPosition(vec3(posX, posY, posZ))",
+            "          -- Only set rotation if non-zero (avoids floating point errors from Euler conversion)",
+            "          if hasRotation then",
+            "            local q = quatFromEuler(math.rad(rotZ), math.rad(rotX), math.rad(rotY))",
+            "            obj:setField(\"rotation\", 0, string.format(\"%f %f %f %f\", q.x, q.y, q.z, q.w))"
+          ],
+          "line": 1368
+        },
+        {
+          "context": [
+            "          if hasRotation then",
+            "            local q = quatFromEuler(math.rad(rotZ), math.rad(rotX), math.rad(rotY))",
+            "            obj:setField(\"rotation\", 0, string.format(\"%f %f %f %f\", q.x, q.y, q.z, q.w))",
+            "          end",
+            "          -- Only set scale if non-default"
+          ],
+          "line": 1370
+        },
+        {
+          "context": [
+            "          obj:setField('collisionType', 0, \"Collision Mesh\")",
+            "          obj:setField('decalType', 0, \"Collision Mesh\")",
+            "          obj:registerObject(meshName)",
+            "",
+            "          local missionGroup = scenetree.MissionGroup"
+          ],
+          "line": 1380
+        },
+        {
+          "context": [
+            "    if im.CollapsingHeader1(\"Other Settings\") then",
+            "      -- Transform Position",
+            "      im.Checkbox(\"Apply Transform\", terrainImpExp.applyTransform)",
+            "      im.tooltip(\"Apply position offset when importing terrain\")",
+            ""
+          ],
+          "line": 2053
+        },
+        {
+          "context": [
+            "          terrainImpExp.transformPos.y[0] = pos.y",
+            "          terrainImpExp.transformPos.z[0] = pos.z",
+            "          terrainImpExp.applyTransform[0] = true",
+            "        end",
+            "      end"
+          ],
+          "line": 2071
+        },
+        {
+          "context": [
+            "      im.SameLine()",
+            "      if im.InputFloat(\"##transformPosX\", terrainImpExp.transformPos.x) then",
+            "        terrainImpExp.applyTransform[0] = true",
+            "      end",
+            "      im.SameLine()"
+          ],
+          "line": 2087
+        },
+        {
+          "context": [
+            "      im.SameLine()",
+            "      if im.InputFloat(\"##transformPosY\", terrainImpExp.transformPos.y) then",
+            "        terrainImpExp.applyTransform[0] = true",
+            "      end",
+            "      im.SameLine()"
+          ],
+          "line": 2093
+        },
+        {
+          "context": [
+            "      im.SameLine()",
+            "      if im.InputFloat(\"##transformPosZ\", terrainImpExp.transformPos.z) then",
+            "        terrainImpExp.applyTransform[0] = true",
+            "      end",
+            "      im.PopItemWidth()"
+          ],
+          "line": 2099
+        },
+        {
+          "context": [
+            "          im.PopItemWidth()",
+            "",
+            "          -- Rotation",
+            "          im.TextUnformatted(\"Rotation\")",
+            "          im.SameLine(labelWidth)"
+          ],
+          "line": 2174
+        },
+        {
+          "context": [
+            "",
+            "          -- Rotation",
+            "          im.TextUnformatted(\"Rotation\")",
+            "          im.SameLine(labelWidth)",
+            "          im.PushItemWidth(inputWidth3)"
+          ],
+          "line": 2175
+        },
+        {
+          "context": [
+            "          im.SameLine(labelWidth)",
+            "          im.PushItemWidth(inputWidth3)",
+            "          im.InputFloat(\"##rotX\", mesh.rotation.x, 0, 0, \"%.1f\")",
+            "          im.SameLine(0, var.style.ItemInnerSpacing.x)",
+            "          im.InputFloat(\"##rotY\", mesh.rotation.y, 0, 0, \"%.1f\")"
+          ],
+          "line": 2178
+        },
+        {
+          "context": [
+            "          im.InputFloat(\"##rotX\", mesh.rotation.x, 0, 0, \"%.1f\")",
+            "          im.SameLine(0, var.style.ItemInnerSpacing.x)",
+            "          im.InputFloat(\"##rotY\", mesh.rotation.y, 0, 0, \"%.1f\")",
+            "          im.SameLine(0, var.style.ItemInnerSpacing.x)",
+            "          im.InputFloat(\"##rotZ\", mesh.rotation.z, 0, 0, \"%.1f\")"
+          ],
+          "line": 2180
+        },
+        {
+          "context": [
+            "          im.InputFloat(\"##rotY\", mesh.rotation.y, 0, 0, \"%.1f\")",
+            "          im.SameLine(0, var.style.ItemInnerSpacing.x)",
+            "          im.InputFloat(\"##rotZ\", mesh.rotation.z, 0, 0, \"%.1f\")",
+            "          im.PopItemWidth()",
+            "          im.tooltip(\"Rotation in degrees (Pitch, Roll, Yaw)\")"
+          ],
+          "line": 2182
+        },
+        {
+          "context": [
+            "          im.InputFloat(\"##rotZ\", mesh.rotation.z, 0, 0, \"%.1f\")",
+            "          im.PopItemWidth()",
+            "          im.tooltip(\"Rotation in degrees (Pitch, Roll, Yaw)\")",
+            "",
+            "          -- Scale"
+          ],
+          "line": 2184
+        },
+        {
+          "context": [
+            "  if not scenetree.terrEd_PersistMan then",
+            "    local persistenceMgr = PersistenceManager()",
+            "    persistenceMgr:registerObject(\"terrEd_PersistMan\")",
+            "  end",
+            ""
+          ],
+          "line": 2819
+        },
+        {
+          "context": [
+            "              terrainBlock,",
+            "              var.brushRatio,",
+            "              var.brushRotation,",
+            "              true",
+            "            )"
+          ],
+          "line": 3017
+        },
+        {
+          "context": [
+            "  if not scenetree.EUndoManager then",
+            "    local undoManager = UndoManager()",
+            "    undoManager:registerObject('EUndoManager')",
+            "  end",
+            ""
+          ],
+          "line": 3104
+        }
+      ],
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\terrainEditor.lua",
+      "sha256": "ae6f745ee2221c371f1d316f01f9d4648b868bdc54249a9ac00422e666945250"
+    },
+    {
+      "matching_contexts": [
+        {
+          "context": [
+            "end",
+            "",
+            "local function rotateFoliageSelection(delta)",
+            "  --TODO",
+            "end"
+          ],
+          "line": 193
+        },
+        {
+          "context": [
+            "  editor.eraseSetFoliageBrushOrGroup = eraseSetFoliageBrushOrGroup",
+            "  editor.translateFoliageSelection = translateFoliageSelection",
+            "  editor.rotateFoliageSelection = rotateFoliageSelection",
+            "  editor.scaleFoliageSelection = scaleFoliageSelection",
+            "  editor.selectFoliage = selectFoliage"
+          ],
+          "line": 251
+        }
+      ],
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\api\\terrain.lua",
+      "sha256": "5e0679a33ff0bfd80e4c35e612467d35c5cf04523fde6b825c7ae563f9b3bcc9"
+    },
+    {
+      "matching_contexts": [],
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\terrain.lua",
+      "sha256": "39361d636d7414a3181e881766ea65868447cccdbfe692740dae21b3dc9f7f90"
+    },
+    {
+      "matching_contexts": [
+        {
+          "context": [
+            "  dRoad:setField(\"material\", 0, material)",
+            "  dRoad:setField(\"drivability\", 0, 1.0)",
+            "  dRoad:registerObject(\"\")",
+            "  folder:addObject(dRoad)",
+            "  local decalId = dRoad:getID()"
+          ],
+          "line": 127
+        },
+        {
+          "context": [
+            "  -- Import the roads.",
+            "  local sceneTreeFolder = createObject(\"SimGroup\")",
+            "  sceneTreeFolder:registerObject(folderName)",
+            "  scenetree.MissionGroup:addObject(sceneTreeFolder)",
+            "  local numRoads = #jsonFull"
+          ],
+          "line": 606
+        }
+      ],
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\terrainAndRoadImporter.lua",
+      "sha256": "0f3daf1f8c7730ae1775ea9686ed9e470a5ff4646ef7990fabff1e47bcf685a4"
+    },
+    {
+      "matching_contexts": [
+        {
+          "context": [
+            "function C:setTerrainOffset(vec) -- sets a new position for the terrain block (vec3(0, 0, 0) is the corner of the terrain block)",
+            "  if core_terrain.getTerrain() then",
+            "    core_terrain.getTerrain():setPosition(vec)",
+            "    be:reloadCollision()",
+            "  end"
+          ],
+          "line": 100
+        },
+        {
+          "context": [
+            "  local tb = TerrainBlock()",
+            "  tb:setName(self.terrainName)",
+            "  tb:registerObject(self.terrainName)",
+            "  tb:setTerrFileLvlFolder('/levels/'..getCurrentLevelIdentifier())",
+            "  scenetree.MissionGroup:addObject(tb)"
+          ],
+          "line": 179
+        },
+        {
+          "context": [
+            "    textureSet:setField('macroTexSize', 0, mts.macroTexSize..' '..mts.macroTexSize)",
+            "    textureSet.canSave = true",
+            "    textureSet:registerObject(name)",
+            "    terrain:setField('materialTextureSet', 0, name)",
+            "  end"
+          ],
+          "line": 417
+        }
+      ],
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\util\\terrainGenerator.lua",
+      "sha256": "cac622ee29dfd5d8d813411c3204b939a843a8db9726f3c72b9bc43f680da5ae"
+    }
+  ],
+  "known_supported_operation": "terrainEditor.lua registers TerrainBlock then calls setPosition when import applyTransform enabled",
+  "native_cpp_available": false,
+  "post_registration_yaw_tested": false,
+  "schema": "nsjt-p35-terrain-native-paths/1",
+  "terrain_specific_rotation_path": "Unknown: none established in these five installed terrain consumers"
+}

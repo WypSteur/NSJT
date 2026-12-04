@@ -1,0 +1,63 @@
+{
+  "schema": "nsjt-p35-independent-serialized-plane-clearance/1",
+  "build_manifest_sha256": "c54001f872b84da9e3637e1c2f9787f559eb42ac17af549922d5a02f5200f144",
+  "actual_serialized_bounds": {
+    "p33_res_05c1892004c7e96e4a827d93dbcca2e53aca29b7755779ef85086d5b92945c71": {
+      "path": "levels/not_so_japan_toge/art/canonical/generated_rural_mesh/05c1892004c7e96e4a827d93dbcca2e53aca29b7755779ef85086d5b92945c71.dae",
+      "z_interval": [
+        609.9167979855613,
+        688.0253499750011
+      ],
+      "sha256": "22f4b40b9b069d38041a421f316d1970c87e55aced3dffee1e684c64e8dd7863"
+    },
+    "p33_res_f5102c91cb921c36c77e908e80d1d2e737a8df7dfc433303d7a1269de308ab27": {
+      "path": "levels/not_so_japan_toge/art/canonical/generated_rural_landscape/f5102c91cb921c36c77e908e80d1d2e737a8df7dfc433303d7a1269de308ab27.dae",
+      "z_interval": [
+        604.2033724313221,
+        690.8881654523627
+      ],
+      "sha256": "1f04bc46b62da70151baf35980155366aac45f6f40b4d1c652f379d0536db16c"
+    },
+    "p35_akina_terrain_planar_v1": {
+      "path": "levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/20b6808ba7777d44cd191db7f5a28c9ab5895609afed45d4237f59c3691db427.dae",
+      "z_interval": [
+        0.0,
+        0.0
+      ],
+      "sha256": "1378848f26512d66e91322dc3a27a6c468e6917e46c4b8705827416b5f120132"
+    },
+    "p35_akagi_terrain_planar_v1": {
+      "path": "levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/091b5e5eb70172d3c68544ac78bfce55e72aa51235577bd7b4561767929f5185.dae",
+      "z_interval": [
+        533.008350025001,
+        533.008350025001
+      ],
+      "sha256": "df770dd3ba875aeb5a051e3d1379d185971051f1a3f97f8c098d46c3b6acd806"
+    }
+  },
+  "comparisons": [
+    {
+      "plane": "p35_akina_terrain_planar_v1",
+      "corridor": "p33_res_05c1892004c7e96e4a827d93dbcca2e53aca29b7755779ef85086d5b92945c71",
+      "vertical_disjoint_gap_m": 609.9167979855613
+    },
+    {
+      "plane": "p35_akina_terrain_planar_v1",
+      "corridor": "p33_res_f5102c91cb921c36c77e908e80d1d2e737a8df7dfc433303d7a1269de308ab27",
+      "vertical_disjoint_gap_m": 604.2033724313221
+    },
+    {
+      "plane": "p35_akagi_terrain_planar_v1",
+      "corridor": "p33_res_05c1892004c7e96e4a827d93dbcca2e53aca29b7755779ef85086d5b92945c71",
+      "vertical_disjoint_gap_m": 76.90844796056024
+    },
+    {
+      "plane": "p35_akagi_terrain_planar_v1",
+      "corridor": "p33_res_f5102c91cb921c36c77e908e80d1d2e737a8df7dfc433303d7a1269de308ab27",
+      "vertical_disjoint_gap_m": 71.19502240632107
+    }
+  ],
+  "passed": true,
+  "minimum_gap_m": 71.19502240632107,
+  "native_contact": "Unknown: serialized geometry only"
+}

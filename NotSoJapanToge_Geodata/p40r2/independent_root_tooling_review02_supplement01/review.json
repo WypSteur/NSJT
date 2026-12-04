@@ -1,0 +1,63 @@
+{
+  "actual_negative_guard_checks": [
+    {
+      "check": "prepare rejects geometry hash mismatch before loading mesh",
+      "output_exists": false,
+      "passed": true,
+      "reason": "Composed geometry differs from its manifest"
+    },
+    {
+      "check": "builder rejects prepared geometry hash mismatch before conversion",
+      "output_exists": false,
+      "passed": true,
+      "reason": "Prepared geometry differs from its manifest"
+    },
+    {
+      "check": "phase freezer rejects changed gate evidence before retention/snapshot writes",
+      "output_exists": false,
+      "passed": true,
+      "reason": "Final gate evidence changed: C:\\Users\\WypSteur\\AppData\\Local\\Temp\\tmp_o1a6uzh\\evidence"
+    }
+  ],
+  "all_guards_passed": true,
+  "blocked_state_preserved": {
+    "launch_authorized": false,
+    "missing_gates": [],
+    "native_candidate_ready": false,
+    "native_visual_and_contact_acceptance": "Unknown; static gates cannot establish native behavior",
+    "staging_authorized": false,
+    "unpassed_gates": [
+      "source_preservation",
+      "road_and_junction_preservation",
+      "integrated_ownership",
+      "integration_boundaries",
+      "source_intersections",
+      "domain_accuracy",
+      "vehicle_clearance",
+      "resource_registry_closure",
+      "determinism",
+      "one_self_contained_level"
+    ]
+  },
+  "current_source_hashes": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_build.py": "08e8c9697d80e9f00f7ad7c066bf4579f43b1e09ca05544815e74778c5fa69df",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_pipeline.py": "d2bd56d73934ab276c7d6779423de303cbc3ec93ff47fc4a4668e1cf9a51cc90",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_verify.py": "90c387dd584df392abcc2c8c37db71ef69af8e4546f76ac5ec0c9ac602906e9c",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_build.py": "aa9d442fd8bbc200092e9161d2d2fd647644b4c9e154ccc04ca376018b37c579",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_pipeline.py": "f9ed45920223d9074472bbf6db59b6e10e64e330f9fdf0d5c7428dd0a250bb26",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_verify.py": "265040f1596ac756acbef9a8f07f688f705c1ddea2ac72d84a8760211b97fca6"
+  },
+  "files_unchanged_during_review": true,
+  "freeze_phase_source_review": "Checks current gate evidence hashes, recomputes readiness without promotingBlocked/Unknown, invokes retained83pincheck, then hashesphasecode/tests/config/docs/status/roadmap. It containsnoZIP/staging/nativecall. Parentfinalactualphasefreeze notperformedbythissupplement; no synthetic83-pinPassclaimed.",
+  "historical_retention_actual_receipt": {
+    "checks": 83,
+    "passed_recorded": true,
+    "path": "D:\\NotSoJapanToge_Geodata\\p40r2\\retention_start01\\receipt.json",
+    "sha256": "146d5272acd62bad41b01cf7d1001b32e5896e0f00cf3791a6dfcfadf6202c9e"
+  },
+  "review02_preserved": "29395d0da8b419f23f1b9a4c031f5aec6879c88b41a4ac97b01669153504a46a",
+  "schema": "nsjt-p40r2-independent-root-code-delta/1",
+  "tests_run": 10,
+  "tests_successful": true,
+  "verdict": "Delta source review and fail-fast guards Passed; no qualificationofrejectedgeometry, no nativecandidateorZIPcreated; previousreview02unchanged"
+}

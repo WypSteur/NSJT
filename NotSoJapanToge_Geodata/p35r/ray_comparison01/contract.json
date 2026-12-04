@@ -1,0 +1,448 @@
+{
+  "limits": [
+    "Gameengine ray and physics ray are different observations, not interchangeable acceptance",
+    "No hit-object field assumed; only available scalar fields, point and normal retained",
+    "No driving, editor, camera or collision mutations; no friction/contact acceptance"
+  ],
+  "methods": [
+    "physics",
+    "game_collision",
+    "game_render"
+  ],
+  "mission": "/levels/not_so_japan_toge/main.level.json",
+  "objects": [
+    {
+      "basis_reference": {
+        "kind": "generated_plane",
+        "source_ref": "project:approved_source_plane:akagi;original basis already baked into DAE",
+        "source_rotationMatrix": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "stage_yaw_degrees": -0.7209316360563326
+      },
+      "class": "TSStatic",
+      "collisionType": "Visible Mesh Final",
+      "expected_columns": [
+        [
+          0.999920839746357,
+          -0.012582298714473562,
+          0
+        ],
+        [
+          0.012582298714473562,
+          0.999920839746357,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          1
+        ]
+      ],
+      "id": "p35_akagi_terrain_planar_v1",
+      "position": [
+        -2649.743032055994,
+        5893.4594521488925,
+        533.008350025001
+      ],
+      "rotationMatrix": [
+        0.999920839746357,
+        -0.012582298714473562,
+        0.0,
+        0.012582298714473562,
+        0.999920839746357,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "shapeName": "/levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/091b5e5eb70172d3c68544ac78bfce55e72aa51235577bd7b4561767929f5185.dae"
+    },
+    {
+      "basis_reference": {
+        "kind": "generated_plane",
+        "source_ref": "project:approved_source_plane:akina;original basis already baked into DAE",
+        "source_rotationMatrix": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "stage_yaw_degrees": -0.2147142705823267
+      },
+      "class": "TSStatic",
+      "collisionType": "Visible Mesh Final",
+      "expected_columns": [
+        [
+          0.999992978238872,
+          -0.0037474622013934956,
+          0
+        ],
+        [
+          0.0037474622013934956,
+          0.999992978238872,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          1
+        ]
+      ],
+      "id": "p35_akina_terrain_planar_v1",
+      "position": [
+        -10180.646782888256,
+        3253.9373130765844,
+        0.0
+      ],
+      "rotationMatrix": [
+        0.999992978238872,
+        -0.0037474622013934956,
+        0.0,
+        0.0037474622013934956,
+        0.999992978238872,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "shapeName": "/levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/20b6808ba7777d44cd191db7f5a28c9ab5895609afed45d4237f59c3691db427.dae"
+    },
+    {
+      "class": "TSStatic",
+      "collisionType": "Visible Mesh Final",
+      "id": "p35i_positive_control",
+      "position": [
+        10000,
+        -10000,
+        100
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "shapeName": "/levels/not_so_japan_toge/art/canonical/generated_diagnostic_mesh/9f6c768eca8a813aaaaefddd5498b97357af95719c34fcb35ff1509f9a85f72b.dae"
+    }
+  ],
+  "package_sha256": "73e756d2a44d77745a150cc94b70bf42230dce06f4d5555413a33e6cdb7f3b0d",
+  "queries": [
+    {
+      "end_m": [
+        -8381.94412806787,
+        5039.208957849137,
+        -5.0
+      ],
+      "id": "akina_inside",
+      "role": "Previous native probe, unchanged",
+      "start_m": [
+        -8381.94412806787,
+        5039.208957849137,
+        5.0
+      ],
+      "static_expected_hit": true
+    },
+    {
+      "end_m": [
+        -8388.652084206298,
+        3249.221847567304,
+        -5.0
+      ],
+      "id": "akina_edge_inside",
+      "role": "Previous native probe, unchanged",
+      "start_m": [
+        -8388.652084206298,
+        3249.221847567304,
+        5.0
+      ],
+      "static_expected_hit": true
+    },
+    {
+      "end_m": [
+        -8388.667074055104,
+        3245.2218756543484,
+        -5.0
+      ],
+      "id": "akina_outside",
+      "role": "Previous native probe, unchanged",
+      "start_m": [
+        -8388.667074055104,
+        3245.2218756543484,
+        5.0
+      ],
+      "static_expected_hit": false
+    },
+    {
+      "end_m": [
+        -9982.369434503511,
+        6836.5260662276305,
+        -5.0
+      ],
+      "id": "akina_rotated_only",
+      "role": "Previous native probe, unchanged",
+      "start_m": [
+        -9982.369434503511,
+        6836.5260662276305,
+        5.0
+      ],
+      "static_expected_hit": true
+    },
+    {
+      "end_m": [
+        -7313.444059682901,
+        6829.858227919514,
+        -5.0
+      ],
+      "id": "akina_unrotated_only",
+      "role": "Previous native probe, unchanged",
+      "start_m": [
+        -7313.444059682901,
+        6829.858227919514,
+        5.0
+      ],
+      "static_expected_hit": false
+    },
+    {
+      "end_m": [
+        -835.3376252013037,
+        7662.76979961857,
+        528.008350025001
+      ],
+      "id": "akagi_inside",
+      "role": "Previous native probe, unchanged",
+      "start_m": [
+        -835.3376252013037,
+        7662.76979961857,
+        538.008350025001
+      ],
+      "static_expected_hit": true
+    },
+    {
+      "end_m": [
+        -857.8599358642126,
+        5872.911817215198,
+        528.008350025001
+      ],
+      "id": "akagi_edge_inside",
+      "role": "Previous native probe, unchanged",
+      "start_m": [
+        -857.8599358642126,
+        5872.911817215198,
+        538.008350025001
+      ],
+      "static_expected_hit": true
+    },
+    {
+      "end_m": [
+        -857.9102650590704,
+        5868.912133856214,
+        528.008350025001
+      ],
+      "id": "akagi_outside",
+      "role": "Previous native probe, unchanged",
+      "start_m": [
+        -857.9102650590704,
+        5868.912133856214,
+        538.008350025001
+      ],
+      "static_expected_hit": false
+    },
+    {
+      "end_m": [
+        -2427.3345133510393,
+        9472.712015827903,
+        528.008350025001
+      ],
+      "id": "akagi_rotated_only",
+      "role": "Previous native probe, unchanged",
+      "start_m": [
+        -2427.3345133510393,
+        9472.712015827903,
+        538.008350025001
+      ],
+      "static_expected_hit": true
+    },
+    {
+      "end_m": [
+        196.6102070236193,
+        9450.700338065151,
+        528.008350025001
+      ],
+      "id": "akagi_unrotated_only",
+      "role": "Previous native probe, unchanged",
+      "start_m": [
+        196.6102070236193,
+        9450.700338065151,
+        538.008350025001
+      ],
+      "static_expected_hit": false
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        95
+      ],
+      "id": "independent_positive_control",
+      "role": "Previous native probe, unchanged",
+      "start_m": [
+        10000,
+        -10000,
+        105
+      ],
+      "static_expected_hit": true
+    },
+    {
+      "end_m": [
+        10010,
+        -10000,
+        95
+      ],
+      "id": "independent_negative_control",
+      "role": "Previous native probe, unchanged",
+      "start_m": [
+        10010,
+        -10000,
+        105
+      ],
+      "static_expected_hit": false
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        -5
+      ],
+      "id": "zero_far_a",
+      "role": "New discriminating control; native result not assumed",
+      "start_m": [
+        10000,
+        -10000,
+        5
+      ]
+    },
+    {
+      "end_m": [
+        -20000,
+        -20000,
+        -5
+      ],
+      "id": "zero_far_b",
+      "role": "New discriminating control; native result not assumed",
+      "start_m": [
+        -20000,
+        -20000,
+        5
+      ]
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        528.008350025001
+      ],
+      "id": "elevated_far",
+      "role": "New discriminating control; native result not assumed",
+      "start_m": [
+        10000,
+        -10000,
+        538.008350025001
+      ]
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        5
+      ],
+      "id": "zero_above_only",
+      "role": "New discriminating control; native result not assumed",
+      "start_m": [
+        10000,
+        -10000,
+        15
+      ]
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        -15
+      ],
+      "id": "zero_below_only",
+      "role": "New discriminating control; native result not assumed",
+      "start_m": [
+        10000,
+        -10000,
+        -5
+      ]
+    },
+    {
+      "end_m": [
+        -8388.667074055104,
+        3245.2218756543484,
+        5.0
+      ],
+      "id": "akina_outside_reverse",
+      "role": "Reverse ray; sidedness/native result not assumed",
+      "start_m": [
+        -8388.667074055104,
+        3245.2218756543484,
+        -5.0
+      ]
+    },
+    {
+      "end_m": [
+        -7313.444059682901,
+        6829.858227919514,
+        5.0
+      ],
+      "id": "akina_unrotated_only_reverse",
+      "role": "Reverse ray; sidedness/native result not assumed",
+      "start_m": [
+        -7313.444059682901,
+        6829.858227919514,
+        -5.0
+      ]
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        5
+      ],
+      "id": "zero_far_a_reverse",
+      "role": "Reverse ray; sidedness/native result not assumed",
+      "start_m": [
+        10000,
+        -10000,
+        -5
+      ]
+    }
+  ],
+  "schema": "nsjt-p35rr-ray-comparison/1",
+  "source_contract_sha256": "6defe13efcdd07bbc6451a94530b13fd770c62b10c4ca618b086ac8caf0f1b69"
+}

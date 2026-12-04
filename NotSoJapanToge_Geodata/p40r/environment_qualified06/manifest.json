@@ -1,0 +1,422 @@
+{
+  "files": {
+    "agricultural_parcels.geojson": {
+      "bytes": 1560679,
+      "sha256": "ade3e934d4ac94ab8c2487e5c10edcedf3ce4e35d29e80a1e4c8414886e4ad95"
+    },
+    "catalog.json": {
+      "bytes": 45191,
+      "sha256": "f19bec8a0e4b1cad95a1191c0052d0b0290f428128d276d6e6f01293c9b878a0"
+    },
+    "config.json": {
+      "bytes": 547,
+      "sha256": "96112180cef3c85ad3b27a60ae3c00e9d40fa7bd404b5e6f573935f0dd2aa49b"
+    },
+    "forest/NSJT_P40_FOREST_2dc207056244926da20d6f60.forest4.json": {
+      "bytes": 372224,
+      "sha256": "51761f6594851c866e9ad9d2b53ff4990f837c81f55a6a2ca38441a601ab547e"
+    },
+    "forest/NSJT_P40_FOREST_a2103c5e71a8f312814fd3c1.forest4.json": {
+      "bytes": 299514,
+      "sha256": "27b308014359a75a6d01078bc4d49747fdef074c366a8caf5dafcb251197c22a"
+    },
+    "forest/NSJT_P40_FOREST_b990a5e9ab34efa50e0bed75.forest4.json": {
+      "bytes": 174655,
+      "sha256": "f6cce6d8160da179f4485c927c24ddb096de96db4098ad699c59c45a086b8ac9"
+    },
+    "forest/NSJT_P40_FOREST_d6ab40eae190d5c075b95f70.forest4.json": {
+      "bytes": 205736,
+      "sha256": "c15ca1d7630bf8c1cb64c7b299ac40e7b98de6c5039fb7834a2e09454030e355"
+    },
+    "forest/NSJT_P40_FOREST_f693f571bef5552abab605a8.forest4.json": {
+      "bytes": 61517,
+      "sha256": "96068ec77ac6b3d648a7357b945216eeb2dd08fed3da816899cb2a41e06be6f8"
+    },
+    "forest/NSJT_P40_FOREST_fd812223502ef3603d75c2fc.forest4.json": {
+      "bytes": 61225,
+      "sha256": "132a50d2c8b580ff92f28d47d547c2b66bbfd01d85d5732277080eda6a269843"
+    },
+    "generated_managedItemData.json": {
+      "bytes": 2918,
+      "sha256": "90e3dd379af03ecad169373a13fc4b509a42153a312c47e0220a6ccc71c03573"
+    },
+    "generated_placement_ledger.json": {
+      "bytes": 3030475,
+      "sha256": "be246bb4ab20d4771e533112b88d0e53614824b57acbf5ca3a2d308d4f866422"
+    },
+    "land_use_zones.geojson": {
+      "bytes": 1353262,
+      "sha256": "6acbc0ecb72266cc617e2db2e66917b18a8cbe291e62ef08c349ab6b3722fe5f"
+    },
+    "top_geometry_qualification.json": {
+      "bytes": 10627,
+      "sha256": "fc60d7998ec9d0d9c40b7be4297f4bf141521d69b35d24cac790fcb1c8456f28"
+    }
+  },
+  "generated_aliases": {
+    "NSJT_P40_FOREST_2dc207056244926da20d6f60": {
+      "definition_sha256": "3760d39dcaaad454e69c29018ad4932b317765cb617f8096cfeeea31c48f7a7f",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/647724ccf262fc9746648940bd203ec815d5bc7b96469ea8a98af1421d524f15.dae",
+      "source_type": "NSJT_FOREST_TYPE_f1d5d356614f1c383925a3499d7111d9877d2ed96da784f22e0f5cbb265cca0a"
+    },
+    "NSJT_P40_FOREST_a2103c5e71a8f312814fd3c1": {
+      "definition_sha256": "c431d974036b5fce6bb422828cd4d0073a2046457cdca993b99c071b73916dd4",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/c382c2aeacbdcdf6589bb1dbaffff2e5c05bb2c1d53fddbf2cfac852bac28e1d.dae",
+      "source_type": "NSJT_FOREST_TYPE_b614750f06e17984f724db7e355be6d1ea4331b4b46d704f36152a71d3dfd99b"
+    },
+    "NSJT_P40_FOREST_b990a5e9ab34efa50e0bed75": {
+      "definition_sha256": "efa51a9349fa36fc49d39df5349e694d51f341f85d0aff747fb4ffa0d4773442",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/c985a943219bdc51471e127d779fd2aece1ede1219a99ecd520c94d33a4b4513.dae",
+      "source_type": "NSJT_FOREST_TYPE_5e2fabdb03eeb903f9eb3f5f1486b0e65248642d5e0094b1c6c1ef799890a9e3"
+    },
+    "NSJT_P40_FOREST_d6ab40eae190d5c075b95f70": {
+      "definition_sha256": "54fb95e40424abf905fda3071b07f25e38c9571f4bcbaa3b73b49f0999ec39a9",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/e2a147d672c783a8a0d4943c06ca3b1b90515ab7f1e01f6c44f0d62a98b00859.dae",
+      "source_type": "NSJT_FOREST_TYPE_e39feedcf2f6b1560a20dd0bcf80ea6df71bc798c507b9f5d414bdd35b0e9154"
+    },
+    "NSJT_P40_FOREST_f693f571bef5552abab605a8": {
+      "definition_sha256": "e5c6219a02dbdad7e54b120a2dab7819fe28b6d0c6dc33c6670e9399c1730bf7",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/4ae738baf4799fed0904fa7fa3f7dc5acd297641af88b5a5b2840810b3316079.dae",
+      "source_type": "NSJT_FOREST_TYPE_71cb7a5aec95d09a27cbd07f6fc94d71c61b69715ccc7d4ed466c8c82ea5d23e"
+    },
+    "NSJT_P40_FOREST_fd812223502ef3603d75c2fc": {
+      "definition_sha256": "0864383c8308c8b6a8f7884879fdcedda582611311eb1b769c6dec1805f0067a",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/6f71a54f2f7f076bb3f38a26cf0c5ea7cb5577270599f013ed484e18a3d4dbc3.dae",
+      "source_type": "NSJT_FOREST_TYPE_82cb0c0c2184a8d3f00a7aa5858cea7801af37fd9d4deeaecf2d964ada04d65f"
+    }
+  },
+  "generated_forest_count": 4351,
+  "generated_type_count": 6,
+  "limits": [
+    "MLIT nominal100m categories are broad zoning, not parcel observations",
+    "Field crops/irrigation/water topology are unverified; dry visual prototype",
+    "New Forest alias registration/material appearance requires native verification",
+    "Generated-only yaw plants stay upright; no source Forest transform changed"
+  ],
+  "manager_policy": "Use existing one Forest owner; no additional Forest scene object",
+  "native_status": "Unknown; no staging/launch",
+  "original_forest_policy": "All35definitions/files and69337individualrecords unchanged; generated-only alias files",
+  "parcel_area_m2": 8805544.68320282,
+  "parcel_count": 2265,
+  "provenance": {
+    "additional_local_source_obstacle_boxes": 2286,
+    "filename_type_evidence": "Installed lua/ge/extensions/editor/resourceChecker/resourceUtil.lua forestInternals basename lookup; original native type/partition convention",
+    "forest_serialization_evidence": "P3.5R native source-reference basis column triplets, scale separate",
+    "inputs": {
+      "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40_environment.py": "97283c07782667ce4121a77eded8ec434616df5186afd1a1cb0af7a5ec6f3d36",
+      "D:\\NotSoJapanToge_Geodata\\p35r\\integrated01\\not_so_japan_toge.zip": "73e756d2a44d77745a150cc94b70bf42230dce06f4d5555413a33e6cdb7f3b0d",
+      "D:\\NotSoJapanToge_Geodata\\p35r\\integrated01\\registry.json": "485f49da95a223a82511a518547f2a70049cb8ba7709aa69e77e4c19dbdc6c10",
+      "D:\\NotSoJapanToge_Geodata\\p40\\context01\\context.json": "e4a7f7861fcb3fa67294594216c85533796f574c8c0be6271d43bbc46beca33d",
+      "D:\\NotSoJapanToge_Geodata\\p40\\context01\\protected.geojson": "a56de769db7c394be5fc8b3525ee41bcc671b301a606f6fabe756987c6e6cc29",
+      "D:\\NotSoJapanToge_Geodata\\p40\\context01\\source_scene_bounds.json": "deb6377a3c985ba16e169b14197d65ad784cceb90078c658c39552f0a13c64f0",
+      "D:\\NotSoJapanToge_Geodata\\p40r\\terrain_seed05\\domain.geojson": "509f4364cfcf69077b1a47aac4f447babc999e65206be5a34e269d276b2d8b63",
+      "D:\\NotSoJapanToge_Geodata\\p40r\\terrain_seed05\\manifest.json": "454afebf2e9cdecd4e05ceb5e64bd7559607ad09643ee7c13759fd67224f3e7f",
+      "D:\\NotSoJapanToge_Geodata\\p40r\\terrain_seed05\\regional_geometry.npz": "458339bebeab400f88e5c05698d5d3ffca166a00f1a4d725b3d1629d5159bda2"
+    },
+    "large_source_bounds_limit": "Large sky/background/source bounds need coordinator independent3D disposition; not collision-free just because AABB omitted",
+    "large_source_bounds_not_used_as_blanket_exclusion": [
+      "p24_akina_2ad2b3a425b128266a0d",
+      "p24_akina_7f37eabb4c364f82a5ea",
+      "p24_akina_2cc2ed9d7f48440ee133",
+      "p24_akina_7b2ce6139df80bb86445",
+      "p24_akina_9d6e0df6d782b8a7ab48",
+      "p24_akina_579b1e0dce429997c55a",
+      "p24_akina_22d201a769a339aa91e9",
+      "p24_akina_5505078358bc8629f4ad",
+      "p24_akina_152c92dfd5a65dd534a8",
+      "p24_akina_417ea1dcd2d009121e76",
+      "p24_akina_d32c17f49686b6bf3481",
+      "p24_akina_811bb618beefe5656b56",
+      "p24_akina_af102299e0c3d28a1770",
+      "p24_akina_076e61c3998d5e4fdf76",
+      "p24_akina_404d57aa9af1224ceb40",
+      "p24_akina_bf116436d80f0ad2f9ea",
+      "p24_akina_6ecddb5dca8deae1a34b",
+      "p24_akina_425eaade18c0212241e5",
+      "p24_akina_70045d0a00bd8acc24d0",
+      "p24_akina_125201c0490993b8deb8",
+      "p24_akina_f1986d7ab6f02719c635",
+      "p24_akina_1b6b2913f4921b784d07",
+      "p24_akina_0a5688ed009d9500ed9d",
+      "p24_akina_c6466810a579b9982f22",
+      "p24_akina_be5b40f8e79a19282512",
+      "p24_akina_d0f7eeed73254399c234",
+      "p24_akina_441da12c1f8e10f30ad4",
+      "p24_akina_9677a7eaa6a78901618a",
+      "p24_akina_fadba82c27312994c3e3",
+      "p24_akina_4456273f90279ab7030c",
+      "p24_akina_b9a70580f505e0723fb9",
+      "p24_akina_5ceb7e5ef7e30ebf848a",
+      "p24_akina_72a0ca725a5872eb8f15",
+      "p24_akina_15643cc891ffeeea5595",
+      "p24_akina_07f34d0299940afda4ee",
+      "p24_akina_9edc5650087d5816953a",
+      "p24_akina_e911a635f2761b4acbe2",
+      "p24_akina_cf8305606f2b40e92cdd",
+      "p24_akina_1bab25a98690f2529ab1",
+      "p25_akagi_ff19d13d7bff0efa43c1",
+      "p25_akagi_954bda8935bd7b767976",
+      "p25_akagi_d27892dd80128f790e35",
+      "p25_akagi_97fde494a0b159b80f60",
+      "p25_akagi_f1ae2d8602154c0e6845",
+      "p25_akagi_8031f8b5c62e84a45939",
+      "p25_akagi_f4a40e5f8aa8250f4850",
+      "p25_akagi_64843808bfb2069515fe",
+      "p25_akagi_98f10e9dc8636b9ba2fc",
+      "p25_akagi_3d23250eb6265ddc1d25",
+      "p25_akagi_9c23b090f5aa17542039",
+      "p25_akagi_a0eecf4c10685a7f9436",
+      "p25_akagi_488f8bf7dd9ace620d7a",
+      "p25_akagi_85f08c3e064672837c2a",
+      "p25_akagi_260a0ddaaeee26f75bda",
+      "p25_akagi_b8e4af18dceba98ac78a",
+      "p25_akagi_0c4165f4e97003848140",
+      "p25_akagi_980eb7be846e0f7a4642",
+      "p25_akagi_36716c13543af244a09c",
+      "p25_akagi_f84e7af9cf5f38a59275",
+      "p25_akagi_3d379feaf11ed3609ed0",
+      "p25_akagi_fffce330b0bc9f8ce7b5",
+      "p25_akagi_61d183c0e3781ea2e016",
+      "p25_akagi_c8af130ad9d053e74afc",
+      "p25_akagi_8b40625b32ee919c2d1c"
+    ],
+    "original_envelope_policy": "Every original placement measured native-column AABB from all shape details; 69337 preserved independently",
+    "original_forest_files": [
+      {
+        "count": 2758,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_0594f2486297cd698a1bfeac5bae51b826b7458b88de90da21f3190e11fccf31.forest4.json",
+        "sha256": "43f229224b8711453d57cf9bd1aec5115d6696f4b224c05aad7102ff561d8612",
+        "type": "NSJT_FOREST_TYPE_0594f2486297cd698a1bfeac5bae51b826b7458b88de90da21f3190e11fccf31"
+      },
+      {
+        "count": 547,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_0e0a987429ff393621f047e8c5e569954de2984b3d09d5458e1fa062243dda55.forest4.json",
+        "sha256": "f398039cb071be6a514002a264b7e60ad47f5359daa42f1938f4fb88b3d24ac1",
+        "type": "NSJT_FOREST_TYPE_0e0a987429ff393621f047e8c5e569954de2984b3d09d5458e1fa062243dda55"
+      },
+      {
+        "count": 373,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_134aaf2a81b6a21601626af5fef59532eb5531f71857b110f39ea1f825d8d2c5.forest4.json",
+        "sha256": "8c2e8ae79978507ad4c5d9c776052ce27b294ab7d0fe52dc356f46d66896a4d8",
+        "type": "NSJT_FOREST_TYPE_134aaf2a81b6a21601626af5fef59532eb5531f71857b110f39ea1f825d8d2c5"
+      },
+      {
+        "count": 2478,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_17aef6f3995187620117f9a7f211415868149e4e6def0a46f90725445742d00d.forest4.json",
+        "sha256": "4bfe5b9fa4da599656e2c82b9b5b6bc07cdcc124ec152f6431baa2a39b49369d",
+        "type": "NSJT_FOREST_TYPE_17aef6f3995187620117f9a7f211415868149e4e6def0a46f90725445742d00d"
+      },
+      {
+        "count": 554,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_2a9d1bfc387db6fe73319629e677e92c8cdad2f2e08514e49f9e4771b6145c54.forest4.json",
+        "sha256": "2994ed5b0fcf62bac2f1edf787d10be80c558cf14f62af4895d56b43e5e2a4be",
+        "type": "NSJT_FOREST_TYPE_2a9d1bfc387db6fe73319629e677e92c8cdad2f2e08514e49f9e4771b6145c54"
+      },
+      {
+        "count": 2607,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_2c34a6b3ac409a0354d8ef73bb756f76bdb9fe7bce49241fb234ecda6f68e7c9.forest4.json",
+        "sha256": "3e0796cc1ac73bbfed9c76e43a9e3e14d797ad7bae3ba9ff467d8cd029aa42ce",
+        "type": "NSJT_FOREST_TYPE_2c34a6b3ac409a0354d8ef73bb756f76bdb9fe7bce49241fb234ecda6f68e7c9"
+      },
+      {
+        "count": 6447,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_4245142ffde333ca15a11b69dd9e03c6f10f7036e81e4c0ef67d41d41ab051b6.forest4.json",
+        "sha256": "d4c6d857c14fd1861f22385fd067b9341d51168c748e0a9bc34c4d11dd7d4b8d",
+        "type": "NSJT_FOREST_TYPE_4245142ffde333ca15a11b69dd9e03c6f10f7036e81e4c0ef67d41d41ab051b6"
+      },
+      {
+        "count": 124,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_49658678517c400107bcc90164da63fda0ae09fda1235c9ecf80e663e7ae20ac.forest4.json",
+        "sha256": "8cd7555b99ac589b66134262d8729b453d6238f2a4865f8578c4109781c1d562",
+        "type": "NSJT_FOREST_TYPE_49658678517c400107bcc90164da63fda0ae09fda1235c9ecf80e663e7ae20ac"
+      },
+      {
+        "count": 570,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_4e1ee58a14db6ec6ada0465c8ee69acb66e1947fc82464d12117fba5af343bbe.forest4.json",
+        "sha256": "6ba91f814132c29274b4fdc7dca8d052b2683badee3edc3557981b57199d4b63",
+        "type": "NSJT_FOREST_TYPE_4e1ee58a14db6ec6ada0465c8ee69acb66e1947fc82464d12117fba5af343bbe"
+      },
+      {
+        "count": 6702,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_5691f226acc04b6dec582c6cd9e259c52f672ce1ddfd8f9682d58f8493277f32.forest4.json",
+        "sha256": "392471fab5a6cfb36d58dd35ba4045375851c73da5ea899e40d8b0ea974ed204",
+        "type": "NSJT_FOREST_TYPE_5691f226acc04b6dec582c6cd9e259c52f672ce1ddfd8f9682d58f8493277f32"
+      },
+      {
+        "count": 125,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_5e1f6015d41c0257986c9249b981b049ead4706748047a75fc742c357f90208a.forest4.json",
+        "sha256": "63198459f75895686b60db7bceeb8124292e7df5e961ce9d8017c88ff1772351",
+        "type": "NSJT_FOREST_TYPE_5e1f6015d41c0257986c9249b981b049ead4706748047a75fc742c357f90208a"
+      },
+      {
+        "count": 125,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_5e2fabdb03eeb903f9eb3f5f1486b0e65248642d5e0094b1c6c1ef799890a9e3.forest4.json",
+        "sha256": "55e2e1280b075ee0c3de866f45bbc2d5dadf13a540a7fd00af3f1e02afe2eb8f",
+        "type": "NSJT_FOREST_TYPE_5e2fabdb03eeb903f9eb3f5f1486b0e65248642d5e0094b1c6c1ef799890a9e3"
+      },
+      {
+        "count": 2457,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_60da6796eaf531e951f1e0aa78bcc1a43d9a13469ad5c76721005a0fd74907b7.forest4.json",
+        "sha256": "10ee22f0f9c9e1212eb86614495f40b63f9550338d25023a4ecffbcbab8162ae",
+        "type": "NSJT_FOREST_TYPE_60da6796eaf531e951f1e0aa78bcc1a43d9a13469ad5c76721005a0fd74907b7"
+      },
+      {
+        "count": 6208,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_66903a78814c07cb32a62b0bdc320caa93e4bd70f5440018cfb5fbbb06e7bf42.forest4.json",
+        "sha256": "257b6718f2a4958fa09d31a087b157c936fcbbdd93aa2fb7706eb82599cf53ed",
+        "type": "NSJT_FOREST_TYPE_66903a78814c07cb32a62b0bdc320caa93e4bd70f5440018cfb5fbbb06e7bf42"
+      },
+      {
+        "count": 1231,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_6fb8f22d6c416b16c457aea31d06ebb1ac9a301577886cc68b3eadddab168f17.forest4.json",
+        "sha256": "7f4e4df37385985248d5d411a1a8e8e478483e7940461d263316946e4a61f246",
+        "type": "NSJT_FOREST_TYPE_6fb8f22d6c416b16c457aea31d06ebb1ac9a301577886cc68b3eadddab168f17"
+      },
+      {
+        "count": 4307,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_71cb7a5aec95d09a27cbd07f6fc94d71c61b69715ccc7d4ed466c8c82ea5d23e.forest4.json",
+        "sha256": "93862a26bf2e792e4470d40ad02b792764c19f5fec2878588dfe844e6095f897",
+        "type": "NSJT_FOREST_TYPE_71cb7a5aec95d09a27cbd07f6fc94d71c61b69715ccc7d4ed466c8c82ea5d23e"
+      },
+      {
+        "count": 413,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_71d76bbd48af822565c0feb6f300004aa29077cdf394af151679018cd72400f2.forest4.json",
+        "sha256": "02295b4f36ebabdd6f0c8667782f1c2693e94a792965b90f5205ac41612aedd6",
+        "type": "NSJT_FOREST_TYPE_71d76bbd48af822565c0feb6f300004aa29077cdf394af151679018cd72400f2"
+      },
+      {
+        "count": 4228,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_730401a92499013c42ae9246be9b66e8bbd94dba60a975f7b4a7a4c557619a0d.forest4.json",
+        "sha256": "09388c6d5a7f28cda5f0e7a8487fbdeca764ece8db482f19e608dddecee8fe8b",
+        "type": "NSJT_FOREST_TYPE_730401a92499013c42ae9246be9b66e8bbd94dba60a975f7b4a7a4c557619a0d"
+      },
+      {
+        "count": 2459,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_7472731788f962c828f55c2fa3f87555b29507327fe831bfc6395f80da5a18ed.forest4.json",
+        "sha256": "b9ece0529844d1625c0469f7096b8e3438a126f6c83b199fc5868bf3dc2f96c5",
+        "type": "NSJT_FOREST_TYPE_7472731788f962c828f55c2fa3f87555b29507327fe831bfc6395f80da5a18ed"
+      },
+      {
+        "count": 514,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_80df94738d909af91a5be25e98cd11658c1542252935786eaf897568df369fde.forest4.json",
+        "sha256": "4e8fdb43c698660187f7feca739b800cf53bb481c47adffe1437be54627712bf",
+        "type": "NSJT_FOREST_TYPE_80df94738d909af91a5be25e98cd11658c1542252935786eaf897568df369fde"
+      },
+      {
+        "count": 4199,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_82cb0c0c2184a8d3f00a7aa5858cea7801af37fd9d4deeaecf2d964ada04d65f.forest4.json",
+        "sha256": "ea8495e44e661eaf77b10f2cd169c8f963d4d236d1ceb7cd27f960ae1ec606ce",
+        "type": "NSJT_FOREST_TYPE_82cb0c0c2184a8d3f00a7aa5858cea7801af37fd9d4deeaecf2d964ada04d65f"
+      },
+      {
+        "count": 600,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_86f7ad5e57e34890881ddec3f386273b4a6dfdef948c1b9f148ece3d8bb74a9a.forest4.json",
+        "sha256": "a92aa1f72b10f47494b8ea5499a5707b83d684a8b5866b726c3c31610d3fb2bb",
+        "type": "NSJT_FOREST_TYPE_86f7ad5e57e34890881ddec3f386273b4a6dfdef948c1b9f148ece3d8bb74a9a"
+      },
+      {
+        "count": 2469,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_9ab0caa1a49a7bdac335c70d1130381127e421d3dd515c347801b424cd30f3dd.forest4.json",
+        "sha256": "0919460c89dfc22df628552a791629e740581ec9be7ffc79647db1d9a27261e9",
+        "type": "NSJT_FOREST_TYPE_9ab0caa1a49a7bdac335c70d1130381127e421d3dd515c347801b424cd30f3dd"
+      },
+      {
+        "count": 503,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_ab9e836c120b19c3694475c91375c68dafcaa9f265200da9d552f0aa868c2e76.forest4.json",
+        "sha256": "0b77906d524f526f508d090b124c9e4638cb198f8d7ee4824ab5450d57a2222e",
+        "type": "NSJT_FOREST_TYPE_ab9e836c120b19c3694475c91375c68dafcaa9f265200da9d552f0aa868c2e76"
+      },
+      {
+        "count": 457,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_b614750f06e17984f724db7e355be6d1ea4331b4b46d704f36152a71d3dfd99b.forest4.json",
+        "sha256": "eecfeed69147d9d36705e76a19aa1c68ffd7cad3d69119352e516267e982e192",
+        "type": "NSJT_FOREST_TYPE_b614750f06e17984f724db7e355be6d1ea4331b4b46d704f36152a71d3dfd99b"
+      },
+      {
+        "count": 4235,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_b8b91cb54c3a875d1209afc077d6a963cbfb2c5b350e81ea525e5fcf08a400af.forest4.json",
+        "sha256": "e037be76f82cf969ce0660fce37eca9ffff07a9903d3b0274e3856ed80d7d7b6",
+        "type": "NSJT_FOREST_TYPE_b8b91cb54c3a875d1209afc077d6a963cbfb2c5b350e81ea525e5fcf08a400af"
+      },
+      {
+        "count": 450,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_c67560db3b95c55ace70d6193d88e2f372c6a5ebecb1fc267c72c4c72f366ad3.forest4.json",
+        "sha256": "838518741a8b7353a839444ec5f4e47f1e2e580f9524e1a20910cc3be085237d",
+        "type": "NSJT_FOREST_TYPE_c67560db3b95c55ace70d6193d88e2f372c6a5ebecb1fc267c72c4c72f366ad3"
+      },
+      {
+        "count": 380,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_c8974fe0b12d50e2b3ffb47fa6210945d53813698190c2f536e1867d3c666188.forest4.json",
+        "sha256": "98ad50e0446ec68e82d0688a494f41f228afb232a7e16e497cbe688ac1638afb",
+        "type": "NSJT_FOREST_TYPE_c8974fe0b12d50e2b3ffb47fa6210945d53813698190c2f536e1867d3c666188"
+      },
+      {
+        "count": 4212,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_dd590c77eb7cc88bdbf3a8d86349fa1874836ee6598b6d89345b42a717ea68fa.forest4.json",
+        "sha256": "5103bf90865930e34223fd715d32af6bec7f14b581f00606a4a5fbcb84942b51",
+        "type": "NSJT_FOREST_TYPE_dd590c77eb7cc88bdbf3a8d86349fa1874836ee6598b6d89345b42a717ea68fa"
+      },
+      {
+        "count": 1209,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_df7033d38d3e04cd34b99aa2d9eb221b84c46860815a91c643ee1a51717d52cc.forest4.json",
+        "sha256": "3a6b373ecd441f9e0473e7b502b3077b94b89906c66d9b55a948a853a5824d30",
+        "type": "NSJT_FOREST_TYPE_df7033d38d3e04cd34b99aa2d9eb221b84c46860815a91c643ee1a51717d52cc"
+      },
+      {
+        "count": 124,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_e366ea6e0398eff92fe4095ea0ff307794c7dbae1a1ea692d6acb7afb114edf8.forest4.json",
+        "sha256": "cbde595d895e7ecfc2f50bb0ad3a7a6f97424594eb69515536186d56057ded19",
+        "type": "NSJT_FOREST_TYPE_e366ea6e0398eff92fe4095ea0ff307794c7dbae1a1ea692d6acb7afb114edf8"
+      },
+      {
+        "count": 3360,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_e39feedcf2f6b1560a20dd0bcf80ea6df71bc798c507b9f5d414bdd35b0e9154.forest4.json",
+        "sha256": "e364b1069004cd4414b4d8db60284c271c6e79e99b28b5f0a1167eab25844858",
+        "type": "NSJT_FOREST_TYPE_e39feedcf2f6b1560a20dd0bcf80ea6df71bc798c507b9f5d414bdd35b0e9154"
+      },
+      {
+        "count": 263,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_f1d5d356614f1c383925a3499d7111d9877d2ed96da784f22e0f5cbb265cca0a.forest4.json",
+        "sha256": "b2b88f7604151940682dc4fed83b2398f9341e15d761f60de7c5fa1abbd3cd70",
+        "type": "NSJT_FOREST_TYPE_f1d5d356614f1c383925a3499d7111d9877d2ed96da784f22e0f5cbb265cca0a"
+      },
+      {
+        "count": 1504,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_f5fc084609afcbd28a870f904181b25053c30eec96514454581b66e70f297405.forest4.json",
+        "sha256": "aa991af6b676c2cd9613c231ce9ffbb215dfe77537c71fc32648bc3c3285f735",
+        "type": "NSJT_FOREST_TYPE_f5fc084609afcbd28a870f904181b25053c30eec96514454581b66e70f297405"
+      },
+      {
+        "count": 145,
+        "member": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_fac443883f8a3aabf19edc09ec4c5f401b765154a9bb0f280e73fbca1fd37627.forest4.json",
+        "sha256": "c59763e2f1f90c7f343b67ad1024b277b3026710726e39804605279efaf2c358",
+        "type": "NSJT_FOREST_TYPE_fac443883f8a3aabf19edc09ec4c5f401b765154a9bb0f280e73fbca1fd37627"
+      }
+    ],
+    "parcel_slope_policy": "Intersect every field with exact serialized triangle union whose face slope <= configured agricultural limit; sampled boundary/interior checks also required",
+    "protected_source_policy": "Actual source-ground union +20m vegetation margin; all nonhidden <=200m XY-diagonal source scene AABBs",
+    "terrain_policy": "Height/normal/landuse from actual serialized regional mesh triangles; holes rejected",
+    "top_geometry_qualification": {
+      "reference_manifest_sha256": "162f5f65c6d03230877da13e6f295086e6858220ffc83597fb957db76df667f3",
+      "report_sha256": "fc60d7998ec9d0d9c40b7be4297f4bf141521d69b35d24cac790fcb1c8456f28",
+      "terrain_sha256": "458339bebeab400f88e5c05698d5d3ffca166a00f1a4d725b3d1629d5159bda2"
+    },
+    "water_policy": "MLIT1100reference zones exclude plants; no invented wetland/river topology"
+  },
+  "report": {
+    "accepted_count": 4351,
+    "candidate_count": 7896,
+    "rejections": {
+      "domain": 54,
+      "field_interior": 696,
+      "generated_spacing": 2476,
+      "no_generated_surface": 43,
+      "road_or_protected_or_water": 239,
+      "slope": 24
+    },
+    "top_geometry_rejected": 13
+  },
+  "schema": "nsjt-p40r-qualified-environment/1",
+  "source_world_sha256": "73e756d2a44d77745a150cc94b70bf42230dce06f4d5555413a33e6cdb7f3b0d",
+  "zone_count": 1740
+}

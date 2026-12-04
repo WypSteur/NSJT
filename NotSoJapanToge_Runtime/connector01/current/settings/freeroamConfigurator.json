@@ -1,0 +1,1002 @@
+{
+  "_language":"fr_FR",
+  "levelName":"not_so_japan_toge",
+  "options":{
+    "environment_date":1781949600,
+    "environment_timeOfDay":"default",
+    "environment_timePlay":"disabled",
+    "traffic_trafficMode":"disabled"
+  },
+  "spawnPointName":"p24_akina_27288423006793eedb93",
+  "spawnPointTile":{
+    "buttonInfo":{},
+    "description":"One self-contained level, two complete source regions. Temporary disconnected engineering placement; no connector. Optional source behaviors documented.",
+    "headerTitle":"Shibukawa Municipal Tokutomiroka Memorial Literary Hall Parking Lot (Not so Japan Toge - Akina + Akagi technical candidate)",
+    "key":"spawnPoint_not_so_japan_toge_p24_akina_27288423006793eedb93",
+    "levelName":"not_so_japan_toge",
+    "levelTitle":"Not so Japan Toge - Akina + Akagi technical candidate",
+    "preview":"/levels/not_so_japan_toge/art/canonical/image/4a74f66b787e8ff8ab4ed84ce94f5bf575538a3688913d1934eb4d4c3226597d.jpg",
+    "spawnPointObjectName":"p24_akina_27288423006793eedb93",
+    "specifications":[
+      [
+        {
+          "icon":"terrain",
+          "label":"Biome",
+          "value":"Volcanic mountain peak"
+        },
+        {
+          "icon":"roadStack",
+          "label":"Routes",
+          "value":"Mountain roads"
+        },
+        {
+          "icon":"flag",
+          "label":"Adapté pour",
+          "value":"Drifting, Touge, Racing, Cruising"
+        },
+        {
+          "icon":"info",
+          "label":"Fonctionnalités",
+          "value":"Complete source geometry and forest; scoped dry freeroam. Optional source gameplay/audio limitations documented."
+        },
+        {
+          "icon":"flag",
+          "label":"Pays",
+          "value":"Japan"
+        }
+      ]
+    ],
+    "tags":{},
+    "validationFiles":[
+      "/levels/not_so_japan_toge/art/canonical/image/36c8ef4bc631a78645fb9bf68257dc5a5abbf34a7ddadaa6379e18ef78e2b91d.jpg",
+      "/levels/not_so_japan_toge/art/canonical/image/fccdb1969bfe49bfe19dd4994af8aeb134d2dd19602df00fb422d4071a491842.jpg",
+      "/levels/not_so_japan_toge/art/canonical/image/96521848512c437ed2b989c5854e34040898bd3bb5c8247e8195ee95ac5f1ff0.jpg",
+      "/levels/not_so_japan_toge/art/canonical/image/137aa35992d3a4e81cfbd43bc10a90d48ca2855efbdc0352623e5821cd486b4a.jpg",
+      "/levels/not_so_japan_toge/main/"
+    ]
+  },
+  "vehicle":{
+    "additionalData":{},
+    "config":"ardente_S_410Q_DCT",
+    "model":"vivace"
+  },
+  "vehicleTile":{
+    "additionalData":{},
+    "brand":"Cherrier",
+    "buttonInfo":[
+      {
+        "buttonId":12,
+        "icon":"carPlus",
+        "label":"Créer nouveau",
+        "tutorialHighlightId":"gridSelector.action.spawnVehicleNew",
+        "uiEvent":"action_2"
+      },
+      {
+        "buttonId":13,
+        "canClearFilters":true,
+        "disabled":true,
+        "icon":"carsChange",
+        "isDoubleClickAction":true,
+        "label":"Remplacer",
+        "primary":true,
+        "tutorialHighlightId":"gridSelector.action.replaceVehicle",
+        "uiEvent":"ok"
+      }
+    ],
+    "configDetails":{
+      "0-100 km/h":3.3,
+      "0-100 mph":7.7,
+      "0-120 mph":0,
+      "0-200 km/h":11.9,
+      "0-60 mph":3.1,
+      "100-0 km/h":36.6,
+      "100-200 km/h":8.6,
+      "60-0 mph":111.2,
+      "60-100 mph":4.5,
+      "60-120 mph":0,
+      "BoundingBox":[
+        [
+          -0.8252,
+          -1.9651,
+          -0.244
+        ],
+        [
+          1.1452,
+          2.3183,
+          1.0917
+        ]
+      ],
+      "Braking G":1.076,
+      "Config Type":"Factory",
+      "Configuration":"Ardente S 410Q Frisson (DCT)",
+      "Description":"Modèle haute performance doté d'un puissant moteur essence 5 cylindres de 2,5 l, d'une suspension sport, d'une transmission intégrale et d'une boîte de vitesses à double embrayage",
+      "Drag Times":{
+        "time_0_60":2.7335000410676,
+        "time_1000":9.4670001417398,
+        "time_1_4":11.333500169218,
+        "time_1_8":7.2340001091361,
+        "time_330":4.6670000702143,
+        "time_60":1.6340000256896,
+        "velAt_1_4":53.842634688666,
+        "velAt_1_8":43.232384623402
+      },
+      "Drivetrain":"AWD",
+      "Fuel Type":"Gasoline",
+      "Induction Type":"Turbo",
+      "Name":"FCV Ardente S 410Q Frisson (DCT)",
+      "Off-Road Score":25,
+      "Performance Data":{
+        "fuelType":{
+          "fuelTank:gasoline":true
+        },
+        "inductionType":{
+          "turbocharger":true
+        },
+        "lateralAcceleration":{
+          "maxAcceleration":10.399190268498
+        },
+        "performanceIndex":88.078440009921,
+        "power":{
+          "propulsionPowerCombined":306183.01693917
+        },
+        "powertrainLayout":{
+          "poweredWheelsFront":2,
+          "poweredWheelsRear":2
+        },
+        "time_0_60":2.7335000410676,
+        "time_1000":9.4670001417398,
+        "time_1_4":11.333500169218,
+        "time_1_8":7.2340001091361,
+        "time_330":4.6670000702143,
+        "time_60":1.6340000256896,
+        "transmissionStyle":{
+          "dctGearbox":true
+        },
+        "vehicleClass":{
+          "description":"Super Sports",
+          "minPI":86,
+          "name":"S"
+        },
+        "velAt_1_4":53.842634688666,
+        "velAt_1_8":43.232384623402,
+        "weight":1715.6140136719
+      },
+      "Population":2500,
+      "Power":409,
+      "PowerPeakRPM":"6000 - 7150",
+      "Propulsion":"ICE",
+      "Source":"BeamNG - Official",
+      "Top Speed":74.669858070277,
+      "Torque":525,
+      "TorquePeakRPM":"1550 - 5250",
+      "Transmission":"DCT",
+      "Value":61200,
+      "Weight":1601,
+      "Weight/Power":3.914425427873,
+      "aggregates":{
+        "0-100 km/h":{
+          "max":3.3,
+          "min":3.3
+        },
+        "0-60 mph":{
+          "max":3.1,
+          "min":3.1
+        },
+        "Body Style":{
+          "Hatchback":true
+        },
+        "Brand":{
+          "Cherrier":true
+        },
+        "Config Type":{
+          "Factory":true
+        },
+        "Country":{
+          "France":true
+        },
+        "Derby Class":{
+          "Compact Car":true
+        },
+        "Drivetrain":{
+          "AWD":true
+        },
+        "Fuel Type":{
+          "Gasoline":true
+        },
+        "Induction Type":{
+          "Turbo":true
+        },
+        "InsuranceClass":{
+          "dailyDriver":true
+        },
+        "Off-Road Score":{
+          "max":25,
+          "min":25
+        },
+        "Propulsion":{
+          "ICE":true
+        },
+        "Region":{
+          "europe":true
+        },
+        "Source":{
+          "BeamNG - Official":true
+        },
+        "Top Speed":{
+          "max":74.669858070277,
+          "min":74.669858070277
+        },
+        "Transmission":{
+          "DCT":true
+        },
+        "Type":{
+          "Car":true
+        },
+        "Value":{
+          "max":61200,
+          "min":61200
+        },
+        "Weight":{
+          "max":1601,
+          "min":1601
+        },
+        "Weight/Power":{
+          "max":3.914425427873,
+          "min":3.914425427873
+        },
+        "Years":{
+          "max":2024,
+          "min":2020
+        }
+      },
+      "allowPaintSelectionInSelector":true,
+      "defaultPaint":{
+        "_official":true,
+        "baseColor":[
+          0.54,
+          0.04,
+          0.1,
+          1.2
+        ],
+        "class":"factory",
+        "clearcoat":1,
+        "clearcoatRoughness":0.05,
+        "id":"rouge_carmin",
+        "metallic":0.8,
+        "name":"Rouge Carmin",
+        "roughness":0.65
+      },
+      "defaultPaintName1":"Rouge Carmin",
+      "defaultPaintName2":"Rouge Carmin",
+      "defaultPaintName3":"Rouge Carmin",
+      "infoFilename":"/vehicles/vivace/info_ardente_S_410Q_DCT.json",
+      "isDefaultForSubCluster":true,
+      "is_default_config":false,
+      "key":"ardente_S_410Q_DCT",
+      "model_key":"vivace",
+      "multiPaintSetups":[
+        {
+          "_official":false,
+          "generated":true,
+          "id":"FCV Ardente S 410Q Frisson (DCT) default paints",
+          "isDefaultForConfigByKey":{
+            "ardente_S_410Q_DCT":true
+          },
+          "name":"FCV Ardente S 410Q Frisson (DCT) default paints",
+          "paintName1":"Rouge Carmin",
+          "paintName2":"Rouge Carmin",
+          "paintName3":"Rouge Carmin",
+          "usedByConfigByKey":{
+            "ardente_S_410Q_DCT":true
+          }
+        }
+      ],
+      "paints":{},
+      "pcFilename":"/vehicles/vivace/ardente_S_410Q_DCT.pc",
+      "preview":"/vehicles/vivace/ardente_S_410Q_DCT.jpg",
+      "thumbnailConfig":{
+        "configCamEnabled":false,
+        "modelCamEnabled":true
+      },
+      "useSubCluster":true,
+      "vehicleSelectorSubCluster":"Ardente",
+      "vehicleSelectorSubGroup":"Ardente"
+    },
+    "configKey":"ardente_S_410Q_DCT",
+    "generalSpecs":[
+      {
+        "isFromConfig":false,
+        "key":"Années",
+        "value":"2020 - 2024"
+      },
+      {
+        "isFromConfig":false,
+        "key":"Pays",
+        "value":"France"
+      },
+      {
+        "isFromConfig":true,
+        "key":"Puissance",
+        "value":[
+          {
+            "text":"403 hp"
+          },
+          {
+            "italic":true,
+            "text":"@ 6000 - 7150 rpm"
+          }
+        ]
+      },
+      {
+        "isFromConfig":true,
+        "key":"Poids",
+        "value":"1601 kg"
+      },
+      {
+        "isFromConfig":true,
+        "key":"Valeur",
+        "value":"$61,200.00"
+      }
+    ],
+    "headerTitle":"Cherrier FCV Ardente S 410Q Frisson (DCT)",
+    "iconTags":[
+      {
+        "icon":"AWD",
+        "label":"Transmission : intégrale"
+      },
+      {
+        "icon":"transmissionCvt",
+        "label":"Transmission: DCT"
+      },
+      {
+        "icon":"turbine",
+        "label":"Turbocompressé"
+      },
+      {
+        "icon":"fuelPump",
+        "label":"Type de carburant: Essence"
+      }
+    ],
+    "isStandalonePC":false,
+    "modelKey":"vivace",
+    "paints":{
+      "allowPaintSelection":true,
+      "factoryPaints":[
+        {
+          "_official":true,
+          "baseColor":[
+            0.623,
+            0.623,
+            0.623,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"argento_metallizzato",
+          "metallic":0.8,
+          "name":"Argento Metallizzato",
+          "roughness":0.55
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.63,
+            0.69,
+            0.83,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"blanc_lavande",
+          "metallic":0.8,
+          "name":"Blanc Lavande",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.97,
+            0.98,
+            0.95,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"blanc_lunaire",
+          "metallic":0,
+          "name":"Blanc Lunaire",
+          "roughness":0.9
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.95,
+            0.95,
+            0.94,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"blanc_perle",
+          "metallic":0.8,
+          "name":"Blanc Perle",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.094,
+            0.431,
+            0.784,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"bleu_france",
+          "metallic":0.8,
+          "name":"Bleu France",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.15,
+            0.21,
+            0.254,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"bleu_gris",
+          "metallic":0.8,
+          "name":"Bleu Gris",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.23,
+            0.64,
+            0.68,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"bleu_verdoyant",
+          "metallic":0.8,
+          "name":"Bleu Verdoyant",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.04,
+            0.08,
+            0.22,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"bleu_de_minuit",
+          "metallic":0.8,
+          "name":"Bleu de Minuit",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.62,
+            0.35,
+            0.11,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"bronze",
+          "metallic":0.8,
+          "name":"Bronze",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.149,
+            0.241,
+            0.391,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"cold_steel",
+          "metallic":0,
+          "name":"Cold Steel",
+          "roughness":1
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.047,
+            0.234,
+            0.33,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"cyan_acier",
+          "metallic":0.8,
+          "name":"Cyan Acier",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.06,
+            0.04,
+            0.16,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"dusk",
+          "metallic":0.8,
+          "name":"Dusk",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.28,
+            0.28,
+            0.28,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"gris_anthracite",
+          "metallic":0.8,
+          "name":"Gris Anthracite",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.61,
+            0.605,
+            0.63,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"gris_argent",
+          "metallic":0.8,
+          "name":"Gris Argent",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.27,
+            0.27,
+            0.33,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"gris_fer",
+          "metallic":0.8,
+          "name":"Gris Fer",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.95,
+            0.75,
+            0.1,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"jaune_imperial",
+          "metallic":0.8,
+          "name":"Jaune Imperial",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.27,
+            0.23,
+            0.2,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"maduro",
+          "metallic":0.8,
+          "name":"Maduro",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.54,
+            0.45,
+            0.37,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"marron_leger",
+          "metallic":0.8,
+          "name":"Marron Leger",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.01,
+            0.01,
+            0.04,
+            1.45
+          ],
+          "class":"factory",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"noir_profond",
+          "metallic":0.8,
+          "name":"Noir Profond",
+          "roughness":0.55
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.9,
+            0.33,
+            0.08,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"orange_sanguine",
+          "metallic":0.8,
+          "name":"Orange Sanguine",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.999,
+            0.018,
+            0.548,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"pinkfr",
+          "metallic":0.897,
+          "name":"PINK",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.38,
+            0.06,
+            0.06,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"rouge_bordeaux",
+          "metallic":0.8,
+          "name":"Rouge Bordeaux",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.54,
+            0.04,
+            0.1,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"rouge_carmin",
+          "metallic":0.8,
+          "name":"Rouge Carmin",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.639,
+            0.08,
+            0.08,
+            0.85
+          ],
+          "class":"custom",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"rouge_feu",
+          "metallic":0,
+          "name":"Rouge Feu",
+          "roughness":0.9
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.58,
+            0.12,
+            0.12,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"scarlet_red",
+          "metallic":0.8,
+          "name":"Scarlet Red",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.38,
+            0.58,
+            0.07,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"vert_arsenic",
+          "metallic":0.8,
+          "name":"Vert Arsenic",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.035,
+            0.415,
+            0.035,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"vert_bouteille",
+          "metallic":0.8,
+          "name":"Vert Bouteille",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.405,
+            0.477,
+            0.02,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"vert_cactus",
+          "metallic":0,
+          "name":"Vert Cactus",
+          "roughness":0.9
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.24,
+            0.48,
+            0.48,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"vert_opaline",
+          "metallic":0.8,
+          "name":"Vert Opaline",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.55,
+            0.75,
+            0.42,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"vert_pistache",
+          "metallic":0,
+          "name":"Vert Pistache",
+          "roughness":0.9
+        }
+      ],
+      "multiPaintSetups":[
+        {
+          "_official":false,
+          "generated":true,
+          "id":"FCV Ardente S 410Q Frisson (DCT) default paints",
+          "isDefault":true,
+          "isDefaultForConfigByKey":{
+            "ardente_S_410Q_DCT":true
+          },
+          "name":"FCV Ardente S 410Q Frisson (DCT) default paints",
+          "paintName1":"Rouge Carmin",
+          "paintName2":"Rouge Carmin",
+          "paintName3":"Rouge Carmin",
+          "usedByConfigByKey":{
+            "ardente_S_410Q_DCT":true
+          }
+        }
+      ]
+    },
+    "preview":"/vehicles/vivace/ardente_S_410Q_DCT.jpg",
+    "specificationsList":[
+      {
+        "label":"Performance",
+        "specifications":[
+          {
+            "isFromConfig":true,
+            "key":"Puissance",
+            "value":[
+              {
+                "text":"403 hp"
+              },
+              {
+                "italic":true,
+                "text":"@ 6000 - 7150 rpm"
+              }
+            ]
+          },
+          {
+            "isFromConfig":true,
+            "key":"Couple",
+            "value":[
+              {
+                "text":"525 Nm"
+              },
+              {
+                "italic":true,
+                "text":"@ 1550 - 5250 rpm"
+              }
+            ]
+          },
+          {
+            "isFromConfig":true,
+            "key":"Poids",
+            "value":"1601 kg"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Vitesse maximum",
+            "value":"268.81 km/h"
+          },
+          {
+            "isFromConfig":true,
+            "key":"0-100 km/h",
+            "value":"3.30 s"
+          },
+          {
+            "isFromConfig":true,
+            "key":"0-200 km/h",
+            "value":"11.90 s"
+          },
+          {
+            "isFromConfig":true,
+            "key":"100-200 km/h",
+            "value":"8.60 s"
+          },
+          {
+            "isFromConfig":true,
+            "key":"100-0 km/h",
+            "value":"36.60 m"
+          },
+          {
+            "isFromConfig":true,
+            "key":"G de freinage",
+            "value":"1.076"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Poids/puissance",
+            "value":"3.97kg/hp"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Score tout-terrain",
+            "value":"25"
+          }
+        ]
+      },
+      {
+        "label":"Other",
+        "specifications":[
+          {
+            "isFromConfig":false,
+            "key":"Type",
+            "value":"Voiture"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Type de configuration",
+            "value":"D'usine"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Transmission",
+            "value":"DCT"
+          },
+          {
+            "isFromConfig":false,
+            "key":"Classe Derby",
+            "value":"Voiture compacte"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Train roulant",
+            "value":"AWD"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Propulsion",
+            "value":"Moteur thermique"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Type de carburant",
+            "value":"Essence"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Type d'admission",
+            "value":"Turbo"
+          }
+        ]
+      }
+    ],
+    "tags":[
+      {
+        "icon":"beamNG",
+        "label":"BeamNG - Officiel"
+      }
+    ],
+    "validationFiles":[
+      "/vehicles/vivace/info_ardente_S_410Q_DCT.json",
+      "/vehicles/vivace/ardente_S_410Q_DCT.pc",
+      "/vehicles/vivace/ardente_S_410Q_DCT.jpg"
+    ]
+  },
+  "version":1
+}

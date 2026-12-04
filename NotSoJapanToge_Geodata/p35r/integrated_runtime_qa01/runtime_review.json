@@ -1,0 +1,95 @@
+{
+  "checks": {
+    "canonical_payloads_unchanged": 1976,
+    "forest_witnesses": 6,
+    "frozen_failed_files": 22,
+    "frozen_staged_witness_zip_verified": true,
+    "frozen_witness_files": 17,
+    "members": 2043,
+    "native_forest_count_required": 69337,
+    "scene_groups_with_valid_child_files": 22,
+    "source_basis_contracts": 2384
+  },
+  "code": [
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p35ri_collect.py",
+      "sha256": "3bdf4fd5edbf53c023b54b0c5d2bab5c70d293f5a7f2d97936590bcf00f7ffa3"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p35ri_runtime.py",
+      "sha256": "ee9d4f1928d9164cfbf3d88c2823b84b7500ae7c5a089d902abf651509457b27"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP35RIntegrated.lua",
+      "sha256": "e1b9b8bfc9f33f827b8355a60f077f05fbc75838bc94d5fe61a484e73683cb80"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p31_native_health.py",
+      "sha256": "8f519a88cf5642665a0e83fe03a34235c9ff7419ded072daff0a072227214efa"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r_forest_native.py",
+      "sha256": "29fad0fddb52965e0db890ced6dac2fed5ea5043bf819f5b91ef9e5ff752524e"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r_verify.py",
+      "sha256": "4c2b421320ee4e4f4e165d5a1d2a4df8b8ae4e8729bb6d3ff61f37b04b690733"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35ri_build.py",
+      "sha256": "696b7fba0a183871c8e54ddae944f5d8ace597909f77b186d0ee0d85ef969edc"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35ri_collect.py",
+      "sha256": "3821b8248effb13c315f5537f4130fa7d57b45d5274b2abb6b1eb5c6a8095b91"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35ri_contract.py",
+      "sha256": "79696987e9321f0acb751880472d61546f09e50265c487aad24ab03e195bfec9"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35ri_native.ps1",
+      "sha256": "c2694d30c58a932d5bf8b1d5c57b72c98a718c9a0115e45dd4cf689b89eb07e6"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35ri_runtime.py",
+      "sha256": "a199cf040a15a1d4dc2fab97cee399f7f8b12c798d263c2ebccff788b6911b8c"
+    }
+  ],
+  "contract_sha256": "6defe13efcdd07bbc6451a94530b13fd770c62b10c4ca618b086ac8caf0f1b69",
+  "game_launched_by_review": false,
+  "manifest_sha256": "108426d100b73cb01c9ece9b658bcbaba63fa309cf2c527193be0fa398bf1721",
+  "package_sha256": "73e756d2a44d77745a150cc94b70bf42230dce06f4d5555413a33e6cdb7f3b0d",
+  "profile_absent_at_review": true,
+  "remaining_unknowns": [
+    "Corrected integrated native load/render/contact not yet tested",
+    "Two finite source-terrain mesh footprints/contact remain experimental",
+    "Continuous 7.5km crossing requires new authorization and human observations",
+    "Distance-only rays do not establish numerical physical equivalence or material attribution",
+    "Shutdown allocator observations/performance need actual future evidence"
+  ],
+  "reviewed_behavior": [
+    "Scene/Forest source-derived column proof rejects prior row-major orientation, transpose and double yaw",
+    "69,337 native items and six source-qualified Forest bases mandatory before driving",
+    "12 finite-plane/control ray expectations fail closed; hit attribution and wheel contact remain Unknown",
+    "One exact authored level and pinned standalone package; no original ZIP runtime dependencies",
+    "Four delayed camera/FOV readbacks and subsequent camera-only return required",
+    "Ordered continuous crossing checkpoints, stock vehicle identity/configuration, no mission changes or large position jumps",
+    "NaN/Infinity/missing/duplicate/STOP/incomplete captures cannot produce a passing diagnostic",
+    "Native exit saved before optional memory collection; diagnostic failure remains independent of exit0",
+    "Fresh-profile requirement, exact approval scope/one-start budgets, reviewed Bootstrap gate, no automatic retry",
+    "Capacity, source/accepted, completed-evidence/staged-witness, protected-state, package/manifest/Forest receipt and code pins checked before staging/start",
+    "Read-only preparation leaves target profile absent; reviewer did not run native launcher or stage resources"
+  ],
+  "runtime_evidence_absent_at_review": true,
+  "schema": "nsjt-p35ri-independent-runtime-qa/1",
+  "scope": "Static actual-package and native launch/capture guard review only; no runtime acceptance or authorization",
+  "tests": {
+    "command": "python -B -m unittest discover -s tests -p test_p35ri_*.py -v",
+    "log": "D:\\NotSoJapanToge_Geodata\\p35r\\integrated_runtime_qa01\\tests_final.txt",
+    "log_sha256": "c8ede17c427a54f19973bedc5ec0aaf30c66fdeffc486c6635db33245863c03d",
+    "passed": 29,
+    "seconds": 1.244
+  },
+  "verdict": "Passed"
+}

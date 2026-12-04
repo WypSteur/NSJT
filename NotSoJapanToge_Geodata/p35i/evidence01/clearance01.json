@@ -1,0 +1,171 @@
+{
+  "conservative_source_collision_bounds": 701,
+  "conservative_source_forest_bounds": 69337,
+  "contract_sha256": "46ed9ce3f32a1ddf54e68e196cfcfc472677f4f504c65fab559e0c6d8d2dd65b",
+  "method": "Conservative all-detail source-world AABBs rigidly transformed; generated deck/side-terrain AABBs; exact finite planar polygons; isolated control AABB; 2cm swept-volume margin",
+  "native_collision_target_attribution": "Unknown: static exclusion does not attribute castRayStatic or prove wheel contact",
+  "probes": [
+    {
+      "expected_hit_elevation_m": 533.008350025001,
+      "id": "akagi_inside",
+      "length_m": 10,
+      "other_source_generated_collider_bounds_disjoint": true,
+      "start_m": [
+        -835.3376252013031,
+        7662.76979961857,
+        538.008350025001
+      ],
+      "static_candidate_consumers": [
+        "p35_akagi_terrain_planar_v1"
+      ]
+    },
+    {
+      "expected_hit_elevation_m": 533.008350025001,
+      "id": "akagi_edge_inside",
+      "length_m": 10,
+      "other_source_generated_collider_bounds_disjoint": true,
+      "start_m": [
+        -857.8599358642122,
+        5872.911817215198,
+        538.008350025001
+      ],
+      "static_candidate_consumers": [
+        "p35_akagi_terrain_planar_v1"
+      ]
+    },
+    {
+      "expected_hit_elevation_m": null,
+      "id": "akagi_outside",
+      "length_m": 10,
+      "other_source_generated_collider_bounds_disjoint": true,
+      "start_m": [
+        -857.91026505907,
+        5868.912133856214,
+        538.008350025001
+      ],
+      "static_candidate_consumers": []
+    },
+    {
+      "expected_hit_elevation_m": 533.008350025001,
+      "id": "akagi_rotated_only",
+      "length_m": 10,
+      "other_source_generated_collider_bounds_disjoint": true,
+      "start_m": [
+        -2427.334513351111,
+        9472.712015827905,
+        538.008350025001
+      ],
+      "static_candidate_consumers": [
+        "p35_akagi_terrain_planar_v1"
+      ]
+    },
+    {
+      "expected_hit_elevation_m": null,
+      "id": "akagi_unrotated_only",
+      "length_m": 10,
+      "other_source_generated_collider_bounds_disjoint": true,
+      "start_m": [
+        196.61020702354745,
+        9450.700338065153,
+        538.008350025001
+      ],
+      "static_candidate_consumers": []
+    },
+    {
+      "expected_hit_elevation_m": 0.0,
+      "id": "akina_inside",
+      "length_m": 10,
+      "other_source_generated_collider_bounds_disjoint": true,
+      "start_m": [
+        -8381.94412806787,
+        5039.208957849137,
+        5.0
+      ],
+      "static_candidate_consumers": [
+        "p35_akina_terrain_planar_v1"
+      ]
+    },
+    {
+      "expected_hit_elevation_m": 0.0,
+      "id": "akina_edge_inside",
+      "length_m": 10,
+      "other_source_generated_collider_bounds_disjoint": true,
+      "start_m": [
+        -8388.652084206298,
+        3249.2218475673035,
+        5.0
+      ],
+      "static_candidate_consumers": [
+        "p35_akina_terrain_planar_v1"
+      ]
+    },
+    {
+      "expected_hit_elevation_m": null,
+      "id": "akina_outside",
+      "length_m": 10,
+      "other_source_generated_collider_bounds_disjoint": true,
+      "start_m": [
+        -8388.667074055104,
+        3245.221875654348,
+        5.0
+      ],
+      "static_candidate_consumers": []
+    },
+    {
+      "expected_hit_elevation_m": 0.0,
+      "id": "akina_rotated_only",
+      "length_m": 10,
+      "other_source_generated_collider_bounds_disjoint": true,
+      "start_m": [
+        -9982.369434503376,
+        6836.526066227629,
+        5.0
+      ],
+      "static_candidate_consumers": [
+        "p35_akina_terrain_planar_v1"
+      ]
+    },
+    {
+      "expected_hit_elevation_m": null,
+      "id": "akina_unrotated_only",
+      "length_m": 10,
+      "other_source_generated_collider_bounds_disjoint": true,
+      "start_m": [
+        -7313.444059682828,
+        6829.858227919513,
+        5.0
+      ],
+      "static_candidate_consumers": []
+    },
+    {
+      "expected_hit_elevation_m": 100,
+      "id": "independent_positive_control",
+      "length_m": 10,
+      "other_source_generated_collider_bounds_disjoint": true,
+      "start_m": [
+        10000,
+        -10000,
+        105
+      ],
+      "static_candidate_consumers": [
+        "p35i_positive_control"
+      ]
+    },
+    {
+      "expected_hit_elevation_m": null,
+      "id": "independent_negative_control",
+      "length_m": 10,
+      "other_source_generated_collider_bounds_disjoint": true,
+      "start_m": [
+        10010,
+        -10000,
+        105
+      ],
+      "static_candidate_consumers": []
+    }
+  ],
+  "schema": "nsjt-p35i-short-ray-clearance/1",
+  "source_cache_exclusions": "Eight approved shells and four original hidden instances all explicitly collision None; old native TerrainBlocks replaced, their obsolete3570m proxy is not used",
+  "source_cache_key": "253587645b3e21ec887a63889057da771c8ab2ea7d71cb04899706d466ee8bc7",
+  "source_cache_semantic_sha256": "c01f0bf26783c59b3d575c8b4eefe8a5beaab618bf69e0d32cc4a3633e11b43d"
+}

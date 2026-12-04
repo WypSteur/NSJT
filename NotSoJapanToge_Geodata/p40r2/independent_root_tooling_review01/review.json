@@ -1,0 +1,124 @@
+{
+  "blocked_gate_negative_checks": [
+    {
+      "blocked_gate": "source_preservation",
+      "launch": false,
+      "ready": false,
+      "staging": false
+    },
+    {
+      "blocked_gate": "road_and_junction_preservation",
+      "launch": false,
+      "ready": false,
+      "staging": false
+    },
+    {
+      "blocked_gate": "integrated_ownership",
+      "launch": false,
+      "ready": false,
+      "staging": false
+    },
+    {
+      "blocked_gate": "integration_boundaries",
+      "launch": false,
+      "ready": false,
+      "staging": false
+    },
+    {
+      "blocked_gate": "source_intersections",
+      "launch": false,
+      "ready": false,
+      "staging": false
+    },
+    {
+      "blocked_gate": "domain_accuracy",
+      "launch": false,
+      "ready": false,
+      "staging": false
+    },
+    {
+      "blocked_gate": "vehicle_clearance",
+      "launch": false,
+      "ready": false,
+      "staging": false
+    },
+    {
+      "blocked_gate": "resource_registry_closure",
+      "launch": false,
+      "ready": false,
+      "staging": false
+    },
+    {
+      "blocked_gate": "determinism",
+      "launch": false,
+      "ready": false,
+      "staging": false
+    },
+    {
+      "blocked_gate": "one_self_contained_level",
+      "launch": false,
+      "ready": false,
+      "staging": false
+    }
+  ],
+  "code_findings": [
+    {
+      "finding": "Existing canonical records are reused by payloadANDsemanticsANDextension; changedpayloadorcollisiontypecreatesversionedrecord; no sourcealias mutationinunitregression",
+      "status": "Verified by test"
+    },
+    {
+      "finding": "Hybrid sampler distinguishes ordinarysoil role0/transition2/coverage3 fromcollar1, reportsmultiplicity andmissingsoil; verticalfacesretainedbutnotplantable",
+      "status": "Verified by test"
+    },
+    {
+      "finding": "Ordinary refinement preservesroles,parentfacesandoldvertices;unchangedtrianglecapblocksbudgetexhaustion; no scalarPassforrole1/2",
+      "status": "Verified by test"
+    },
+    {
+      "finding": "Readinessrequiresall10explicitPassedgates; missingorBlocked/Unknowncannotbeoverriddenbytestcounts; runtimeauthorizationsremainfalse",
+      "status": "Verified by test"
+    },
+    {
+      "finding": "Environmentgate requiresactualgeometryhashandunchangedevidencepins; stalereviewsrejected",
+      "status": "Verified by test"
+    },
+    {
+      "finding": "Packagingadditionallychecksall10gates, exactpatchmanifesthash, sourceworldhashandperpayloadmanifestpins; packageimplementationnotexecutedbecausemandatorygeometryBlocked",
+      "status": "Observed source review"
+    },
+    {
+      "finding": "Atypedgateaggregatorisnotthegeometricverifier; actualindependentdomain/sourceclearanceevidencestillrequired. Noobservedinputcertificategeneration/ZIPPassisclaimed",
+      "status": "Unknown"
+    },
+    {
+      "finding": "Reprojectedgeneratedvegetationmustreceiveactualnewsource/road/terrainclearanceafterenvironmentchanges; oldsubsetzero-contactevidencecannottransferifZchanged",
+      "status": "Unknown"
+    },
+    {
+      "finding": "HybridSampler candidate_count includesadjacentfacesatsamesurfaceedge; multiplicityaloneisnotproofdifferentheightownership",
+      "status": "Observed limit"
+    },
+    {
+      "finding": "exact_boundary_snap explicitlyrejectsnonpositiveprojectedregionalfacets; generalverticalhybridfacesneedtypedcallsitepolicy, notblindapplication",
+      "status": "Observed limit"
+    }
+  ],
+  "files_unchanged_during_tests": true,
+  "no_game_staging_or_launch": true,
+  "reviewed_files": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_build.py": "62572b2065c85e52b6ad7152fb40158da39ebe6b781ae35bce9ebf3afb4833d0",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_pipeline.py": "d2bd56d73934ab276c7d6779423de303cbc3ec93ff47fc4a4668e1cf9a51cc90",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_refine.py": "a32652dc9d7cb4d3adfc6d2cd81ca5a7dc342d6df9c6a7e29dda9d72e563bad5",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_surface.py": "b94f7acd9115f4106a252399ab3a7199879d6abd8ef4210e058827b40da82f02",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_verify.py": "90c387dd584df392abcc2c8c37db71ef69af8e4546f76ac5ec0c9ac602906e9c",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_build.py": "aa3c275213cb4b119e79c0f19bf0ebdec316c129d2c8cbe77a4d9ad18276e364",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_pipeline.py": "05b63ef7ef4b5e420009728b3afa01e4aa8898994acc4b009539861685c54f47",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_refine.py": "e5dae7e8b013efbf28b74accad2a770cc12e3d2e5267f993b5cf2a49130378a9",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_surface.py": "401eb315575a614f9776f1091e516ddd171ff360f2f2847d67b1a32d19d8da14",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_verify.py": "e386a4f136c919319a6897a7e0ee00c03dd0ae67c50e4dbeb109a267c86ea865"
+  },
+  "schema": "nsjt-p40r2-independent-root-code-review/1",
+  "tests_run": 16,
+  "tests_successful": true,
+  "verdict": "Bounded code/testreviewPassed; actualwholeworldphysicalreadinessremainsBlocked andnotinferredfromthistestreport"
+}

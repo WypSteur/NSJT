@@ -1,0 +1,32 @@
+{
+  "schema": "p40r3-independent-domain-code-review/1",
+  "reviewed_file_sha256": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r3_domains.py": "452bf85e9f407aafc8e9f96273d55b6574d870f60763b307d0daadbf680f46b8",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r3_refine.py": "345d0f675619456c8ac4a70a75bdfb201a8577f779b0f6dad47d8706ca6ab4cb",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r3_domains.py": "fef8bcbd67d710ecbd1fe0f825de6eb6f62cc14b2ed2d6333054ba7ab0efb946"
+  },
+  "verified": [
+    "No uppermost-height selection; different unselected heights remain ambiguous.",
+    "Explicit requested missing branch remains invalid.",
+    "Vertical facets excluded from plantable soil; source wall finite geometry requires separate 3D authority.",
+    "Construction labels stay Unknown pending independent geometric review.",
+    "Old vertices remain exact; outside/other-role edge splits use original linear Z.",
+    "Semantic roles inherited from parents; no failed-facet relabel.",
+    "Empty active domain is Blocked; budget failure remains Blocked.",
+    "Seven current tests passed during independent review."
+  ],
+  "findings": [
+    {
+      "priority": "P2",
+      "file": "tools/p40r3_domains.py",
+      "issue": "Nonfinite height tolerance allows ambiguous multiheight sample to pass.",
+      "reproduction": "0m/10m overlapping triangles with height_tolerance=float(\"nan\") => valid=True,z=0,ambiguous=False",
+      "required": "Reject nonfinite or nonpositive tolerance; matching regressions."
+    }
+  ],
+  "limitations": [
+    "No final composed terrain or native acceptance reviewed at this point.",
+    "Local accuracy is bounded four-sample interpolation evidence, not continuous supremum proof."
+  ],
+  "project_code_modified": false
+}

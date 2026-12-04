@@ -1,0 +1,34 @@
+{
+  "plan_sha256": "4df3c924f5ca7700c944afa4e6b6b068dfb7f9297fc3f4d46a295c03e11bf0dc",
+  "approval_sha256": "5b53550e19a444ff4d2d722cad3de1c8a82192dc34be4e46e3a0e6cd503b4450",
+  "authorization": {
+    "Bootstrap": true,
+    "Crossing": false
+  },
+  "launch_budget": {
+    "Bootstrap": 1,
+    "Crossing": 0
+  },
+  "capacity": {
+    "passed": true,
+    "observed_free_bytes": {
+      "C:": 5892976640,
+      "D:": 69108051968
+    },
+    "required_free_bytes": {
+      "C:": 2147483648,
+      "D:": 1920263909
+    },
+    "deficits_bytes": {},
+    "package_already_staged": false,
+    "policy": {
+      "system_reserve_bytes": 2147483648,
+      "cache_budget_bytes": 1073741824,
+      "evidence_budget_bytes": 268435456
+    },
+    "policy_status": "Declared engineering headroom, not measured official minimum",
+    "staged_or_launched": false
+  },
+  "profile_created": false,
+  "staged_or_launched": false
+}

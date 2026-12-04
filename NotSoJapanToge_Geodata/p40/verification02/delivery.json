@@ -1,0 +1,45 @@
+{
+  "schema": "nsjt-p40-delivery/1",
+  "date_local": "2026-12-01",
+  "status": "Working partial artifacts; mandatory integrated-world gates Blocked",
+  "required_reports": {
+    "LANDSCAPE_DEFECT_AUDIT": true,
+    "GEOGRAPHIC_WORLD_MAPPING": true,
+    "REGIONAL_TERRAIN_GENERATION": true,
+    "SOURCE_BOUNDARY_INTEGRATION": true,
+    "ROAD_VISUAL_RESOURCES": true,
+    "RURAL_LAND_USE": true,
+    "PROCEDURAL_VEGETATION": true,
+    "TERRAIN_LOD_AND_PERFORMANCE": true,
+    "INTEGRATED_WORLD_IMPLEMENTATION": true,
+    "VERIFICATION": true
+  },
+  "reports_sha256": {
+    "P4_0_GEOGRAPHIC_WORLD_MAPPING.md": "9d6423877507c2d4d3f13fb61db89dfc5eff9909d581eb5c8e2723568994ec5e",
+    "P4_0_INTEGRATED_WORLD_IMPLEMENTATION.md": "801a3882e4ca3a354c521ab2b3adc3714b565958c3d37c84595f8020ffe144a7",
+    "P4_0_LANDSCAPE_DEFECT_AUDIT.md": "741b529c0ac35ec28b5484d9d44faa640d520acd1918008a17f97bb196e07e11",
+    "P4_0_PROCEDURAL_VEGETATION.md": "fa554907aed91a72d3ca04608ddc15003e85471ba11ad0c7d21c6c777a1d8868",
+    "P4_0_REGIONAL_TERRAIN_GENERATION.md": "820e04568de71fa66df4dd6393b1cf66f6c5d364dab053715836df23b1731af3",
+    "P4_0_ROAD_VISUAL_RESOURCES.md": "78d0d759266c6a73e0be53de4e71c7c85a16d8ab4b910da319b4307ec9f14782",
+    "P4_0_RURAL_LAND_USE.md": "eabf3b2b2e6058c42298280e7fc1ed7dd8835205c1f674fd15c51283baebf1ce",
+    "P4_0_SOURCE_BOUNDARY_INTEGRATION.md": "6f984f8b3cfb17b1e602eea06b30bd925131b3395ade8f292db6121d7b22884a",
+    "P4_0_TERRAIN_LOD_AND_PERFORMANCE.md": "d544006a3c311bd690fca8926eb838d9c1dea78a3e982a4439672d5490dc3a27",
+    "P4_0_VERIFICATION.md": "d85ea499bf9a907b6d2f78a89491f507136d7df3b47e5d79e6a595336d919c75"
+  },
+  "artifact_directories": [
+    "context01",
+    "audit01",
+    "terrain02",
+    "environment02",
+    "road_visual01",
+    "canonical_overlay04",
+    "previews03",
+    "source_conflicts02",
+    "verification02",
+    "independent_overlay_qa04"
+  ],
+  "runtime_proposal_created": false,
+  "staged": false,
+  "launched": false,
+  "deleted": false
+}

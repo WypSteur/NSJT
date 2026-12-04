@@ -1,0 +1,20 @@
+test_consistent_inward_shell_retains_explicit_orientation (test_p40r4_infrastructure.FiniteInfrastructureTests.test_consistent_inward_shell_retains_explicit_orientation) ... ok
+test_duplicate_faces_and_crossing_shells_rejected (test_p40r4_infrastructure.FiniteInfrastructureTests.test_duplicate_faces_and_crossing_shells_rejected) ... ok
+test_foundation_soil_positive_is_finite_and_road_clear (test_p40r4_infrastructure.FiniteInfrastructureTests.test_foundation_soil_positive_is_finite_and_road_clear) ... ok
+test_interior_road_prism_hit_without_vertex_hit (test_p40r4_infrastructure.FiniteInfrastructureTests.test_interior_road_prism_hit_without_vertex_hit) ... ok
+test_missing_face_is_not_solid (test_p40r4_infrastructure.FiniteInfrastructureTests.test_missing_face_is_not_solid) ... ok
+test_no_role_or_access_evidence_never_vacuously_passes (test_p40r4_infrastructure.FiniteInfrastructureTests.test_no_role_or_access_evidence_never_vacuously_passes) ... ok
+test_nonconvex_shell_actual_topology_not_convex_hull (test_p40r4_infrastructure.FiniteInfrastructureTests.test_nonconvex_shell_actual_topology_not_convex_hull) ... ok
+test_nonfinite_and_misbound_report_rejected (test_p40r4_infrastructure.FiniteInfrastructureTests.test_nonfinite_and_misbound_report_rejected) ... ok
+test_open_duplicate_and_transverse_support_require_correction (test_p40r4_infrastructure.FiniteInfrastructureTests.test_open_duplicate_and_transverse_support_require_correction) ... ok
+test_remote_self_contact_is_not_waived_inside_local_patch (test_p40r4_infrastructure.FiniteInfrastructureTests.test_remote_self_contact_is_not_waived_inside_local_patch) ... ok
+test_reverse_one_face_rejects_orientation (test_p40r4_infrastructure.FiniteInfrastructureTests.test_reverse_one_face_rejects_orientation) ... ok
+test_top_cap_loss_or_road_obstruction_is_not_foundation (test_p40r4_infrastructure.FiniteInfrastructureTests.test_top_cap_loss_or_road_obstruction_is_not_foundation) ... ok
+test_actual_cap_base_patches_replay_against_real_road_surfaces (test_p40r4_infrastructure.RetainedInfrastructureTests.test_actual_cap_base_patches_replay_against_real_road_surfaces) ... ok
+test_actual_nonconvex_components_are_not_global_solids (test_p40r4_infrastructure.RetainedInfrastructureTests.test_actual_nonconvex_components_are_not_global_solids) ... ok
+test_retained_all_pair_dispositions_and_clearly_bounded_foundations (test_p40r4_infrastructure.RetainedInfrastructureTests.test_retained_all_pair_dispositions_and_clearly_bounded_foundations) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 3.247s
+
+OK

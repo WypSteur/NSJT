@@ -1,0 +1,690 @@
+[
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 5.0,
+    "end_m": [
+      -8381.94412806787,
+      5039.208957849137,
+      -5.0
+    ],
+    "finite_distance_m": 5.000000000000001,
+    "finite_hit": true,
+    "finite_native_difference": false,
+    "gameengine": [
+      {
+        "hit": true,
+        "method": "game_collision",
+        "native_scalar_fields": {
+          "dist": 5
+        },
+        "point_error_m": 0.00020955525471468415
+      },
+      {
+        "hit": true,
+        "method": "game_render",
+        "native_scalar_fields": {
+          "dist": 5
+        },
+        "point_error_m": 0.00020955525471468415
+      }
+    ],
+    "id": "akina_inside",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 5,
+    "start_m": [
+      -8381.94412806787,
+      5039.208957849137,
+      5.0
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 5.0,
+    "end_m": [
+      -8388.652084206298,
+      3249.221847567304,
+      -5.0
+    ],
+    "finite_distance_m": 5.000000000000001,
+    "finite_hit": true,
+    "finite_native_difference": false,
+    "gameengine": [
+      {
+        "hit": true,
+        "method": "game_collision",
+        "native_scalar_fields": {
+          "dist": 5
+        },
+        "point_error_m": 0.0002705155118230059
+      },
+      {
+        "hit": true,
+        "method": "game_render",
+        "native_scalar_fields": {
+          "dist": 5
+        },
+        "point_error_m": 0.0002705155118230059
+      }
+    ],
+    "id": "akina_edge_inside",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 5,
+    "start_m": [
+      -8388.652084206298,
+      3249.221847567304,
+      5.0
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 5.0,
+    "end_m": [
+      -8388.667074055104,
+      3245.2218756543484,
+      -5.0
+    ],
+    "finite_distance_m": 10.0,
+    "finite_hit": false,
+    "finite_native_difference": true,
+    "gameengine": [
+      {
+        "hit": false,
+        "method": "game_collision",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      },
+      {
+        "hit": false,
+        "method": "game_render",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      }
+    ],
+    "id": "akina_outside",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 5,
+    "start_m": [
+      -8388.667074055104,
+      3245.2218756543484,
+      5.0
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 5.0,
+    "end_m": [
+      -9982.369434503511,
+      6836.5260662276305,
+      -5.0
+    ],
+    "finite_distance_m": 5.000000000000001,
+    "finite_hit": true,
+    "finite_native_difference": false,
+    "gameengine": [
+      {
+        "hit": true,
+        "method": "game_collision",
+        "native_scalar_fields": {
+          "dist": 5
+        },
+        "point_error_m": 0.0003485023637863427
+      },
+      {
+        "hit": true,
+        "method": "game_render",
+        "native_scalar_fields": {
+          "dist": 5
+        },
+        "point_error_m": 0.0003485023637863427
+      }
+    ],
+    "id": "akina_rotated_only",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 5,
+    "start_m": [
+      -9982.369434503511,
+      6836.5260662276305,
+      5.0
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 5.0,
+    "end_m": [
+      -7313.444059682901,
+      6829.858227919514,
+      -5.0
+    ],
+    "finite_distance_m": 10.0,
+    "finite_hit": false,
+    "finite_native_difference": true,
+    "gameengine": [
+      {
+        "hit": false,
+        "method": "game_collision",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      },
+      {
+        "hit": false,
+        "method": "game_render",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      }
+    ],
+    "id": "akina_unrotated_only",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 5,
+    "start_m": [
+      -7313.444059682901,
+      6829.858227919514,
+      5.0
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 4.9999882085910485,
+    "end_m": [
+      -835.3376252013037,
+      7662.76979961857,
+      528.008350025001
+    ],
+    "finite_distance_m": 4.9999882085910485,
+    "finite_hit": true,
+    "finite_native_difference": false,
+    "gameengine": [
+      {
+        "hit": true,
+        "method": "game_collision",
+        "native_scalar_fields": {
+          "dist": 5
+        },
+        "point_error_m": 0.0002209401146435697
+      },
+      {
+        "hit": true,
+        "method": "game_render",
+        "native_scalar_fields": {
+          "dist": 5
+        },
+        "point_error_m": 0.0002209401146435697
+      }
+    ],
+    "id": "akagi_inside",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 5,
+    "start_m": [
+      -835.3376252013037,
+      7662.76979961857,
+      538.008350025001
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 4.9999882085910485,
+    "end_m": [
+      -857.8599358642126,
+      5872.911817215198,
+      528.008350025001
+    ],
+    "finite_distance_m": 4.9999882085910485,
+    "finite_hit": true,
+    "finite_native_difference": false,
+    "gameengine": [
+      {
+        "hit": true,
+        "method": "game_collision",
+        "native_scalar_fields": {
+          "dist": 5
+        },
+        "point_error_m": 0.00019646107669675782
+      },
+      {
+        "hit": true,
+        "method": "game_render",
+        "native_scalar_fields": {
+          "dist": 5
+        },
+        "point_error_m": 0.00019646107669675782
+      }
+    ],
+    "id": "akagi_edge_inside",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 5,
+    "start_m": [
+      -857.8599358642126,
+      5872.911817215198,
+      538.008350025001
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 10.0,
+    "end_m": [
+      -857.9102650590704,
+      5868.912133856214,
+      528.008350025001
+    ],
+    "finite_distance_m": 10.0,
+    "finite_hit": false,
+    "finite_native_difference": false,
+    "gameengine": [
+      {
+        "hit": false,
+        "method": "game_collision",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      },
+      {
+        "hit": false,
+        "method": "game_render",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      }
+    ],
+    "id": "akagi_outside",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 10,
+    "start_m": [
+      -857.9102650590704,
+      5868.912133856214,
+      538.008350025001
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 4.9999882085910485,
+    "end_m": [
+      -2427.3345133510393,
+      9472.712015827903,
+      528.008350025001
+    ],
+    "finite_distance_m": 4.9999882085910485,
+    "finite_hit": true,
+    "finite_native_difference": false,
+    "gameengine": [
+      {
+        "hit": true,
+        "method": "game_collision",
+        "native_scalar_fields": {
+          "dist": 5
+        },
+        "point_error_m": 0.00010960048910086916
+      },
+      {
+        "hit": true,
+        "method": "game_render",
+        "native_scalar_fields": {
+          "dist": 5
+        },
+        "point_error_m": 0.00010960048910086916
+      }
+    ],
+    "id": "akagi_rotated_only",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 5,
+    "start_m": [
+      -2427.3345133510393,
+      9472.712015827903,
+      538.008350025001
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 10.0,
+    "end_m": [
+      196.6102070236193,
+      9450.700338065151,
+      528.008350025001
+    ],
+    "finite_distance_m": 10.0,
+    "finite_hit": false,
+    "finite_native_difference": false,
+    "gameengine": [
+      {
+        "hit": false,
+        "method": "game_collision",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      },
+      {
+        "hit": false,
+        "method": "game_render",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      }
+    ],
+    "id": "akagi_unrotated_only",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 10,
+    "start_m": [
+      196.6102070236193,
+      9450.700338065151,
+      538.008350025001
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 5.0,
+    "end_m": [
+      10000,
+      -10000,
+      95
+    ],
+    "finite_distance_m": 5.0,
+    "finite_hit": true,
+    "finite_native_difference": false,
+    "gameengine": [
+      {
+        "hit": true,
+        "method": "game_collision",
+        "native_scalar_fields": {
+          "dist": 5
+        },
+        "point_error_m": 0.0
+      },
+      {
+        "hit": true,
+        "method": "game_render",
+        "native_scalar_fields": {
+          "dist": 5
+        },
+        "point_error_m": 0.0
+      }
+    ],
+    "id": "independent_positive_control",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 5,
+    "start_m": [
+      10000,
+      -10000,
+      105
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 10.0,
+    "end_m": [
+      10010,
+      -10000,
+      95
+    ],
+    "finite_distance_m": 10.0,
+    "finite_hit": false,
+    "finite_native_difference": false,
+    "gameengine": [
+      {
+        "hit": false,
+        "method": "game_collision",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      },
+      {
+        "hit": false,
+        "method": "game_render",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      }
+    ],
+    "id": "independent_negative_control",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 10,
+    "start_m": [
+      10010,
+      -10000,
+      105
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 5.0,
+    "end_m": [
+      10000,
+      -10000,
+      -5
+    ],
+    "finite_distance_m": 10.0,
+    "finite_hit": false,
+    "finite_native_difference": true,
+    "gameengine": [
+      {
+        "hit": false,
+        "method": "game_collision",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      },
+      {
+        "hit": false,
+        "method": "game_render",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      }
+    ],
+    "id": "zero_far_a",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 5,
+    "start_m": [
+      10000,
+      -10000,
+      5
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 5.0,
+    "end_m": [
+      -20000,
+      -20000,
+      -5
+    ],
+    "finite_distance_m": 10.0,
+    "finite_hit": false,
+    "finite_native_difference": true,
+    "gameengine": [
+      {
+        "hit": false,
+        "method": "game_collision",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      },
+      {
+        "hit": false,
+        "method": "game_render",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      }
+    ],
+    "id": "zero_far_b",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 5,
+    "start_m": [
+      -20000,
+      -20000,
+      5
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 10.0,
+    "end_m": [
+      10000,
+      -10000,
+      528.008350025001
+    ],
+    "finite_distance_m": 10.0,
+    "finite_hit": false,
+    "finite_native_difference": false,
+    "gameengine": [
+      {
+        "hit": false,
+        "method": "game_collision",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      },
+      {
+        "hit": false,
+        "method": "game_render",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      }
+    ],
+    "id": "elevated_far",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 10,
+    "start_m": [
+      10000,
+      -10000,
+      538.008350025001
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 10.0,
+    "end_m": [
+      10000,
+      -10000,
+      5
+    ],
+    "finite_distance_m": 10.0,
+    "finite_hit": false,
+    "finite_native_difference": false,
+    "gameengine": [
+      {
+        "hit": false,
+        "method": "game_collision",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      },
+      {
+        "hit": false,
+        "method": "game_render",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      }
+    ],
+    "id": "zero_above_only",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 10,
+    "start_m": [
+      10000,
+      -10000,
+      15
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 10.0,
+    "end_m": [
+      10000,
+      -10000,
+      -15
+    ],
+    "finite_distance_m": 10.0,
+    "finite_hit": false,
+    "finite_native_difference": false,
+    "gameengine": [
+      {
+        "hit": false,
+        "method": "game_collision",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      },
+      {
+        "hit": false,
+        "method": "game_render",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      }
+    ],
+    "id": "zero_below_only",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 10,
+    "start_m": [
+      10000,
+      -10000,
+      -5
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 10.0,
+    "end_m": [
+      -8388.667074055104,
+      3245.2218756543484,
+      5.0
+    ],
+    "finite_distance_m": 10.0,
+    "finite_hit": false,
+    "finite_native_difference": false,
+    "gameengine": [
+      {
+        "hit": false,
+        "method": "game_collision",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      },
+      {
+        "hit": false,
+        "method": "game_render",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      }
+    ],
+    "id": "akina_outside_reverse",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 10,
+    "start_m": [
+      -8388.667074055104,
+      3245.2218756543484,
+      -5.0
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 10.0,
+    "end_m": [
+      -7313.444059682901,
+      6829.858227919514,
+      5.0
+    ],
+    "finite_distance_m": 10.0,
+    "finite_hit": false,
+    "finite_native_difference": false,
+    "gameengine": [
+      {
+        "hit": false,
+        "method": "game_collision",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      },
+      {
+        "hit": false,
+        "method": "game_render",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      }
+    ],
+    "id": "akina_unrotated_only_reverse",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 10,
+    "start_m": [
+      -7313.444059682901,
+      6829.858227919514,
+      -5.0
+    ]
+  },
+  {
+    "empirical_finite_plus_downward_zero_distance_m": 10.0,
+    "end_m": [
+      10000,
+      -10000,
+      5
+    ],
+    "finite_distance_m": 10.0,
+    "finite_hit": false,
+    "finite_native_difference": false,
+    "gameengine": [
+      {
+        "hit": false,
+        "method": "game_collision",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      },
+      {
+        "hit": false,
+        "method": "game_render",
+        "native_scalar_fields": null,
+        "point_error_m": null
+      }
+    ],
+    "id": "zero_far_a_reverse",
+    "native_hit_identity": "Unknown; only dist observed as additional scalar field",
+    "physics_distance_m": 10,
+    "start_m": [
+      10000,
+      -10000,
+      -5
+    ]
+  }
+]

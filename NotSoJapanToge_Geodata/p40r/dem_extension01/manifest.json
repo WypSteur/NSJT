@@ -1,0 +1,123 @@
+{
+  "attribution": "Geospatial Information Authority of Japan; gap extension and gameplay processing by Not so Japan Toge",
+  "gap_report_sha256": "da3c7a479d4946bf3b0a6d3df12167119abc38d2c1cc8fefceb9e97ff96377aa",
+  "native_evidence": false,
+  "new_raster": "D:\\NotSoJapanToge_Geodata\\p40r\\dem_extension01\\dem_extended.tif",
+  "new_sha256": "5741f9f038dcb72a964945c427701e39b9fae0ddb041177f360f140d7fadc30e",
+  "old_finite_pixels_preserved": true,
+  "old_raster_unchanged": true,
+  "original_raster": "D:\\NotSoJapanToge_Geodata\\p32\\processed\\dem_gsi_mercator.tif",
+  "original_sha256": "5c24bec5a97d8d801455ab2aab446f0be9702a06a459ccf592415a4c17e7e1f1",
+  "schema": "nsjt-p40r-bounded-dem-extension/1",
+  "source_catalog": "https://maps.gsi.go.jp/development/ichiran.html",
+  "source_specification": "https://maps.gsi.go.jp/development/demtile.html",
+  "terms": "https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html",
+  "tiles": [
+    {
+      "layers": [
+        {
+          "downloaded_utc": "2026-12-01T13:54:31.434569+00:00",
+          "file": "D:\\NotSoJapanToge_Geodata\\p40r\\dem_extension01\\raw\\dem5a_png_14_14507_6401.png",
+          "headers": {
+            "Accept-Ranges": "bytes",
+            "Connection": "close",
+            "Content-Length": "109316",
+            "Content-Type": "image/png",
+            "Date": "Tue, 01 Dec 2026 13:54:31 GMT",
+            "ETag": "\"7776472bcfda6c9c99d5c6659da48519\"",
+            "Last-Modified": "Mon, 30 Mar 2026 01:07:02 GMT",
+            "Server": "AmazonS3",
+            "Strict-Transport-Security": "max-age=31536000",
+            "Vary": "Origin",
+            "Via": "1.1 c6920b640959f9781bbe537dfe34774a.cloudfront.net (CloudFront)",
+            "X-Amz-Cf-Id": "bk6mwIeD_VkRu0ToJU0ygaXktNeJ5cOymOdjyxB5VIl43lWVr3K2bg==",
+            "X-Amz-Cf-Pop": "MRS53-P4",
+            "X-Cache": "Miss from cloudfront",
+            "X-Content-Type-Options": "nosniff",
+            "X-XSS-Protection": "1",
+            "x-amz-server-side-encryption": "AES256"
+          },
+          "reused": false,
+          "sha256": "ec75c9814b431c262d8f88ab4d1eab079261273ec48b3df80cd509823beefce5",
+          "size": 109316,
+          "status": 200,
+          "url": "https://cyberjapandata.gsi.go.jp/xyz/dem5a_png/14/14507/6401.png"
+        }
+      ],
+      "nodata_pixels": 0,
+      "tile": [
+        14507,
+        6401
+      ]
+    },
+    {
+      "layers": [
+        {
+          "downloaded_utc": "2026-12-01T13:54:32.468966+00:00",
+          "file": "D:\\NotSoJapanToge_Geodata\\p40r\\dem_extension01\\raw\\dem5a_png_14_14524_6415.png",
+          "headers": {
+            "Accept-Ranges": "bytes",
+            "Connection": "close",
+            "Content-Length": "60850",
+            "Content-Type": "image/png",
+            "Date": "Tue, 01 Dec 2026 13:54:32 GMT",
+            "ETag": "\"8eaa169da41ce04b09b87934fd103b09\"",
+            "Last-Modified": "Mon, 30 Mar 2026 01:07:47 GMT",
+            "Server": "AmazonS3",
+            "Strict-Transport-Security": "max-age=31536000",
+            "Vary": "Origin",
+            "Via": "1.1 c6dc99c2efb81cf9b716e49965443706.cloudfront.net (CloudFront)",
+            "X-Amz-Cf-Id": "U-20WERA4jowlWzw4KP9oxFGHZh9izIg9dF384cbNfbIZiCWzNms6Q==",
+            "X-Amz-Cf-Pop": "MRS53-P4",
+            "X-Cache": "Miss from cloudfront",
+            "X-Content-Type-Options": "nosniff",
+            "X-XSS-Protection": "1",
+            "x-amz-server-side-encryption": "AES256"
+          },
+          "reused": false,
+          "sha256": "4146f6dc3b64599144a878e9645e861af9e89b3cf391507ae848b716848e87a3",
+          "size": 60850,
+          "status": 200,
+          "url": "https://cyberjapandata.gsi.go.jp/xyz/dem5a_png/14/14524/6415.png"
+        },
+        {
+          "status": 404,
+          "url": "https://cyberjapandata.gsi.go.jp/xyz/dem5b_png/14/14524/6415.png"
+        },
+        {
+          "downloaded_utc": "2026-12-01T13:54:34.294050+00:00",
+          "file": "D:\\NotSoJapanToge_Geodata\\p40r\\dem_extension01\\raw\\dem_png_14_14524_6415.png",
+          "headers": {
+            "Accept-Ranges": "bytes",
+            "Connection": "close",
+            "Content-Length": "25865",
+            "Content-Type": "image/png",
+            "Date": "Tue, 01 Dec 2026 13:54:34 GMT",
+            "ETag": "\"0397f87d36cc2b30f77e2bf29c291e8b\"",
+            "Last-Modified": "Thu, 26 Mar 2026 00:48:55 GMT",
+            "Server": "AmazonS3",
+            "Strict-Transport-Security": "max-age=31536000",
+            "Vary": "Origin",
+            "Via": "1.1 3d037a97a9d76fb28d6e019de198c44c.cloudfront.net (CloudFront)",
+            "X-Amz-Cf-Id": "5i_2KyD7nWfgTfXoiVXThk2XP5FZA3NM3oy-WlbOmB6ZlEVU1h2-GQ==",
+            "X-Amz-Cf-Pop": "MRS53-P4",
+            "X-Cache": "Miss from cloudfront",
+            "X-Content-Type-Options": "nosniff",
+            "X-XSS-Protection": "1",
+            "x-amz-server-side-encryption": "AES256"
+          },
+          "reused": false,
+          "sha256": "6a96c2807eddaf5c388b8aad6d91dfd7eaed113ab5b2e3bc4998a3e31cb61d87",
+          "size": 25865,
+          "status": 200,
+          "url": "https://cyberjapandata.gsi.go.jp/xyz/dem_png/14/14524/6415.png"
+        }
+      ],
+      "nodata_pixels": 0,
+      "tile": [
+        14524,
+        6415
+      ]
+    }
+  ]
+}

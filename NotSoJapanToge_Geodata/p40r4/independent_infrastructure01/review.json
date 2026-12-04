@@ -1,0 +1,339 @@
+{
+  "author_tests_replay": {
+    "errors": 0,
+    "failures": 0,
+    "log_sha256": "68c714921d2d1571e97c047404ece2c137bf442b41f5527de4edd67419f03ca0",
+    "tests": 15
+  },
+  "evidence_hashes": {
+    "D:\\NotSoJapanToge_Geodata\\p40r3\\source_collision_owner01\\geometry.npz": "690003ce8468418f9eeb05ac27ef4092166903d76a11b576076b2fb7afaec4b9",
+    "D:\\NotSoJapanToge_Geodata\\p40r4\\infrastructure03\\components.json": "f4d3d3dec9b4158c282444f4e64685713b81e75729b00a8b6c7fa32f7392a528",
+    "D:\\NotSoJapanToge_Geodata\\p40r4\\infrastructure03\\contacts.json": "007e2e3b21aa290de6f958a5d322e40b834f3b3d9e8af578e542728f297ed458",
+    "D:\\NotSoJapanToge_Geodata\\p40r4\\infrastructure03\\review.json": "4171cacc3c7c00e2b87bfcb65d66b3f3fa7488354619b3c793aebe41a6856500",
+    "tests\\test_p40r4_infrastructure.py": "f0b046adca7b6e58ce574180e8d4354970bb583a6fc95d1d07db3681fac1bab5",
+    "tools\\p40r4_infrastructure.py": "63eae4f5910cf6f00ac580ebe79df7df99be913d7b860f6f55647e2b6b108104"
+  },
+  "off_road_access_limit": "Source barrier cap remains exposed; no new collider, blanket solid exemption or generalized solid winding test. Full off-road accessibility and native physical contact remain Unknown.",
+  "original_and_author_files_changed": false,
+  "qualified_contact_pairs_independently_requeried": 824,
+  "review_code_sha256": "bbbff678b7f734a70c6177ee135c62ec3bbf4415f94b875d8e7a86f493ed6cff",
+  "review_status": "Passed within exact retained two-component local policy scope",
+  "reviews": [
+    {
+      "actual_generated_facets": 315,
+      "actual_pair_classes": {
+        "transverse interior/interior crossing": 327
+      },
+      "actual_source_facets": 60,
+      "affected_projected_area_m2": 0.7581502224099077,
+      "all_recorded_source_self_contacts_excluded": [
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"Point\",\"coordinates\":[-7601.196386602861,2071.647885386172]}",
+          "distance_to_affected_top_footprint_m": 10.788793076656313,
+          "faces": [
+            29,
+            32
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"Point\",\"coordinates\":[-7601.196386602861,2071.647885386172]}",
+          "distance_to_affected_top_footprint_m": 10.788793076656313,
+          "faces": [
+            29,
+            43
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"Point\",\"coordinates\":[-7604.225608666306,2072.0788641448935]}",
+          "distance_to_affected_top_footprint_m": 8.096788143023005,
+          "faces": [
+            30,
+            32
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"Point\",\"coordinates\":[-7604.225608666306,2072.0788641448935]}",
+          "distance_to_affected_top_footprint_m": 8.096788143023005,
+          "faces": [
+            30,
+            43
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"LineString\",\"coordinates\":[[-7601.196386602861,2071.647885386172],[-7601.035053736411,2071.8393952181077]]}",
+          "distance_to_affected_top_footprint_m": 10.788793076656313,
+          "faces": [
+            31,
+            36
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"LineString\",\"coordinates\":[[-7604.225608666306,2072.0788641448935],[-7601.035053736411,2071.8393952181077]]}",
+          "distance_to_affected_top_footprint_m": 8.096788143023005,
+          "faces": [
+            31,
+            40
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"Point\",\"coordinates\":[-7601.196386602861,2071.647885386172]}",
+          "distance_to_affected_top_footprint_m": 10.788793076656313,
+          "faces": [
+            32,
+            36
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"Point\",\"coordinates\":[-7604.225608666306,2072.0788641448935]}",
+          "distance_to_affected_top_footprint_m": 8.096788143023005,
+          "faces": [
+            32,
+            40
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"LineString\",\"coordinates\":[[-7601.196386602861,2071.647885386172],[-7600.729418237576,2071.581448049385]]}",
+          "distance_to_affected_top_footprint_m": 10.788793076656313,
+          "faces": [
+            34,
+            43
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"LineString\",\"coordinates\":[[-7610.188341484609,2072.927204456299],[-7604.225608666306,2072.0788641448935]]}",
+          "distance_to_affected_top_footprint_m": 4.4928930820953,
+          "faces": [
+            42,
+            43
+          ]
+        }
+      ],
+      "cap_base_footprint_difference_m2": 0.0,
+      "component": "p24_akina_2ad2b3a425b128266a0d:component:13100",
+      "global_source_solid_remains_unqualified": true,
+      "independent_source_all_triangle_pairs_tested": 327,
+      "independent_source_self_intersection_pairs": [
+        [
+          29,
+          32
+        ],
+        [
+          29,
+          43
+        ],
+        [
+          30,
+          32
+        ],
+        [
+          30,
+          43
+        ],
+        [
+          31,
+          36
+        ],
+        [
+          31,
+          40
+        ],
+        [
+          32,
+          36
+        ],
+        [
+          32,
+          40
+        ],
+        [
+          34,
+          43
+        ],
+        [
+          42,
+          43
+        ]
+      ],
+      "maximum_soil_above_lower_shell_m": 0.6628441931344469,
+      "minimum_exposed_cap_m": 1.3371558068655531,
+      "qualified_contact_pairs_requeried": 327,
+      "road_interior_overlap_cells_examined": 0,
+      "road_prism_conflicts": [],
+      "source_cap_base_thickness_range_m": [
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "actual_generated_facets": 492,
+      "actual_pair_classes": {
+        "transverse interior/interior crossing": 497
+      },
+      "actual_source_facets": 244,
+      "affected_projected_area_m2": 5.1636869420826415,
+      "all_recorded_source_self_contacts_excluded": [
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"LineString\",\"coordinates\":[[-7661.793038446883,2054.0998825911665],[-7661.789715910973,2054.0999463968733]]}",
+          "distance_to_affected_top_footprint_m": 13.922685723119637,
+          "faces": [
+            47,
+            53
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"LineString\",\"coordinates\":[[-7661.827921778908,2054.2164904493834],[-7661.785493696471,2054.087066857284]]}",
+          "distance_to_affected_top_footprint_m": 13.918510200044606,
+          "faces": [
+            48,
+            55
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"LineString\",\"coordinates\":[[-7661.789715910973,2054.0999463968733],[-7661.785493696471,2054.087066857284]]}",
+          "distance_to_affected_top_footprint_m": 13.918510200044606,
+          "faces": [
+            48,
+            58
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"Point\",\"coordinates\":[-7661.789715910973,2054.0999463968733]}",
+          "distance_to_affected_top_footprint_m": 13.922685723119637,
+          "faces": [
+            48,
+            57
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"LineString\",\"coordinates\":[[-7662.207991293685,2054.0919138707773],[-7661.793038446883,2054.0998825911665]]}",
+          "distance_to_affected_top_footprint_m": 13.926008444166744,
+          "faces": [
+            50,
+            53
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"Point\",\"coordinates\":[-7661.789715910973,2054.0999463968733]}",
+          "distance_to_affected_top_footprint_m": 13.922685723119637,
+          "faces": [
+            52,
+            53
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"Point\",\"coordinates\":[-7661.789715910973,2054.0999463968733]}",
+          "distance_to_affected_top_footprint_m": 13.922685723119637,
+          "faces": [
+            52,
+            57
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"Point\",\"coordinates\":[-7658.957971638382,2054.1543269813083]}",
+          "distance_to_affected_top_footprint_m": 11.090876800671179,
+          "faces": [
+            53,
+            60
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"Point\",\"coordinates\":[-7658.957971638382,2054.1543269813083]}",
+          "distance_to_affected_top_footprint_m": 11.090876800671179,
+          "faces": [
+            53,
+            56
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"LineString\",\"coordinates\":[[-7662.207991293685,2054.0919138707773],[-7658.957971638382,2054.1543269813083]]}",
+          "distance_to_affected_top_footprint_m": 11.090876800671179,
+          "faces": [
+            53,
+            54
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"LineString\",\"coordinates\":[[-7658.957971638382,2054.1543269813083],[-7649.171960202318,2053.94236078688]]}",
+          "distance_to_affected_top_footprint_m": 1.3203392727035572,
+          "faces": [
+            56,
+            58
+          ]
+        },
+        {
+          "actual_projected_contact_geometry": "{\"type\":\"Point\",\"coordinates\":[-7658.957971638382,2054.1543269813083]}",
+          "distance_to_affected_top_footprint_m": 11.090876800671179,
+          "faces": [
+            56,
+            57
+          ]
+        }
+      ],
+      "cap_base_footprint_difference_m2": 0.0,
+      "component": "p24_akina_2ad2b3a425b128266a0d:component:13160",
+      "global_source_solid_remains_unqualified": true,
+      "independent_source_all_triangle_pairs_tested": 497,
+      "independent_source_self_intersection_pairs": [
+        [
+          47,
+          53
+        ],
+        [
+          48,
+          55
+        ],
+        [
+          48,
+          57
+        ],
+        [
+          48,
+          58
+        ],
+        [
+          50,
+          53
+        ],
+        [
+          52,
+          53
+        ],
+        [
+          52,
+          57
+        ],
+        [
+          53,
+          54
+        ],
+        [
+          53,
+          56
+        ],
+        [
+          53,
+          60
+        ],
+        [
+          56,
+          57
+        ],
+        [
+          56,
+          58
+        ]
+      ],
+      "maximum_soil_above_lower_shell_m": 0.9608927648755525,
+      "minimum_exposed_cap_m": 1.0391072351244475,
+      "qualified_contact_pairs_requeried": 497,
+      "road_interior_overlap_cells_examined": 0,
+      "road_prism_conflicts": [],
+      "source_cap_base_thickness_range_m": [
+        2.0,
+        2.0
+      ]
+    }
+  ],
+  "schema": "nsjt-p40r4-independent-infrastructure-review/1",
+  "whole_candidate_status": "Blocked; this review does not qualify crossing02 or the744 other unresolved infrastructure extents"
+}

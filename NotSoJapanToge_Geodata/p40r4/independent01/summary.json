@@ -1,0 +1,21 @@
+{
+  "schema": "nsjt-p40r4-local-qa-summary/1",
+  "junction": "Finite exterior wedge removed and actual output compared; localconstruction Passed. All other multi-sheetedges retained, no universalincidencewaiver.",
+  "source_wall_function": "Six actual original soko facets arefinite25mverticalsheets. No replacementcliffscreated.",
+  "lowercliff": "Wall45851/45853upperedges lackexactsourceupperneighbor. Originalground19nearby distances0.000059\u20130.005454m sampled; continuousfullgapbound notestablished. Generatedupperrim14freeedges fullycoveredwithin1e-7m, otherportions retainmmresidual. Not a25mopenheightgap.",
+  "sample1822": "Required seam is localupper43757\u2192wall44439\u2192lower44742 interface. Two generatedfreeedges68569\u201368570and68570\u201368727 have interiornonzerogaps despite endpoint/sourcecoverage. No offsetsamplingwaiveradopted. Exactfiniteendcaps or local boundary reconstruction remainrequired.",
+  "tests": {
+    "passed": 11,
+    "log": "junction_tests01.txt"
+  },
+  "source_or_road_changed": false,
+  "native_ready": false,
+  "evidence_sha256": {
+    "junction_output_review.json": "1a7cf965b0033947b015492a75f9554744aa631c5d3a11189f0ef738c910e247",
+    "junction_tests01.txt": "3f3294a987b987a1974c92186051f0188341b886e82cdf881af27705a699ebc5",
+    "original_upper_rim_distances.json": "f2f6d09d0eb568a0ba4f9d487085bab45d0660d5ed897770802ad03d0d719532",
+    "sample1822_interface_distances.json": "e30c1b0a5f1f6004cf05840b694e660d94676bd31b150966fb3ca60b50cbbc7f",
+    "wall_finite_coverage.json": "de318ed22cfa61b31ee97f59aa77318f268389249577d7b06ee0dd3733387f02",
+    "wall_review.py": "19ed876d4109a17c4468c2cbc79eae1d464b71505971b6452b96c4bd97035bba"
+  }
+}

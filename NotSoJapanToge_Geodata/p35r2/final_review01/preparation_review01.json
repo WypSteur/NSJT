@@ -1,0 +1,345 @@
+{
+  "authorizations": {
+    "Bootstrap": false,
+    "Integrated": false
+  },
+  "blockers": [],
+  "check_count": 47,
+  "checks": [
+    {
+      "detail": null,
+      "passed": true,
+      "test": "frozen_review_receipt_exact"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "immutable_plan_equals_scope"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "authorizations_false"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "budgets_zero"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "no_approval_or_bootstrap_review"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "fresh_profile_absent"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "no_sessions_or_native_start_artifacts"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "all_destinations_absent"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "explicit_sourceaccepted_count"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "explicit_frozen_pin_count"
+    },
+    {
+      "detail": {
+        "count": 15
+      },
+      "passed": true,
+      "test": "sources_and_accepted_actual_hashes_unchanged"
+    },
+    {
+      "detail": {
+        "count": 150
+      },
+      "passed": true,
+      "test": "frozen_native_reference_actual_hashes_unchanged"
+    },
+    {
+      "detail": {
+        "count": 27
+      },
+      "passed": true,
+      "test": "code_actual_hashes_unchanged"
+    },
+    {
+      "detail": {
+        "count": 9
+      },
+      "passed": true,
+      "test": "preparation_pins_actual_hashes_unchanged"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "package_source_pin_matches"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "logger_source_pin_matches"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "contract_source_pin_matches"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "world_size_exact"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "package_identity_exact"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "executable_identity_exact"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "protected67_current_and_reference"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "protected67_actual_content_metadata_registry_unchanged"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "historical67_actual_zero_content_drift"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "history_report_actual_zero_drift"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "recorded_capacity_passed_unstaged"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "recorded_capacity_math_valid"
+    },
+    {
+      "detail": {
+        "deficits_bytes": {},
+        "observed_free_bytes": {
+          "C:": 7155105792,
+          "D:": 59506995200
+        },
+        "package_already_staged": false,
+        "passed": true,
+        "policy": {
+          "cache_budget_bytes": 1073741824,
+          "evidence_budget_bytes": 268435456,
+          "system_reserve_bytes": 2147483648
+        },
+        "policy_status": "Declared engineering headroom, not measured official minimum",
+        "required_free_bytes": {
+          "C:": 2147483648,
+          "D:": 1926209565
+        },
+        "staged_or_launched": false
+      },
+      "passed": true,
+      "test": "current_capacity_passed"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "saved_validate_only_output_exact"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "actual_readonly_preflight_passes_now"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "proposal_exact_profile"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "proposal_exact_evidence"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "proposal_exact_exe"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "proposal_exact_package_sha"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "proposal_exact_logger_sha"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "proposal_exact_contract_sha"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "proposal_exact_receipt_sha"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "proposal_camera_order_matches_frozen_contract"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "proposal_boundary_no_native_authority"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "proposal_boundary_bootstrap_review"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "proposal_boundary_conditional_integrated"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "proposal_boundary_no_retry"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "proposal_boundary_stop_marker"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "proposal_boundary_human_report"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "proposal_boundary_planar_contact_unknown"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "no_beamng_process"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "review_did_not_change_plan_or_qa"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "profile_and_sessions_still_absent"
+    }
+  ],
+  "current_capacity": {
+    "deficits_bytes": {},
+    "observed_free_bytes": {
+      "C:": 7155105792,
+      "D:": 59506995200
+    },
+    "package_already_staged": false,
+    "passed": true,
+    "policy": {
+      "cache_budget_bytes": 1073741824,
+      "evidence_budget_bytes": 268435456,
+      "system_reserve_bytes": 2147483648
+    },
+    "policy_status": "Declared engineering headroom, not measured official minimum",
+    "required_free_bytes": {
+      "C:": 2147483648,
+      "D:": 1926209565
+    },
+    "staged_or_launched": false
+  },
+  "frozen_pin_count": 150,
+  "inputs": [
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p35r2_runtime01\\plan.local.json",
+      "sha256": "2316910cf24f96d0cb78caf9331563822c913e193b34686e71ae9c6f7b249002"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p35r2_runtime01\\scope.local.json",
+      "sha256": "d198db81f9ff439429ec834924389267c16ab7b7543ca18e90fe5129ef47eee2"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p35r2_runtime01\\protected_reference.local.json",
+      "sha256": "8135bcd804842b9a4cf946fe82bf91a01c0e9f61fa9874bb748f26f596d12881"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p35r2_runtime01\\historical_protected_comparison.local.json",
+      "sha256": "4a2c74203a3df9e11c39d08e2389c721ce252f7b345a70ee3c88734e9c8a0ff0"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p35r2_runtime01\\capacity_preparation.local.json",
+      "sha256": "7bf5c818b3857b8e9d5726a4c378b24be9270809815b2c8b7f654b4dfe8fdd3d"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p35r2_runtime01\\bootstrap_validate_only.txt",
+      "sha256": "c147a9d281c83c3a424d64098e62aab0a88cbcb9661f0d047d4d3be3ef1a6295"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\P3_5R2_INTEGRATED_RUNTIME_PROPOSAL.md",
+      "sha256": "6679edb17849b243587eb6c2ceba2c17e0822ad01da61080422a93379ffd00e7"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p35r2\\runtime_qa01\\review.json",
+      "sha256": "fb065d435e55ce17fed6236410f4343f98f74ea7b6b9acedca8fc324c4619ab4"
+    }
+  ],
+  "launch_budget": {
+    "Bootstrap": 0,
+    "Integrated": 0
+  },
+  "profile_absent": true,
+  "protected_history_changed_added_removed": [
+    0,
+    0,
+    0
+  ],
+  "protected_reference_count": 67,
+  "runtime_qa_receipt_unchanged": "fb065d435e55ce17fed6236410f4343f98f74ea7b6b9acedca8fc324c4619ab4",
+  "schema": "nsjt-p35r2-preparation-review/1",
+  "scope": "Read-only exact prepared scope review; no native/staging/code changes",
+  "sessions_absent": true,
+  "source_accepted_count": 15,
+  "staged_or_launched": false,
+  "verdict": "Passed"
+}

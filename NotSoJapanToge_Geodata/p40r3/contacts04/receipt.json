@@ -1,0 +1,50 @@
+{
+  "consumer_count": 22,
+  "contact_pairs": 3913,
+  "coplanar": {
+    "conformed_parent_faces": 6,
+    "delegated_projected_area_m2": 0.5444627247725045,
+    "generated_triangles_after": 543632,
+    "generated_triangles_before": 543626,
+    "maximum_coordinate_snap_m": 0.0,
+    "maximum_plane_error_m": 3.263415198054168e-15,
+    "new_generated_vertices": 4,
+    "physics_owner": "Original declared source collider; native contact/ground-model behavior Unknown until test",
+    "render_area_after_m2": 42001488.57838621,
+    "render_area_before_m2": 42001488.57838621,
+    "schema": "nsjt-p40r2-source-collider-ownership/1",
+    "source_claims": [
+      {
+        "consumer": "p24_akina_e4e9712cbb408139ee92",
+        "declared_source_nodes": [
+          [
+            "base00",
+            "start01",
+            "node_a400"
+          ]
+        ],
+        "policy": "Exact actual original supporting collider owns only its coplanar overlap; generated render retained, generated collision removed. Native ground contact acceptance remains separate.",
+        "raw_claim_area_m2": 0.5444627247725045,
+        "shape": "/levels/not_so_japan_toge/art/canonical/mesh/13e7d1e0c84166a18a6453d5a76140fdd6c1b83afc6474e4c82e2c06d348b062.dae",
+        "source_collisionType": "Visible Mesh Final",
+        "source_facets": [
+          507
+        ],
+        "source_isRenderEnabled": false
+      }
+    ],
+    "source_owned_render_only_faces": 3,
+    "source_payload_changed": false,
+    "surface_coverage_preserved": true
+  },
+  "counts": {
+    "Boundary contact; not a positive-area/interior penetration": 1658,
+    "Requires exact source-owned area disposition": 1,
+    "Source-native same-facet contact segment": 2,
+    "Unresolved new contact extent": 2252
+  },
+  "input_geometry": "D:\\NotSoJapanToge_Geodata\\p40r2\\layered_ownership03\\unified_geometry.npz",
+  "input_geometry_sha256": "2e50a49ddc81be72edce51aaed6d7acbc014cb520ff45f6f425422cf6831dcd3",
+  "native_ready": false,
+  "remaining_gate": "New transverse extents and near-horizontal source floors need actual branch construction; no collision disabled to hide penetration."
+}

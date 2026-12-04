@@ -1,0 +1,73 @@
+{
+  "crossing_index": 2,
+  "generated": 0,
+  "native_ready": false,
+  "new_scope": "4m local longitudinal interval,11bearings\u00d77probegrades,384m reachcap,45degree actual triangle slope",
+  "original_source_changed": false,
+  "physical_road_changed": false,
+  "rejection_counts": {
+    "Actual triangle slope exceeds landscape profile": 1,
+    "No first actual outward3Dsource contact at every frozen road row": 76
+  },
+  "schema": "nsjt-p40r2-bounded-source-road-crossing/1",
+  "source_qualified_crossing": {
+    "height_difference_m": -9.147842818486424,
+    "interpretation": "Different Z at projected intersection; requires actual3Downership/contact/transition analysis, not a proven physical clash",
+    "protected_road_edge_z_m": 666.6938996240351,
+    "road_edge": 113,
+    "source_constraint": 671,
+    "source_provenance": {
+      "equivalent_provenance": [],
+      "facet_edge_index": 2,
+      "interval": [
+        7.594e-09,
+        0.999999994248
+      ],
+      "original_vertical_cliff_facets": [],
+      "ownership": "Geometric first vertical-ray interface, including original vertical cliff upper rims; not native active LOD selection",
+      "raw_constraint_index": 602,
+      "selection": "Actual facet edge on exposed projected-union contour, including closed-source silhouettes; source heights retained independently",
+      "source_consumer": {
+        "boundary_segments": 216,
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/526ebf2a96e1e07046c8d85daf25991189d7c0dd629b86e46cf8e5abfaec97d7.dae",
+        "id": "p24_akina_fadba82c27312994c3e3",
+        "projection_area_m2": 1288988.0143004432,
+        "source_names": [
+          "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_04_4a7d2283_4f31a85d.dae"
+        ],
+        "stage": "akina",
+        "status": "Actual source-equivalent packaged triangle projection; all declared LOD instances conservatively retained",
+        "triangles": 2534
+      },
+      "source_facet_index": 32893,
+      "upward_facet_normals": [
+        [
+          0.10827231824114655,
+          0.191348103619404,
+          0.9755321667397472
+        ],
+        [
+          0.10827231824114655,
+          0.191348103619404,
+          0.9755321667397472
+        ],
+        [
+          0.10827231824114655,
+          0.191348103619404,
+          0.9755321667397472
+        ]
+      ],
+      "vertical_ray_source_facets": [
+        32893,
+        32893,
+        32893
+      ]
+    },
+    "source_z_m": 675.8417424425215,
+    "world_xy": [
+      -7132.8024020871735,
+      2164.852092471789
+    ]
+  },
+  "status": "No qualified local generated strip in declared bounded search; not proof all multi-surface landscapes impossible"
+}

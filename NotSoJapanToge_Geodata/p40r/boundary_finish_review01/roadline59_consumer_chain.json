@@ -1,0 +1,818 @@
+{
+  "accepted_world_sha256": "73e756d2a44d77745a150cc94b70bf42230dce06f4d5555413a33e6cdb7f3b0d",
+  "canonical_dependency_closure": [
+    {
+      "packaged_bytes": 61600,
+      "packaged_member": "levels/not_so_japan_toge/art/canonical/mesh/c93768aff81ccd6676ffe388afd844f660da0bac90d10eda9219d2851aacc014.dae",
+      "packaged_sha256": "c6847973455b1db7819b341ccc5f3089020ec8ac49e9ee911f2d2f682b861939",
+      "resource": {
+        "canonical_id": "res_c93768aff81ccd6676ffe388afd844f660da0bac90d10eda9219d2851aacc014",
+        "canonical_output_path": "art/canonical/mesh/c93768aff81ccd6676ffe388afd844f660da0bac90d10eda9219d2851aacc014.dae",
+        "canonical_runtime_name": "NSJT_MESH_c93768aff81ccd6676ffe388afd844f660da0bac90d10eda9219d2851aacc014",
+        "dependencies": {
+          "material/MI_akina_dry_roadline_00": "res_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f",
+          "material/MI_akina_dry_roadline_01": "res_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558"
+        },
+        "equivalence_policy": "unique",
+        "identity": {
+          "content_sha256": "abe3c574d10578a56720887c47e84086ec36bef98d724795699cc043e567b06b",
+          "equivalence": "unique",
+          "extension": ".dae",
+          "policy": "nsjt-canonical-v1",
+          "resource_type": "mesh",
+          "semantic_fingerprint": "381f2a712a691c80961630116c6b2cde05668e2b7c9a80d501ba1b2efbcb8dd6",
+          "source_id": "src_62fc11fbb62f2d0c682cacbf65364c0f2a24884b2ef295019cb7342b22c0dff5"
+        },
+        "output_path": "art/canonical/mesh/c93768aff81ccd6676ffe388afd844f660da0bac90d10eda9219d2851aacc014.dae",
+        "resource_type": "mesh",
+        "runtime_name": "NSJT_MESH_c93768aff81ccd6676ffe388afd844f660da0bac90d10eda9219d2851aacc014",
+        "semantic_fingerprint": "381f2a712a691c80961630116c6b2cde05668e2b7c9a80d501ba1b2efbcb8dd6",
+        "semantics": {
+          "context": {},
+          "dependencies": {
+            "material/MI_akina_dry_roadline_00": "res_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f",
+            "material/MI_akina_dry_roadline_01": "res_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558"
+          },
+          "runtime_role": "",
+          "value": {
+            "preservation": "strict source attribute/image URI spans; every other byte unchanged",
+            "source_payload_sha256": "abe3c574d10578a56720887c47e84086ec36bef98d724795699cc043e567b06b"
+          }
+        },
+        "source_aliases": [
+          "src_62fc11fbb62f2d0c682cacbf65364c0f2a24884b2ef295019cb7342b22c0dff5"
+        ]
+      },
+      "source_alias_records": [
+        {
+          "archive_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+          "canonical_id": "res_c93768aff81ccd6676ffe388afd844f660da0bac90d10eda9219d2851aacc014",
+          "content_sha256": "abe3c574d10578a56720887c47e84086ec36bef98d724795699cc043e567b06b",
+          "decision": "preserved_uncertain_variant",
+          "equivalence_policy": "unique",
+          "evidence": {
+            "basis": "Typed source fields preserved; generated identities/references only",
+            "complete_semantics": true,
+            "status": "Verified by static test"
+          },
+          "original_name": "",
+          "provenance": {
+            "archive_name": "gameproject_akina_day_dry.zip",
+            "intended_use": "private local technical experimentation",
+            "modification_permission": "Unknown",
+            "redistribution_permission": "Unknown",
+            "status": "Unknown"
+          },
+          "resource_type": "mesh",
+          "runtime_verification": "Unknown",
+          "semantic_fingerprint": "381f2a712a691c80961630116c6b2cde05668e2b7c9a80d501ba1b2efbcb8dd6",
+          "source_id": "src_62fc11fbb62f2d0c682cacbf65364c0f2a24884b2ef295019cb7342b22c0dff5",
+          "transformation_history": [
+            {
+              "operation": "P2.4 canonical resource compilation",
+              "version": 1
+            }
+          ],
+          "verification_scope": "Registry identity and dependency validation only; source parsing is caller evidence",
+          "verification_state": "Verified by static test",
+          "virtual_path": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_roadline_59_579f594b_588c65e2.dae"
+        }
+      ]
+    },
+    {
+      "actual_native_definition": {
+        "NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f": {
+          "Stages": [
+            {
+              "baseColorMap": "/levels/not_so_japan_toge/art/canonical/texture/195e95daca3f2f761548d6bfc23e951f8e0ae62b4ca3121b67defa5d14776484.color.png",
+              "normalMap": "/levels/not_so_japan_toge/art/canonical/texture/8298455026f22029a7825e186372df26c09faf2024d3228d36a8e0fc9a02ae16.normal.png",
+              "opacityMap": "/levels/not_so_japan_toge/art/canonical/texture/94fe6dfb5dd695b88e8664e24ab7d69dd6729f3c901b21dfc7c6d432cdd1db49.data.png"
+            },
+            {},
+            {},
+            {}
+          ],
+          "class": "Material",
+          "mapTo": "NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f",
+          "materialTag0": "unrealEngine",
+          "materialTag1": "car_killer",
+          "materialTag2": "unrealConv",
+          "name": "NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f",
+          "translucent": true,
+          "translucentZWrite": true,
+          "version": 1.5
+        }
+      },
+      "packaged_bytes": 1000,
+      "packaged_member": "levels/not_so_japan_toge/art/canonical/material/dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f.materials.json",
+      "packaged_sha256": "d1ef194acfc1985c02fe8ed9ab9f73abd65d9bcf4c8b8cdad419f3cf64248ea2",
+      "resource": {
+        "canonical_id": "res_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f",
+        "canonical_output_path": "art/canonical/material/dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f.materials.json",
+        "canonical_runtime_name": "NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f",
+        "dependencies": {
+          "Stages/0/baseColorMap": "res_195e95daca3f2f761548d6bfc23e951f8e0ae62b4ca3121b67defa5d14776484",
+          "Stages/0/normalMap": "res_8298455026f22029a7825e186372df26c09faf2024d3228d36a8e0fc9a02ae16",
+          "Stages/0/opacityMap": "res_94fe6dfb5dd695b88e8664e24ab7d69dd6729f3c901b21dfc7c6d432cdd1db49"
+        },
+        "equivalence_policy": "semantic",
+        "identity": {
+          "equivalence": "semantic",
+          "extension": ".materials.json",
+          "policy": "nsjt-canonical-v1",
+          "resource_type": "material",
+          "semantic_fingerprint": "cd2e1bfda982f5c05309f018a799b6cd24dcb1fbc26c24f79a0d6d831ea20a0e"
+        },
+        "output_path": "art/canonical/material/dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f.materials.json",
+        "resource_type": "material",
+        "runtime_name": "NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f",
+        "semantic_fingerprint": "cd2e1bfda982f5c05309f018a799b6cd24dcb1fbc26c24f79a0d6d831ea20a0e",
+        "semantics": {
+          "context": {},
+          "dependencies": {
+            "Stages/0/baseColorMap": "res_195e95daca3f2f761548d6bfc23e951f8e0ae62b4ca3121b67defa5d14776484",
+            "Stages/0/normalMap": "res_8298455026f22029a7825e186372df26c09faf2024d3228d36a8e0fc9a02ae16",
+            "Stages/0/opacityMap": "res_94fe6dfb5dd695b88e8664e24ab7d69dd6729f3c901b21dfc7c6d432cdd1db49"
+          },
+          "runtime_role": "",
+          "value": {
+            "Stages": [
+              {
+                "baseColorMap": "canonical://res_195e95daca3f2f761548d6bfc23e951f8e0ae62b4ca3121b67defa5d14776484",
+                "normalMap": "canonical://res_8298455026f22029a7825e186372df26c09faf2024d3228d36a8e0fc9a02ae16",
+                "opacityMap": "canonical://res_94fe6dfb5dd695b88e8664e24ab7d69dd6729f3c901b21dfc7c6d432cdd1db49"
+              },
+              {},
+              {},
+              {}
+            ],
+            "class": "Material",
+            "materialTag0": "unrealEngine",
+            "materialTag1": "car_killer",
+            "materialTag2": "unrealConv",
+            "translucent": true,
+            "translucentZWrite": true,
+            "version": 1.5
+          }
+        },
+        "source_aliases": [
+          "src_09a68bb547ad236c1767dbc035b010f84a4e13829f256b69bd67f249e203b4c9"
+        ]
+      },
+      "source_alias_records": [
+        {
+          "archive_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+          "canonical_id": "res_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f",
+          "content_sha256": "6154cdaf4865adda04a0209fb628f5788baf60514fd9292c96c5adcf273b623c",
+          "decision": "independent_canonical_resource",
+          "equivalence_policy": "semantic",
+          "evidence": {
+            "basis": "every property retained; only runtime identity and typed texture paths rewritten",
+            "complete_semantics": true,
+            "status": "Verified by static test"
+          },
+          "original_name": "MI_akina_dry_roadline_00",
+          "provenance": {
+            "archive_name": "gameproject_akina_day_dry.zip",
+            "container_sha256": "a5b48076ec94441628ac0ca56a371b5516c3356859cbcc197f5c9fc7361449ce",
+            "intended_use": "private local technical experimentation",
+            "modification_permission": "Unknown",
+            "redistribution_permission": "Unknown",
+            "status": "Unknown"
+          },
+          "resource_type": "material",
+          "runtime_verification": "Unknown",
+          "semantic_fingerprint": "cd2e1bfda982f5c05309f018a799b6cd24dcb1fbc26c24f79a0d6d831ea20a0e",
+          "source_id": "src_09a68bb547ad236c1767dbc035b010f84a4e13829f256b69bd67f249e203b4c9",
+          "transformation_history": [
+            {
+              "operation": "namespace identity and typed texture references",
+              "version": 1
+            }
+          ],
+          "verification_scope": "Registry identity and dependency validation only; source parsing is caller evidence",
+          "verification_state": "Verified by static test",
+          "virtual_path": "levels/gameproject_akina_day_dry/art/gameproject/unrealengine.materials.json"
+        }
+      ]
+    },
+    {
+      "actual_native_definition": {
+        "NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558": {
+          "Stages": [
+            {
+              "baseColorMap": "/levels/not_so_japan_toge/art/canonical/texture/42d64fdd930ef195e59060a57eb4c160b87ff020751612eaa3df357486301641.color.png",
+              "normalMap": "/levels/not_so_japan_toge/art/canonical/texture/681404ad947bbff867ced7b2cad057f472a10f930001a52f5b2828f353dd9b9f.normal.png",
+              "opacityMap": "/levels/not_so_japan_toge/art/canonical/texture/fd60ee4b566271454f75f3cbaa3a710ba55353d232839ad84a6e137098c46c28.data.png"
+            },
+            {},
+            {},
+            {}
+          ],
+          "class": "Material",
+          "mapTo": "NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558",
+          "materialTag0": "unrealEngine",
+          "materialTag1": "car_killer",
+          "materialTag2": "unrealConv",
+          "name": "NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558",
+          "translucent": true,
+          "translucentZWrite": true,
+          "version": 1.5
+        }
+      },
+      "packaged_bytes": 1000,
+      "packaged_member": "levels/not_so_japan_toge/art/canonical/material/50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558.materials.json",
+      "packaged_sha256": "0a25e720f49251f189bc854829fb8329e4bd5d3e4ed510ce15aefb1ed0a1d02f",
+      "resource": {
+        "canonical_id": "res_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558",
+        "canonical_output_path": "art/canonical/material/50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558.materials.json",
+        "canonical_runtime_name": "NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558",
+        "dependencies": {
+          "Stages/0/baseColorMap": "res_42d64fdd930ef195e59060a57eb4c160b87ff020751612eaa3df357486301641",
+          "Stages/0/normalMap": "res_681404ad947bbff867ced7b2cad057f472a10f930001a52f5b2828f353dd9b9f",
+          "Stages/0/opacityMap": "res_fd60ee4b566271454f75f3cbaa3a710ba55353d232839ad84a6e137098c46c28"
+        },
+        "equivalence_policy": "semantic",
+        "identity": {
+          "equivalence": "semantic",
+          "extension": ".materials.json",
+          "policy": "nsjt-canonical-v1",
+          "resource_type": "material",
+          "semantic_fingerprint": "2a04dfd15fc6a527bebd088f4281f67aa16b2693cdc17d00857e8c2c1fc01c70"
+        },
+        "output_path": "art/canonical/material/50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558.materials.json",
+        "resource_type": "material",
+        "runtime_name": "NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558",
+        "semantic_fingerprint": "2a04dfd15fc6a527bebd088f4281f67aa16b2693cdc17d00857e8c2c1fc01c70",
+        "semantics": {
+          "context": {},
+          "dependencies": {
+            "Stages/0/baseColorMap": "res_42d64fdd930ef195e59060a57eb4c160b87ff020751612eaa3df357486301641",
+            "Stages/0/normalMap": "res_681404ad947bbff867ced7b2cad057f472a10f930001a52f5b2828f353dd9b9f",
+            "Stages/0/opacityMap": "res_fd60ee4b566271454f75f3cbaa3a710ba55353d232839ad84a6e137098c46c28"
+          },
+          "runtime_role": "",
+          "value": {
+            "Stages": [
+              {
+                "baseColorMap": "canonical://res_42d64fdd930ef195e59060a57eb4c160b87ff020751612eaa3df357486301641",
+                "normalMap": "canonical://res_681404ad947bbff867ced7b2cad057f472a10f930001a52f5b2828f353dd9b9f",
+                "opacityMap": "canonical://res_fd60ee4b566271454f75f3cbaa3a710ba55353d232839ad84a6e137098c46c28"
+              },
+              {},
+              {},
+              {}
+            ],
+            "class": "Material",
+            "materialTag0": "unrealEngine",
+            "materialTag1": "car_killer",
+            "materialTag2": "unrealConv",
+            "translucent": true,
+            "translucentZWrite": true,
+            "version": 1.5
+          }
+        },
+        "source_aliases": [
+          "src_f61bba680a7bbc82a29d9ae1af869501751f9ded327956a01558eec1a2668b4b"
+        ]
+      },
+      "source_alias_records": [
+        {
+          "archive_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+          "canonical_id": "res_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558",
+          "content_sha256": "4c59a73aaaaafd7086c8065ba34645b569aa9f4c94273e0c170df38e4f4541f5",
+          "decision": "independent_canonical_resource",
+          "equivalence_policy": "semantic",
+          "evidence": {
+            "basis": "every property retained; only runtime identity and typed texture paths rewritten",
+            "complete_semantics": true,
+            "status": "Verified by static test"
+          },
+          "original_name": "MI_akina_dry_roadline_01",
+          "provenance": {
+            "archive_name": "gameproject_akina_day_dry.zip",
+            "container_sha256": "a5b48076ec94441628ac0ca56a371b5516c3356859cbcc197f5c9fc7361449ce",
+            "intended_use": "private local technical experimentation",
+            "modification_permission": "Unknown",
+            "redistribution_permission": "Unknown",
+            "status": "Unknown"
+          },
+          "resource_type": "material",
+          "runtime_verification": "Unknown",
+          "semantic_fingerprint": "2a04dfd15fc6a527bebd088f4281f67aa16b2693cdc17d00857e8c2c1fc01c70",
+          "source_id": "src_f61bba680a7bbc82a29d9ae1af869501751f9ded327956a01558eec1a2668b4b",
+          "transformation_history": [
+            {
+              "operation": "namespace identity and typed texture references",
+              "version": 1
+            }
+          ],
+          "verification_scope": "Registry identity and dependency validation only; source parsing is caller evidence",
+          "verification_state": "Verified by static test",
+          "virtual_path": "levels/gameproject_akina_day_dry/art/gameproject/unrealengine.materials.json"
+        }
+      ]
+    },
+    {
+      "packaged_bytes": 1398276,
+      "packaged_member": "levels/not_so_japan_toge/art/canonical/texture/195e95daca3f2f761548d6bfc23e951f8e0ae62b4ca3121b67defa5d14776484.color.dds",
+      "packaged_sha256": "8ce1dda78d37b872c00bdddd31cc10e452ddac82b5ff4a7d414ebb34ab77e8bf",
+      "resource": {
+        "canonical_id": "res_195e95daca3f2f761548d6bfc23e951f8e0ae62b4ca3121b67defa5d14776484",
+        "canonical_output_path": "art/canonical/texture/195e95daca3f2f761548d6bfc23e951f8e0ae62b4ca3121b67defa5d14776484.color.dds",
+        "canonical_runtime_name": "NSJT_TEXTURE_195e95daca3f2f761548d6bfc23e951f8e0ae62b4ca3121b67defa5d14776484",
+        "dependencies": {},
+        "equivalence_policy": "exact",
+        "identity": {
+          "content_sha256": "8ce1dda78d37b872c00bdddd31cc10e452ddac82b5ff4a7d414ebb34ab77e8bf",
+          "equivalence": "exact",
+          "extension": ".color.dds",
+          "policy": "nsjt-canonical-v1",
+          "resource_type": "texture",
+          "semantic_fingerprint": "085e7ca2cd07c26147e8f5ce0d335d340ec7fc0a22a7564ef829e1a1e4084d21"
+        },
+        "output_path": "art/canonical/texture/195e95daca3f2f761548d6bfc23e951f8e0ae62b4ca3121b67defa5d14776484.color.dds",
+        "resource_type": "texture",
+        "runtime_name": "NSJT_TEXTURE_195e95daca3f2f761548d6bfc23e951f8e0ae62b4ca3121b67defa5d14776484",
+        "semantic_fingerprint": "085e7ca2cd07c26147e8f5ce0d335d340ec7fc0a22a7564ef829e1a1e4084d21",
+        "semantics": {
+          "context": {
+            "interpretation_suffix": ".color.dds"
+          },
+          "dependencies": {},
+          "runtime_role": "",
+          "value": {
+            "cooked_format": "dds",
+            "interpretation_suffix": ".color.dds"
+          }
+        },
+        "source_aliases": [
+          "src_222fec7c8052d739fabbead3dcb2e91943e9debb5e452b6c6f6efba880458438"
+        ]
+      },
+      "source_alias_records": [
+        {
+          "archive_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+          "canonical_id": "res_195e95daca3f2f761548d6bfc23e951f8e0ae62b4ca3121b67defa5d14776484",
+          "content_sha256": "8ce1dda78d37b872c00bdddd31cc10e452ddac82b5ff4a7d414ebb34ab77e8bf",
+          "decision": "independent_canonical_resource",
+          "equivalence_policy": "exact",
+          "evidence": {
+            "basis": "identical DDS bytes and compatible suffix interpretation",
+            "status": "Verified by static test"
+          },
+          "original_name": "",
+          "provenance": {
+            "archive_name": "gameproject_akina_day_dry.zip",
+            "intended_use": "private local technical experimentation",
+            "modification_permission": "Unknown",
+            "redistribution_permission": "Unknown",
+            "status": "Unknown"
+          },
+          "resource_type": "texture",
+          "runtime_verification": "Unknown",
+          "semantic_fingerprint": "085e7ca2cd07c26147e8f5ce0d335d340ec7fc0a22a7564ef829e1a1e4084d21",
+          "source_id": "src_222fec7c8052d739fabbead3dcb2e91943e9debb5e452b6c6f6efba880458438",
+          "transformation_history": [
+            {
+              "operation": "relocate unchanged payload",
+              "version": 1
+            }
+          ],
+          "verification_scope": "Registry identity and dependency validation only; source parsing is caller evidence",
+          "verification_state": "Verified by static test",
+          "virtual_path": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_00_d_d.color.dds"
+        }
+      ]
+    },
+    {
+      "packaged_bytes": 1398276,
+      "packaged_member": "levels/not_so_japan_toge/art/canonical/texture/8298455026f22029a7825e186372df26c09faf2024d3228d36a8e0fc9a02ae16.normal.dds",
+      "packaged_sha256": "a6ad82d719e87d0b8594aa827e2ba1cc0c84c3dd23afa9e783af6cf2f6b0935c",
+      "resource": {
+        "canonical_id": "res_8298455026f22029a7825e186372df26c09faf2024d3228d36a8e0fc9a02ae16",
+        "canonical_output_path": "art/canonical/texture/8298455026f22029a7825e186372df26c09faf2024d3228d36a8e0fc9a02ae16.normal.dds",
+        "canonical_runtime_name": "NSJT_TEXTURE_8298455026f22029a7825e186372df26c09faf2024d3228d36a8e0fc9a02ae16",
+        "dependencies": {},
+        "equivalence_policy": "exact",
+        "identity": {
+          "content_sha256": "a6ad82d719e87d0b8594aa827e2ba1cc0c84c3dd23afa9e783af6cf2f6b0935c",
+          "equivalence": "exact",
+          "extension": ".normal.dds",
+          "policy": "nsjt-canonical-v1",
+          "resource_type": "texture",
+          "semantic_fingerprint": "8f761e595c6eced1af814bc1ac0d124514fd0aae95f9b02eaaf7c2ec84187d6b"
+        },
+        "output_path": "art/canonical/texture/8298455026f22029a7825e186372df26c09faf2024d3228d36a8e0fc9a02ae16.normal.dds",
+        "resource_type": "texture",
+        "runtime_name": "NSJT_TEXTURE_8298455026f22029a7825e186372df26c09faf2024d3228d36a8e0fc9a02ae16",
+        "semantic_fingerprint": "8f761e595c6eced1af814bc1ac0d124514fd0aae95f9b02eaaf7c2ec84187d6b",
+        "semantics": {
+          "context": {
+            "interpretation_suffix": ".normal.dds"
+          },
+          "dependencies": {},
+          "runtime_role": "",
+          "value": {
+            "cooked_format": "dds",
+            "interpretation_suffix": ".normal.dds"
+          }
+        },
+        "source_aliases": [
+          "src_b2c3892c508863dc78337c800c6d3ac1cd4bd8681eaad86631ee852851807783"
+        ]
+      },
+      "source_alias_records": [
+        {
+          "archive_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+          "canonical_id": "res_8298455026f22029a7825e186372df26c09faf2024d3228d36a8e0fc9a02ae16",
+          "content_sha256": "a6ad82d719e87d0b8594aa827e2ba1cc0c84c3dd23afa9e783af6cf2f6b0935c",
+          "decision": "independent_canonical_resource",
+          "equivalence_policy": "exact",
+          "evidence": {
+            "basis": "identical DDS bytes and compatible suffix interpretation",
+            "status": "Verified by static test"
+          },
+          "original_name": "",
+          "provenance": {
+            "archive_name": "gameproject_akina_day_dry.zip",
+            "intended_use": "private local technical experimentation",
+            "modification_permission": "Unknown",
+            "redistribution_permission": "Unknown",
+            "status": "Unknown"
+          },
+          "resource_type": "texture",
+          "runtime_verification": "Unknown",
+          "semantic_fingerprint": "8f761e595c6eced1af814bc1ac0d124514fd0aae95f9b02eaaf7c2ec84187d6b",
+          "source_id": "src_b2c3892c508863dc78337c800c6d3ac1cd4bd8681eaad86631ee852851807783",
+          "transformation_history": [
+            {
+              "operation": "relocate unchanged payload",
+              "version": 1
+            }
+          ],
+          "verification_scope": "Registry identity and dependency validation only; source parsing is caller evidence",
+          "verification_state": "Verified by static test",
+          "virtual_path": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_00_n_n.normal.dds"
+        }
+      ]
+    },
+    {
+      "packaged_bytes": 699212,
+      "packaged_member": "levels/not_so_japan_toge/art/canonical/texture/94fe6dfb5dd695b88e8664e24ab7d69dd6729f3c901b21dfc7c6d432cdd1db49.data.dds",
+      "packaged_sha256": "e1a149058bfd4d63b3623f30d1575d53b656b764c2f5c5ebb35e3b799a249346",
+      "resource": {
+        "canonical_id": "res_94fe6dfb5dd695b88e8664e24ab7d69dd6729f3c901b21dfc7c6d432cdd1db49",
+        "canonical_output_path": "art/canonical/texture/94fe6dfb5dd695b88e8664e24ab7d69dd6729f3c901b21dfc7c6d432cdd1db49.data.dds",
+        "canonical_runtime_name": "NSJT_TEXTURE_94fe6dfb5dd695b88e8664e24ab7d69dd6729f3c901b21dfc7c6d432cdd1db49",
+        "dependencies": {},
+        "equivalence_policy": "exact",
+        "identity": {
+          "content_sha256": "e1a149058bfd4d63b3623f30d1575d53b656b764c2f5c5ebb35e3b799a249346",
+          "equivalence": "exact",
+          "extension": ".data.dds",
+          "policy": "nsjt-canonical-v1",
+          "resource_type": "texture",
+          "semantic_fingerprint": "a5cf4ad4cd2cea6c7c9a4396ff975ebb98aca2d4038ff7a11e6f332f1d08a66b"
+        },
+        "output_path": "art/canonical/texture/94fe6dfb5dd695b88e8664e24ab7d69dd6729f3c901b21dfc7c6d432cdd1db49.data.dds",
+        "resource_type": "texture",
+        "runtime_name": "NSJT_TEXTURE_94fe6dfb5dd695b88e8664e24ab7d69dd6729f3c901b21dfc7c6d432cdd1db49",
+        "semantic_fingerprint": "a5cf4ad4cd2cea6c7c9a4396ff975ebb98aca2d4038ff7a11e6f332f1d08a66b",
+        "semantics": {
+          "context": {
+            "interpretation_suffix": ".data.dds"
+          },
+          "dependencies": {},
+          "runtime_role": "",
+          "value": {
+            "cooked_format": "dds",
+            "interpretation_suffix": ".data.dds"
+          }
+        },
+        "source_aliases": [
+          "src_08e8b0d5d5081d4d98a17675630e315cbd8f64518e8fccb9d850604c3525e788"
+        ]
+      },
+      "source_alias_records": [
+        {
+          "archive_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+          "canonical_id": "res_94fe6dfb5dd695b88e8664e24ab7d69dd6729f3c901b21dfc7c6d432cdd1db49",
+          "content_sha256": "e1a149058bfd4d63b3623f30d1575d53b656b764c2f5c5ebb35e3b799a249346",
+          "decision": "independent_canonical_resource",
+          "equivalence_policy": "exact",
+          "evidence": {
+            "basis": "identical DDS bytes and compatible suffix interpretation",
+            "status": "Verified by static test"
+          },
+          "original_name": "",
+          "provenance": {
+            "archive_name": "gameproject_akina_day_dry.zip",
+            "intended_use": "private local technical experimentation",
+            "modification_permission": "Unknown",
+            "redistribution_permission": "Unknown",
+            "status": "Unknown"
+          },
+          "resource_type": "texture",
+          "runtime_verification": "Unknown",
+          "semantic_fingerprint": "a5cf4ad4cd2cea6c7c9a4396ff975ebb98aca2d4038ff7a11e6f332f1d08a66b",
+          "source_id": "src_08e8b0d5d5081d4d98a17675630e315cbd8f64518e8fccb9d850604c3525e788",
+          "transformation_history": [
+            {
+              "operation": "relocate unchanged payload",
+              "version": 1
+            }
+          ],
+          "verification_scope": "Registry identity and dependency validation only; source parsing is caller evidence",
+          "verification_state": "Verified by static test",
+          "virtual_path": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_00_d_o.data.dds"
+        }
+      ]
+    },
+    {
+      "packaged_bytes": 1398276,
+      "packaged_member": "levels/not_so_japan_toge/art/canonical/texture/42d64fdd930ef195e59060a57eb4c160b87ff020751612eaa3df357486301641.color.dds",
+      "packaged_sha256": "09d7d91f58b874d9ff9f60d12fa1b4698d1b36f060620b9521bd1961477bd81a",
+      "resource": {
+        "canonical_id": "res_42d64fdd930ef195e59060a57eb4c160b87ff020751612eaa3df357486301641",
+        "canonical_output_path": "art/canonical/texture/42d64fdd930ef195e59060a57eb4c160b87ff020751612eaa3df357486301641.color.dds",
+        "canonical_runtime_name": "NSJT_TEXTURE_42d64fdd930ef195e59060a57eb4c160b87ff020751612eaa3df357486301641",
+        "dependencies": {},
+        "equivalence_policy": "exact",
+        "identity": {
+          "content_sha256": "09d7d91f58b874d9ff9f60d12fa1b4698d1b36f060620b9521bd1961477bd81a",
+          "equivalence": "exact",
+          "extension": ".color.dds",
+          "policy": "nsjt-canonical-v1",
+          "resource_type": "texture",
+          "semantic_fingerprint": "085e7ca2cd07c26147e8f5ce0d335d340ec7fc0a22a7564ef829e1a1e4084d21"
+        },
+        "output_path": "art/canonical/texture/42d64fdd930ef195e59060a57eb4c160b87ff020751612eaa3df357486301641.color.dds",
+        "resource_type": "texture",
+        "runtime_name": "NSJT_TEXTURE_42d64fdd930ef195e59060a57eb4c160b87ff020751612eaa3df357486301641",
+        "semantic_fingerprint": "085e7ca2cd07c26147e8f5ce0d335d340ec7fc0a22a7564ef829e1a1e4084d21",
+        "semantics": {
+          "context": {
+            "interpretation_suffix": ".color.dds"
+          },
+          "dependencies": {},
+          "runtime_role": "",
+          "value": {
+            "cooked_format": "dds",
+            "interpretation_suffix": ".color.dds"
+          }
+        },
+        "source_aliases": [
+          "src_e24c60425903709f93db9ffffb5c72d151523911d3bf9baa420798b6c11c8e13"
+        ]
+      },
+      "source_alias_records": [
+        {
+          "archive_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+          "canonical_id": "res_42d64fdd930ef195e59060a57eb4c160b87ff020751612eaa3df357486301641",
+          "content_sha256": "09d7d91f58b874d9ff9f60d12fa1b4698d1b36f060620b9521bd1961477bd81a",
+          "decision": "independent_canonical_resource",
+          "equivalence_policy": "exact",
+          "evidence": {
+            "basis": "identical DDS bytes and compatible suffix interpretation",
+            "status": "Verified by static test"
+          },
+          "original_name": "",
+          "provenance": {
+            "archive_name": "gameproject_akina_day_dry.zip",
+            "intended_use": "private local technical experimentation",
+            "modification_permission": "Unknown",
+            "redistribution_permission": "Unknown",
+            "status": "Unknown"
+          },
+          "resource_type": "texture",
+          "runtime_verification": "Unknown",
+          "semantic_fingerprint": "085e7ca2cd07c26147e8f5ce0d335d340ec7fc0a22a7564ef829e1a1e4084d21",
+          "source_id": "src_e24c60425903709f93db9ffffb5c72d151523911d3bf9baa420798b6c11c8e13",
+          "transformation_history": [
+            {
+              "operation": "relocate unchanged payload",
+              "version": 1
+            }
+          ],
+          "verification_scope": "Registry identity and dependency validation only; source parsing is caller evidence",
+          "verification_state": "Verified by static test",
+          "virtual_path": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_01_d_d.color.dds"
+        }
+      ]
+    },
+    {
+      "packaged_bytes": 1398276,
+      "packaged_member": "levels/not_so_japan_toge/art/canonical/texture/681404ad947bbff867ced7b2cad057f472a10f930001a52f5b2828f353dd9b9f.normal.dds",
+      "packaged_sha256": "564eb40e59014ef18adda0a0ba68eb86a753408b0d9a4bccd69526118f4781c4",
+      "resource": {
+        "canonical_id": "res_681404ad947bbff867ced7b2cad057f472a10f930001a52f5b2828f353dd9b9f",
+        "canonical_output_path": "art/canonical/texture/681404ad947bbff867ced7b2cad057f472a10f930001a52f5b2828f353dd9b9f.normal.dds",
+        "canonical_runtime_name": "NSJT_TEXTURE_681404ad947bbff867ced7b2cad057f472a10f930001a52f5b2828f353dd9b9f",
+        "dependencies": {},
+        "equivalence_policy": "exact",
+        "identity": {
+          "content_sha256": "564eb40e59014ef18adda0a0ba68eb86a753408b0d9a4bccd69526118f4781c4",
+          "equivalence": "exact",
+          "extension": ".normal.dds",
+          "policy": "nsjt-canonical-v1",
+          "resource_type": "texture",
+          "semantic_fingerprint": "8f761e595c6eced1af814bc1ac0d124514fd0aae95f9b02eaaf7c2ec84187d6b"
+        },
+        "output_path": "art/canonical/texture/681404ad947bbff867ced7b2cad057f472a10f930001a52f5b2828f353dd9b9f.normal.dds",
+        "resource_type": "texture",
+        "runtime_name": "NSJT_TEXTURE_681404ad947bbff867ced7b2cad057f472a10f930001a52f5b2828f353dd9b9f",
+        "semantic_fingerprint": "8f761e595c6eced1af814bc1ac0d124514fd0aae95f9b02eaaf7c2ec84187d6b",
+        "semantics": {
+          "context": {
+            "interpretation_suffix": ".normal.dds"
+          },
+          "dependencies": {},
+          "runtime_role": "",
+          "value": {
+            "cooked_format": "dds",
+            "interpretation_suffix": ".normal.dds"
+          }
+        },
+        "source_aliases": [
+          "src_85d3dfeb3967771b5ab5868e14dd46e45bef88331b87f96eabbceef8d95b1b04"
+        ]
+      },
+      "source_alias_records": [
+        {
+          "archive_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+          "canonical_id": "res_681404ad947bbff867ced7b2cad057f472a10f930001a52f5b2828f353dd9b9f",
+          "content_sha256": "564eb40e59014ef18adda0a0ba68eb86a753408b0d9a4bccd69526118f4781c4",
+          "decision": "independent_canonical_resource",
+          "equivalence_policy": "exact",
+          "evidence": {
+            "basis": "identical DDS bytes and compatible suffix interpretation",
+            "status": "Verified by static test"
+          },
+          "original_name": "",
+          "provenance": {
+            "archive_name": "gameproject_akina_day_dry.zip",
+            "intended_use": "private local technical experimentation",
+            "modification_permission": "Unknown",
+            "redistribution_permission": "Unknown",
+            "status": "Unknown"
+          },
+          "resource_type": "texture",
+          "runtime_verification": "Unknown",
+          "semantic_fingerprint": "8f761e595c6eced1af814bc1ac0d124514fd0aae95f9b02eaaf7c2ec84187d6b",
+          "source_id": "src_85d3dfeb3967771b5ab5868e14dd46e45bef88331b87f96eabbceef8d95b1b04",
+          "transformation_history": [
+            {
+              "operation": "relocate unchanged payload",
+              "version": 1
+            }
+          ],
+          "verification_scope": "Registry identity and dependency validation only; source parsing is caller evidence",
+          "verification_state": "Verified by static test",
+          "virtual_path": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_01_n_n.normal.dds"
+        }
+      ]
+    },
+    {
+      "packaged_bytes": 699212,
+      "packaged_member": "levels/not_so_japan_toge/art/canonical/texture/fd60ee4b566271454f75f3cbaa3a710ba55353d232839ad84a6e137098c46c28.data.dds",
+      "packaged_sha256": "57ca0814e8ba298de627bd2e8eeb4cc1c6721a716a4219d8514b9cd2d7ca4c15",
+      "resource": {
+        "canonical_id": "res_fd60ee4b566271454f75f3cbaa3a710ba55353d232839ad84a6e137098c46c28",
+        "canonical_output_path": "art/canonical/texture/fd60ee4b566271454f75f3cbaa3a710ba55353d232839ad84a6e137098c46c28.data.dds",
+        "canonical_runtime_name": "NSJT_TEXTURE_fd60ee4b566271454f75f3cbaa3a710ba55353d232839ad84a6e137098c46c28",
+        "dependencies": {},
+        "equivalence_policy": "exact",
+        "identity": {
+          "content_sha256": "57ca0814e8ba298de627bd2e8eeb4cc1c6721a716a4219d8514b9cd2d7ca4c15",
+          "equivalence": "exact",
+          "extension": ".data.dds",
+          "policy": "nsjt-canonical-v1",
+          "resource_type": "texture",
+          "semantic_fingerprint": "a5cf4ad4cd2cea6c7c9a4396ff975ebb98aca2d4038ff7a11e6f332f1d08a66b"
+        },
+        "output_path": "art/canonical/texture/fd60ee4b566271454f75f3cbaa3a710ba55353d232839ad84a6e137098c46c28.data.dds",
+        "resource_type": "texture",
+        "runtime_name": "NSJT_TEXTURE_fd60ee4b566271454f75f3cbaa3a710ba55353d232839ad84a6e137098c46c28",
+        "semantic_fingerprint": "a5cf4ad4cd2cea6c7c9a4396ff975ebb98aca2d4038ff7a11e6f332f1d08a66b",
+        "semantics": {
+          "context": {
+            "interpretation_suffix": ".data.dds"
+          },
+          "dependencies": {},
+          "runtime_role": "",
+          "value": {
+            "cooked_format": "dds",
+            "interpretation_suffix": ".data.dds"
+          }
+        },
+        "source_aliases": [
+          "src_f6c972df71610ae01f3511d7b962db9302c8b30373dd486289748ca3c21519b0"
+        ]
+      },
+      "source_alias_records": [
+        {
+          "archive_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+          "canonical_id": "res_fd60ee4b566271454f75f3cbaa3a710ba55353d232839ad84a6e137098c46c28",
+          "content_sha256": "57ca0814e8ba298de627bd2e8eeb4cc1c6721a716a4219d8514b9cd2d7ca4c15",
+          "decision": "independent_canonical_resource",
+          "equivalence_policy": "exact",
+          "evidence": {
+            "basis": "identical DDS bytes and compatible suffix interpretation",
+            "status": "Verified by static test"
+          },
+          "original_name": "",
+          "provenance": {
+            "archive_name": "gameproject_akina_day_dry.zip",
+            "intended_use": "private local technical experimentation",
+            "modification_permission": "Unknown",
+            "redistribution_permission": "Unknown",
+            "status": "Unknown"
+          },
+          "resource_type": "texture",
+          "runtime_verification": "Unknown",
+          "semantic_fingerprint": "a5cf4ad4cd2cea6c7c9a4396ff975ebb98aca2d4038ff7a11e6f332f1d08a66b",
+          "source_id": "src_f6c972df71610ae01f3511d7b962db9302c8b30373dd486289748ca3c21519b0",
+          "transformation_history": [
+            {
+              "operation": "relocate unchanged payload",
+              "version": 1
+            }
+          ],
+          "verification_scope": "Registry identity and dependency validation only; source parsing is caller evidence",
+          "verification_state": "Verified by static test",
+          "virtual_path": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_01_d_o.data.dds"
+        }
+      ]
+    }
+  ],
+  "consumer": {
+    "bounds_m": [
+      [
+        -7454.364508352646,
+        2161.2185877755633,
+        667.7879
+      ],
+      [
+        -7357.879878713275,
+        2173.6699081371735,
+        668.0528
+      ]
+    ],
+    "id": "p24_akina_e94aa32d6ef5a5683b8b",
+    "kind": "original_scene",
+    "provenance": {
+      "bounds_m": [
+        [
+          -7454.364508352646,
+          2161.2185877755633,
+          667.7879
+        ],
+        [
+          -7357.879878713275,
+          2173.6699081371735,
+          668.0528
+        ]
+      ],
+      "id": "p24_akina_e94aa32d6ef5a5683b8b",
+      "kind": "TSStatic",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/c93768aff81ccd6676ffe388afd844f660da0bac90d10eda9219d2851aacc014.dae",
+      "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:792",
+      "source_collisionType": "None",
+      "stage": "akina"
+    },
+    "record": {
+      "__parent": "p24_akina_36271996676704437fa5",
+      "class": "TSStatic",
+      "collisionType": "None",
+      "decalType": "None",
+      "isRenderEnabled": false,
+      "name": "p24_akina_e94aa32d6ef5a5683b8b",
+      "persistentId": "bcf59c25-0722-5241-9316-7210dcb8fad3",
+      "playAmbient": false,
+      "position": [
+        -9440.535050117756,
+        49.0582584380536,
+        0.0
+      ],
+      "rotationMatrix": [
+        0.999992978238872,
+        -0.0037474622013934956,
+        0.0,
+        0.0037474622013934956,
+        0.999992978238872,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "shapeName": "/levels/not_so_japan_toge/art/canonical/mesh/c93768aff81ccd6676ffe388afd844f660da0bac90d10eda9219d2851aacc014.dae",
+      "useInstanceRenderData": true
+    }
+  },
+  "interpretation": "All original flags remain unchanged. collisionNone/isRenderEnabledfalse does not authorize generated geometry penetration. All-declared-detail triangle contacts were conservatively qualified and removed only from generated collar.",
+  "native_active_rendering": "Unknown",
+  "original_source_changed": false,
+  "registry_sha256": "485f49da95a223a82511a518547f2a70049cb8ba7709aa69e77e4c19dbdc6c10",
+  "schema": "nsjt-p40r-source-consumer-chain/1"
+}

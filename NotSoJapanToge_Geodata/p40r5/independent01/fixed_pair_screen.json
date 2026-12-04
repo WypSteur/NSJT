@@ -1,0 +1,59 @@
+{
+  "scope": "EuclideanscreenNOTfullfeasibility; straightsegmentmustlieonsameconstructsheet",
+  "rows": [
+    {
+      "first_kind": "road",
+      "second_kind": "inset",
+      "pairwise_euclidean_violations": 0,
+      "worst": []
+    },
+    {
+      "first_kind": "road",
+      "second_kind": "outer",
+      "pairwise_euclidean_violations": 184,
+      "worst": [
+        {
+          "first": 796,
+          "second": 812,
+          "plan_separation_m": 1.6914901816807963,
+          "height_difference_m": 3.9022483125222607,
+          "euclidean_required_grade": 2.3069884500569096
+        },
+        {
+          "first": 797,
+          "second": 812,
+          "plan_separation_m": 1.7045259090257288,
+          "height_difference_m": 3.9069823086255155,
+          "euclidean_required_grade": 2.2921225708200965
+        },
+        {
+          "first": 796,
+          "second": 814,
+          "plan_separation_m": 1.6395964346459702,
+          "height_difference_m": 3.7548082911698657,
+          "euclidean_required_grade": 2.290080785629802
+        },
+        {
+          "first": 811,
+          "second": 812,
+          "plan_separation_m": 1.7115598763018158,
+          "height_difference_m": 3.8975143164191195,
+          "euclidean_required_grade": 2.277170883931047
+        },
+        {
+          "first": 797,
+          "second": 814,
+          "plan_separation_m": 1.6511765500713562,
+          "height_difference_m": 3.7595422872731206,
+          "euclidean_required_grade": 2.2768869186705993
+        }
+      ]
+    },
+    {
+      "first_kind": "inset",
+      "second_kind": "outer",
+      "pairwise_euclidean_violations": 0,
+      "worst": []
+    }
+  ]
+}

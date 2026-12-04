@@ -1,0 +1,84 @@
+{
+  "anticipated_junction_contacts": [
+    {
+      "contact_points_m": [
+        [
+          -7358.672982205286,
+          2164.4764129910036,
+          668.0045
+        ],
+        [
+          -7357.911889189194,
+          2170.1036003364597,
+          668.0292
+        ]
+      ],
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:732",
+      "qualifications": [
+        {
+          "end": "start",
+          "maximum_distance_m": 0.0,
+          "qualification": "Exact named source road/roadside boundary contact"
+        }
+      ],
+      "triangle_pair_count": 3
+    },
+    {
+      "contact_points_m": [
+        [
+          -7358.672982205286,
+          2164.4764129910036,
+          668.0045
+        ],
+        [
+          -7357.911889189194,
+          2170.1036003364597,
+          668.0292
+        ]
+      ],
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:871",
+      "qualifications": [
+        {
+          "end": "start",
+          "maximum_distance_m": 0.0,
+          "qualification": "Exact named source road/roadside boundary contact"
+        }
+      ],
+      "triangle_pair_count": 2
+    },
+    {
+      "contact_points_m": [
+        [
+          -1940.6013890362578,
+          2684.4818456842827,
+          688.0253499750011
+        ],
+        [
+          -1935.5371740455853,
+          2680.0167717621316,
+          688.008350025001
+        ]
+      ],
+      "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:1143",
+      "qualifications": [
+        {
+          "end": "end",
+          "maximum_distance_m": 0.0,
+          "qualification": "Exact named source road/roadside boundary contact"
+        }
+      ],
+      "triangle_pair_count": 6
+    }
+  ],
+  "geometry_sha256": "445f68880215d11937b1c5bc055c2df901214318075f0636e2bf6f638542dcf6",
+  "native_tire_contact": "Unknown",
+  "raw_report_sha256": "703da83ddba137f31f7860cf64c8eb82f598580ad362bc218bab3b82ebb5698b",
+  "raw_status": "Blocked",
+  "source_endpoints": {
+    "end": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:1143",
+    "start": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:732"
+  },
+  "source_transform_evidence": "Recomputed from original column triplets, not earlier instance cache",
+  "status": "Verified generated deck surface with bounded retained-source junction contacts",
+  "unqualified_intersections": []
+}

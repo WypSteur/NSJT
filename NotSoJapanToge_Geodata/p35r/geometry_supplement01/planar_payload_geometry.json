@@ -1,0 +1,87 @@
+{
+  "planes": [
+    {
+      "actual_corners_world_m": [
+        [
+          -10180.646782888256,
+          3253.9373130765844,
+          0.0
+        ],
+        [
+          -10167.215880762593,
+          6837.911505553206,
+          0.0
+        ],
+        [
+          -6596.672375373144,
+          3240.5064101450675,
+          0.0
+        ],
+        [
+          -6583.241473247482,
+          6824.480602621689,
+          0.0
+        ]
+      ],
+      "bounds_source_candidates": 1,
+      "candidate_kinds": {
+        "source_collision": 0,
+        "source_forest": 0,
+        "source_scenery": 1
+      },
+      "max_expected_corner_residual_m": 0.0,
+      "native_contact": "Unknown; finite open two-triangle surface unchanged; no slab added",
+      "shape_sha256": "1378848f26512d66e91322dc3a27a6c468e6917e46c4b8705827416b5f120132",
+      "stage": "akina",
+      "triangles": 2,
+      "unique_vertices": 4,
+      "unit_normal": [
+        -0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "actual_corners_world_m": [
+        [
+          -2649.743032055994,
+          5893.4594521488925,
+          533.008350025001
+        ],
+        [
+          -2604.648081535318,
+          9477.17510031462,
+          533.008350025001
+        ],
+        [
+          933.9728311327117,
+          5848.3644989225195,
+          533.008350025001
+        ],
+        [
+          979.0677816533876,
+          9432.080147088247,
+          533.008350025001
+        ]
+      ],
+      "bounds_source_candidates": 1,
+      "candidate_kinds": {
+        "source_collision": 0,
+        "source_forest": 0,
+        "source_scenery": 1
+      },
+      "max_expected_corner_residual_m": 0.0,
+      "native_contact": "Unknown; finite open two-triangle surface unchanged; no slab added",
+      "shape_sha256": "df770dd3ba875aeb5a051e3d1379d185971051f1a3f97f8c098d46c3b6acd806",
+      "stage": "akagi",
+      "triangles": 2,
+      "unique_vertices": 4,
+      "unit_normal": [
+        -0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "schema": "nsjt-p35r-independent-planar-geometry/1"
+}

@@ -1,0 +1,21 @@
+{
+  "actual": {
+    "after": {
+      "area_sum_m2": 1.3804578466507847e-07,
+      "geometry_sha256": "615da27db1037886088bd8454d88ae0b13c3ef97d51d4d098caaad4cf832ca7d",
+      "intersecting_candidates": 12327,
+      "ordinary_facets": 477579,
+      "positive_area_pieces": 3833
+    },
+    "before": {
+      "area_sum_m2": 0.000124881798056304,
+      "geometry_sha256": "bc35f611f646aa083d793aa73e128e1414b83b50954056007b7b8756fc059148",
+      "intersecting_candidates": 10602,
+      "ordinary_facets": 477579,
+      "positive_area_pieces": 10602
+    }
+  },
+  "interpretation": "Both original and corrected ordinary-facet projected overlaps independently recomputed. Residual retained as nonzero numerical-band observation; no native contact acceptance or general penetration waiver.",
+  "schema": "nsjt-p40r2-independent-lane-snap-area/1",
+  "strict_area_is_zero": false
+}

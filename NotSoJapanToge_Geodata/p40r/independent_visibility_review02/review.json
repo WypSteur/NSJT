@@ -1,0 +1,14 @@
+{
+  "reviewed_code_sha256": "2e658d340eb55712a48be4ec8cb4d954c53be6e16cc5ab045f1c85aaf77fe64f",
+  "previous_critical_false_pass_fixed": true,
+  "low_plane_gate": "Unknown",
+  "actual_near_surface_gate": "Passed bounded sampled geometric model",
+  "actual_near_surface_qualifies": true,
+  "prior_actual_bruteforce_rays": "24of24frozenbaselineBVHraychecks match independentplane+barycentricbruteforce<1e-12m inindependent_visibility_review01",
+  "native_rendering": "Unknown",
+  "limitations": [
+    "AllsuppliedsourceLODgeometryretained, nativeactiveLODunknown",
+    "Actualheightwithinconstructiontolqualifiesasboundedofflineexpectedgroundmodelonly",
+    "Coverageconcavehullmayaddinterstitialregionalclosureareasbeyondexplicitnominatedcells"
+  ]
+}

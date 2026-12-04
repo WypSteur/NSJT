@@ -1,0 +1,23 @@
+{
+  "artifact_hashes": {
+    "boundary_constraints.npz": "5eb278da7811fe7102ace57d9a609fa33f847b1d6441dc0015eef8efa1b568c9",
+    "boundary_ledger.json": "68d89f64dd9b087e60f897a43e0f0c375452e1ec9ed974a12f3af2e314098390",
+    "collar_geometry.npz": "cd43488ac60381ebed604279a2d9dfeeea0a8f5bf5de7f1d13b7e9d361d9abf3",
+    "collar_union.geojson": "50a3fb4312d1b20922d82eef08d322df80e2385be9306a9b8ef2a12d93f03e21"
+  },
+  "boundary_segments": 1064,
+  "collars": 11,
+  "input_hashes": {
+    "D:\\NotSoJapanToge_Geodata\\p40r\\boundary_road_collars04\\reports.json": "2dd00f9d48ef968cc0db4f4e6f0cb68506deb0f075aebf214f8709093cd987ea"
+  },
+  "native_ready": false,
+  "original_source_changed": false,
+  "physical_road_changed": false,
+  "prepared": "D:\\NotSoJapanToge_Geodata\\p40r\\boundary_road_collars04",
+  "projected_overlap_pairs": [],
+  "projected_union_m2": 18977.444207310917,
+  "schema": "nsjt-p40r-road-collar-overlay/1",
+  "triangles": 9744,
+  "trim_policy": "Remove these actual XY footprints from superseded generated regional terrain; preserve source and physical road. Existing prototype endcaps require geometric coupling, not coplanar decorative covers.",
+  "vertices": 5415
+}

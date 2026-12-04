@@ -1,0 +1,28 @@
+{
+  "SAT_GEOS_matches": 500,
+  "actual_above_root_forest_consumers": 3,
+  "actual_contact_witness_maxima_m": [
+    0.6337211934978768,
+    1.810041566445875,
+    1.872668762865942
+  ],
+  "actual_contacts_sha256": "55efdf7ecd8ac9ba87fdd4780a238e1d530e690b238cc801600ae3d857f6da85",
+  "actual_report_sha256": "738c5ef945472f08abdacf84833e27a118c19b8caaafdafcc9fe0666417aa758",
+  "code_sha256": "ad164dea66e65c34e48592df289dc4dee3ae0f8460f428c54f6b367e540f46cc",
+  "coplanar_disagreements": 0,
+  "critical_implementation_findings": [],
+  "independent_coplanar_triangle_pairs": 500,
+  "limitations": [
+    "All instantiated source LOD triangles, not native active detail",
+    "Burial and 3m road envelope are finite vertex/centroid screens; do not claim exact volumetric coverage",
+    "Native material alpha/canopy optical holes and physical engine behavior remainUnknown",
+    "Contact reports require generated-only correction or attributed intended seam disposition; no blanketPass"
+  ],
+  "reviewer": "p40r_visibility",
+  "schema": "nsjt-p40r-independent-clearance-peer/1",
+  "scope": "Read-only actual code/source report review; no edits to clearance implementation",
+  "tests": "8 Passed",
+  "tests_command": "D:\\NotSoJapanToge_Tools\\p32_geo_env\\Scripts\\python.exe -B -m unittest discover -s tests -p test_p40r_clearance.py -v",
+  "tests_sha256": "0a9044772d8b7c10924658d3140a2b3e1cb255e9df19e54f94d08f90f33fc038",
+  "verdict": "Core actual triangle contact and scope logic verified within bounded offline screen; full world readiness not established"
+}

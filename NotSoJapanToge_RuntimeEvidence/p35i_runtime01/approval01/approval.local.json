@@ -1,0 +1,19 @@
+{
+  "approved": true,
+  "approved_on_client_date": "2026-11-27",
+  "context": "Reply to exact approval question for fresh Bootstrap plus one conditional integrated session in P3_5_INTEGRATED_RUNTIME_PROPOSAL.md",
+  "mandatory_bootstrap_review_before_integrated": true,
+  "no_coordinator_launch": true,
+  "no_retry": true,
+  "one_start_per_phase": true,
+  "operator": "User, native non-elevated PowerShell outside Codex",
+  "phases": [
+    "Bootstrap",
+    "Integrated"
+  ],
+  "proposal_sha256": "cfa8001c94dc031be0266915f886d28f83d35a10e0c5c90b217b771c8b7fc63d",
+  "schema": "nsjt-p35i-runtime-approval/1",
+  "scope_sha256": "b33f429e90ba67b2ea2eeaeb044cc072254187589d197a70586b95a52330b31f",
+  "source_representation_approval_is_separate": true,
+  "user_reply": "ok"
+}

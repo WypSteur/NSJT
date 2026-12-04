@@ -1,0 +1,646 @@
+{
+  "accepted_ids_modified": false,
+  "materials": [
+    {
+      "dependencies": [
+        {
+          "bytes": 5592580,
+          "field": "baseColorMap",
+          "resolved_member": "levels/not_so_japan_toge/art/canonical/texture/c8ba239e70ecd0a1e4c94a76208da9c6fbe10b811b58555b59aeec3824299fb1.color.dds",
+          "sha256": "4d11c3b7edf013edeef3fd1d692c3b6e35e03b7f082dcf3f04f2f22757d83147",
+          "virtual_path": "/levels/not_so_japan_toge/art/canonical/texture/c8ba239e70ecd0a1e4c94a76208da9c6fbe10b811b58555b59aeec3824299fb1.color.png"
+        },
+        {
+          "bytes": 1398276,
+          "field": "normalMap",
+          "resolved_member": "levels/not_so_japan_toge/art/canonical/texture/7fdb2f490f4d190e524aa3cfe43bd3a19deb731f4fdbc66f7295df5248d2a9b8.normal.dds",
+          "sha256": "f81e1a28dab46d52eafbf563b3d43562b9d21cb5f2abeee68319a24640590194",
+          "virtual_path": "/levels/not_so_japan_toge/art/canonical/texture/7fdb2f490f4d190e524aa3cfe43bd3a19deb731f4fdbc66f7295df5248d2a9b8.normal.png"
+        },
+        {
+          "bytes": 699212,
+          "field": "roughnessMap",
+          "resolved_member": "levels/not_so_japan_toge/art/canonical/texture/c6e103300548706e3f8424c43831861902b2ea55dd8b8eedb631cbeb5b9f8ddf.data.dds",
+          "sha256": "cd2e5f16d6906a1926db0b830b1773c94fba5f5f6bf57cdc46df13aae6fcc9d8",
+          "virtual_path": "/levels/not_so_japan_toge/art/canonical/texture/c6e103300548706e3f8424c43831861902b2ea55dd8b8eedb631cbeb5b9f8ddf.data.png"
+        }
+      ],
+      "id": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "role": "generated_render_only"
+    },
+    {
+      "dependencies": [],
+      "id": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "role": "generated_render_only"
+    }
+  ],
+  "schema": "nsjt-p40-generated-resource-overlay/1",
+  "shapes": [
+    {
+      "content_sha256": "a27fc6dba5e0305f0580ebaffa3a04f2888e86b9d487b9306956f17c2f174c64",
+      "id": "asphalt_000",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_000.dae"
+    },
+    {
+      "content_sha256": "665f62a66742b9cfc2f8a2b8ad44724b3a3d8929f751a69d66b1ee23c3e422ec",
+      "id": "asphalt_001",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_001.dae"
+    },
+    {
+      "content_sha256": "b9109834a198eb1fc83488ce7d7f4d93ea0519e855b790998bdce4ee23f4bae5",
+      "id": "asphalt_002",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_002.dae"
+    },
+    {
+      "content_sha256": "6206bd46795643f10ec4433345ee9b12de88cb2576acd93a369f81c206c0529a",
+      "id": "asphalt_003",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_003.dae"
+    },
+    {
+      "content_sha256": "744801b15c24e5bd242de870f788a739bfac0ebec093cdb8a26385ee91ec3fca",
+      "id": "asphalt_004",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_004.dae"
+    },
+    {
+      "content_sha256": "2d8ab788848612864073942713d0c145d3aba9993bdc1e4bd85e917d7296351c",
+      "id": "asphalt_005",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_005.dae"
+    },
+    {
+      "content_sha256": "1f26cceffafbc911d9d1bfe49cb1cdff83373cdb744c79874baa39a91f97922e",
+      "id": "asphalt_006",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_006.dae"
+    },
+    {
+      "content_sha256": "13d2f317a2a2faa6c1bf0f3a797a34bbd0834c783d855094b818d55e7072665e",
+      "id": "asphalt_007",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_007.dae"
+    },
+    {
+      "content_sha256": "9fe11c85c939d239e6bdcc7377c34afd901dc95eef06cd140a7afe6d6398e85d",
+      "id": "asphalt_008",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_008.dae"
+    },
+    {
+      "content_sha256": "968d85eef455cfa28d56fb1220381cf5f9911e87fc537cac39f1f4b58f0e1aed",
+      "id": "asphalt_009",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_009.dae"
+    },
+    {
+      "content_sha256": "b4abe59d39979841be00ca7b0874bf0e0537cd2551cb3eaa44d428a245ac13e3",
+      "id": "asphalt_010",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_010.dae"
+    },
+    {
+      "content_sha256": "aee561e3656cac8d27f45e9fcd3229f9e4742bfe0a3bdd50a7c70b6de193d22a",
+      "id": "asphalt_011",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_011.dae"
+    },
+    {
+      "content_sha256": "698e884d19166d7a1b48e407b723227a5ac1213658a5678c2438ee356e025c0d",
+      "id": "asphalt_012",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_012.dae"
+    },
+    {
+      "content_sha256": "2c237b89a6f1e7bd81c2926a94ae6fb6c7a6b09db464795dc8fb765ac49ffd58",
+      "id": "asphalt_013",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_013.dae"
+    },
+    {
+      "content_sha256": "27f3545408119d4c7cd084f3b605200aa1144b3113b1a0fa57f5eb25de26defb",
+      "id": "asphalt_014",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_014.dae"
+    },
+    {
+      "content_sha256": "d04bbb57491827eb9fb30d3b0ca39471208ff0a59f24b489265466d0000202b5",
+      "id": "asphalt_015",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_015.dae"
+    },
+    {
+      "content_sha256": "2e4a16f3f510013a10bc1469047cce9cee6de7c636fa9f046c09c8bdad6516d2",
+      "id": "asphalt_016",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_016.dae"
+    },
+    {
+      "content_sha256": "49e717c63ad1f3c33cba50c4203d5dbee99302ddf8837c79ff7e74064be5ed81",
+      "id": "asphalt_017",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_017.dae"
+    },
+    {
+      "content_sha256": "3c908079afeda667ba87f79cfb5031fcc148ad71d9dbf86f045c66818873de65",
+      "id": "asphalt_018",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_018.dae"
+    },
+    {
+      "content_sha256": "9ccae8e226223524dda9acddbdce71001f42a3b7a31ca9f61a60f4988c5a8ab7",
+      "id": "asphalt_019",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_019.dae"
+    },
+    {
+      "content_sha256": "f84dcbdbd272048441b9bb533f35d889517e9885d7503bb91533816604b09ed8",
+      "id": "asphalt_020",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_020.dae"
+    },
+    {
+      "content_sha256": "f496656c53a7350c217cbbed93b68090decfe1fe0c40785f38cd1987d38b2e45",
+      "id": "asphalt_021",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_021.dae"
+    },
+    {
+      "content_sha256": "25db76dce4889f5f76237d95676d3a122e04092d5fbab9e8150ed91bea3677fd",
+      "id": "asphalt_022",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_022.dae"
+    },
+    {
+      "content_sha256": "a480536fff456e55e02bfcc9ae41aed692b1a59d57a92d8a3d7f9f76f43331a1",
+      "id": "asphalt_023",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_023.dae"
+    },
+    {
+      "content_sha256": "477b3dd41b27eb0707b93bf84a8ca936bc2d869d38ca3dd027408acccf9b3864",
+      "id": "asphalt_024",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_024.dae"
+    },
+    {
+      "content_sha256": "508966be9f4add4b404f2211d99b36b5952239e8d4e75bd5aac6b85b834c3cd8",
+      "id": "asphalt_025",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_025.dae"
+    },
+    {
+      "content_sha256": "49c8d5f0ebb5afd39298b2c7f68164e0a942693311f713c1978b4662ccc662dc",
+      "id": "asphalt_026",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_026.dae"
+    },
+    {
+      "content_sha256": "0c59d47c99dcf4bfa1dfa64c160c6fe68b234cbe6a05b22fc6e490919fa902d9",
+      "id": "asphalt_027",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_027.dae"
+    },
+    {
+      "content_sha256": "0fab3533a88dbb25008e6637108735c6973cb8fb968c9ad984b56b375180a3ee",
+      "id": "asphalt_028",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_028.dae"
+    },
+    {
+      "content_sha256": "5590c38d211eb4e775ee0d2612de4ec41250973a30f190e44efb7c3242510459",
+      "id": "asphalt_029",
+      "material": "NSJT_P40_ROAD_VISUAL_ASPHALT_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/asphalt_029.dae"
+    },
+    {
+      "content_sha256": "126f3f3beb2b1ce3762f6fcce73aa7f622003edf83f19dc4e15f16a2776d3d13",
+      "id": "edge_left_000",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_000.dae"
+    },
+    {
+      "content_sha256": "4b897e37e8289558b567af86ee6833be3a30fde195bbb2ffe30ba051f0c917f7",
+      "id": "edge_left_125",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_125.dae"
+    },
+    {
+      "content_sha256": "5c071582ce401247fe761db8b3a766ff0856f7b3a38920dfc523dff30e834628",
+      "id": "edge_left_250",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_250.dae"
+    },
+    {
+      "content_sha256": "ed1e6ef45a8e65aac9124b02c59f2e83d00ec5b924c3f446369384dde9707f0e",
+      "id": "edge_left_375",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_375.dae"
+    },
+    {
+      "content_sha256": "edb5f383280b1a2cc81dc81b9ed5e9b90aa3cc685395b8c77601926cf3cf1b4e",
+      "id": "edge_left_500",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_500.dae"
+    },
+    {
+      "content_sha256": "ab929f1dff3d994a20e20a53d6df9def3bac5a0ae8c748929ecf7c06a698eb4a",
+      "id": "edge_left_625",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_625.dae"
+    },
+    {
+      "content_sha256": "ff2f13f7a3e211c20810419adbf3ee82c7f1cd782cde6120e04f0de3a8d23888",
+      "id": "edge_left_750",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_750.dae"
+    },
+    {
+      "content_sha256": "f876827d27c388f890201a68774a72baff2814f272e48f77ed2c02428e2be9bd",
+      "id": "edge_left_875",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_875.dae"
+    },
+    {
+      "content_sha256": "5261522df9a5bf081d7d3cd056c4cd9ad519168e3f7b0122bdc14c21356fa5d3",
+      "id": "edge_left_1000",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_1000.dae"
+    },
+    {
+      "content_sha256": "143fec162148b0a017dffb0b0210c39ea77e8e0da89b88f667e7694980c9dc7b",
+      "id": "edge_left_1125",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_1125.dae"
+    },
+    {
+      "content_sha256": "a6f6c1bbbcb96bee907daeb3939d831a07011bd5415bc2a23462999deb29cf27",
+      "id": "edge_left_1250",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_1250.dae"
+    },
+    {
+      "content_sha256": "3c2fc1c4c454d443a825909d42bec1a6989ca7cc9ea0f9edd346766c4ddc6b66",
+      "id": "edge_left_1375",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_1375.dae"
+    },
+    {
+      "content_sha256": "4a220a7d4196ab887727ccf297581ebd01b8e3ce7183308d83cd58a8061c6228",
+      "id": "edge_left_1500",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_1500.dae"
+    },
+    {
+      "content_sha256": "8b59a689a1b687fc0f5f66ed6db0012a9e6776d8332fabf7faaa9461dd471ba3",
+      "id": "edge_left_1625",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_1625.dae"
+    },
+    {
+      "content_sha256": "26ed6eb436a952d793ce35e7b16049f42b8dac3b2dc3eb77b4789d977139fa7c",
+      "id": "edge_left_1750",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_1750.dae"
+    },
+    {
+      "content_sha256": "0592bed5653be612a430593c11b9a9ebfbd0d1ea5f578b09b0b6c76aefb04cef",
+      "id": "edge_left_1875",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_1875.dae"
+    },
+    {
+      "content_sha256": "0f4ecf1f45b2b4364d7f8a60b6a4db548f020f88f1b9eb92167ebc999c8ee6e7",
+      "id": "edge_left_2000",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_2000.dae"
+    },
+    {
+      "content_sha256": "437c4e2e32c284517507063c23a942a2476f185626eeaf002b257dd08be08fdc",
+      "id": "edge_left_2125",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_2125.dae"
+    },
+    {
+      "content_sha256": "c99a779f00520598f2b834f6a02cbf95b6a2d0a4f45531651deaa9765c05be92",
+      "id": "edge_left_2250",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_2250.dae"
+    },
+    {
+      "content_sha256": "8b4552e8856bc51ae7837fd3223962420f7525f9acde1200d57388b8d998975b",
+      "id": "edge_left_2375",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_2375.dae"
+    },
+    {
+      "content_sha256": "e19436963ff9e05a6ef6bd428a8d7ea95f6f98dc5b60269cb706a3a389fe8922",
+      "id": "edge_left_2500",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_2500.dae"
+    },
+    {
+      "content_sha256": "09393f8e70f6d95cc960abf64231d06eeacf984e32c260946ea687845b76ba38",
+      "id": "edge_left_2625",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_2625.dae"
+    },
+    {
+      "content_sha256": "dbb843efef740e9cbc313dfc0ea235114cee0611a7bf9698bc95145328d4b48f",
+      "id": "edge_left_2750",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_2750.dae"
+    },
+    {
+      "content_sha256": "dd6e8b0a816484179f86f3716325826d10aa40a2fc2d2bd2dc7ece66e627b9f0",
+      "id": "edge_left_2875",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_2875.dae"
+    },
+    {
+      "content_sha256": "342d658707f8a08644bc68f068cfcecd18a547f36cfe4cdf10de74b9e1dc7db1",
+      "id": "edge_left_3000",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_3000.dae"
+    },
+    {
+      "content_sha256": "b5a9bcc1362c88b097a898520f2879cd61ac535dd6f724fb7389378357178c84",
+      "id": "edge_left_3125",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_3125.dae"
+    },
+    {
+      "content_sha256": "16d14285caf4e917c5e438b0d2823d7f76ad3056cdacfd49d43e70e06f4ea210",
+      "id": "edge_left_3250",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_3250.dae"
+    },
+    {
+      "content_sha256": "f18a11731fa297e4045043ff7ee61f404df8c2f13568fecf668aa960556dc6c4",
+      "id": "edge_left_3375",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_3375.dae"
+    },
+    {
+      "content_sha256": "6e24c6ae8cc8aa61d2e49b630fa3570f0157c71c6088eb8903e1098da9d6d41d",
+      "id": "edge_left_3500",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_3500.dae"
+    },
+    {
+      "content_sha256": "ef003369d709fdfc3b6ba434edfd6a49965e4452bfcb4c58cad5591e9492c957",
+      "id": "edge_left_3625",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_left_3625.dae"
+    },
+    {
+      "content_sha256": "bb2a5cbc91d9539e5b615f7f4fe6072de00d9c69d919e513f791fbf9e3cfad2a",
+      "id": "edge_right_000",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_000.dae"
+    },
+    {
+      "content_sha256": "16247778530139f35547ed2a503a5899c93cdcc73f77bc2de523a6f1389ca173",
+      "id": "edge_right_125",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_125.dae"
+    },
+    {
+      "content_sha256": "3074bbffd33ad78fbe90bd9da798c1afeba24385d710434a4cc5b9123dab0269",
+      "id": "edge_right_250",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_250.dae"
+    },
+    {
+      "content_sha256": "09148533de2e11737650d66e4fef6085443b10b8c672a2e0e5880606b8888fef",
+      "id": "edge_right_375",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_375.dae"
+    },
+    {
+      "content_sha256": "7b9aad22a28497d9d6a448ffe6f2c69582ec526e8508236164927aa90ea7e0eb",
+      "id": "edge_right_500",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_500.dae"
+    },
+    {
+      "content_sha256": "ea5ef23ead4164dafc0e80d6d7508d757a145578a6ee1d9e2a6dafae5c456370",
+      "id": "edge_right_625",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_625.dae"
+    },
+    {
+      "content_sha256": "db7e4f29d3a24f296136eab3d83b76b77c1bd03e7f56f598e28a1422ad418a86",
+      "id": "edge_right_750",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_750.dae"
+    },
+    {
+      "content_sha256": "35754e1df6b6982fc28854e73199a44b18bcc99a6bb5ec74ebcf1748f66d2762",
+      "id": "edge_right_875",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_875.dae"
+    },
+    {
+      "content_sha256": "13c381befec81933359cbe77d46cdd28c3051141885528792af6e21af8b42cae",
+      "id": "edge_right_1000",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_1000.dae"
+    },
+    {
+      "content_sha256": "5df87f3c4ad52cac99e77aabafc1e665528ecc38e3c044d84cad71a7388943e3",
+      "id": "edge_right_1125",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_1125.dae"
+    },
+    {
+      "content_sha256": "f6f490eda568ae84d1054922f2bd245bf8d1327786f647054bcf4278ee10f8ce",
+      "id": "edge_right_1250",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_1250.dae"
+    },
+    {
+      "content_sha256": "e2eb20924d7c0ed40afa846de0cd203353bb6a23a048f95740990a29f3a507aa",
+      "id": "edge_right_1375",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_1375.dae"
+    },
+    {
+      "content_sha256": "d9666327843a8bcd5042effdffe7bdcbc6fb3cf73d92a89af56b6ad2db313923",
+      "id": "edge_right_1500",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_1500.dae"
+    },
+    {
+      "content_sha256": "8e80783ffe866130db5b858ff67438032383233fd8f3946c8a13f8db79e64385",
+      "id": "edge_right_1625",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_1625.dae"
+    },
+    {
+      "content_sha256": "0d5c019347479fa882b56092e116dc31ad230fdc31c05c66bcea313aa30192c8",
+      "id": "edge_right_1750",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_1750.dae"
+    },
+    {
+      "content_sha256": "12d88ecea17c30acee84d9c51d0212c4fb7b361a4b80965502b75a8b0198d333",
+      "id": "edge_right_1875",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_1875.dae"
+    },
+    {
+      "content_sha256": "2bf5473fb2944533f3016f49a039da9c1075f68e82dc3e89a8f9f164259204c0",
+      "id": "edge_right_2000",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_2000.dae"
+    },
+    {
+      "content_sha256": "e538f82666f30bdd532c46bb0b0345434dede0b2e0e38869e4156972bb202bee",
+      "id": "edge_right_2125",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_2125.dae"
+    },
+    {
+      "content_sha256": "8b2522e109297dd176c76839118462929fcc233def096cc938761b5c20e4aa8f",
+      "id": "edge_right_2250",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_2250.dae"
+    },
+    {
+      "content_sha256": "f6a039f2446c96317ee577c1cf5d7a400f6dd55220d5f0354ca0aeb826b29f89",
+      "id": "edge_right_2375",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_2375.dae"
+    },
+    {
+      "content_sha256": "a45dbb8793ca8eab5069a967abb2fd2815f8affd6709cad207b1ddad2c2e92e6",
+      "id": "edge_right_2500",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_2500.dae"
+    },
+    {
+      "content_sha256": "5b0dbc0a371b45fe1a5456c3e37151b4d0171f8cd7f94b28a8e523856050a9d0",
+      "id": "edge_right_2625",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_2625.dae"
+    },
+    {
+      "content_sha256": "80de7d75202663681aea4d8b8348f25c971090ab76fdef815d4d1d1e26124091",
+      "id": "edge_right_2750",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_2750.dae"
+    },
+    {
+      "content_sha256": "4e94cf3c710db9ba103f0d1603c6cab54724ea75cb2e1545953bd2e2c2014a25",
+      "id": "edge_right_2875",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_2875.dae"
+    },
+    {
+      "content_sha256": "8150daf12fdd96b771941f6153fd381c4cd75fbd3ba4e02c8f1477916555156e",
+      "id": "edge_right_3000",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_3000.dae"
+    },
+    {
+      "content_sha256": "fc926885f42a1d795005a526ab5695f5fa3e606d506f9f21d127f641da2f4e01",
+      "id": "edge_right_3125",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_3125.dae"
+    },
+    {
+      "content_sha256": "3f4231f596b7c219c58beb07e15a30d38dded17d72040b1d2532e42241e25ef5",
+      "id": "edge_right_3250",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_3250.dae"
+    },
+    {
+      "content_sha256": "a6dc17c116b5d6ae8148256743534c7cdddcc5e3648078da71d7e412ce4bd4f6",
+      "id": "edge_right_3375",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_3375.dae"
+    },
+    {
+      "content_sha256": "6d122b61b32172951b551faa57b7ca1bdb4014063152267a6a6a697877418a20",
+      "id": "edge_right_3500",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_3500.dae"
+    },
+    {
+      "content_sha256": "46e37f22dc331ae74d32dbecf555b1727212469c284d285e2d57bdb650573bb8",
+      "id": "edge_right_3625",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/edge_right_3625.dae"
+    },
+    {
+      "content_sha256": "85564495ba29365f53e8b1be4f774d024f7e51ebdd53f800cda98798ff2f93ed",
+      "id": "center_chunk_009",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/center_chunk_009.dae"
+    },
+    {
+      "content_sha256": "90fcab6006cbc747108073793b2a2dc9e31359a77abcd7de22149834c4f60d1a",
+      "id": "center_chunk_010",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/center_chunk_010.dae"
+    },
+    {
+      "content_sha256": "65f92227643eddf65548b15e99e460693f597a6946301247e9877785ddf56aa4",
+      "id": "center_chunk_011",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/center_chunk_011.dae"
+    },
+    {
+      "content_sha256": "38725a63c3a1abce94bd0a44c1d0e499b8a3ac4217e62253123e0c591f686bd0",
+      "id": "center_chunk_012",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/center_chunk_012.dae"
+    },
+    {
+      "content_sha256": "122ac92b886c5fbd3f51fdd58c41ee81b2e3b66387d87ef2ec3e14a32ac4c523",
+      "id": "center_chunk_013",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/center_chunk_013.dae"
+    },
+    {
+      "content_sha256": "729b34bdef8cf31870830b3c3e510b82ff5414c6ac5f672c81845eea4c9e043b",
+      "id": "center_chunk_014",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/center_chunk_014.dae"
+    },
+    {
+      "content_sha256": "474aa34885322891a3bd53d1f00e3de14b5871811329115e0f5935ac7f4540cb",
+      "id": "center_chunk_015",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/center_chunk_015.dae"
+    },
+    {
+      "content_sha256": "2575633a56b0479ee1d6533ec3201305ad92c8e1180a306922fbfcbdf364c06a",
+      "id": "center_chunk_016",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/center_chunk_016.dae"
+    },
+    {
+      "content_sha256": "333f7c439dc04fec467392f0bf102ecb3baf698416554e0b7b4de6683b236f6f",
+      "id": "center_chunk_017",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/center_chunk_017.dae"
+    },
+    {
+      "content_sha256": "70c6e264b3df4407b3c148e4934efa53f9ad0ae0d83a9136ab9e89c002de6688",
+      "id": "center_chunk_018",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/center_chunk_018.dae"
+    },
+    {
+      "content_sha256": "3648ba908945fd48be6fae4fd8e77deb95b76b736262c5aba69473cc897c18aa",
+      "id": "center_chunk_019",
+      "material": "NSJT_P40_ROAD_VISUAL_WHITE_V1",
+      "path": "levels/not_so_japan_toge/art/generated/p40/road_visual/center_chunk_019.dae"
+    }
+  ]
+}

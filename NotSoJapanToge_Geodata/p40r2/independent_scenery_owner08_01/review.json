@@ -1,0 +1,60 @@
+{
+  "active_masks_have_empty_override": true,
+  "actual_3d_area_delta_m2": 0.0,
+  "actual_source_ownership_checks": [
+    {
+      "consumer": "p24_akina_e4e9712cbb408139ee92",
+      "generated_triangle": 76983,
+      "maximum_plane_error_m": 1.1368683772161603e-13,
+      "original_collisionType": "Visible Mesh Final",
+      "original_isRenderEnabled": false,
+      "outside_original_projected_area_m2": 0.0,
+      "projected_area_m2": 0.00010914918529776758,
+      "source_facets": [
+        507
+      ]
+    },
+    {
+      "consumer": "p24_akina_e4e9712cbb408139ee92",
+      "generated_triangle": 76984,
+      "maximum_plane_error_m": 1.1368683772161603e-13,
+      "original_collisionType": "Visible Mesh Final",
+      "original_isRenderEnabled": false,
+      "outside_original_projected_area_m2": 0.0,
+      "projected_area_m2": 0.18158853129284794,
+      "source_facets": [
+        507
+      ]
+    },
+    {
+      "consumer": "p24_akina_e4e9712cbb408139ee92",
+      "generated_triangle": 76985,
+      "maximum_plane_error_m": 1.1368683772161603e-13,
+      "original_collisionType": "Visible Mesh Final",
+      "original_isRenderEnabled": false,
+      "outside_original_projected_area_m2": 0.0,
+      "projected_area_m2": 0.36276504429436046,
+      "source_facets": [
+        507
+      ]
+    }
+  ],
+  "all_original_generated_vertices_retained_exactly": true,
+  "claimed_total_actual_area_m2": 0.5444627247725061,
+  "collision_mask_exactly_existing_policy_minus_qualified_override": true,
+  "current_scenery_code_sha256": "69a7d9adb8adb1eca2181865323ed1b9a14b10e46f7f946efe7336576b3b1e1f",
+  "delegated_generated_facets": 3,
+  "delegated_masks_have_nonempty_qualified_consumer": true,
+  "existing_noncolliding_facets": 207850,
+  "input_hashes": {
+    "D:\\NotSoJapanToge_Geodata\\p40r2\\scenery_collision_owner08\\collision_ownership.json": "57f2a07b8c8d6694cdfa10348227d49f0b1ee37e72a4bfc38e47b3c8903e4793",
+    "D:\\NotSoJapanToge_Geodata\\p40r2\\scenery_collision_owner08\\geometry.npz": "abfdda01aac28af6d7b47f46398640f9bb86e512db9dfc521745161a941a8207",
+    "D:\\NotSoJapanToge_Geodata\\p40r\\terrain_seed05\\regional_geometry.npz": "458339bebeab400f88e5c05698d5d3ffca166a00f1a4d725b3d1629d5159bda2"
+  },
+  "interior_free_edges": [],
+  "maximum_generated_parent_plane_error_m": 4.062579717079018e-10,
+  "original_source_and_native_contact": "Immutable baseline source read only; native selection/contact remainsUnknown",
+  "schema": "nsjt-p40r2-independent-source-collision-review/1",
+  "unintended_interior_free_edges": 0,
+  "verdict": "Passed bounded exactcoplanarownershipandtopology;80transverseroadothercontactsandotherterrain/sourceconditionsremainseparateunresolvedgates"
+}

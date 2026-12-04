@@ -1,0 +1,53 @@
+test_crossing02_mountain_facet_is_not_a_source_vertical_wall (test_p40r3_branches.ActualSourceWallTests.test_crossing02_mountain_facet_is_not_a_source_vertical_wall) ... ok
+test_lower_cliff_source_walls_really_span_twenty_five_metres (test_p40r3_branches.ActualSourceWallTests.test_lower_cliff_source_walls_really_span_twenty_five_metres) ... ok
+test_sample1822_upper_edge_is_exactly_original_wall_edge (test_p40r3_branches.ActualSourceWallTests.test_sample1822_upper_edge_is_exactly_original_wall_edge) ... ok
+test_full_xyz_edges_keep_overlapping_xy_sheets_separate (test_p40r3_branches.BranchTopologyTests.test_full_xyz_edges_keep_overlapping_xy_sheets_separate) ... ok
+test_nonfinite_source_rejected_without_welding (test_p40r3_branches.BranchTopologyTests.test_nonfinite_source_rejected_without_welding) ... ok
+test_section_retains_vertical_faces_and_clips_real_geometry (test_p40r3_branches.BranchTopologyTests.test_section_retains_vertical_faces_and_clips_real_geometry) ... ok
+test_vertical_wall_joins_floor_through_real_full_edge (test_p40r3_branches.BranchTopologyTests.test_vertical_wall_joins_floor_through_real_full_edge) ... ok
+test_wall_interval_uses_actual_triangle_not_extrapolated_plane (test_p40r3_branches.BranchTopologyTests.test_wall_interval_uses_actual_triangle_not_extrapolated_plane) ... ok
+test_append_preserves_nearby_distinct_internal_vertices (test_p40r3_composition.CompositionRegression.test_append_preserves_nearby_distinct_internal_vertices) ... ok
+test_exact_parent_and_coverage (test_p40r3_composition.CompositionRegression.test_exact_parent_and_coverage) ... ok
+test_finite_vertical_wall_distance (test_p40r3_composition.CompositionRegression.test_finite_vertical_wall_distance) ... ok
+test_missing_inherited_surface_fails (test_p40r3_composition.CompositionRegression.test_missing_inherited_surface_fails) ... ok
+test_new_boundary_point_splits_only_incident_old_parent (test_p40r3_composition.CompositionRegression.test_new_boundary_point_splits_only_incident_old_parent) ... ok
+test_small_vertical_change_fails (test_p40r3_composition.CompositionRegression.test_small_vertical_change_fails) ... FAIL
+test_winding_regression_fails (test_p40r3_composition.CompositionRegression.test_winding_regression_fails) ... ok
+test_coplanar_area_not_waived_by_segment_controls (test_p40r3_contacts.ContactOwnership.test_coplanar_area_not_waived_by_segment_controls) ... ok
+test_exact_segment_subsets_are_owned_without_waiving_consumer (test_p40r3_contacts.ContactOwnership.test_exact_segment_subsets_are_owned_without_waiving_consumer) ... ok
+test_forest_render_details_not_interpreted_as_collision_nodes (test_p40r3_contacts.ContactOwnership.test_forest_render_details_not_interpreted_as_collision_nodes) ... ok
+test_matching_endpoints_do_not_conceal_interior_gap (test_p40r3_contacts.ContactOwnership.test_matching_endpoints_do_not_conceal_interior_gap) ... ok
+test_nonfinite_tolerances_or_controls_reject_instead_of_waiving (test_p40r3_contacts.ContactOwnership.test_nonfinite_tolerances_or_controls_reject_instead_of_waiving) ... ok
+test_original_source_coverage_missing_rejects_complete_patch (test_p40r3_contacts.ContactOwnership.test_original_source_coverage_missing_rejects_complete_patch) ... ok
+test_parallel_nearby_curve_requires_absolute_tolerance (test_p40r3_contacts.ContactOwnership.test_parallel_nearby_curve_requires_absolute_tolerance) ... ok
+test_retained_actual_forest141_new_root_segment_is_not_waived (test_p40r3_contacts.ContactOwnership.test_retained_actual_forest141_new_root_segment_is_not_waived) ... ok
+test_same_facet_control_rejects_new_extent_on_actual_geometry (test_p40r3_contacts.ContactOwnership.test_same_facet_control_rejects_new_extent_on_actual_geometry) ... ok
+test_source_area_can_own_segment_interior_not_only_polygon_chords (test_p40r3_contacts.ContactOwnership.test_source_area_can_own_segment_interior_not_only_polygon_chords) ... ok
+test_source_owned_generated_hump_can_be_removed_with_exact_rim (test_p40r3_contacts.ContactOwnership.test_source_owned_generated_hump_can_be_removed_with_exact_rim) ... ok
+test_source_projection_below_patch_does_not_waive_mismatched_rim (test_p40r3_contacts.ContactOwnership.test_source_projection_below_patch_does_not_waive_mismatched_rim) ... ok
+test_unqualified_source_collider_cannot_own_removed_patch (test_p40r3_contacts.ContactOwnership.test_unqualified_source_collider_cannot_own_removed_patch) ... ok
+test_empty_domain_cannot_pass_vacuously (test_p40r3_domains.BranchContracts.test_empty_domain_cannot_pass_vacuously) ... ok
+test_exact_crossing_heights_are_not_averaged (test_p40r3_domains.BranchContracts.test_exact_crossing_heights_are_not_averaged) ... ok
+test_local_refinement_preserves_vertices_and_rejects_budget_failure (test_p40r3_domains.BranchContracts.test_local_refinement_preserves_vertices_and_rejects_budget_failure) ... ok
+test_no_demand_means_no_geometry_change (test_p40r3_domains.BranchContracts.test_no_demand_means_no_geometry_change) ... ok
+test_nonfinite_tolerance_cannot_bypass_branch_check (test_p40r3_domains.BranchContracts.test_nonfinite_tolerance_cannot_bypass_branch_check) ... ok
+test_same_height_boundary_is_not_ambiguous (test_p40r3_domains.BranchContracts.test_same_height_boundary_is_not_ambiguous) ... ok
+test_steep_role_requires_source_references_and_stays_unqualified (test_p40r3_domains.BranchContracts.test_steep_role_requires_source_references_and_stays_unqualified) ... ok
+test_vertical_wall_is_not_plantable_soil (test_p40r3_domains.BranchContracts.test_vertical_wall_is_not_plantable_soil) ... ok
+
+======================================================================
+FAIL: test_small_vertical_change_fails (test_p40r3_composition.CompositionRegression.test_small_vertical_change_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\WypSteur\Desktop\Not so Japan Toge\beamng-japan-codex-starter\tests\test_p40r3_composition.py", line 17, in test_small_vertical_change_fails
+    self.assertEqual(review(r,*args)['component_regression_gate'],'Blocked')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Passed' != 'Blocked'
+- Passed
++ Blocked
+
+
+----------------------------------------------------------------------
+Ran 36 tests in 1.922s
+
+FAILED (failures=1)

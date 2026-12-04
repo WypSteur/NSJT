@@ -1,0 +1,46 @@
+{
+  "accepted_source_world_sha256": "73e756d2a44d77745a150cc94b70bf42230dce06f4d5555413a33e6cdb7f3b0d",
+  "after": [
+    {
+      "above_original_root_band_pairs": null,
+      "burial_screen_max_m": 0.6457423825555679,
+      "classification_counts": {
+        "edge/face T-contact": 1,
+        "shared boundary contact": 1,
+        "transverse interior/interior crossing": 793
+      },
+      "consumer": "p24_akina_2ad2b3a425b128266a0d",
+      "kind": "original_scene",
+      "native_active_lod_alpha_and_contact": "Unknown; do not waive actual geometry intrusion"
+    },
+    {
+      "above_original_root_band_pairs": null,
+      "burial_screen_max_m": 0.0,
+      "classification_counts": {
+        "coplanar positive-area overlap": 1,
+        "edge/face T-contact": 68,
+        "shared boundary contact": 288,
+        "transverse interior/interior crossing": 49
+      },
+      "consumer": "p24_akina_e4e9712cbb408139ee92",
+      "kind": "original_scene",
+      "native_active_lod_alpha_and_contact": "Unknown; do not waive actual geometry intrusion"
+    },
+    {
+      "above_original_root_band_pairs": 113,
+      "burial_screen_max_m": 0.0,
+      "classification_counts": {
+        "transverse interior/interior crossing": 113
+      },
+      "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_2a9d1bfc387db6fe73319629e677e92c8cdad2f2e08514e49f9e4771b6145c54.forest4.json:230",
+      "kind": "original_forest",
+      "native_active_lod_alpha_and_contact": "Unknown; do not waive actual geometry intrusion"
+    }
+  ],
+  "geometry_sha256": "e449f2afb8bdb1012e9547a90f73da5e7b8d9eaf345753e0ebbf87b91afaacc4",
+  "same_original_source_control": "D:\\NotSoJapanToge_Geodata\\p40r2\\scenery_collision_owner08\\same_facet_source_controls.json",
+  "schema": "nsjt-p40r2-rejected-sourceband-strong-consumer-diagnostic/1",
+  "scope": "Same3source consumers actualall-detail geometry. Not fullsource clearance; sourceband slope/control failure remains decisive. Source unchanged.",
+  "seed05_reference": "D:\\NotSoJapanToge_Geodata\\p40r2\\scenery_fit01\\result.json",
+  "status": "Diagnostic only; rejected harmonicgeometry is not activated"
+}

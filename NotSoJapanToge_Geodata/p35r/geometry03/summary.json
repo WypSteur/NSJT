@@ -1,0 +1,43 @@
+{
+  "asymmetric_scenery_bases": 1080,
+  "corrected_scene_basis": "Source column triplets decoded independently; world basis R @ S.T; scale applied locally before basis",
+  "coverage": {
+    "excluded_shells": 8,
+    "forest": 69337,
+    "hidden_noncolliders": 4,
+    "scene_records": 2448,
+    "terrain_replaced_by_planes": 2,
+    "tsstatic": 2362,
+    "unsupported": []
+  },
+  "forest_orientation_scope": "Union of row and column hypotheses, not native Forest contract proof",
+  "native_driving": "Unknown; no staging or game launch",
+  "old_clearance_cache_used": false,
+  "parking_origin_counts": {
+    "corrected": 0,
+    "failed": 17,
+    "source": 0
+  },
+  "road_envelope": "Verified static envelope with exact/bounded source junction contacts",
+  "schema": "nsjt-p35r-clearance-requalification/1",
+  "source_collision_objects": 701,
+  "source_hashes": {
+    "akagi": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+    "akina": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e"
+  },
+  "source_scenery_objects": 1649,
+  "surfaces": {
+    "landscape": {
+      "intersections": 3,
+      "status": "Blocked",
+      "triangles": 60016,
+      "unresolved": 0
+    },
+    "road": {
+      "intersections": 3,
+      "status": "Blocked",
+      "triangles": 90044,
+      "unresolved": 0
+    }
+  }
+}

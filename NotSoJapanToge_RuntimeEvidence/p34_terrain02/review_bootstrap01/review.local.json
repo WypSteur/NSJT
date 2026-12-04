@@ -1,0 +1,39 @@
+{
+  "active_mods": [],
+  "capacity": {
+    "deficits_bytes": {},
+    "observed_free_bytes": {
+      "C:": 2485575680,
+      "D:": 63656845312
+    },
+    "package_already_staged": false,
+    "passed": true,
+    "policy": {
+      "cache_budget_bytes": 1073741824,
+      "evidence_budget_bytes": 268435456,
+      "system_reserve_bytes": 2147483648
+    },
+    "policy_status": "Declared engineering headroom, not measured official minimum",
+    "required_free_bytes": {
+      "C:": 2147483648,
+      "D:": 1342296916
+    },
+    "staged_or_launched": false
+  },
+  "diagnostic_native_acceptance": "Unknown; not run",
+  "effective_userpath": "D:\\NotSoJapanToge_Runtime\\terrain_transform01\\current",
+  "exit_code": 0,
+  "game_launched_by_review": false,
+  "level_loaded": false,
+  "log_sha256": "257d45bd489d15503fcafae4f7688ddf12f8badba220db1fe3fc1bab3ac83abd",
+  "normal_profile_unchanged_within_watched_scope": true,
+  "preparation_pins": 3,
+  "protected_files": 63,
+  "renderer": "D3D12",
+  "review_utc": "2026-11-25T16:33:49.742783+00:00",
+  "schema": "nsjt-p34-bootstrap-review/1",
+  "source_and_accepted_pins": 15,
+  "toolchain_pins": 14,
+  "verdict": "Passed within empty-menu bootstrap scope",
+  "version": "0.40.6.0.312033"
+}

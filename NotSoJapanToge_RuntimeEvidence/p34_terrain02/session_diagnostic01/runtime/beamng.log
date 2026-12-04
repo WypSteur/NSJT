@@ -1,0 +1,569 @@
+  0.00069|D|logging| -- Log started - v 0.40.6.0 - x64 - build 312033 - 2026-11-25 18:17:15 +0100 -----
+  0.00070|D|logging| -- buildbot 312033 on GitLab
+  0.00070|D|logging| -- Log Format: Time since startup | Message level: D(ebug), I(nfo), W(arning), E(rror), A(lways) | Message
+  0.01975|D|bng::Version::saveStoredVersion| Saving version '0.40.6.0' to ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'
+  0.02189|D|crashrpt| Installing crash reporter on path: D:\NotSoJapanToge_Runtime\terrain_transform01\current\temp\crashReports
+  0.92840|I|engine| Virtual Filesystem: user path: D:\NotSoJapanToge_Runtime\terrain_transform01\current\ (Command line argument (-userpath))
+  0.92853|I|engine| AMD Ryzen 7 7800X3D 8-Core Processor            ~4.20 GHz [HT,] 1 physical, 8 cores, 16 logical
+  0.92859|D|main| H2 6D081720EA623659E4097C7B12DD6A1E9E66
+  0.92943|D|ScePadInputDeviceSystem| init sce device system
+  0.93042|D|input| Initializing DirectInput...
+  0.96023|D|input| *** DirectInput device enumeration about to begin
+  0.96980|D|input| ** Souris [instance: Souris] detected, created as mouse0 (asynchronous)
+  0.96981|D|input|  - devtype 0x112
+  0.96982|D|input|  - A mouse or mouse-like device (such as a trackball)
+  0.96982|D|input|  + 3 axes
+  0.96983|D|input|  + 8 buttons
+  0.96992|D|input| ** Clavier [instance: Clavier] detected, created as keyboard0 (asynchronous)
+  0.96993|D|input|  - devtype 0x413
+  0.96993|D|input|  - Keyboard or keyboard-like:
+  0.96994|D|input|   - IBM PC Enhanced 101/102-key or Microsoft Natural keyboard.
+  0.96994|D|input|  + 128 buttons
+  1.03508|D|input| ** T500 RS Gear Shift [instance: T500 RS Gear Shift] detected, created as joystick0 (asynchronous)
+  1.03509|D|input|  - devtype 0x10114
+  1.03510|D|input|  - Joystick:
+  1.03510|D|input|   - limited (Joystick that does not provide the minimum number of device objects for action mapping.)
+  1.03511|D|input|  + 2 axes
+  1.03511|D|input|  + 10 buttons
+  1.03518|D|input| devName: joystick0, index:   0: New control: inst: 256, type: 2, wUsagePage: 0x9, wUsage: 0x0001, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 0', input control name: 'button0'
+  1.03519|D|input| devName: joystick0, index:   1: New control: inst: 257, type: 2, wUsagePage: 0x9, wUsage: 0x0002, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 1', input control name: 'button1'
+  1.03519|D|input| devName: joystick0, index:   2: New control: inst: 258, type: 2, wUsagePage: 0x9, wUsage: 0x0003, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 2', input control name: 'button2'
+  1.03520|D|input| devName: joystick0, index:   3: New control: inst: 259, type: 2, wUsagePage: 0x9, wUsage: 0x0004, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 3', input control name: 'button3'
+  1.03520|D|input| devName: joystick0, index:   4: New control: inst: 260, type: 2, wUsagePage: 0x9, wUsage: 0x0005, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 4', input control name: 'button4'
+  1.03521|D|input| devName: joystick0, index:   5: New control: inst: 261, type: 2, wUsagePage: 0x9, wUsage: 0x0006, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 5', input control name: 'button5'
+  1.03521|D|input| devName: joystick0, index:   6: New control: inst: 262, type: 2, wUsagePage: 0x9, wUsage: 0x0007, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 6', input control name: 'button6'
+  1.03522|D|input| devName: joystick0, index:   7: New control: inst: 263, type: 2, wUsagePage: 0x9, wUsage: 0x0008, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 7', input control name: 'button7'
+  1.03523|D|input| devName: joystick0, index:   8: New control: inst: 264, type: 2, wUsagePage: 0x9, wUsage: 0x0009, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 8', input control name: 'button8'
+  1.03523|D|input| devName: joystick0, index:   9: New control: inst: 265, type: 2, wUsagePage: 0x9, wUsage: 0x000A, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 9', input control name: 'button9'
+  1.03524|D|input| devName: joystick0, index:  10: New control: inst: 513, type: 4, wUsagePage: 0x1, wUsage: 0x0031, guid data1: 0xA36D02E1, flags:  256, tszName: 'Axe Y', input control name: 'yaxis'
+  1.03524|D|input| devName: joystick0, index:  11: New control: inst: 512, type: 4, wUsagePage: 0x1, wUsage: 0x0030, guid data1: 0xA36D02E0, flags:  256, tszName: 'Axe X', input control name: 'xaxis'
+  1.03536|D|input| devName: joystick0, 12 controls present:
+  1.03537|D|input|  - 2 axes
+  1.03537|D|input|  - 10 buttons
+  1.13000|D|input| * DirectInput device enumeration log messages:
+  1.13001|D|input|   >            2.4G Keyboard Mouse - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.13002|D|input|   >                Arctis Nova Pro - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.13002|D|input|   >                HyperX Quadcast - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.13002|D|input|   >         G502 HERO Gaming Mouse - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.13003|D|input|   >                      USB Audio - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.13030|D|input| *** DirectInput device enumeration finished after 0.170s: DirectInput code: 165ms, BeamNG code: 5ms
+  1.13031|D|ScePadInputDeviceSystem| reset sce device system
+  1.13035|D|platform| AMD Ryzen 7 7800X3D 8-Core Processor AuthenticAMD x64
+  1.13040|D|platform| Microsoft Windows 11 23H2 Pro (v10.0) (build 22631), 64-bit
+  1.13048|D|platform| Physical memory: 31.10 GB
+  1.13048|D|platform| Battery: online
+  1.13049|D|platform| Process Priority: Normal (0x20)
+  1.13081|D|engine| initializing 136 modules (only displaying anything above 0.1 s)...
+  1.13084|D|gfx| GFX Init:
+  1.13085|D|gfx|    Null device found
+  1.14447|D|fmod| FMOD API version: 2.03.14
+  1.19521|I|HTTP| curl version: 8.22.0-DEV, SSL: LibreSSL/4.3.1 (Schannel)
+  1.19537|D|sfx| Using default audio device: G27FC (NVIDIA High Definition Audio)
+  1.20377|D|engine::SFXFMODDevice::_init| SFXFMODDevice FMOD Driver info:
+  1.20378|D|engine::SFXFMODDevice::_init|  - id: 0
+  1.20378|D|engine::SFXFMODDevice::_init|  - name: G27FC (NVIDIA High Definition Audio)
+  1.20379|D|engine::SFXFMODDevice::_init|  - systemrate: 48000
+  1.20379|D|engine::SFXFMODDevice::_init|  - speakermode: 'Stereo' (internal id=3)
+  1.20380|D|engine::SFXFMODDevice::_init|  - speakermodechannels: 2
+  1.28073|D|sfx| Created FMOD device 'G27FC (NVIDIA High Definition Audio)'
+  1.28074|D|sfx|   CAPS_VoiceManagement
+  1.28074|D|sfx|   CAPS_MultiListener
+  1.28094|D|sfx|    Provider: FMOD
+  1.28095|D|sfx|    Hardware: false
+  1.28095|D|sfx|    Buffers: 16
+  1.31886|I|GELua.| ============== GELUA VM loading ===============
+  1.43447|D|GELua.| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+  1.64426|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_manager: 109.72 ms
+  1.65772|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_camera: 136.20 ms
+  2.00970|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal career_career: 68.58 ms
+  2.12034|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_markerInteraction: 61.13 ms
+  2.12036|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_missions_missionScreen: 67.22 ms
+  2.21884|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_vehicleSelector_general: 61.26 ms
+  2.30112|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gridSelector: 150.08 ms
+  2.38969|I|GELua.lua.utils| {
+  args = {},
+  defaultParseArgs = <function 1>
+}
+  2.42051|I|GELua.core_locales.core_locales| Locale files loaded from: /locales/translations/en-US/
+  2.42058|D|GELua.core_versionUpdate.| Current version: '"0.40.6.0.312033"' ('"0.40"'), last version: '"0.40.6.0.312033"' ('"0.40"'), newInstall: 'false'
+  2.42058|D|GELua.core_versionUpdate.| Folder cleanup skipped
+  2.42065|D|GELua.util_richPresence.Rich Presence| Rich Presence is enabled. internal=false settings=true
+  2.42073|D|GELua.gameplay_missions_progress.| Loaded 0 condition types from 0 files.
+  2.42843|D|GELua.gameplay_missions_missions.| Loaded 2 procedural Mission Generators from 2 files.
+  2.43817|D|GELua.gameplay_missions_unlocks.| Loaded 10 condition types from 4 files.
+  2.43819|I|GELua.gameplay_statistic.onExtensionLoaded| loading data
+  2.44909|I|GELua.ui_multiseat_assignmentCache.multiseatAssignmentCache| initialized with manual unload mode
+  2.47090|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_router: 111.39 ms
+  2.49252|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_uiStateManager: 139.36 ms
+  2.54502|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=false, setting=
+  2.54504|D|GELua.core_modmanager.getModsDisabledAfterUpdate| Checking if mods should be disabled after update. updatedFromVersion: ''
+  2.54504|D|GELua.core_modmanager.getModsDisabledAfterUpdate| No need to disable mods: no version update detected
+  2.54545|D|engine|  - GameEngineLua in 1.26 seconds
+  2.54549|D|engine| ... all modules loaded in 1.415 seconds
+  2.54562|D|CommandListener| Command listener disabled
+  2.54565|D|engine::Platform::SteamSaveData::initSteamSDK| Steam not in use, Steam SaveData backend unavailable
+  2.54566|D|engine::Platform::EosSaveData::initPlatform| EOS not in use, EOS SaveData backend unavailable
+  2.54566|D|engine::MainLoop::init| SaveData cloud sync status: inactive
+  2.78030|D|gfx| Available adapters: 2
+  2.78033|D|gfx|  - name:NVIDIA GeForce RTX 4080 SUPER (D3D12), outputName:\\.\DISPLAY1, gfx:D3D12, gpu:NVIDIA GeForce RTX 4080 SUPER
+  2.78033|D|gfx|  - name:GFX Null Device, outputName:, gfx:, gpu:
+  2.78034|D|gfx| Attempting to create GFX device 0: NVIDIA GeForce RTX 4080 SUPER (D3D12) [with output \\.\DISPLAY1]
+  2.78034|D|gfx| shader model: 6.6 , available video modes: 206
+  2.78039|D|gfx| Device created, setting adapter and enumerating modes
+  2.87956|I|d3d12| runtime D3D12SDKVersion 619 (requested 619) from D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\D3D12\D3D12Core.dll
+  2.87959|I|d3d12| bindless enabled (resourceBindingTier2=true sm60=true)
+  2.87959|I|d3d12| GPU-driven multi-draw enabled (-nogfxgpudriven=false)
+  2.87960|I|d3d12| bindless cbv array enabled (resourceBindingTier3=true)
+  2.87961|I|d3d12| bindless primitive cbv array enabled (materialCbvArray=true)
+  2.87962|I|d3d12| indirect draw constants: enabled=true commandStride=52 prefixBytes=20 requiredRootDwords=5
+  2.87963|I|d3d12| shaderFloat16 enabled (native16BitOps=true sm62=true)
+  2.87965|I|d3d12| memory segments: local budget 15277 MB, non local budget 15156 MB
+  2.87965|I|d3d12| GPU upload heap (ReBAR) not supported: volatile ring budget 128 MB
+  2.92810|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent
+  2.92812|D|d3d12| GFXd3d12WindowTarget::init begin: size=1264x681 vsync=false usesSwapChain=true
+  2.93094|D|d3d12| GFXd3d12WindowTarget::init done
+  2.93099|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureWidth' to 8192.
+  2.93099|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureHeight' to 8192.
+  2.93100|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureSize' to 8192.
+  2.93100|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'autoMipMapLevel' to 1.
+  2.93101|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'lerpDetailBlend' to 1.
+  2.93101|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'fourStageDetailBlend' to 1.
+  2.93129|I|d3d12| D3D12 device: NVIDIA GeForce RTX 4080 SUPER
+  2.93130|I|d3d12| Vendor: NVIDIA (0x10de)
+  2.93131|I|d3d12| Device id: 0x2702, subsys id: 0x51101462, revision: 161
+  2.93131|I|d3d12| Driver version: 32.0.15.9636
+  2.93132|I|d3d12| Dedicated video memory: 16045 MB
+  2.93132|I|d3d12| Dedicated system memory: 0 MB
+  2.93133|I|d3d12| Shared system memory: 15924 MB
+  2.94361|I|DLSS| upscaler created
+  3.71526|I|DLSS| upscaler destroyed
+  3.71528|I|FSR| upscaler created (FSR 3)
+  3.73097|I|FSR| provider 0: '3.1.5' (FSR 3)
+  3.73099|I|FSR| provider 1: '2.3.4' (FSR 2)
+  3.73100|I|FSR| upscaler destroyed (FSR 3)
+  3.73101|I|FSR| upscaler created (FSR 4)
+  3.73101|I|FSR| upscaler destroyed (FSR 4)
+  3.73102|I|XeSS| upscaler created
+  3.76062|I|XeSS| context destroyed
+  3.76063|I|XeSS| upscaler destroyed
+  3.76064|I|fsrCustom| upscaler created
+  3.76065|I|fsrCustom| upscaler destroyed
+  3.76077|D|engine::ShaderGen::initShaderGen| Failed to remove file /temp/shaders/procedural/autogenConditioners.h
+  3.77269|I|bindless| descriptor ring: 5 sets x 65808 srv descriptors plus 8192 material cbvs and 8192 primitive cbvs
+  3.77606|I|bindless| arenas resident 320 MiB of at most 5120 MiB, page sizes byte 256 MiB / index 64 MiB, 16 pages each, 65536 texture and 256 cubemap slots
+  3.77791|D|engine::GFXd3d12Device::init| d3d12 render initialized
+  3.77848|I|d3d12| Crash diagnostics v2 enabled=false: buffer lifetime history (32768 events), draw/dispatch bindings and indirect snapshots; capture gaps are reported explicitly
+  3.77942|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false
+  3.78236|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+  3.78237|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+  3.78238|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1280 720: Passed.
+  3.79330|D|imgui| Loading 12 imgui fonts...
+  3.79336|D|imgui| Adding fonts to imgui:
+  3.79639|D|imgui| 	'cairo_bold'->'ui/common/Cairo-Bold.ttf' Scale: 1.3  RangeCount: 3
+  3.79997|D|imgui| 	'cairo_regular'->'ui/common/Cairo-Regular.ttf' Scale: 1.3  RangeCount: 3
+  3.80010|D|imgui| 	'cairo_regular_medium'->'ui/common/Cairo-Regular.ttf' Scale: 1.8  RangeCount: 3
+  3.80329|D|imgui| 	'cairo_semibold_large'->'ui/common/Cairo-SemiBold.ttf' Scale: 2  RangeCount: 3
+  3.80654|D|imgui| 	'icons'->'ui/common/fa-solid-900.ttf' Scale: 3  RangeCount: 1
+  3.81074|D|imgui| 	'notosans_jp_regular'->'ui/common/Noto_Sans_JP/static/NotoSansJP-Regular.ttf' Scale: 1  RangeCount: 3004
+  3.81473|D|imgui| 	'notosans_kr_regular'->'ui/common/Noto_Sans_KR/static/NotoSansKR-Regular.ttf' Scale: 1  RangeCount: 3
+  3.81971|D|imgui| 	'notosans_sc_regular'->'ui/common/Noto_Sans_SC/static/NotoSansSC-Regular.ttf' Scale: 1  RangeCount: 2506
+  3.82426|D|imgui| 	'notosans_tc_regular'->'ui/common/Noto_Sans_TC/static/NotoSansTC-Regular.ttf' Scale: 1  RangeCount: 7
+  3.82788|D|imgui| 	'opensans_regular'->'ui/common/Open_Sans/static/OpenSans-Regular.ttf' Scale: 1  RangeCount: 4
+  3.83076|D|imgui| 	'prompt_regular'->'ui/common/Prompt-Regular.ttf' Scale: 1  RangeCount: 3
+  3.83414|D|imgui| 	'robotomono_regular'->'ui/common/Roboto_Mono/static/RobotoMono-Regular.ttf' Scale: 1  RangeCount: 4
+  3.83415|D|imgui| font atlas contains 12 fonts
+  3.83416|D|imgui|  - cairo_bold           [24.3 px]
+  3.83416|D|imgui|  - cairo_regular        [24.3 px]
+  3.83417|D|imgui|  - cairo_regular_medium [33.7 px]
+  3.83418|D|imgui|  - cairo_semibold_large [37.4 px]
+  3.83418|D|imgui|  - icons                [56.1 px]
+  3.83419|D|imgui|  - notosans_jp_regular  [18.7 px]
+  3.83419|D|imgui|  - notosans_kr_regular  [18.7 px]
+  3.83420|D|imgui|  - notosans_sc_regular  [18.7 px]
+  3.83420|D|imgui|  - notosans_tc_regular  [18.7 px]
+  3.83421|D|imgui|  - opensans_regular     [18.7 px]
+  3.83421|D|imgui|  - prompt_regular       [18.7 px]
+  3.83422|D|imgui|  - robotomono_regular   [18.7 px]
+  3.88938|D|engine::Material::_mapMaterial| [Material::mapMaterial] - Cannot map unnamed Material - 
+  4.13844|I|GELua.| ============== GELUA VM loaded ================
+  4.22216|D|engine::run| Started up in 4.23 seconds: fs: 23ms, crashrpt: 48ms, fs: 860ms, platform: 202ms, modules: 1415ms, TScmdline: 1594ms, cef2: 82ms
+  4.22239|I|input| Trying to acquire device 'mouse0' (attempt 1)
+  4.22241|D|input| Successfully set device 'mouse0' cooperative level scope=background, access=non-exclusive
+  4.22423|D|input| Successfully acquired device 'mouse0' with requested cooperative level scope=background, access=non-exclusive
+  4.22425|I|input| Trying to acquire device 'keyboard0' (attempt 1)
+  4.22425|D|input| Successfully set device 'keyboard0' cooperative level scope=background, access=non-exclusive
+  4.22436|D|input| Successfully acquired device 'keyboard0' with requested cooperative level scope=background, access=non-exclusive
+  4.22437|I|input| Trying to acquire device 'joystick0' (attempt 1)
+  4.22440|D|input| Successfully set device 'joystick0' cooperative level scope=background, access=exclusive
+  4.22449|D|input| Successfully acquired device 'joystick0' with requested cooperative level scope=background, access=exclusive
+  4.49976|D|fmod| Opened project 'main_preload' in 0.061 seconds. [Preload sample data]
+  4.93673|D|fmod| Opened project 'vehicle_preload' in 0.060 seconds. [Preload sample data]
+  5.07250|D|fmod| Opened project 'vehicle' in 0.102 seconds. 
+  5.16231|D|fmod| Opened project 'music' in 0.041 seconds. 
+  5.26116|D|fmod| Opened project 'ambient_maps' in 0.061 seconds. 
+  5.33120|D|fmod| Opened project 'ui' in 0.041 seconds. 
+  5.43176|D|fmod| Opened project 'speech' in 0.061 seconds. 
+  5.46659|I|GELua.core_input_bindings.bindings| Device connected: T500 RS Gear Shift (joystick0/0xB660044F)
+  5.54878|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 36 in file /settings/inputmaps/keyboard.json: { action = "launch_optick", control = "ctrl alt o" }
+  5.54890|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 37 in file /settings/inputmaps/keyboard.json: { action = "optick_rolling_capture", control = "ctrl alt shift o" }
+  5.56680|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 36 in file /settings/inputmaps/keyboard.json: { action = "launch_optick", control = "ctrl alt o" }
+  5.56686|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 37 in file /settings/inputmaps/keyboard.json: { action = "optick_rolling_capture", control = "ctrl alt shift o" }
+  5.57872|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+  5.58095|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+  5.58110|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+  5.58320|D|sfx| Using default audio device: G27FC (NVIDIA High Definition Audio)
+  5.58328|I|GELua.core_settings_graphic.settings_graphic| GraphicUpscalingSharpness 0.25
+  5.58336|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 1
+  5.58337|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 2
+  5.58338|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 3
+  5.58338|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 4
+  5.58339|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 5
+  5.58339|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 6
+  5.58340|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 7
+  5.58344|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 8
+  5.58356|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 9
+  5.58357|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 10
+  5.58438|D|GELua.core_settings_settings.| refreshLanguages(): oldLanguage = ""  appliedLanguage = "" userLanguage = ""
+  5.58439|D|GELua.core_settings_settings.|        switching language.
+  5.62580|D|engine::tryLoadLanguage| Loaded language 'fr-FR' (short fallback 'fr_FR') from directory '/locales/translations/fr_FR'
+  5.62582|D|engine::reloadLanguages| Switched to OS language: '' -> 'fr-FR' ('fr_FR')
+  5.62690|D|GELua.core_settings_settings.| set font: opensans_regular
+  5.62762|D|GELua.core_settings_graphic.graphic| Applying graphic settings: \\.\DISPLAY1, Window, 1280 x 720 165 Hz
+  5.62763|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false
+  5.63207|D|GELua.core_settings_graphic.graphic| Resizing window to 1280 x 720 via placement: 0 1 -1 -1 -1 -1 312 137 896 1608
+  5.63363|D|GELua.core_settings_graphic.graphic| Available Video Modes : { "1920 1080", "1680 1050", "1600 1024", "1600 900", "1440 1080", "1440 900", "1366 768", "1360 768", "1280 1024", "1280 960", "1280 800", "1280 768", "1280 720", "1176 664", "1152 864", "1024 768", "800 600", "720 576", "720 480", "640 480" }
+  5.63367|D|sfx| Using default audio device: G27FC (NVIDIA High Definition Audio)
+  5.64936|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+  5.64937|I|GELua.telemetry_core.telemetry| Telemetry disabled via settings - operating in no-op mode
+  5.64951|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+  5.65046|D|GELua.core_modmanager.initDB| mountEntry -- /mods/nsjt_p34_terrain.zip:  : nsjt_p34_terrain
+  5.68506|D|GELua.core_modmanager.initDB| Notification : took 0.0046000000004653ms to reorganise 21 files
+  5.68980|D|GELua.core_modmanager.initDB| Notification : took 4.7430999999998ms to callback
+  5.70698|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 11
+  5.70759|D|GELua.core_versionUpdate.| Saving lastVersion to disk: "0.40.6.0.312033"
+  6.06042|I|GELua.core_locales.core_locales| Locale files loaded from: /locales/translations/fr_FR/
+  6.07420|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+  6.07667|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+  6.07955|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+  6.07977|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+  6.20427|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+  6.20773|I|GpuCull| registry: 64 instances, 1 groups, 1 cmds, 1 batches, 11 KiB scene + 0 KiB per view
+ 12.18658|I|CEF.MainGEUI#local://local/ui/ui-vue/dist/runtime.js:798| [runtime-sfc] static cache: mode=base base=418 total=418
+ 13.54560|D|GELua.util_richPresence.Rich Presence| Playing
+ 13.54563|I|GELua.util_richPresence.Rich Presence| Setting activity to main_menu
+ 13.81379|W|GELua.ui_apps.| getUIAppsData() took too long: 235 ms. This probably needs optimization.
+ 13.81608|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 14.12634|D|GELua.util_richPresence.Rich Presence| Playing
+ 16.23680|D|GELua.core_gamestate.gamestate| show main menu (true)
+ 16.23682|D|GELua.util_richPresence.Rich Presence| Playing
+ 16.23687|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 16.26916|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu (transition_1_c6e2caef-8669-46c1-bea2-8cdfcf20027f)
+ 16.28940|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 16.28942|D|GELua.core_gamestate.gamestate| ui finished loading
+ 16.36969|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: menu after 0.07s
+ 16.42327|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+ 16.42331|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: menu after 0.03s
+ 16.48944|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_1_c6e2caef-8669-46c1-bea2-8cdfcf20027f
+ 20.96134|D|ScePadInputDeviceSystem| removing unused sce devices
+ 21.45714|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+ 22.27377|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+ 25.86111|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Loaded configuration from settings/freeroamConfigurator.json
+ 25.86119|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu.freeroamLevels (transition_2_3f19b229-a872-4480-9a37-849729488057)
+ 25.92272|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: menu.freeroamLevels after 0.05s
+ 26.04671|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: menu.freeroamLevels after 0.02s
+ 26.10499|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_2_3f19b229-a872-4480-9a37-849729488057
+ 26.11336|I|GELua.ui_freeroamSelector_general.| Reloading gameplay data for gameplay selector
+ 26.11407|I|GELua.ui_freeroamSelector_general.| Freeroam selector display data updated to version 13
+ 41.41448|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+ 41.43042|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p34_spawn
+ 41.51384|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu.freeroamLevels.level (transition_3_4ae76a82-f360-4c4a-9a4e-391b9d80b455)
+ 41.56360|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: menu.freeroamLevels.level after 0.03s
+ 41.64706|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_3_4ae76a82-f360-4c4a-9a4e-391b9d80b455
+ 44.53004|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+ 44.53203|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Saved configuration to settings/freeroamConfigurator.json
+ 44.84019|I|GELua.core_vehiclePaints.| Found 260 paints, 52 paint collections, 59 multiPaintSetups in 4 paint libraries, 1 same-name paint names
+ 44.84108|D|GELua.core_gamestate.gamestate| loading screen request from: freeroam; value before was: nil; first = true; loadingActive = true
+ 44.84109|D|GELua.core_gamestate.gamestate| sending show loading screen
+ 44.84110|D|GELua.core_gamestate.gamestate| exec fun direct
+ 45.17000|D|GELua.ge_extensions_gameplay_crawl_boundary.crawl_boundary| Reset boundary objects tracking
+ 45.17003|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 12
+ 45.17026|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Created crawl trails save directory: settings/cloud/crawlTrails/
+ 45.17085|D|GELua.core_gamestate.gamestate| loading screen request from: levels; value before was: nil; first = false; loadingActive = true
+ 45.17086|D|GELua.core_gamestate.gamestate| exec fun direct
+ 45.17089|D|GELua.core_gamestate.gamestate| loading screen request from: server.lua; value before was: nil; first = false; loadingActive = true
+ 45.17089|D|GELua.core_gamestate.gamestate| exec fun direct
+ 45.17090|I|GELua.levelLoading| Level loading: '/levels/not_so_japan_toge/'...
+ 45.19434|D|LoadingManager| Starting to load objects for /levels/not_so_japan_toge/main/
+ 45.39093|D|LoadingManager| Loaded     4x engine.loading.stage.Terrain::TerrainBlock         in 0.195s (0.049s each; 0.195s total so far in this category)
+ 45.42771|I|ScatterSky| coordinate grid VB ready: 760 segments
+ 45.42804|I|ScatterSky| equatorial grid VB ready: 816 segments
+ 45.42827|I|ScatterSky| meridian VB ready: 76 segments
+ 45.42849|I|ScatterSky| moon path VB ready: 72 segments
+ 45.42865|I|ScatterSky| loaded 743 constellation segments
+ 45.43803|I|ScatterSky| loaded 8404 stars (mag <= 6.5)
+ 45.43816|I|ScatterSky| star VB ready: 8404 stars, 16808 tris
+ 45.43860|I|ScatterSky| constellation VB ready: 743 segments
+ 45.43874|I|ScatterSky| loaded 88 constellation labels
+ 45.43955|D|LoadingManager| Loaded     1x engine.loading.stage.Environment::ScatterSky           in 0.049s (0.049s each; 0.049s total so far in this category)
+ 45.44188|I|collada| Importing COLLADA: 814eaa6bba8ccca44dabff07b19b43e67144ca55bd61130a5d37cecff5917a49.dae ...
+ 45.44599|I|collada| Importing COLLADA: 0faafe5e5b2b3cc2931d21ab0085a86e1f28e593a1162356d29dbd604040fc76.dae ...
+ 45.44870|I|engine::SceneStaticManagerRender::_onObjectsReady| *** Built static data in 0.000s
+ 45.44984|I|GELua.levelLoading| Level loaded: /levels/not_so_japan_toge/main.level.json
+ 45.45025|I|PhysicsPlugin| Physics collision reloading...
+ 45.45037|D|engine::BeamNGCollision::addTerrainBlock| depth image map not existing: /levels/not_so_japan_toge/art/canonical/terrain_derivative/a62bd2a40cb447653c2e61bb1a9a669fe3405668f4261f15dfaae08ec1c505a1.ter.depth.png all fluids will be disabled as ground type
+ 45.45064|D|engine::BeamNGCollision::addTerrainBlock| depth image map not existing: /levels/not_so_japan_toge/art/canonical/terrain_derivative/a62bd2a40cb447653c2e61bb1a9a669fe3405668f4261f15dfaae08ec1c505a1.ter.depth.png all fluids will be disabled as ground type
+ 45.45089|D|engine::BeamNGCollision::addTerrainBlock| depth image map not existing: /levels/not_so_japan_toge/art/canonical/terrain/804147c175a8afa568b0596481f9ac8aad0c3e7030676c0f7705ab109b3dfd0e.ter.depth.png all fluids will be disabled as ground type
+ 45.45108|D|engine::BeamNGCollision::addTerrainBlock| depth image map not existing: /levels/not_so_japan_toge/art/canonical/terrain/804147c175a8afa568b0596481f9ac8aad0c3e7030676c0f7705ab109b3dfd0e.ter.depth.png all fluids will be disabled as ground type
+ 45.45118|I|collisionCache| shared mesh cache: 0 unique meshes, 0 instances
+ 45.45119|I|collisionCache|   unique 0.00mb, total (no sharing) 0.00mb, saved by sharing 0.00mb
+ 45.45119|I|PhysicsPlugin| Physics collision reloaded in 0.001s (0 instances generated in 0.001s, using  0.00mb)
+ 45.45183|I|GELua.spawn.lua| spawning pickup at initial position (-8674.661133,4848.304688,1.000000)
+ 45.45191|D|GELua.spawn.lua| Spawning vehicle 'pickup', available memory: 18.929 GB free
+ 45.45199|I|spawn| Spawning object 'pickup' with config: vehicles/pickup/d15_4wd_A.pc
+ 45.51007|D|GELua.core_vehicle_manager.vehicleLoader| partConfigData [string] = "vehicles/pickup/d15_4wd_A.pc"
+ 45.59074|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_partmgmt: 73.36 ms
+ 45.98163|W|GELua.core_licensePlateDesign.licensePlateDesign| could not find vehicles/common/licenseplates/not_so_japan_toge/licensePlate-default.sktemplate.json
+ 45.98341|I|flexPaint| loaded 3 atlas fonts from art/sktemplates/fonts.json
+ 46.18881|I|collada|  # Mesh Cache rebuilt summary: 10 of 185 files freshly loaded, 0 files already in cache
+ 46.18883|I|collada| 1460 of 3973 meshes loaded -> 36.75 % 
+ 46.23647|D|GELua.core_vehicle_manager.loader| GE load time: 0.7264047 s
+ 46.26427|I|vehicleOverrideMat| shape built, bindless partData=9691792 velocity=9700240
+ 46.74504|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=9691792 velocity=9700240 flexVisibility=false
+ 46.87419|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=9691792 velocity=9700240 flexVisibility=false
+ 46.99134|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=9691792 velocity=9700240 flexVisibility=false
+ 47.06968|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=9691792 velocity=9700240 flexVisibility=false
+ 47.11935|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+ 47.11965|D|GELua.core_camera.| Camera switched to "orbit"
+ 47.12067|D|GELua.util_richPresence.Rich Presence| Playing with Gavril D-Series
+ 47.12103|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 47.12104|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 47.12105|D|inputHelper|           Failed to assign any FFB interface for action "steering" in vehicle 'pickup', vehicle ID 18248. Dumping the 0 binding candidates that were considered:
+ 47.12105|D|engine::InputRegistry::logFFBInterfaces| Found 0 FFBInterface candidates (unsorted)
+ 47.12106|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'up' (abandoning search on this device)
+ 47.12107|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 47.12107|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 47.12108|D|inputHelper|           Failed to assign any FFB interface for action "accelerate" in vehicle 'pickup', vehicle ID 18248. Dumping the 1 binding candidates that were considered:
+ 47.12108|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "up"
+ 47.12109|D|engine::InputRegistry::logFFBInterfaces| Found 0 FFBInterface candidates (unsorted)
+ 47.12109|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'down' (abandoning search on this device)
+ 47.12110|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 47.12110|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 47.12111|D|inputHelper|           Failed to assign any FFB interface for action "brake" in vehicle 'pickup', vehicle ID 18248. Dumping the 1 binding candidates that were considered:
+ 47.12111|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "down"
+ 47.12112|D|engine::InputRegistry::logFFBInterfaces| Found 0 FFBInterface candidates (unsorted)
+ 47.12113|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 47.12114|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 47.12114|D|inputHelper|           Failed to assign any FFB interface for action "steering" in vehicle 'pickup', vehicle ID 18248. Dumping the 0 binding candidates that were considered:
+ 47.12115|D|engine::InputRegistry::logFFBInterfaces| Found 0 FFBInterface candidates (unsorted)
+ 47.12650|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+ 47.12889|D|GELua.core_input_bindings.bindings| Loaded 328 bindings for device keyboard0
+ 47.12904|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+ 47.12905|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 47.12906|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 47.12906|D|inputHelper|           Failed to assign any FFB interface for action "steering" in vehicle 'pickup', vehicle ID 18248. Dumping the 0 binding candidates that were considered:
+ 47.12907|D|engine::InputRegistry::logFFBInterfaces| Found 0 FFBInterface candidates (unsorted)
+ 47.12908|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'up' (abandoning search on this device)
+ 47.12909|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 47.12909|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 47.12914|D|inputHelper|           Failed to assign any FFB interface for action "accelerate" in vehicle 'pickup', vehicle ID 18248. Dumping the 1 binding candidates that were considered:
+ 47.12915|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "up"
+ 47.12915|D|engine::InputRegistry::logFFBInterfaces| Found 0 FFBInterface candidates (unsorted)
+ 47.12917|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'down' (abandoning search on this device)
+ 47.12918|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 47.12918|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 47.12918|D|inputHelper|           Failed to assign any FFB interface for action "brake" in vehicle 'pickup', vehicle ID 18248. Dumping the 1 binding candidates that were considered:
+ 47.12919|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "down"
+ 47.12919|D|engine::InputRegistry::logFFBInterfaces| Found 0 FFBInterface candidates (unsorted)
+ 47.12921|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 47.12921|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 47.12922|D|inputHelper|           Failed to assign any FFB interface for action "steering" in vehicle 'pickup', vehicle ID 18248. Dumping the 0 binding candidates that were considered:
+ 47.12924|D|engine::InputRegistry::logFFBInterfaces| Found 0 FFBInterface candidates (unsorted)
+ 47.18355|D|libbeamng.:18248| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+ 47.19003|D|libbeamng.default.init:18248| spawning vehicle /vehicles/pickup/
+ 47.37275|D|libbeamng.loader:18248| Vehicle loading took: 4.7745999999975 ms
+ 47.42819|D|libbeamng.controller.init:18248| Using relocated controller controller 'vehicleController' at '/vehicleController/vehicleController.lua', original file path: '/vehicleController.lua'
+ 47.51302|D|GELua.util_richPresence.Rich Presence| Playing Freeroam with Gavril D-Series
+ 47.51306|I|GELua.util_richPresence.Rich Presence| Setting activity to level_generic
+ 47.51319|D|GELua.util_richPresence.Rich Presence| Playing Freeroam on Not So Japan Toge with Gavril D-Series
+ 47.51968|I|GELua.freeroam_freeroam.freeroam| Setting environment date to: 2026-06-20
+ 47.64577|D|GELua.clientStartMission| starting levelPath: /levels/not_so_japan_toge/main.level.json
+ 47.64670|W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive
+ 47.64721|D|GELua.freeroam_facilities.| Loaded facilities on level not_so_japan_toge (0 garages, 0 gasStations, 0 dealerships)
+ 47.64814|I|GELua.core_environment.environment.nightLights| Registered 0 night lights, 0 night emissive TSStatics and 0 day/night intensity lights
+ 47.65202|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: play (transition_4_2620939d-3ee6-4b45-9545-aa9f3d82751f)
+ 47.65205|I|GELua.levelLoading| Loading screen disabled after 2.481s
+ 47.65206|I|GELua.levelLoading| Level loaded in 2.481s: init 0.002s + datablocks 0.021s + materials 0.001s + objects 0.256s + ai.map 0.000s + decals 0.000s + physics 0.001s + cam 0.000s + player 2.058s + fade 0.143s
+ 47.65206|D|GELua.core_gamestate.gamestate| loading screen request from: worldReadyState; value before was: nil; first = false; loadingActive = true
+ 47.65207|D|GELua.core_gamestate.gamestate| exec fun direct
+ 47.65289|I|GELua.ui_vehicleSelector_general.| Display data updated to version 11
+ 47.65330|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Source
+ 47.65331|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Taille de la carte
+ 47.65332|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Région
+ 47.65340|I|GELua.ui_vehicleSelector_general.| Reloading vehicle data for vehicle selector
+ 47.73156|D|GELua.serverConnection| Everything should be loaded setting worldReadyState to 1
+ 47.74761|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 12
+ 47.78585|D|GELua.gameplay_missions_missions.| Found 544 file-based missions.
+ 47.86867|D|GELua._lua_ge_extensions_gameplay_missions_proceduralMissionGenerators_timeTrialMissions.| Hid 0 prodecural TimeTrials missions because they were hidden by real missions.
+ 47.86870|D|GELua.gameplay_missions_missions.| Found 0 procedural missions for level not_so_japan_toge.
+ 47.86879|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/not_so_japan_toge/crawls/
+ 47.92184|I|GpuCull| registry: 128 instances, 3 groups, 2 cmds, 2 batches, 22 KiB scene + 0 KiB per view
+ 47.93266|I|GpuCull| more than 4 culled views in one frame, the pool wraps and the reused views get a barrier first
+ 48.76858|I|GpuCull| registry: 192 instances, 5 groups, 3 cmds, 3 batches, 33 KiB scene + 1 KiB per view
+ 50.60980|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 50.60982|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 50.60983|D|inputHelper|           Failed to assign any FFB interface for action "steering" in vehicle 'pickup', vehicle ID 18248. Dumping the 0 binding candidates that were considered:
+ 50.60984|D|engine::InputRegistry::logFFBInterfaces| Found 0 FFBInterface candidates (unsorted)
+ 50.62806|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: play after 0.12s
+ 50.66731|D|GELua.gamestate| Checking material finished loading
+ 50.66733|D|GELua.core_gamestate.gamestate| show main menu (false)
+ 50.66735|D|GELua.core_gamestate.gamestate| sending hide loading screen; showing main menu (false)
+ 50.76688|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_4_2620939d-3ee6-4b45-9545-aa9f3d82751f
+ 50.80859|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+ 51.17325|I|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:51703| Loading Screen: deactivating (false)
+ 51.17355|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+ 51.17394|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 1
+ 51.66629|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+ 52.88186|D|engine::BNGCefClient::OnBeforeContextMenu| MainGEUI | local://local/ui/entrypoints/main/index.html#/play
+ 52.88188|D|engine::BNGCefClient::OnContextMenuDismissed| MainGEUI | local://local/ui/entrypoints/main/index.html#/play
+ 53.44464|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 2
+ 53.49689|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.58062, 0.22187, 0.39444
+ 53.49705|I|GELua.ui_apps_minimap_minimap.| Canvas Pos and size valid again: 320, 168, 1280, 720
+ 53.49708|I|GELua.ui_apps_minimap_minimap.| Window Pos and size: 320, 536.046875, 359.953125, 351.953125
+ 72.59908|D|GELua.ge_extensions_editor_api_gui.gui| initialize
+ 72.65508|W|GELua.| [This extension is quite slow and should be optimized] onExtensionLoaded ui_console: 56.26 ms
+ 74.73945|I|GELua.ui_console.exec| GELua(Sandboxed) < 'extensions.load("nsjtP34Terrain"); extensions.nsjtP34Terrain.capture()'
+ 74.74136|I|GELua.nsjtP34Terrain.P34| P34_OBSERVATION|{"materialOrientation":"Unknown: uniform source layers","variant":"reference","probes":[{"expected_plane_z_m":0,"directHeight":0,"staticRay":{"distance_m":50,"classification":"nearer_hit","hitObject":"Unknown: distance-only API","groundMaterial":"Unknown: not a ground query"},"directNormal":[0,0,1],"world_xyz_m":[-8687.0412679623,16745.509274665,0],"expected_hit":true,"label":"interior"},{"expected_plane_z_m":0,"directHeight":0,"staticRay":{"distance_m":50,"classification":"nearer_hit","hitObject":"Unknown: distance-only API","groundMaterial":"Unknown: not a ground query"},"directNormal":[0,0,1],"world_xyz_m":[-6992.652129998,15245.145287168,0],"expected_hit":false,"label":"rotated_only"},{"expected_plane_z_m":0,"directHeight":0,"staticRay":{"distance_m":50,"classification":"nearer_hit","hitObject":"Unknown: distance-only API","groundMaterial":"Unknown: not a ground query"},"directNormal":[0,0,1],"world_xyz_m":[-10186.655810309,18451.140695638,0],"expected_hit":true,"label":"unrotated_only"},{"expected_plane_z_m":0,"directHeight":0,"staticRay":{"distance_m":50,"classification":"nearer_hit","hitObject":"Unknown: distance-only API","groundMaterial":"Unknown: not a ground query"},"directNormal":[0,0,0],"world_xyz_m":[-10292.651749118,15151.141268438,0],"expected_hit":false,"label":"outside_both"}],"name":"p34_akina_reference","materials":[{"internalName":"ASPHALT","groundmodelName":"ASPHALT","name":"NSJT_TERRAIN_MATERIAL_474b228d5874adc9c7c44a67423f6606427bdb9801586303a254c87a7816f7bb","normalMap":"","diffuseMap":"/levels/not_so_japan_toge/art/canonical/texture/c823a725a1c7a90bd1904de84b0c1e04fc5c0c5f7bd9d914a6ceef2f277ceec0.dds","id":18222,"definition":"/levels/not_so_japan_toge/art/terrain/main.materials.json"}],"terrainFile":"/levels/not_so_japan_toge/art/canonical/terrain/804147c175a8afa568b0596481f9ac8aad0c3e7030676c0f7705ab109b3dfd0e.ter","stage":"akina","bounds":{"center":[-8400.6513671875,17043.140625,0],"extents":[3583.9995117188,3583.9990234375,0]},"kind":"terrain","transform":{"columns":[[0.99999988079071,0,0],[0,0.99999982118607,0],[0,0,0.99999988079071],[-10192.651367188,15251.141601562,0]],"position":[-10192.651367188,15251.141601562,0],"scale":[1,1,1]}}
+ 74.74150|I|GELua.nsjtP34Terrain.P34| P34_OBSERVATION|{"materialOrientation":"Unknown: uniform source layers","variant":"yaw","probes":[{"expected_plane_z_m":0,"directHeight":0,"staticRay":{"distance_m":50,"classification":"nearer_hit","hitObject":"Unknown: distance-only API","groundMaterial":"Unknown: not a ground query"},"directNormal":[0,0,1],"world_xyz_m":[-8675.0363017328,4748.3053193036,0],"expected_hit":true,"label":"interior"},{"expected_plane_z_m":0,"directHeight":0,"staticRay":{"distance_m":50,"classification":"nearer_hit","hitObject":"Unknown: distance-only API","groundMaterial":"Unknown: not a ground query"},"directNormal":[0,0,1],"world_xyz_m":[-6980.6471637685,3247.9413318061,0],"expected_hit":true,"label":"rotated_only"},{"expected_plane_z_m":0,"directHeight":0,"staticRay":{"distance_m":50,"classification":"nearer_hit","hitObject":"Unknown: distance-only API","groundMaterial":"Unknown: not a ground query"},"directNormal":[0,0,1],"world_xyz_m":[-10174.65084408,6453.9367402766,0],"expected_hit":false,"label":"unrotated_only"},{"expected_plane_z_m":0,"directHeight":0,"staticRay":{"distance_m":50,"classification":"nearer_hit","hitObject":"Unknown: distance-only API","groundMaterial":"Unknown: not a ground query"},"directNormal":[0,0,0],"world_xyz_m":[-10280.646782888,3153.9373130766,0],"expected_hit":false,"label":"outside_both"}],"name":"p34_akina_yaw","materials":[{"internalName":"ASPHALT","groundmodelName":"ASPHALT","name":"NSJT_TERRAIN_MATERIAL_474b228d5874adc9c7c44a67423f6606427bdb9801586303a254c87a7816f7bb","normalMap":"","diffuseMap":"/levels/not_so_japan_toge/art/canonical/texture/c823a725a1c7a90bd1904de84b0c1e04fc5c0c5f7bd9d914a6ceef2f277ceec0.dds","id":18222,"definition":"/levels/not_so_japan_toge/art/terrain/main.materials.json"}],"terrainFile":"/levels/not_so_japan_toge/art/canonical/terrain/804147c175a8afa568b0596481f9ac8aad0c3e7030676c0f7705ab109b3dfd0e.ter","stage":"akina","bounds":{"center":[-8388.646484375,5045.9370117188,0],"extents":[3583.9995117188,3583.9992675781,0]},"kind":"terrain","transform":{"columns":[[0.99999988079071,0,0],[0,0.99999982118607,0],[0,0,0.99999988079071],[-10180.646484375,3253.9372558594,0]],"position":[-10180.646484375,3253.9372558594,0],"scale":[1,1,1]}}
+ 74.74159|I|GELua.nsjtP34Terrain.P34| P34_OBSERVATION|{"materialOrientation":"Unknown: uniform source layers","variant":"reference","probes":[{"expected_plane_z_m":533.008350025,"directHeight":533.00836181641,"staticRay":{"distance_m":100,"classification":"no_nearer_hit","hitObject":"Unknown: distance-only API","groundMaterial":"Unknown: not a ground query"},"directNormal":[0,0,1],"world_xyz_m":[-1171.337608918,19365.257118192,533.008350025],"expected_hit":true,"label":"interior"},{"expected_plane_z_m":533.008350025,"directHeight":533.00836181641,"staticRay":{"distance_m":100,"classification":"no_nearer_hit","hitObject":"Unknown: distance-only API","groundMaterial":"Unknown: not a ground query"},"directNormal":[0,0,0],"world_xyz_m":[509.90747441363,17864.116302493,533.008350025],"expected_hit":false,"label":"rotated_only"},{"expected_plane_z_m":533.008350025,"directHeight":533.00836181641,"staticRay":{"distance_m":100,"classification":"no_nearer_hit","hitObject":"Unknown: distance-only API","groundMaterial":"Unknown: not a ground query"},"directNormal":[0,0,1],"world_xyz_m":[-2669.9604591975,21084.249000077,533.008350025],"expected_hit":true,"label":"unrotated_only"},{"expected_plane_z_m":533.008350025,"directHeight":533.00836181641,"staticRay":{"distance_m":100,"classification":"no_nearer_hit","hitObject":"Unknown: distance-only API","groundMaterial":"Unknown: not a ground query"},"directNormal":[0,0,0],"world_xyz_m":[-2790.092134745,17784.249572877,533.008350025],"expected_hit":false,"label":"outside_both"}],"name":"p34_akagi_reference","materials":[{"internalName":"NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b","groundmodelName":"ASPHALT","name":"NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b","normalMap":"","diffuseMap":"/levels/not_so_japan_toge/art/canonical/texture/87c4ed3345f7f8babaec882f2ae987796e9419b84c2ac5f63366b5fbe4b36e55.dds","id":18221,"definition":"/levels/not_so_japan_toge/art/terrain/akagi.materials.json"}],"terrainFile":"/levels/not_so_japan_toge/art/canonical/terrain_derivative/a62bd2a40cb447653c2e61bb1a9a669fe3405668f4261f15dfaae08ec1c505a1.ter","stage":"akagi","bounds":{"center":[-898.09228515625,19676.25,533.00836181641],"extents":[3583.9995117188,3584,0]},"kind":"terrain","transform":{"columns":[[0.99999988079071,0,0],[0,0.99999982118607,0],[0,0,0.99999988079071],[-2690.0920410156,17884.25,533.00836181641]],"position":[-2690.0920410156,17884.25,533.00836181641],"scale":[1,1,1]}}
+ 74.74169|I|GELua.nsjtP34Terrain.P34| P34_OBSERVATION|{"materialOrientation":"Unknown: uniform source layers","variant":"yaw","probes":[{"expected_plane_z_m":533.008350025,"directHeight":533.00836181641,"staticRay":{"distance_m":100,"classification":"no_nearer_hit","hitObject":"Unknown: distance-only API","groundMaterial":"Unknown: not a ground query"},"directNormal":[0,0,1],"world_xyz_m":[-1130.988506229,7374.4669974639,533.008350025],"expected_hit":true,"label":"interior"},{"expected_plane_z_m":533.008350025,"directHeight":533.00836181641,"staticRay":{"distance_m":100,"classification":"no_nearer_hit","hitObject":"Unknown: distance-only API","groundMaterial":"Unknown: not a ground query"},"directNormal":[0,0,0],"world_xyz_m":[550.25657710266,5873.3261817651,533.008350025],"expected_hit":true,"label":"rotated_only"},{"expected_plane_z_m":533.008350025,"directHeight":533.00836181641,"staticRay":{"distance_m":100,"classification":"no_nearer_hit","hitObject":"Unknown: distance-only API","groundMaterial":"Unknown: not a ground query"},"directNormal":[0,0,1],"world_xyz_m":[-2629.6113565085,9093.4588793489,533.008350025],"expected_hit":false,"label":"unrotated_only"},{"expected_plane_z_m":533.008350025,"directHeight":533.00836181641,"staticRay":{"distance_m":100,"classification":"no_nearer_hit","hitObject":"Unknown: distance-only API","groundMaterial":"Unknown: not a ground query"},"directNormal":[0,0,0],"world_xyz_m":[-2749.743032056,5793.4594521489,533.008350025],"expected_hit":false,"label":"outside_both"}],"name":"p34_akagi_yaw","materials":[{"internalName":"NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b","groundmodelName":"ASPHALT","name":"NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b","normalMap":"","diffuseMap":"/levels/not_so_japan_toge/art/canonical/texture/87c4ed3345f7f8babaec882f2ae987796e9419b84c2ac5f63366b5fbe4b36e55.dds","id":18221,"definition":"/levels/not_so_japan_toge/art/terrain/akagi.materials.json"}],"terrainFile":"/levels/not_so_japan_toge/art/canonical/terrain_derivative/a62bd2a40cb447653c2e61bb1a9a669fe3405668f4261f15dfaae08ec1c505a1.ter","stage":"akagi","bounds":{"center":[-857.7431640625,7685.458984375,533.00836181641],"extents":[3583.9995117188,3583.9995117188,0]},"kind":"terrain","transform":{"columns":[[0.99999988079071,0,0],[0,0.99999982118607,0],[0,0,0.99999988079071],[-2649.7429199219,5893.4594726562,533.00836181641]],"position":[-2649.7429199219,5893.4594726562,533.00836181641],"scale":[1,1,1]}}
+ 74.74174|I|GELua.nsjtP34Terrain.P34| P34_OBSERVATION|{"name":"p34_akina_TSStatic_omitted","sourceOmitted":["position","rotationMatrix"],"class":"TSStatic","found":true,"kind":"default_witness","transform":{"columns":[[1,0,0],[0,1,0],[0,0,1],[0,0,0]],"position":[0,0,0],"scale":[1,1,1]}}
+ 74.74176|I|GELua.nsjtP34Terrain.P34| P34_OBSERVATION|{"name":"p34_akina_SFXEmitter_omitted","sourceOmitted":["position","rotationMatrix"],"class":"SFXEmitter","found":true,"kind":"default_witness","transform":{"columns":[[1,0,0],[0,1,0],[0,0,1],[0,0,0]],"position":[0,0,0],"scale":[100,100,100]}}
+ 74.74179|I|GELua.nsjtP34Terrain.P34| P34_OBSERVATION|{"name":"p34_akagi_TSStatic_omitted","sourceOmitted":["position","rotationMatrix"],"class":"TSStatic","found":true,"kind":"default_witness","transform":{"columns":[[1,0,0],[0,1,0],[0,0,1],[0,0,0]],"position":[0,0,0],"scale":[1,1,1]}}
+ 74.74181|I|GELua.nsjtP34Terrain.P34| P34_OBSERVATION|{"name":"p34_akagi_SFXEmitter_omitted","sourceOmitted":["position","rotationMatrix"],"class":"SFXEmitter","found":true,"kind":"default_witness","transform":{"columns":[[1,0,0],[0,1,0],[0,0,1],[0,0,0]],"position":[0,0,0],"scale":[100,100,100]}}
+ 74.74184|I|GELua.nsjtP34Terrain.P34| P34_OBSERVATION|{"name":"p34_akagi_SFXSpace_omitted","sourceOmitted":["rotationMatrix"],"class":"SFXSpace","found":true,"kind":"default_witness","transform":{"columns":[[1,0,0],[0,1,0],[0,0,1],[1971.3796386719,1048.8172607422,194.59634399414]],"position":[1971.3796386719,1048.8172607422,194.59634399414],"scale":[4000,5000,1000]}}
+ 74.74184|I|GELua.nsjtP34Terrain.P34| P34_CAPTURE_COMPLETE|Measurements collected, NOT acceptance; save optional screenshots and quit normally
+ 81.35574|I|GELua.ui_console.exec| GELua(Sandboxed) < 'extensions.nsjtP34Terrain.view("p34_akina_reference")'
+ 81.35617|I|GELua.nsjtP34Terrain.P34| P34_VIEW|{"action":"Explicit camera-only positioning; no vehicle/source change","position":[-6992.652129998,15245.145287168,40],"orientation":[0.70710678118655,0,0,0.70710678118655],"terrain":"p34_akina_reference"}
+ 88.81569|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_photomode_session: 58.21 ms
+ 88.82117|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_photomode: 68.92 ms
+ 88.82119|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_providers_routeData_photomode: 74.63 ms
+ 88.82757|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_routeLifecycleCallbacks: 151.77 ms
+ 88.83606|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+ 88.83608|D|GELua.simTimeAuthority| pushPauseRequest id: ui_pause_home_tab, pauseCounter: 1
+ 88.83616|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause (transition_5_ad7d0079-afb5-48b0-b4c9-c78d9ca57c67)
+ 88.87262|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause after 0.01s
+ 88.90476|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause after 0.00s
+ 88.91797|I|GELua.freeroam_vueBigMap.| Generating cache data for bigmap...
+ 88.91799|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 13
+ 88.91810|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/not_so_japan_toge/crawls/
+ 88.91826|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 14
+ 88.91832|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/not_so_japan_toge/crawls/
+ 88.91839|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+ 88.91846|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_5_ad7d0079-afb5-48b0-b4c9-c78d9ca57c67
+ 88.91922|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+ 88.91923|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 14
+ 90.15932|D|GELua.simTimeAuthority| popPauseRequest id: ui_pause_home_tab, pauseCounter: 0
+ 90.15947|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: play (transition_6_cb93e095-1c74-4b3e-ae82-9e07e2a7fdd3)
+ 90.21514|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: play after 0.00s
+ 90.26129|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: play after 0.00s
+ 90.27520|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+ 90.30935|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_6_cb93e095-1c74-4b3e-ae82-9e07e2a7fdd3
+ 90.34323|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.58062, 0.22187, 0.39444
+ 90.34377|I|GELua.ui_apps_minimap_minimap.| Canvas Pos and size valid again: 320, 168, 1280, 720
+ 90.34380|I|GELua.ui_apps_minimap_minimap.| Window Pos and size: 320, 536.046875, 359.953125, 351.953125
+104.89250|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-25_18-19-00.png'!
+115.60953|I|GELua.ui_console.exec| GELua(Sandboxed) < 'extensions.nsjtP34Terrain.view("p34_akina_yaw")'
+115.61006|I|GELua.nsjtP34Terrain.P34| P34_VIEW|{"action":"Explicit camera-only positioning; no vehicle/source change","position":[-6980.6471637685,3247.9413318061,40],"orientation":[0.70710678118655,0,0,0.70710678118655],"terrain":"p34_akina_yaw"}
+124.86522|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+124.86524|D|GELua.simTimeAuthority| pushPauseRequest id: ui_pause_home_tab, pauseCounter: 1
+124.86532|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause (transition_7_a0e4bb17-7fc2-4298-8aef-52366134e940)
+124.92609|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: pause after 0.01s
+124.93130|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 15
+124.93142|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/not_so_japan_toge/crawls/
+124.93150|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+124.93160|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_7_a0e4bb17-7fc2-4298-8aef-52366134e940
+124.93205|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+124.93206|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 15
+125.75422|D|GELua.simTimeAuthority| popPauseRequest id: ui_pause_home_tab, pauseCounter: 0
+125.75436|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: play (transition_8_31132f5f-9fc2-4135-9689-f739a668c4b0)
+125.80812|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: play after 0.00s
+125.84153|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: play after 0.00s
+125.85398|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+125.88696|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_8_31132f5f-9fc2-4135-9689-f739a668c4b0
+125.91945|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.58062, 0.22187, 0.39444
+125.91987|I|GELua.ui_apps_minimap_minimap.| Canvas Pos and size valid again: 320, 168, 1280, 720
+125.91989|I|GELua.ui_apps_minimap_minimap.| Window Pos and size: 320, 536.046875, 359.953125, 351.953125
+132.82279|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-25_18-19-28.png'!
+140.73845|I|GELua.ui_console.exec| GELua(Sandboxed) < 'extensions.nsjtP34Terrain.view("p34_akagi_reference")'
+140.73890|I|GELua.nsjtP34Terrain.P34| P34_VIEW|{"action":"Explicit camera-only positioning; no vehicle/source change","position":[509.90747441363,17864.116302493,573.008350025],"orientation":[0.70710678118655,0,0,0.70710678118655],"terrain":"p34_akagi_reference"}
+147.22146|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-25_18-19-42.png'!
+159.41444|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-25_18-19-54.png'!
+164.58592|I|GELua.ui_console.exec| GELua(Sandboxed) < 'extensions.nsjtP34Terrain.view("p34_akagi_yaw")'
+164.58644|I|GELua.nsjtP34Terrain.P34| P34_VIEW|{"action":"Explicit camera-only positioning; no vehicle/source change","position":[550.25657710266,5873.3261817651,573.008350025],"orientation":[0.70710678118655,0,0,0.70710678118655],"terrain":"p34_akagi_yaw"}
+177.73819|I|engine::GuiCanvas::handleAppEvent| Window closed
+177.74001|D|engine::MainLoop::shutdown| *** shutdown ***
+177.74007|I|GELua.|      136 bytes   0.0078 ms TOTAL onPreExit()
+177.74008|I|GELua.|      136 bytes   0.0078 ms[++++++++++] extensions.onPreExit
+177.74147|I|GELua.server.lua| *** Level ended: /levels/not_so_japan_toge/main.level.json
+177.74218|I|GELua.gameplay_speedTrapLeaderboards.| Saving leaderboards to settings/cloud/speedTrapLeaderboards/
+177.74307|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+177.74720|D|GELua.util_richPresence.Rich Presence| Playing Freeroam on Not So Japan Toge
+177.74842|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+177.75061|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+177.75076|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+177.76059|D|vfs| Empty path will be resolved to root but should not be used: '' -> ''
+177.76172|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+177.76197|I|GELua.|   998125 bytes  21.6608 ms TOTAL onExit()
+177.76199|I|GELua.|     3352 bytes   1.3085 ms[+         ] extensions.onExit
+177.76199|I|GELua.|        0 bytes   0.0014 ms[          ] disconnectWrapper.bool
+177.76200|I|GELua.|      160 bytes   0.0024 ms[          ] disconnectActual.physicsStopSimulation
+177.76202|I|GELua.|        0 bytes   0.0038 ms[          ] disconnectActual.findCanvas
+177.76203|I|GELua.|        0 bytes   0.0051 ms[          ] disconnectActual.hideMouse
+177.76203|I|GELua.|        0 bytes   0.0038 ms[          ] disconnectActual.setVars
+177.76204|I|GELua.|        0 bytes   0.0043 ms[          ] server.destroy.setvar (x2)
+177.76205|I|GELua.|      148 bytes   0.0218 ms[          ] endMission.vars
+177.76205|I|GELua.|    69768 bytes   1.7741 ms[+         ] endMission.clientEndMission
+177.76206|I|GELua.|        0 bytes   0.0046 ms[          ] endMission.editorGui
+177.76207|I|GELua.|        0 bytes   0.0010 ms[          ] endMission.audio
+177.76207|I|GELua.|        0 bytes   0.0037 ms[          ] endMission.decals
+177.76208|I|GELua.|   906749 bytes  12.4707 ms[++++++++++] endMission.deleteObjects
+177.76208|I|GELua.|        0 bytes   0.0440 ms[          ] endMission.delete
+177.76209|I|GELua.|       64 bytes   3.9325 ms[+++       ] endMission.cleanup
+177.76210|I|GELua.|       64 bytes   0.0120 ms[          ] endMission.levelLoading
+177.76211|I|GELua.|        0 bytes   0.0012 ms[          ] endMission.clearLogs
+177.76212|I|GELua.|        0 bytes   0.0009 ms[          ] endMission.finalSet
+177.76212|I|GELua.|        0 bytes   0.0002 ms[          ] server.destroy.endMission
+177.76213|I|GELua.|        0 bytes   0.0031 ms[          ] server.destroy.physics
+177.76213|I|GELua.|        0 bytes   0.8309 ms[          ] server.destroy.datablocks
+177.76214|I|GELua.|        0 bytes   0.0022 ms[          ] server.destroy.sessioncount
+177.76215|I|GELua.|        0 bytes   0.0007 ms[          ] server.destroy.rawsets
+177.76215|I|GELua.|        0 bytes   0.0004 ms[          ] disconnectActual.server
+177.76216|I|GELua.|        0 bytes   0.0139 ms[          ] disconnectActual.filename
+177.76216|I|GELua.|        0 bytes   0.0002 ms[          ] disconnectActual.requestExitLoadingScreen
+177.76217|I|GELua.|        0 bytes   0.0003 ms[          ] disconnectActual.callback
+177.76217|I|GELua.|        0 bytes   0.0003 ms[          ] disconnectWrapper.help
+177.76218|I|GELua.|        0 bytes   0.0004 ms[          ] noLoadingScreenDisconnect
+177.76219|I|GELua.|        0 bytes   0.0016 ms[          ] PhysicsPlugin
+177.76219|I|GELua.|        0 bytes   0.0002 ms[          ] ParentOnExit
+177.76220|I|GELua.|       64 bytes   0.0024 ms[          ] MainEventManager.find
+177.76220|I|GELua.|        0 bytes   0.0032 ms[          ] MainEventManager.onExit
+177.76221|I|GELua.|    17756 bytes   1.2050 ms[          ] settings
+177.76221|I|PlayerActionLog| Last 6 player actions (oldest first, consecutive repeats merged):
+177.76222|I|PlayerActionLog|  -     5.643s (    1x) apply video mode \\.\DISPLAY1, Window, 1280 x 720 165 Hz
+177.76226|I|PlayerActionLog|  -     5.723s (    1x) change setting folderCleanupRequested
+177.76226|I|PlayerActionLog|  -    45.187s (    1x) load level /levels/not_so_japan_toge/main.level.json
+177.76226|I|PlayerActionLog|  -    45.468s (    1x) spawn vehicle 'pickup' config 'vehicles/pickup/d15_4wd_A.pc'
+177.76227|I|PlayerActionLog|  -    47.135s (    1x) change setting cameraConfig
+177.76227|I|PlayerActionLog|  -   104.881s (    4x) take screenshot
+177.76231|D|input| Succesfully unacquired directinput device mouse0
+177.76235|D|input| Succesfully unacquired directinput device keyboard0
+177.76238|D|input| Succesfully unacquired directinput device joystick0
+177.82227|D|engine::DiscordIntegration::shutdown| Discord shutting down ...
+177.82270|D|fmod| main_preload: Closing project
+177.82820|D|fmod| vehicle_preload: Closing project
+177.83082|D|fmod| vehicle: Closing project
+177.87523|D|fmod| music: Closing project
+177.87531|D|fmod| ambient_maps: Closing project
+177.87602|D|fmod| ui: Closing project
+177.87650|D|fmod| speech: Closing project
+178.33927|I|engine::MainLoop::shutdown| This part of shutdown procedure took 0.60 seconds. These are the sub-stages that took more than 10ms to shutdown: LUA.onExit: 22ms, ModuleManager.shutdown.GameEngineLua: 60ms, ModuleManager.shutdown.SFXModule: 193ms, ModuleManager.shutdown.ModuleCEF: 24ms, ModuleManager.shutdown.BBEF_SHUT:GFXModule: 60ms, ModuleManager.shutdown.BBEF_SHUT:MaterialManagerModule: 73ms, ModuleManager.shutdown.GFXModule: 94ms, Platform: 54ms

@@ -1,0 +1,92 @@
+{
+  "capture_records": 9,
+  "frozen_closure": {
+    "Acceptance": "Unknown pending coordinator and visual review",
+    "CollectionErrors": [
+      "Evidence/preflight failed: 1"
+    ],
+    "ExitCode": 0,
+    "Failure": null,
+    "FurtherStartAuthorized": false,
+    "Launched": true,
+    "Phase": "Diagnostic",
+    "Staged": true,
+    "TestFailures": []
+  },
+  "frozen_collector_symbol_available": false,
+  "frozen_session_unchanged": true,
+  "further_launch_authorized": false,
+  "native_exit_code": 0,
+  "native_scene_failures": [],
+  "protected_files_verified": 63,
+  "schema": "nsjt-p34-supplemental-review/1",
+  "screenshots": 4,
+  "source_accepted_pins_verified": 15,
+  "staged_or_launched": false,
+  "terrain_collision_acceptance": "Unknown: ray controls do not discriminate footprints",
+  "terrain_comparisons": [
+    {
+      "expected_position_m": [
+        -10192.651749117756,
+        15251.141268438054,
+        0.0
+      ],
+      "name": "p34_akina_reference",
+      "native_position_m": [
+        -10192.651367188,
+        15251.141601562,
+        0
+      ],
+      "submitted_matrix_retained": true,
+      "variant": "reference"
+    },
+    {
+      "expected_position_m": [
+        -10180.646782888256,
+        3253.9373130765844,
+        0.0
+      ],
+      "name": "p34_akina_yaw",
+      "native_position_m": [
+        -10180.646484375,
+        3253.9372558594,
+        0
+      ],
+      "submitted_matrix_retained": false,
+      "variant": "yaw"
+    },
+    {
+      "expected_position_m": [
+        -2690.0921347450167,
+        17884.24957287719,
+        533.008350025001
+      ],
+      "name": "p34_akagi_reference",
+      "native_position_m": [
+        -2690.0920410156,
+        17884.25,
+        533.00836181641
+      ],
+      "submitted_matrix_retained": true,
+      "variant": "reference"
+    },
+    {
+      "expected_position_m": [
+        -2649.743032055994,
+        5893.4594521488925,
+        533.008350025001
+      ],
+      "name": "p34_akagi_yaw",
+      "native_position_m": [
+        -2649.7429199219,
+        5893.4594726562,
+        533.00836181641
+      ],
+      "submitted_matrix_retained": false,
+      "variant": "yaw"
+    }
+  ],
+  "terrain_yaw_acceptance": "Failed: submitted yaw not retained in observed transforms",
+  "view_requests": 4,
+  "visual_footprint_acceptance": "Unknown: inspect images; view requests are not camera readback"
+}

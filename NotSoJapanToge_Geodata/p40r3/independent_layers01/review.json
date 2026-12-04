@@ -1,0 +1,6214 @@
+{
+  "schema": "p40r3-independent-layer-topology/1",
+  "input_sha256": "2e50a49ddc81be72edce51aaed6d7acbc014cb520ff45f6f425422cf6831dcd3",
+  "junction_count": 197,
+  "three_face_count": 196,
+  "four_face_count": 1,
+  "all_collar_halves_opposite_and_same_parent": true,
+  "edge_length_min_max_m": [
+    1.67708514263211e-05,
+    1.7185828660704858
+  ],
+  "acute_dihedral_min_max_degrees": [
+    9.577476454405534,
+    56.746000249402705
+  ],
+  "unstable_count": 41,
+  "unstable_with_shared_vertex": 0,
+  "unstable_with_robust_witnesses": 2,
+  "interpretation": "All indexed junctions exact 3D shared-edge contacts, but local topological branch continuity does not alone establish source ownership, accessible support, vehicle clearance or final visual acceptance. No blanket T-junction waiver.",
+  "junctions": [
+    {
+      "index": 0,
+      "edge": [
+        63664,
+        63665
+      ],
+      "edge_length_m": 0.06626505368230086,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        26.625943025592854
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.006732316299685487,
+        0.0025766205426358832,
+        0.9439008816284019
+      ],
+      "facets": [
+        536087,
+        536076,
+        110847
+      ],
+      "midpoint_xyz": [
+        -7345.94765264809,
+        2157.032278307556,
+        669.5340408727304
+      ]
+    },
+    {
+      "index": 1,
+      "edge": [
+        63664,
+        63666
+      ],
+      "edge_length_m": 0.015679033555500984,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        33.05046869288924
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.9465535509690204,
+        0.005532279626298738,
+        0.002117337436825202
+      ],
+      "facets": [
+        110848,
+        536040,
+        536047
+      ],
+      "midpoint_xyz": [
+        -7345.911497543544,
+        2157.048066523914,
+        669.5232238543458
+      ]
+    },
+    {
+      "index": 2,
+      "edge": [
+        63665,
+        63671
+      ],
+      "edge_length_m": 0.522161284586863,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        26.849235792653044
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.936626934602734,
+        0.04953672816384882,
+        0.010757555496594608
+      ],
+      "facets": [
+        110861,
+        536074,
+        536077
+      ],
+      "midpoint_xyz": [
+        -7346.187603460501,
+        2156.8916260694723,
+        669.6293419339357
+      ]
+    },
+    {
+      "index": 3,
+      "edge": [
+        63666,
+        63670
+      ],
+      "edge_length_m": 0.003749371077744826,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        33.049280746145634
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        4.01251924959578,
+        0.9465558079226823,
+        0.012380774072384781
+      ],
+      "facets": [
+        536049,
+        110851,
+        536050
+      ],
+      "midpoint_xyz": [
+        -7345.902478417552,
+        2157.0512414582827,
+        669.5215089535694
+      ]
+    },
+    {
+      "index": 4,
+      "edge": [
+        63667,
+        63668
+      ],
+      "edge_length_m": 1.67708514263211e-05,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        33.04923747906485
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.9465552586317656,
+        0.24230166884293816,
+        0.015211018661416997
+      ],
+      "facets": [
+        110849,
+        536107,
+        536109
+      ],
+      "midpoint_xyz": [
+        -7345.896619496429,
+        2157.0533037214245,
+        669.5203952039411
+      ]
+    },
+    {
+      "index": 5,
+      "edge": [
+        63668,
+        63670
+      ],
+      "edge_length_m": 0.004427263766716833,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        33.05047148953244
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.012380378622310124,
+        0.9465513925334169,
+        4.0123910870834
+      ],
+      "facets": [
+        536105,
+        110853,
+        536103
+      ],
+      "midpoint_xyz": [
+        -7345.898682593529,
+        2157.052577602803,
+        669.5207873047216
+      ]
+    },
+    {
+      "index": 6,
+      "edge": [
+        63671,
+        63673
+      ],
+      "edge_length_m": 0.22649796771250408,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        26.26703250061439
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.00466405382521051,
+        0.05140522968823708,
+        0.20187691340552769
+      ],
+      "facets": [
+        536066,
+        536075,
+        110854
+      ],
+      "midpoint_xyz": [
+        -7346.491425469287,
+        2156.7104359403393,
+        669.7517151586617
+      ]
+    },
+    {
+      "index": 7,
+      "edge": [
+        63673,
+        63693
+      ],
+      "edge_length_m": 0.03018899222895308,
+      "collar_side_cosine": -0.9999999999999998,
+      "regional_to_collar_acute_angle_degrees": [
+        26.974606367299533
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.19696333790125894,
+        0.04966541570543471,
+        0.03499284456801773
+      ],
+      "facets": [
+        110875,
+        536064,
+        536066
+      ],
+      "midpoint_xyz": [
+        -7346.595057195329,
+        2156.647873162302,
+        669.793873959183
+      ]
+    },
+    {
+      "index": 8,
+      "edge": [
+        63686,
+        63687
+      ],
+      "edge_length_m": 0.018884976689936606,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        32.829404330873956
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.2422623976375819,
+        0.002137012799327764,
+        0.0004788703534633966
+      ],
+      "facets": [
+        110866,
+        535999,
+        536002
+      ],
+      "midpoint_xyz": [
+        -7347.82727148674,
+        2155.9755168044985,
+        670.2558449001586
+      ]
+    },
+    {
+      "index": 9,
+      "edge": [
+        63686,
+        63895
+      ],
+      "edge_length_m": 0.18956826184016715,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        33.52440120937345
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.04583958659416382,
+        0.04895793789612218,
+        0.23780899022913998
+      ],
+      "facets": [
+        536001,
+        535998,
+        111282
+      ],
+      "midpoint_xyz": [
+        -7347.906705975991,
+        2155.9191605695005,
+        670.2927940643814
+      ]
+    },
+    {
+      "index": 10,
+      "edge": [
+        63687,
+        63688
+      ],
+      "edge_length_m": 0.21051766442007244,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        32.83007194064817
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.24226653588820377,
+        0.0004788617047440003,
+        0.0021369742063384587
+      ],
+      "facets": [
+        110867,
+        536021,
+        536024
+      ],
+      "midpoint_xyz": [
+        -7347.732497637591,
+        2156.0288694617093,
+        670.2194058494404
+      ]
+    },
+    {
+      "index": 11,
+      "edge": [
+        63688,
+        63694
+      ],
+      "edge_length_m": 0.5206684824281123,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        32.90717092235342
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        1.0591358783670117,
+        0.06299500881978819,
+        0.001218026401556534
+      ],
+      "facets": [
+        110877,
+        536023,
+        536025
+      ],
+      "midpoint_xyz": [
+        -7347.430751236931,
+        2156.199362160498,
+        670.1030464805816
+      ]
+    },
+    {
+      "index": 12,
+      "edge": [
+        63692,
+        63693
+      ],
+      "edge_length_m": 0.142519562903225,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        26.97460636745977
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.19696333790151527,
+        0.03499284456905734,
+        0.03946058860194859
+      ],
+      "facets": [
+        110874,
+        536069,
+        536062
+      ],
+      "midpoint_xyz": [
+        -7346.657323819647,
+        2156.5975357870575,
+        669.8262170790628
+      ]
+    },
+    {
+      "index": 13,
+      "edge": [
+        63692,
+        63697
+      ],
+      "edge_length_m": 0.1481918824559059,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        32.62827251994407
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.002659264560128213,
+        0.03459367713712221,
+        1.0671563689400894
+      ],
+      "facets": [
+        536063,
+        536090,
+        110883
+      ],
+      "midpoint_xyz": [
+        -7346.773113076522,
+        2156.5261455300015,
+        669.8741402663782
+      ]
+    },
+    {
+      "index": 14,
+      "edge": [
+        63694,
+        63695
+      ],
+      "edge_length_m": 0.014518021680350737,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        32.628618723955206
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.0065487015096855105,
+        0.04368280831241118,
+        1.0671659799146087
+      ],
+      "facets": [
+        536015,
+        536025,
+        110879
+      ],
+      "midpoint_xyz": [
+        -7347.20966762159,
+        2156.323819408575,
+        670.0180449995332
+      ]
+    },
+    {
+      "index": 15,
+      "edge": [
+        63695,
+        63696
+      ],
+      "edge_length_m": 0.06383774604883731,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        32.62861871387021
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        1.0671659799177973,
+        0.0051911429669351675,
+        2.992903451250695
+      ],
+      "facets": [
+        110880,
+        536016,
+        536019
+      ],
+      "midpoint_xyz": [
+        -7347.17561494252,
+        2156.339605179335,
+        670.0068141904019
+      ]
+    },
+    {
+      "index": 16,
+      "edge": [
+        63696,
+        63697
+      ],
+      "edge_length_m": 0.35702667988532216,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        32.62914572973339
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.03459285367051859,
+        1.0671959305704515,
+        0.002659201259282919
+      ],
+      "facets": [
+        536061,
+        110882,
+        536053
+      ],
+      "midpoint_xyz": [
+        -7346.99269570351,
+        2156.424379959548,
+        669.9465190439992
+      ]
+    },
+    {
+      "index": 17,
+      "edge": [
+        63846,
+        63850
+      ],
+      "edge_length_m": 0.0009458610357048409,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        42.1493378949895
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        3.4579537845628234,
+        0.31566385721620777,
+        1.4775986169323003
+      ],
+      "facets": [
+        535852,
+        535850,
+        111185
+      ],
+      "midpoint_xyz": [
+        -7350.890753698818,
+        2154.2605105475664,
+        671.4760096313571
+      ]
+    },
+    {
+      "index": 18,
+      "edge": [
+        63850,
+        63851
+      ],
+      "edge_length_m": 0.0035490951626054577,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        42.14904127908765
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        1.4777105509097357,
+        0.9185472491779706,
+        3.4619067196680398
+      ],
+      "facets": [
+        111180,
+        535854,
+        535855
+      ],
+      "midpoint_xyz": [
+        -7350.888928780707,
+        2154.2615453703384,
+        671.4752034220353
+      ]
+    },
+    {
+      "index": 19,
+      "edge": [
+        63851,
+        63852
+      ],
+      "edge_length_m": 0.24513883731870578,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        42.14934746710378
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.02127394885696149,
+        1.4775978322115153,
+        0.0008823915026317382
+      ],
+      "facets": [
+        535898,
+        111184,
+        535893
+      ],
+      "midpoint_xyz": [
+        -7350.787974868161,
+        2154.3188021023875,
+        671.4305783606491
+      ]
+    },
+    {
+      "index": 20,
+      "edge": [
+        63852,
+        63853
+      ],
+      "edge_length_m": 0.24837106144945273,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        42.152290625998326
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        1.477824713533991,
+        0.0008823414293038695,
+        0.0212727416185524
+      ],
+      "facets": [
+        111181,
+        535901,
+        535921
+      ],
+      "midpoint_xyz": [
+        -7350.587617505018,
+        2154.4324186912695,
+        671.3420560403217
+      ]
+    },
+    {
+      "index": 21,
+      "edge": [
+        63853,
+        63890
+      ],
+      "edge_length_m": 0.2031815988901081,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        41.036159172538824
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.3275515948787116,
+        0.022524565521334253,
+        0.04844280812742433
+      ],
+      "facets": [
+        111271,
+        535900,
+        535903
+      ],
+      "midpoint_xyz": [
+        -7350.4097128984595,
+        2154.542488847217,
+        671.2577137635883
+      ]
+    },
+    {
+      "index": 22,
+      "edge": [
+        63890,
+        63908
+      ],
+      "edge_length_m": 0.252369155078654,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        40.477310352918174
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.005657510169635928,
+        0.331279652637608,
+        0.030862737783221565
+      ],
+      "facets": [
+        535917,
+        111318,
+        535904
+      ],
+      "midpoint_xyz": [
+        -7350.232977938464,
+        2154.656784750022,
+        671.1708180217142
+      ]
+    },
+    {
+      "index": 23,
+      "edge": [
+        63895,
+        63917
+      ],
+      "edge_length_m": 0.23479057689321148,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        38.29528046316516
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.03952829501568471,
+        0.21193637383472264,
+        0.10297777631813702
+      ],
+      "facets": [
+        535998,
+        111306,
+        536007
+      ],
+      "midpoint_xyz": [
+        -7348.081059959195,
+        2155.820998689746,
+        670.3598452202746
+      ]
+    },
+    {
+      "index": 24,
+      "edge": [
+        63905,
+        63906
+      ],
+      "edge_length_m": 0.20740027722953977,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        38.91516773585055
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.2926650576887675,
+        0.015074469624266958,
+        0.04544796463211351
+      ],
+      "facets": [
+        111290,
+        535945,
+        535947
+      ],
+      "midpoint_xyz": [
+        -7349.168179263457,
+        2155.2329207130306,
+        670.7648427361962
+      ]
+    },
+    {
+      "index": 25,
+      "edge": [
+        63905,
+        63912
+      ],
+      "edge_length_m": 0.3569976008125356,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        41.38993508757753
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.026403315996823013,
+        0.06095713794052006,
+        1.3934424711240574
+      ],
+      "facets": [
+        535947,
+        535957,
+        111299
+      ],
+      "midpoint_xyz": [
+        -7349.400386344995,
+        2155.101247106667,
+        670.8547146126223
+      ]
+    },
+    {
+      "index": 26,
+      "edge": [
+        63906,
+        63913
+      ],
+      "edge_length_m": 0.2418510066579699,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        38.302139889777735
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.022282465969557404,
+        0.028487623062910233,
+        0.29661287404732906
+      ],
+      "facets": [
+        535946,
+        535944,
+        111302
+      ],
+      "midpoint_xyz": [
+        -7348.987977840146,
+        2155.343975949947,
+        670.6902162911608
+      ]
+    },
+    {
+      "index": 27,
+      "edge": [
+        63907,
+        63908
+      ],
+      "edge_length_m": 0.07187841079684489,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        38.976539801557095
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.02674924457499106,
+        0.34188938212356207,
+        0.0027951254669318706
+      ],
+      "facets": [
+        535902,
+        111291,
+        535905
+      ],
+      "midpoint_xyz": [
+        -7350.104048779958,
+        2154.7346478914415,
+        671.1108910846638
+      ]
+    },
+    {
+      "index": 28,
+      "edge": [
+        63907,
+        63909
+      ],
+      "edge_length_m": 0.38526112934144746,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        41.490197728933786
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        1.3905287406617541,
+        0.025397037556661485,
+        0.0007468799944099361
+      ],
+      "facets": [
+        111292,
+        535878,
+        535871
+      ],
+      "midpoint_xyz": [
+        -7349.912743650259,
+        2154.8367177681503,
+        671.0387459647252
+      ]
+    },
+    {
+      "index": 29,
+      "edge": [
+        63909,
+        63910
+      ],
+      "edge_length_m": 0.04648088537554327,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        41.493659281115946
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.06915603036782743,
+        1.3905888836979583,
+        0.0007468289792691437
+      ],
+      "facets": [
+        535888,
+        111293,
+        535879
+      ],
+      "midpoint_xyz": [
+        -7349.731138761242,
+        2154.932654012766,
+        670.9722915241799
+      ]
+    },
+    {
+      "index": 30,
+      "edge": [
+        63910,
+        63911
+      ],
+      "edge_length_m": 0.06674772213052867,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        41.38993828673367
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        1.3934429819729812,
+        0.0010664179647072536,
+        0.005661259110496198
+      ],
+      "facets": [
+        111296,
+        535886,
+        535889
+      ],
+      "midpoint_xyz": [
+        -7349.683221687224,
+        2154.957405382749,
+        670.9550780169302
+      ]
+    },
+    {
+      "index": 31,
+      "edge": [
+        63911,
+        63912
+      ],
+      "edge_length_m": 0.12093221421079414,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        41.389935091723025
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.005661259471237217,
+        0.0010664180322231907,
+        1.3934424711246738
+      ],
+      "facets": [
+        535958,
+        535938,
+        111298
+      ],
+      "midpoint_xyz": [
+        -7349.603471456874,
+        2154.9979639811636,
+        670.9267788918567
+      ]
+    },
+    {
+      "index": 32,
+      "edge": [
+        63913,
+        63918
+      ],
+      "edge_length_m": 0.11597114031986279,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        40.880638542676245
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.021012021081823568,
+        0.2808972444914015,
+        0.007930647857310322
+      ],
+      "facets": [
+        535943,
+        111309,
+        535948
+      ],
+      "midpoint_xyz": [
+        -7348.842784472194,
+        2155.4304469266526,
+        670.6317438686734
+      ]
+    },
+    {
+      "index": 33,
+      "edge": [
+        63915,
+        63916
+      ],
+      "edge_length_m": 0.23133401388532687,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        38.29501597673258
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.037702236026610554,
+        0.02409025617061982,
+        2.388471498859353
+      ],
+      "facets": [
+        535966,
+        535970,
+        111304
+      ],
+      "midpoint_xyz": [
+        -7348.511161642415,
+        2155.627559587144,
+        670.4984555888926
+      ]
+    },
+    {
+      "index": 34,
+      "edge": [
+        63915,
+        63917
+      ],
+      "edge_length_m": 0.25848523929526807,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        38.29528046348709
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.388552512736724,
+        0.03770201561682563,
+        0.02409011533669011
+      ],
+      "facets": [
+        111305,
+        535992,
+        536008
+      ],
+      "midpoint_xyz": [
+        -7348.296868727185,
+        2155.723940445263,
+        670.4293903893781
+      ]
+    },
+    {
+      "index": 35,
+      "edge": [
+        63916,
+        63918
+      ],
+      "edge_length_m": 0.23562304463181669,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        40.88208056197427
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.2614997360315425,
+        0.02101141019061278,
+        0.007930417286515008
+      ],
+      "facets": [
+        111308,
+        535974,
+        535969
+      ],
+      "midpoint_xyz": [
+        -7348.7048250949765,
+        2155.5212130963628,
+        670.5714667573925
+      ]
+    },
+    {
+      "index": 36,
+      "edge": [
+        73216,
+        73217
+      ],
+      "edge_length_m": 0.003438069000795555,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        9.577476456056015
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.1785471308667879,
+        0.31537582378931456,
+        0.0106594203490139
+      ],
+      "facets": [
+        128768,
+        533210,
+        533212
+      ],
+      "midpoint_xyz": [
+        -7282.932017106805,
+        2155.057362497095,
+        667.9399610965673
+      ]
+    },
+    {
+      "index": 37,
+      "edge": [
+        73216,
+        73378
+      ],
+      "edge_length_m": 0.013315532636861244,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        40.46316093460897
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.3633127707782349,
+        0.0032770915478786775,
+        0.002752261112332349
+      ],
+      "facets": [
+        129093,
+        533219,
+        533212
+      ],
+      "midpoint_xyz": [
+        -7282.939821725575,
+        2155.0574478771114,
+        667.9402429446127
+      ]
+    },
+    {
+      "index": 38,
+      "edge": [
+        73217,
+        73218
+      ],
+      "edge_length_m": 0.05565337534375676,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        9.577476454405534
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.010659420350010322,
+        0.3153758238140483,
+        0.17854713087317375
+      ],
+      "facets": [
+        533203,
+        533207,
+        128769
+      ],
+      "midpoint_xyz": [
+        -7282.910501271088,
+        2155.075843317794,
+        667.9316859664534
+      ]
+    },
+    {
+      "index": 39,
+      "edge": [
+        73378,
+        73381
+      ],
+      "edge_length_m": 0.005827187494981928,
+      "collar_side_cosine": -0.9999999999999998,
+      "regional_to_collar_acute_angle_degrees": [
+        48.4961092566006
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.3148240312266449,
+        0.002345011836067177,
+        0.0051397096414773375
+      ],
+      "facets": [
+        129100,
+        533200,
+        533220
+      ],
+      "midpoint_xyz": [
+        -7282.949286027873,
+        2155.058640362645,
+        667.9401484712884
+      ]
+    },
+    {
+      "index": 40,
+      "edge": [
+        73380,
+        73381
+      ],
+      "edge_length_m": 0.0076422833246104546,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        22.21629948003985
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.29749972399580926,
+        0.05530145528708568,
+        0.001788055096362489
+      ],
+      "facets": [
+        129095,
+        533199,
+        533200
+      ],
+      "midpoint_xyz": [
+        -7282.955835603154,
+        2155.0598004293224,
+        667.939948951888
+      ]
+    },
+    {
+      "index": 41,
+      "edge": [
+        73380,
+        73383
+      ],
+      "edge_length_m": 0.18946069740524113,
+      "collar_side_cosine": -0.9999999999998175,
+      "regional_to_collar_acute_angle_degrees": [
+        22.216299481884615
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.02417135808923659,
+        6.323571775891603e-08,
+        0.29749972397637653
+      ],
+      "facets": [
+        533201,
+        533205,
+        129097
+      ],
+      "midpoint_xyz": [
+        -7283.049665047435,
+        2155.0888983630703,
+        667.9320913510702
+      ]
+    },
+    {
+      "index": 42,
+      "edge": [
+        75944,
+        75945
+      ],
+      "edge_length_m": 0.017959832455510735,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.506763647401876
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        10.559569563326384,
+        3.1543651283131044,
+        0.041143074962378505
+      ],
+      "facets": [
+        133886,
+        533395,
+        533396
+      ],
+      "midpoint_xyz": [
+        -7294.693917378243,
+        2264.205372839906,
+        655.4630070540484
+      ]
+    },
+    {
+      "index": 43,
+      "edge": [
+        75944,
+        75956
+      ],
+      "edge_length_m": 0.9721564819238109,
+      "collar_side_cosine": -0.9999999999999998,
+      "regional_to_collar_acute_angle_degrees": [
+        15.559077206795738
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.9556152629762922,
+        2.412191146145612,
+        2.2289068330572626
+      ],
+      "facets": [
+        533392,
+        133901,
+        533393
+      ],
+      "midpoint_xyz": [
+        -7294.8980210506725,
+        2263.7675053974726,
+        655.5711566682312
+      ]
+    },
+    {
+      "index": 44,
+      "edge": [
+        75945,
+        75958
+      ],
+      "edge_length_m": 0.0443816407026327,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.54035416277493
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        10.595207444033573,
+        1.5724949873413963,
+        0.041056328565893176
+      ],
+      "facets": [
+        133903,
+        533588,
+        533589
+      ],
+      "midpoint_xyz": [
+        -7294.681045432779,
+        2264.2329347297364,
+        655.4562049563897
+      ]
+    },
+    {
+      "index": 45,
+      "edge": [
+        75946,
+        75947
+      ],
+      "edge_length_m": 0.27074550531851144,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.44065489998974
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        10.83420430829913,
+        2.285098585951438,
+        0.869758552509408
+      ],
+      "facets": [
+        133887,
+        533789,
+        533790
+      ],
+      "midpoint_xyz": [
+        -7293.74636319002,
+        2266.341034794127,
+        654.9248272212026
+      ]
+    },
+    {
+      "index": 46,
+      "edge": [
+        75946,
+        75960
+      ],
+      "edge_length_m": 0.49030801873302343,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        15.495185448232638
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        10.866917335298663,
+        1.5666176331365043,
+        1.576966045167888
+      ],
+      "facets": [
+        133907,
+        533786,
+        533787
+      ],
+      "midpoint_xyz": [
+        -7293.896199775585,
+        2266.0018874880793,
+        655.0104332242843
+      ]
+    },
+    {
+      "index": 47,
+      "edge": [
+        75947,
+        75959
+      ],
+      "edge_length_m": 0.9394845556493582,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.492862067946229
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        10.876293899467587,
+        0.04307268971410212,
+        0.8668991004062238
+      ],
+      "facets": [
+        133906,
+        533982,
+        533983
+      ],
+      "midpoint_xyz": [
+        -7293.5087469125465,
+        2266.8805791409436,
+        654.7884692606668
+      ]
+    },
+    {
+      "index": 48,
+      "edge": [
+        75948,
+        75949
+      ],
+      "edge_length_m": 1.7057435818444742,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        15.401101609606737
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        11.044626281494976,
+        1.6562613579191219,
+        1.454701751515409
+      ],
+      "facets": [
+        133888,
+        534183,
+        534184
+      ],
+      "midpoint_xyz": [
+        -7292.968155426873,
+        2268.1530654671237,
+        654.4624589206583
+      ]
+    },
+    {
+      "index": 49,
+      "edge": [
+        75948,
+        75957
+      ],
+      "edge_length_m": 0.05065327618176552,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        15.46349275063835
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        11.062437739461966,
+        3.054504132243701,
+        0.043152494657814004
+      ],
+      "facets": [
+        133902,
+        534180,
+        534181
+      ],
+      "midpoint_xyz": [
+        -7293.297463555928,
+        2267.3647198718745,
+        654.6656823712192
+      ]
+    },
+    {
+      "index": 50,
+      "edge": [
+        75949,
+        75950
+      ],
+      "edge_length_m": 0.5193053241459495,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        15.440011587364632
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        11.066001903629049,
+        1.4511246316331399,
+        1.6521886018191727
+      ],
+      "facets": [
+        133900,
+        534376,
+        534377
+      ],
+      "midpoint_xyz": [
+        -7292.551628623187,
+        2269.151975419086,
+        654.2047905763839
+      ]
+    },
+    {
+      "index": 51,
+      "edge": [
+        75950,
+        75951
+      ],
+      "edge_length_m": 0.23852169211205726,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        15.381774750470688
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        11.044334106609858,
+        2.3572104156202656,
+        0.7580538662396616
+      ],
+      "facets": [
+        133889,
+        534379,
+        534380
+      ],
+      "midpoint_xyz": [
+        -7292.410200648608,
+        2269.492336499886,
+        654.1168839622687
+      ]
+    },
+    {
+      "index": 52,
+      "edge": [
+        75951,
+        75955
+      ],
+      "edge_length_m": 0.8198784737666636,
+      "collar_side_cosine": -0.9999999999999997,
+      "regional_to_collar_acute_angle_degrees": [
+        15.438141855333884
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        11.072044598178968,
+        0.14945193591818653,
+        0.7553530327852725
+      ],
+      "facets": [
+        133898,
+        534572,
+        534573
+      ],
+      "midpoint_xyz": [
+        -7292.213221410257,
+        2269.967870762963,
+        653.9939281381579
+      ]
+    },
+    {
+      "index": 53,
+      "edge": [
+        75952,
+        75953
+      ],
+      "edge_length_m": 1.4974674681794633,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        15.354420683143285
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        11.171024924523714,
+        1.7522107623626362,
+        0.10059090080991621
+      ],
+      "facets": [
+        133890,
+        534778,
+        534780
+      ],
+      "midpoint_xyz": [
+        -7291.674181495011,
+        2271.3230356139597,
+        653.6385587843906
+      ]
+    },
+    {
+      "index": 54,
+      "edge": [
+        75952,
+        75954
+      ],
+      "edge_length_m": 0.17824302283744886,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.420420147957202
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        11.181368462533039,
+        0.10017075032607689,
+        0.14961951717239133
+      ],
+      "facets": [
+        133894,
+        534772,
+        534775
+      ],
+      "midpoint_xyz": [
+        -7291.971156350698,
+        2270.565440467834,
+        653.8382000823763
+      ]
+    },
+    {
+      "index": 55,
+      "edge": [
+        75953,
+        75961
+      ],
+      "edge_length_m": 0.06733669687763018,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        15.77272471467393
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        10.881988077900578,
+        0.005573794762017655,
+        1.8601468929119704
+      ],
+      "facets": [
+        133910,
+        534776,
+        534779
+      ],
+      "midpoint_xyz": [
+        -7291.394293878298,
+        2272.029421651779,
+        653.4523273936543
+      ]
+    },
+    {
+      "index": 56,
+      "edge": [
+        75954,
+        75955
+      ],
+      "edge_length_m": 0.16424298586804176,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.378235301624223
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        11.165245059927832,
+        0.7582241282971243,
+        0.15002000245598662
+      ],
+      "facets": [
+        133896,
+        534580,
+        534577
+      ],
+      "midpoint_xyz": [
+        -7292.031796014657,
+        2270.4105840870548,
+        653.8790219657822
+      ]
+    },
+    {
+      "index": 57,
+      "edge": [
+        75957,
+        75959
+      ],
+      "edge_length_m": 0.04726084937780204,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.424472587451755
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        11.035814219295647,
+        0.8706488587294748,
+        0.04325899995152867
+      ],
+      "facets": [
+        133904,
+        533988,
+        533986
+      ],
+      "midpoint_xyz": [
+        -7293.315798757034,
+        2267.3207643800843,
+        654.6770192019637
+      ]
+    },
+    {
+      "index": 58,
+      "edge": [
+        75958,
+        75960
+      ],
+      "edge_length_m": 1.7185828660704858,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.459104006607255
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        10.835702457891662,
+        0.04126680972790704,
+        1.580556608632152
+      ],
+      "facets": [
+        133905,
+        533594,
+        533592
+      ],
+      "midpoint_xyz": [
+        -7294.332191265032,
+        2265.0179334821396,
+        655.2585137044833
+      ]
+    },
+    {
+      "index": 59,
+      "edge": [
+        75961,
+        75962
+      ],
+      "edge_length_m": 0.5077158123985027,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        15.810824298548583
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.005560704941598246,
+        10.895683365074916,
+        1.8557784168557538
+      ],
+      "facets": [
+        534975,
+        133918,
+        534977
+      ],
+      "midpoint_xyz": [
+        -7291.272487408316,
+        2272.2809649833744,
+        653.3847967217575
+      ]
+    },
+    {
+      "index": 60,
+      "edge": [
+        75962,
+        75963
+      ],
+      "edge_length_m": 0.20044313317675472,
+      "collar_side_cosine": -0.9999999999999997,
+      "regional_to_collar_acute_angle_degrees": [
+        15.752883072638843
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        10.882263354542387,
+        2.5428970037954444,
+        0.7313526131389004
+      ],
+      "facets": [
+        133911,
+        534979,
+        534980
+      ],
+      "midpoint_xyz": [
+        -7291.122283717822,
+        2272.5906540584565,
+        653.3017096459185
+      ]
+    },
+    {
+      "index": 61,
+      "edge": [
+        75963,
+        75973
+      ],
+      "edge_length_m": 0.7588896371335397,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.80811788031263
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        10.898784591688708,
+        0.15252155856594146,
+        0.7288620431132509
+      ],
+      "facets": [
+        133920,
+        535172,
+        535173
+      ],
+      "midpoint_xyz": [
+        -7290.919291560529,
+        2273.010372753928,
+        653.1889737613037
+      ]
+    },
+    {
+      "index": 62,
+      "edge": [
+        75964,
+        75965
+      ],
+      "edge_length_m": 1.4794236281988982,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        15.711026112330682
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        10.943372917399868,
+        1.71436848691004,
+        1.521566247515504
+      ],
+      "facets": [
+        133912,
+        535373,
+        535374
+      ],
+      "midpoint_xyz": [
+        -7290.3322507856665,
+        2274.266580109612,
+        652.8469855711272
+      ]
+    },
+    {
+      "index": 63,
+      "edge": [
+        75964,
+        75974
+      ],
+      "edge_length_m": 0.14866585825426237,
+      "collar_side_cosine": -1.0000000000000004,
+      "regional_to_collar_acute_angle_degrees": [
+        15.77805577900302
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        3.069071123744212,
+        10.948751165848622,
+        0.15280475536285038
+      ],
+      "facets": [
+        535370,
+        133924,
+        535371
+      ],
+      "midpoint_xyz": [
+        -7290.663511740415,
+        2273.5493190626657,
+        653.0431265365219
+      ]
+    },
+    {
+      "index": 64,
+      "edge": [
+        75965,
+        75966
+      ],
+      "edge_length_m": 0.4694590933142921,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        15.752296023993368
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        1.5176804048451027,
+        10.945757525409393,
+        1.709990257418026
+      ],
+      "facets": [
+        535566,
+        133926,
+        535567
+      ],
+      "midpoint_xyz": [
+        -7289.9362453795475,
+        2275.1253580313055,
+        652.6120087735496
+      ]
+    },
+    {
+      "index": 65,
+      "edge": [
+        75966,
+        75967
+      ],
+      "edge_length_m": 0.2330113085823898,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        15.690364075213084
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        10.94490342612733,
+        2.393070807972965,
+        0.8473218760955432
+      ],
+      "facets": [
+        133913,
+        535569,
+        535570
+      ],
+      "midpoint_xyz": [
+        -7289.793929216752,
+        2275.4350555658984,
+        652.527160007774
+      ]
+    },
+    {
+      "index": 66,
+      "edge": [
+        75973,
+        75974
+      ],
+      "edge_length_m": 0.1603758861162628,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        15.736532082040387
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        10.940710608485434,
+        0.7320932881062536,
+        0.1531977283942133
+      ],
+      "facets": [
+        133922,
+        535178,
+        535176
+      ],
+      "midpoint_xyz": [
+        -7290.726328529576,
+        2273.4131469581325,
+        653.0803802326379
+      ]
+    },
+    {
+      "index": 67,
+      "edge": [
+        80034,
+        80036
+      ],
+      "edge_length_m": 0.19610852254934355,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.502279568978647
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.009521186615174761,
+        0.003985772975368877,
+        0.27035063583681906
+      ],
+      "facets": [
+        141508,
+        535770,
+        535766
+      ],
+      "midpoint_xyz": [
+        -7095.784123390041,
+        2167.549636499796,
+        666.0644752699666
+      ]
+    },
+    {
+      "index": 68,
+      "edge": [
+        80036,
+        80110
+      ],
+      "edge_length_m": 0.0010118160046117296,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        45.98518708769765
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.9019286101967016e-05,
+        0.17729043239187706,
+        0.023004017650260306
+      ],
+      "facets": [
+        535797,
+        141619,
+        535769
+      ],
+      "midpoint_xyz": [
+        -7095.688049760082,
+        2167.571608605191,
+        666.0641255339499
+      ]
+    },
+    {
+      "index": 69,
+      "edge": [
+        80102,
+        80103
+      ],
+      "edge_length_m": 0.03907427020917807,
+      "collar_side_cosine": -0.9999999998396208,
+      "regional_to_collar_acute_angle_degrees": [
+        32.90225766979923
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.14709011743129596,
+        1.654416538083183e-08,
+        0.0014124769390181206
+      ],
+      "facets": [
+        141611,
+        535776,
+        535779
+      ],
+      "midpoint_xyz": [
+        -7095.619282254894,
+        2167.600549508029,
+        666.0603982395814
+      ]
+    },
+    {
+      "index": 70,
+      "edge": [
+        80102,
+        80104
+      ],
+      "edge_length_m": 0.005249586423948119,
+      "collar_side_cosine": -0.9999999999999996,
+      "regional_to_collar_acute_angle_degrees": [
+        32.901231517809215
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.0013199523534113504,
+        0.1470901180605216,
+        0.0002238426743436895
+      ],
+      "facets": [
+        535782,
+        141612,
+        535784
+      ],
+      "midpoint_xyz": [
+        -7095.6394435691045,
+        2167.5914342295173,
+        666.0616568791839
+      ]
+    },
+    {
+      "index": 71,
+      "edge": [
+        80104,
+        80107
+      ],
+      "edge_length_m": 0.0009362136144174708,
+      "collar_side_cosine": -0.9999999999999998,
+      "regional_to_collar_acute_angle_degrees": [
+        53.51004550555373
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.0012551424668706935,
+        0.003930065164164768,
+        0.1264034424143105
+      ],
+      "facets": [
+        535784,
+        535787,
+        141615
+      ],
+      "midpoint_xyz": [
+        -7095.6422909809135,
+        2167.590265665327,
+        666.0618033785825
+      ]
+    },
+    {
+      "index": 72,
+      "edge": [
+        80105,
+        80106
+      ],
+      "edge_length_m": 0.00033967972335356196,
+      "collar_side_cosine": -0.9999999999999998,
+      "regional_to_collar_acute_angle_degrees": [
+        40.07172017645435
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.1578626645867771,
+        0.0009987670730130648,
+        9.312823609023992e-06
+      ],
+      "facets": [
+        141613,
+        535792,
+        535795
+      ],
+      "midpoint_xyz": [
+        -7095.68737492272,
+        2167.5718630574884,
+        666.0640967334364
+      ]
+    },
+    {
+      "index": 73,
+      "edge": [
+        80105,
+        80110
+      ],
+      "edge_length_m": 4.6804428606556857e-05,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        56.74600016364894,
+        56.746000249402705
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        6.115444244508413e-05,
+        6.758713470826654e-05,
+        0.00017152560177501516,
+        0.15246701287124587
+      ],
+      "facets": [
+        141624,
+        535795,
+        535798,
+        141625
+      ],
+      "midpoint_xyz": [
+        -7095.6875548224,
+        2167.571794093358,
+        666.0641047089186
+      ]
+    },
+    {
+      "index": 74,
+      "edge": [
+        80106,
+        80107
+      ],
+      "edge_length_m": 0.048120897280771964,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        40.071720283863165
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.00078771515629631,
+        0.1578626644564831,
+        0.013831061814506178
+      ],
+      "facets": [
+        535786,
+        141614,
+        535773
+      ],
+      "midpoint_xyz": [
+        -7095.664984261939,
+        2167.581052077395,
+        666.0629447335153
+      ]
+    },
+    {
+      "index": 75,
+      "edge": [
+        178970,
+        178971
+      ],
+      "edge_length_m": 0.5413606011917189,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        16.266668253462306
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        4.373914811384881,
+        0.16671751660622872,
+        0.016495995891301934
+      ],
+      "facets": [
+        327650,
+        541450,
+        541454
+      ],
+      "midpoint_xyz": [
+        -2655.7332341308493,
+        2044.2147906025189,
+        593.2612066353119
+      ]
+    },
+    {
+      "index": 76,
+      "edge": [
+        178970,
+        178994
+      ],
+      "edge_length_m": 0.27046059917439536,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        16.289561218659266
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.008400794526385601,
+        2.3586286801613277,
+        4.36793398599918
+      ],
+      "facets": [
+        541448,
+        541451,
+        327671
+      ],
+      "midpoint_xyz": [
+        -2656.1332838275193,
+        2044.2126177470927,
+        593.1927705964647
+      ]
+    },
+    {
+      "index": 77,
+      "edge": [
+        178971,
+        178978
+      ],
+      "edge_length_m": 0.12233338846654997,
+      "collar_side_cosine": -0.9999999999999998,
+      "regional_to_collar_acute_angle_degrees": [
+        15.736950862746625
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        4.388954199232971,
+        0.17218031641847092,
+        0.017036516918227405
+      ],
+      "facets": [
+        327654,
+        541436,
+        541438
+      ],
+      "midpoint_xyz": [
+        -2655.4063594862782,
+        2044.2170002518187,
+        593.3180167911909
+      ]
+    },
+    {
+      "index": 78,
+      "edge": [
+        178972,
+        178973
+      ],
+      "edge_length_m": 0.5593258817256951,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.76656644613122
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        4.388635939091477,
+        0.17186507855605204,
+        3.626385592155127
+      ],
+      "facets": [
+        327651,
+        541659,
+        541660
+      ],
+      "midpoint_xyz": [
+        -2655.029429658639,
+        2044.205204562129,
+        593.3875869299318
+      ]
+    },
+    {
+      "index": 79,
+      "edge": [
+        178972,
+        178978
+      ],
+      "edge_length_m": 0.04264978579993533,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        15.723245390350934
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        3.6361239770968083,
+        4.385459871601735,
+        0.17232660925940657
+      ],
+      "facets": [
+        541441,
+        327656,
+        541442
+      ],
+      "midpoint_xyz": [
+        -2655.32527753773,
+        2044.2144604839773,
+        593.3329828030398
+      ]
+    },
+    {
+      "index": 80,
+      "edge": [
+        178973,
+        178979
+      ],
+      "edge_length_m": 0.13929840208728203,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.741075883591533
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        4.379881499278775,
+        2.9071572563423898,
+        0.9011552913921036
+      ],
+      "facets": [
+        327658,
+        541662,
+        541663
+      ],
+      "midpoint_xyz": [
+        -2654.686050169836,
+        2044.1948877027996,
+        593.4508432490015
+      ]
+    },
+    {
+      "index": 81,
+      "edge": [
+        178987,
+        178988
+      ],
+      "edge_length_m": 0.03229457978972973,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        16.24622248339162
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        4.345187945220884,
+        0.8146461346119039,
+        0.0011690523539555821
+      ],
+      "facets": [
+        327667,
+        540810,
+        540814
+      ],
+      "midpoint_xyz": [
+        -2658.1125118309624,
+        2044.256343356376,
+        592.8510660740874
+      ]
+    },
+    {
+      "index": 82,
+      "edge": [
+        178987,
+        179012
+      ],
+      "edge_length_m": 0.8814274932990985,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        16.594701754787938
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        4.256427497064587,
+        0.03139986419080161,
+        0.052719558311344485
+      ],
+      "facets": [
+        327687,
+        540809,
+        540812
+      ],
+      "midpoint_xyz": [
+        -2658.5616285889837,
+        2044.2857482719476,
+        592.7726936682554
+      ]
+    },
+    {
+      "index": 83,
+      "edge": [
+        178988,
+        178989
+      ],
+      "edge_length_m": 0.33943973797230365,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        16.233617875543022
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.0011699356169995445,
+        4.370120565423282,
+        1.393925898389611
+      ],
+      "facets": [
+        540818,
+        327672,
+        540820
+      ],
+      "midpoint_xyz": [
+        -2657.9293836681513,
+        2044.252513651917,
+        592.8826211517392
+      ]
+    },
+    {
+      "index": 84,
+      "edge": [
+        178989,
+        178990
+      ],
+      "edge_length_m": 0.3663874482408369,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        16.27504835544693
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        4.353219259823351,
+        1.3904730494080242,
+        2.4174944503382996
+      ],
+      "facets": [
+        327668,
+        541024,
+        541025
+      ],
+      "midpoint_xyz": [
+        -2657.581750109345,
+        2044.244118816744,
+        592.9428408278272
+      ]
+    },
+    {
+      "index": 85,
+      "edge": [
+        178990,
+        178991
+      ],
+      "edge_length_m": 0.3215166391345762,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        16.25080374148424
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        1.7016544041089363,
+        4.3687198148165765,
+        2.1156468613764363
+      ],
+      "facets": [
+        541027,
+        327674,
+        541028
+      ],
+      "midpoint_xyz": [
+        -2657.2429371951775,
+        2044.2360425541997,
+        593.0015026416058
+      ]
+    },
+    {
+      "index": 86,
+      "edge": [
+        178991,
+        178992
+      ],
+      "edge_length_m": 0.2152089547495647,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        16.28729566895098
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        4.358768311439523,
+        2.111034667465182,
+        1.6979447301437034
+      ],
+      "facets": [
+        327669,
+        541229,
+        541230
+      ],
+      "midpoint_xyz": [
+        -2656.9785481371905,
+        2044.2302414263559,
+        593.0471369113402
+      ]
+    },
+    {
+      "index": 87,
+      "edge": [
+        178992,
+        178993
+      ],
+      "edge_length_m": 0.3430439545053654,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        16.26049435849705
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        1.1182917369412246,
+        4.369019560066709,
+        2.6998729607727956
+      ],
+      "facets": [
+        541232,
+        327673,
+        541233
+      ],
+      "midpoint_xyz": [
+        -2656.703535810815,
+        2044.2244973587144,
+        593.0945226482827
+      ]
+    },
+    {
+      "index": 88,
+      "edge": [
+        178993,
+        178994
+      ],
+      "edge_length_m": 0.2720291381486906,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        16.301598066340922
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        4.362325117325478,
+        2.693249354792381,
+        0.008394759612245431
+      ],
+      "facets": [
+        327670,
+        541445,
+        541447
+      ],
+      "midpoint_xyz": [
+        -2656.4005357711676,
+        2044.2181105228128,
+        593.1467472572288
+      ]
+    },
+    {
+      "index": 89,
+      "edge": [
+        179006,
+        179007
+      ],
+      "edge_length_m": 0.18534578455925063,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        17.099971263884097
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        4.385083073042156,
+        0.02014351208637446,
+        1.2425958692912842
+      ],
+      "facets": [
+        327684,
+        540394,
+        540395
+      ],
+      "midpoint_xyz": [
+        -2660.1166674171964,
+        2044.3398013910946,
+        592.5157271356886
+      ]
+    },
+    {
+      "index": 90,
+      "edge": [
+        179006,
+        179013
+      ],
+      "edge_length_m": 0.13893411477003645,
+      "collar_side_cosine": -0.9999999999999998,
+      "regional_to_collar_acute_angle_degrees": [
+        17.05993918078567
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.020189369831167623,
+        1.2454247028984857,
+        4.419621489094384
+      ],
+      "facets": [
+        540189,
+        540192,
+        327688
+      ],
+      "midpoint_xyz": [
+        -2660.276659980979,
+        2044.3438020201688,
+        592.4897392750341
+      ]
+    },
+    {
+      "index": 91,
+      "edge": [
+        179007,
+        179008
+      ],
+      "edge_length_m": 0.4927740216474756,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        17.076390100759042
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.528517244120829,
+        4.422244172857197,
+        3.292898323534919
+      ],
+      "facets": [
+        540397,
+        327690,
+        540398
+      ],
+      "midpoint_xyz": [
+        -2659.7820325738394,
+        2044.3323900891423,
+        592.5698063832897
+      ]
+    },
+    {
+      "index": 92,
+      "edge": [
+        179008,
+        179009
+      ],
+      "edge_length_m": 0.06579079299816874,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        17.111910746656022
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        4.396184680097593,
+        3.2862667929905482,
+        0.5274528692441031
+      ],
+      "facets": [
+        327685,
+        540604,
+        540605
+      ],
+      "midpoint_xyz": [
+        -2659.5063664945537,
+        2044.3266962187158,
+        592.614237113113
+      ]
+    },
+    {
+      "index": 93,
+      "edge": [
+        179009,
+        179010
+      ],
+      "edge_length_m": 0.4358891750611471,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        17.085816096956744
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        4.427465490221162,
+        0.051247456638589824,
+        0.5282343561915736
+      ],
+      "facets": [
+        327691,
+        540607,
+        540609
+      ],
+      "midpoint_xyz": [
+        -2659.258756020724,
+        2044.3218733035178,
+        592.6540618160288
+      ]
+    },
+    {
+      "index": 94,
+      "edge": [
+        179010,
+        179011
+      ],
+      "edge_length_m": 0.0427831588726306,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        16.5808040994647
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        4.253832545967479,
+        0.5438507486765212,
+        0.05276250462303241
+      ],
+      "facets": [
+        327686,
+        540597,
+        540595
+      ],
+      "midpoint_xyz": [
+        -2659.0225761609386,
+        2044.3164896444528,
+        592.6922742073727
+      ]
+    },
+    {
+      "index": 95,
+      "edge": [
+        179011,
+        179012
+      ],
+      "edge_length_m": 0.00681384436223943,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        16.548230318122897
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        4.284072441528783,
+        0.031485566650272405,
+        0.052863450519718136
+      ],
+      "facets": [
+        327689,
+        540600,
+        540601
+      ],
+      "midpoint_xyz": [
+        -2658.998198296923,
+        2044.314872977172,
+        592.6965246676017
+      ]
+    },
+    {
+      "index": 96,
+      "edge": [
+        179013,
+        179032
+      ],
+      "edge_length_m": 0.47940858971830297,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        14.873911103978685
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        1.3102909963710945,
+        3.95964202303055,
+        0.07206816645719706
+      ],
+      "facets": [
+        540191,
+        327708,
+        540193
+      ],
+      "midpoint_xyz": [
+        -2660.5797497302815,
+        2044.3140407470023,
+        592.4401535133206
+      ]
+    },
+    {
+      "index": 97,
+      "edge": [
+        179017,
+        179018
+      ],
+      "edge_length_m": 0.016346737865823684,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.368947318078233
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.003111555724265363,
+        3.948503293341565,
+        1.2727016714575383
+      ],
+      "facets": [
+        539375,
+        327694,
+        539378
+      ],
+      "midpoint_xyz": [
+        -2664.0080788144883,
+        2043.8421196890035,
+        591.8812803333478
+      ]
+    },
+    {
+      "index": 98,
+      "edge": [
+        179017,
+        179021
+      ],
+      "edge_length_m": 0.15734337312719687,
+      "collar_side_cosine": -0.9999999999999997,
+      "regional_to_collar_acute_angle_degrees": [
+        15.396145309951159
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.5224279518526096,
+        0.003106191610196236,
+        3.945806819264142
+      ],
+      "facets": [
+        539368,
+        539370,
+        327696
+      ],
+      "midpoint_xyz": [
+        -2664.093869029779,
+        2043.845534511703,
+        591.8682270582835
+      ]
+    },
+    {
+      "index": 99,
+      "edge": [
+        179018,
+        179024
+      ],
+      "edge_length_m": 0.35086267131711424,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        15.452524452746223
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        1.2552353364403124,
+        3.9276633862171946,
+        0.07084888558094174
+      ],
+      "facets": [
+        539377,
+        327703,
+        539371
+      ],
+      "midpoint_xyz": [
+        -2663.8289778959943,
+        2043.8704466691836,
+        591.9091507875974
+      ]
+    },
+    {
+      "index": 100,
+      "edge": [
+        179024,
+        179025
+      ],
+      "edge_length_m": 0.18287850282158047,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        15.467486261888517
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        3.9346692090398574,
+        1.2540507358792445,
+        0.07078202351358694
+      ],
+      "facets": [
+        327704,
+        539580,
+        539583
+      ],
+      "midpoint_xyz": [
+        -2663.5687241188107,
+        2043.9131745666039,
+        591.9499064705694
+      ]
+    },
+    {
+      "index": 101,
+      "edge": [
+        179025,
+        179026
+      ],
+      "edge_length_m": 0.6569491515931425,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        15.485604252213614
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        3.9241842996574925,
+        0.30799249178460275,
+        0.8065934490041179
+      ],
+      "facets": [
+        327710,
+        539585,
+        539587
+      ],
+      "midpoint_xyz": [
+        -2663.1593477705283,
+        2043.9814268172113,
+        592.0137576424379
+      ]
+    },
+    {
+      "index": 102,
+      "edge": [
+        179026,
+        179027
+      ],
+      "edge_length_m": 0.2497682537956709,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        14.797000492082564
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        4.005982076286343,
+        0.8432322770981344,
+        0.3219827913273243
+      ],
+      "facets": [
+        327705,
+        539573,
+        539571
+      ],
+      "midpoint_xyz": [
+        -2662.716863536859,
+        2044.0498773118834,
+        592.084085935846
+      ]
+    },
+    {
+      "index": 103,
+      "edge": [
+        179027,
+        179028
+      ],
+      "edge_length_m": 0.07413827965885557,
+      "collar_side_cosine": -0.9999999999999998,
+      "regional_to_collar_acute_angle_degrees": [
+        14.80907188101915
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        3.9862862309766083,
+        3.6342940084898636,
+        0.3217261955724265
+      ],
+      "facets": [
+        327711,
+        539575,
+        539576
+      ],
+      "midpoint_xyz": [
+        -2662.558242022226,
+        2044.068881412973,
+        592.1106628271762
+      ]
+    },
+    {
+      "index": 104,
+      "edge": [
+        179028,
+        179029
+      ],
+      "edge_length_m": 0.511989029194464,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        14.829967894310826
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        4.002930503537129,
+        0.3212830180466398,
+        3.62928777197796
+      ],
+      "facets": [
+        327706,
+        539783,
+        539784
+      ],
+      "midpoint_xyz": [
+        -2662.2712211982134,
+        2044.1034768325296,
+        592.1587015594669
+      ]
+    },
+    {
+      "index": 105,
+      "edge": [
+        179029,
+        179033
+      ],
+      "edge_length_m": 0.1368533673235556,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        14.82776813460366
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.9911402191506644,
+        3.979442905836341,
+        0.9648031971535265
+      ],
+      "facets": [
+        539786,
+        327713,
+        539787
+      ],
+      "midpoint_xyz": [
+        -2661.953513916099,
+        2044.1420756456728,
+        592.2118011061302
+      ]
+    },
+    {
+      "index": 106,
+      "edge": [
+        179030,
+        179031
+      ],
+      "edge_length_m": 0.17545082954988794,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        14.840934151895324
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.4717356194251745,
+        3.971947771481486,
+        1.4846572309169974
+      ],
+      "facets": [
+        539987,
+        327707,
+        539988
+      ],
+      "midpoint_xyz": [
+        -2661.456718450652,
+        2044.2037134133548,
+        592.2945161268051
+      ]
+    },
+    {
+      "index": 107,
+      "edge": [
+        179030,
+        179032
+      ],
+      "edge_length_m": 0.5683812714235301,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        14.861642950607694
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.07212631620237409,
+        3.999230940950791,
+        2.4683688356233575
+      ],
+      "facets": [
+        540185,
+        327712,
+        540188
+      ],
+      "midpoint_xyz": [
+        -2661.0925734381417,
+        2044.2489066333746,
+        592.3551418987447
+      ]
+    },
+    {
+      "index": 108,
+      "edge": [
+        179031,
+        179033
+      ],
+      "edge_length_m": 0.35124443475102574,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        14.846319108432654
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.9636246951667725,
+        3.999547628386454,
+        2.987486557241509
+      ],
+      "facets": [
+        539984,
+        327714,
+        539985
+      ],
+      "midpoint_xyz": [
+        -2661.7145539359617,
+        2044.1716038322684,
+        592.251616808451
+      ]
+    },
+    {
+      "index": 109,
+      "edge": [
+        208399,
+        208400
+      ],
+      "edge_length_m": 0.700140969979053,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        42.82109915247164
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.727471359326747,
+        0.12368139718831371,
+        0.04704382721755381
+      ],
+      "facets": [
+        383814,
+        540929,
+        540932
+      ],
+      "midpoint_xyz": [
+        -2606.507640716987,
+        1870.0158184831123,
+        630.2230357217469
+      ]
+    },
+    {
+      "index": 110,
+      "edge": [
+        208399,
+        208411
+      ],
+      "edge_length_m": 0.06114360545614425,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        42.93735455856021
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.7215180778751233,
+        0.00440038149429816,
+        0.12259917348752929
+      ],
+      "facets": [
+        383824,
+        540927,
+        540930
+      ],
+      "midpoint_xyz": [
+        -2606.2222215359943,
+        1870.2647967529795,
+        630.2602059534976
+      ]
+    },
+    {
+      "index": 111,
+      "edge": [
+        208400,
+        208401
+      ],
+      "edge_length_m": 0.1562476344479651,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        42.89050984178187
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.725671785263142,
+        0.04698244270357369,
+        0.6748309371820238
+      ],
+      "facets": [
+        383817,
+        540924,
+        540926
+      ],
+      "midpoint_xyz": [
+        -2606.827181566995,
+        1869.7337744958581,
+        630.1818654605432
+      ]
+    },
+    {
+      "index": 112,
+      "edge": [
+        208401,
+        208402
+      ],
+      "edge_length_m": 1.2775771829126856,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        42.833703643075495
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.728495834429655,
+        0.6755522774714267,
+        0.03786389912419864
+      ],
+      "facets": [
+        383815,
+        540718,
+        540720
+      ],
+      "midpoint_xyz": [
+        -2607.362566781095,
+        1869.26195937559,
+        630.1131925768304
+      ]
+    },
+    {
+      "index": 113,
+      "edge": [
+        208402,
+        208403
+      ],
+      "edge_length_m": 0.21501224746463493,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        42.92488110487973
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.03779906597862131,
+        2.7225917995117612,
+        0.43934054757417446
+      ],
+      "facets": [
+        540713,
+        383816,
+        540716
+      ],
+      "midpoint_xyz": [
+        -2607.9198811119295,
+        1868.7707931457262,
+        630.0416962466372
+      ]
+    },
+    {
+      "index": 114,
+      "edge": [
+        208403,
+        208553
+      ],
+      "edge_length_m": 0.18655063496247962,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        48.84928888869737
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.3799481577831261,
+        2.4624662568047713,
+        0.026149491526856868
+      ],
+      "facets": [
+        540715,
+        384094,
+        540709
+      ],
+      "midpoint_xyz": [
+        -2608.060116197459,
+        1868.628696106482,
+        630.0267366364203
+      ]
+    },
+    {
+      "index": 115,
+      "edge": [
+        208407,
+        208408
+      ],
+      "edge_length_m": 0.4849581944723169,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        42.69710801245539
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.7208141892479207,
+        0.05561287097488596,
+        0.025800730734378125
+      ],
+      "facets": [
+        383822,
+        541558,
+        541563
+      ],
+      "midpoint_xyz": [
+        -2604.157671197663,
+        1871.8532075647609,
+        630.5680743378459
+      ]
+    },
+    {
+      "index": 116,
+      "edge": [
+        208407,
+        208434
+      ],
+      "edge_length_m": 0.360991868650307,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        40.53244807636237
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.25450248494676736,
+        2.839061902613516,
+        0.018273630355812046
+      ],
+      "facets": [
+        541557,
+        383870,
+        541559
+      ],
+      "midpoint_xyz": [
+        -2603.8300988100773,
+        1872.1164498792318,
+        630.6148543319493
+      ]
+    },
+    {
+      "index": 117,
+      "edge": [
+        208408,
+        208412
+      ],
+      "edge_length_m": 0.020993161461552053,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        42.65167384488393
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.7117113060721763,
+        0.025822931767700997,
+        0.05566072478277442
+      ],
+      "facets": [
+        383825,
+        541340,
+        541343
+      ],
+      "midpoint_xyz": [
+        -2604.3568481168477,
+        1871.7000859131058,
+        630.5384267891839
+      ]
+    },
+    {
+      "index": 118,
+      "edge": [
+        208409,
+        208410
+      ],
+      "edge_length_m": 0.6319802502209974,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        42.91536856652774
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.7212055541893374,
+        0.3504589202734221,
+        3.5610741347497923
+      ],
+      "facets": [
+        383823,
+        541138,
+        541139
+      ],
+      "midpoint_xyz": [
+        -2605.8755685176366,
+        1870.53156461264,
+        630.3119272743993
+      ]
+    },
+    {
+      "index": 119,
+      "edge": [
+        208409,
+        208414
+      ],
+      "edge_length_m": 0.13138561333052806,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        42.961195803506065
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        3.55801444366847,
+        2.724569160649403,
+        0.350157804376279
+      ],
+      "facets": [
+        541345,
+        383829,
+        541346
+      ],
+      "midpoint_xyz": [
+        -2605.575173938748,
+        1870.7627273215326,
+        630.3567436675912
+      ]
+    },
+    {
+      "index": 120,
+      "edge": [
+        208410,
+        208411
+      ],
+      "edge_length_m": 0.09390232272054021,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        42.97197835142885
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.004397526307576039,
+        0.12251962503591451,
+        2.7221552682964507
+      ],
+      "facets": [
+        541132,
+        541135,
+        383827
+      ],
+      "midpoint_xyz": [
+        -2606.1612631615862,
+        1870.311810665851,
+        630.2693475458245
+      ]
+    },
+    {
+      "index": 121,
+      "edge": [
+        208412,
+        208413
+      ],
+      "edge_length_m": 0.2006278813565988,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        42.73240176549895
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.7192482407112095,
+        2.7332766287297625,
+        0.05557577846677414
+      ],
+      "facets": [
+        383826,
+        541336,
+        541333
+      ],
+      "midpoint_xyz": [
+        -2604.444139725332,
+        1871.6330683150115,
+        630.5254738237759
+      ]
+    },
+    {
+      "index": 122,
+      "edge": [
+        208413,
+        208414
+      ],
+      "edge_length_m": 1.2710745409174329,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        42.87871459686407
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.7213102766336768,
+        3.968268648263964,
+        0.3507002962352542
+      ],
+      "facets": [
+        383828,
+        541348,
+        541349
+      ],
+      "midpoint_xyz": [
+        -2605.0233649914853,
+        1871.1875114075883,
+        630.4391367506457
+      ]
+    },
+    {
+      "index": 123,
+      "edge": [
+        208433,
+        208434
+      ],
+      "edge_length_m": 0.05817493543396492,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        40.467130991135456
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.829629391358954,
+        0.018298037856871157,
+        0.25484241573870386
+      ],
+      "facets": [
+        383872,
+        541566,
+        541569
+      ],
+      "midpoint_xyz": [
+        -2603.6713402812543,
+        1872.2516104032293,
+        630.6361269146112
+      ]
+    },
+    {
+      "index": 124,
+      "edge": [
+        208488,
+        208489
+      ],
+      "edge_length_m": 0.858475446564808,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        56.09523155083694
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        8.550420182096016,
+        0.33598168772566367,
+        0.027919116358119736
+      ],
+      "facets": [
+        383986,
+        538442,
+        538447
+      ],
+      "midpoint_xyz": [
+        -2646.4158522164016,
+        1823.7006171656044,
+        627.1676385169791
+      ]
+    },
+    {
+      "index": 125,
+      "edge": [
+        208488,
+        208545
+      ],
+      "edge_length_m": 0.07812631191369554,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        54.93529213006808
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.37411307553022016,
+        8.670158100876161,
+        0.002424694303268091
+      ],
+      "facets": [
+        538441,
+        384073,
+        538443
+      ],
+      "midpoint_xyz": [
+        -2646.0830039318225,
+        1824.0280914127698,
+        627.2031527888698
+      ]
+    },
+    {
+      "index": 126,
+      "edge": [
+        208489,
+        208514
+      ],
+      "edge_length_m": 0.15625145980772437,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        55.983378052256704
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        8.525942408787365,
+        0.02795584957506589,
+        0.33642373926298114
+      ],
+      "facets": [
+        383998,
+        538243,
+        538245
+      ],
+      "midpoint_xyz": [
+        -2646.7775365022835,
+        1823.3469223849909,
+        627.1288884435496
+      ]
+    },
+    {
+      "index": 127,
+      "edge": [
+        208490,
+        208491
+      ],
+      "edge_length_m": 0.04642768517276418,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        56.038498530728695
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        8.52814211052858,
+        3.354818854293835,
+        0.2544155972457723
+      ],
+      "facets": [
+        383987,
+        538043,
+        538044
+      ],
+      "midpoint_xyz": [
+        -2647.9564595503784,
+        1822.1946738152621,
+        627.002944392988
+      ]
+    },
+    {
+      "index": 128,
+      "edge": [
+        208490,
+        208514
+      ],
+      "edge_length_m": 1.55196023749216,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        56.15034283290352
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.2540820227040755,
+        8.54543555253264,
+        3.3504202161073877
+      ],
+      "facets": [
+        538240,
+        384004,
+        538241
+      ],
+      "midpoint_xyz": [
+        -2647.3866233132376,
+        1822.7517063601933,
+        627.0638712599429
+      ]
+    },
+    {
+      "index": 129,
+      "edge": [
+        208491,
+        208492
+      ],
+      "edge_length_m": 0.6149793879528072,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        56.15846535410529
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.22326621340900818,
+        8.54202212050671,
+        3.3807684904100817
+      ],
+      "facets": [
+        538040,
+        383999,
+        538041
+      ],
+      "midpoint_xyz": [
+        -2648.192433790221,
+        1821.964339109661,
+        626.9779078307731
+      ]
+    },
+    {
+      "index": 130,
+      "edge": [
+        208492,
+        208493
+      ],
+      "edge_length_m": 0.06412057763723751,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        56.07076745256912
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        8.53062787034237,
+        3.3842455910995657,
+        0.22349584140820505
+      ],
+      "facets": [
+        383988,
+        537843,
+        537844
+      ],
+      "midpoint_xyz": [
+        -2648.434734727125,
+        1821.7278560216018,
+        626.9522155867694
+      ]
+    },
+    {
+      "index": 131,
+      "edge": [
+        208493,
+        208494
+      ],
+      "edge_length_m": 0.9803275054165214,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        56.208612544915816
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.17443777764471585,
+        8.542286992093185,
+        3.4272849856089826
+      ],
+      "facets": [
+        537840,
+        384008,
+        537841
+      ],
+      "midpoint_xyz": [
+        -2648.8073168599076,
+        1821.3640797318913,
+        626.9126285439443
+      ]
+    },
+    {
+      "index": 132,
+      "edge": [
+        208494,
+        208495
+      ],
+      "edge_length_m": 0.08130710228375669,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        56.09474972566802
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        8.531924747963377,
+        3.4318559086428917,
+        0.17467042291869833
+      ],
+      "facets": [
+        383989,
+        537639,
+        537640
+      ],
+      "midpoint_xyz": [
+        -2649.1860660272387,
+        1820.9943508375832,
+        626.8724256939092
+      ]
+    },
+    {
+      "index": 133,
+      "edge": [
+        208495,
+        208496
+      ],
+      "edge_length_m": 1.6258070914928888,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        56.26335501185588
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.09680933306257954,
+        8.540083363977066,
+        3.5022484056145364
+      ],
+      "facets": [
+        537636,
+        384005,
+        537637
+      ],
+      "midpoint_xyz": [
+        -2649.7954168630617,
+        1820.4001183522234,
+        626.8080934169859
+      ]
+    },
+    {
+      "index": 134,
+      "edge": [
+        208496,
+        208497
+      ],
+      "edge_length_m": 0.017714354919391457,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        56.14996221436101
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        8.536914473281039,
+        3.5068903633905624,
+        0.09693764630164094
+      ],
+      "facets": [
+        383990,
+        537439,
+        537440
+      ],
+      "midpoint_xyz": [
+        -2650.3820105696377,
+        1819.8279686453868,
+        626.7461007007058
+      ]
+    },
+    {
+      "index": 135,
+      "edge": [
+        208497,
+        208498
+      ],
+      "edge_length_m": 0.6431335461990374,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        56.27130395059493
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.06763901648584564,
+        8.539433790487733,
+        3.5309283285072053
+      ],
+      "facets": [
+        537436,
+        384000,
+        537437
+      ],
+      "midpoint_xyz": [
+        -2650.6180407528727,
+        1819.5980633874735,
+        626.7213362213563
+      ]
+    },
+    {
+      "index": 136,
+      "edge": [
+        208498,
+        208499
+      ],
+      "edge_length_m": 0.019457685000412922,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        56.18248579335832
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        8.539105631668303,
+        3.5345907214603542,
+        0.06770917385919903
+      ],
+      "facets": [
+        383991,
+        537237,
+        537238
+      ],
+      "midpoint_xyz": [
+        -2650.85469461329,
+        1819.3675525795948,
+        626.6965074212272
+      ]
+    },
+    {
+      "index": 137,
+      "edge": [
+        208499,
+        208500
+      ],
+      "edge_length_m": 1.0241129121527497,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        56.32181639964795
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.02147250361801734,
+        8.539379445242597,
+        3.5747290587432596
+      ],
+      "facets": [
+        537234,
+        384010,
+        537235
+      ],
+      "midpoint_xyz": [
+        -2651.2273673619884,
+        1819.0044526465035,
+        626.6573500340514
+      ]
+    },
+    {
+      "index": 138,
+      "edge": [
+        208500,
+        208501
+      ],
+      "edge_length_m": 0.010029323647378257,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        56.20626514868595
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        8.543364516823992,
+        3.5795468727593014,
+        0.021501443021936614
+      ],
+      "facets": [
+        383992,
+        537026,
+        537027
+      ],
+      "midpoint_xyz": [
+        -2651.5966662192686,
+        1818.6446268532654,
+        626.618539631248
+      ]
+    },
+    {
+      "index": 139,
+      "edge": [
+        208501,
+        208515
+      ],
+      "edge_length_m": 0.48937641228504325,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        56.37654017147115
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        8.540109133404187,
+        3.645301190602153,
+        0.021458855835690398
+      ],
+      "facets": [
+        384001,
+        537024,
+        537022
+      ],
+      "midpoint_xyz": [
+        -2651.7751304596904,
+        1818.4709740947246,
+        626.5999186187641
+      ]
+    },
+    {
+      "index": 140,
+      "edge": [
+        208502,
+        208503
+      ],
+      "edge_length_m": 0.6461455113196201,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        56.57161596403714
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        8.542072624211345,
+        0.05171740423669441,
+        3.547486382039168
+      ],
+      "facets": [
+        383993,
+        536820,
+        536821
+      ],
+      "midpoint_xyz": [
+        -2653.043004606487,
+        1817.2371216246597,
+        626.4675358810694
+      ]
+    },
+    {
+      "index": 141,
+      "edge": [
+        208502,
+        208516
+      ],
+      "edge_length_m": 0.02390711957614172,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        56.689483211336196
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        3.5426832105363646,
+        8.530651994714507,
+        0.05164738069423114
+      ],
+      "facets": [
+        537029,
+        384002,
+        537030
+      ],
+      "midpoint_xyz": [
+        -2652.8034732053047,
+        1817.4700321259998,
+        626.4924350294881
+      ]
+    },
+    {
+      "index": 142,
+      "edge": [
+        208503,
+        208518
+      ],
+      "edge_length_m": 0.014354713663648329,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        56.697256975335655
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        8.530597331921168,
+        3.5147650367893575,
+        0.07907296948035544
+      ],
+      "facets": [
+        384012,
+        536817,
+        536818
+      ],
+      "midpoint_xyz": [
+        -2653.279136446492,
+        1817.0075455353888,
+        626.4430066669645
+      ]
+    },
+    {
+      "index": 143,
+      "edge": [
+        208515,
+        208516
+      ],
+      "edge_length_m": 1.1824296587534224,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        56.51550443547222
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        3.6233626490323845,
+        8.539932142496705,
+        0.051750883203658685
+      ],
+      "facets": [
+        537032,
+        384006,
+        537033
+      ],
+      "midpoint_xyz": [
+        -2652.372478460712,
+        1817.8895843490072,
+        626.5375069861173
+      ]
+    },
+    {
+      "index": 144,
+      "edge": [
+        208539,
+        208546
+      ],
+      "edge_length_m": 0.1303905040010233,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        54.68397823702414
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.403663864900146,
+        22.16525241972125,
+        0.4350958294912777
+      ],
+      "facets": [
+        539070,
+        384077,
+        539071
+      ],
+      "midpoint_xyz": [
+        -2643.6151921691153,
+        1826.5948613150445,
+        627.4384902994143
+      ]
+    },
+    {
+      "index": 145,
+      "edge": [
+        208540,
+        208541
+      ],
+      "edge_length_m": 0.2029109571883399,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        54.70792230753063
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        22.170645847970246,
+        3.135193930690708,
+        0.4155764615478124
+      ],
+      "facets": [
+        384070,
+        538858,
+        538859
+      ],
+      "midpoint_xyz": [
+        -2644.3772021968352,
+        1825.8015193481174,
+        627.3654127720592
+      ]
+    },
+    {
+      "index": 146,
+      "edge": [
+        208540,
+        208546
+      ],
+      "edge_length_m": 0.9357980774231437,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        54.82405830741011
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.41498192169573234,
+        22.158705392608393,
+        3.1307086002924103
+      ],
+      "facets": [
+        539066,
+        384079,
+        539067
+      ],
+      "midpoint_xyz": [
+        -2643.9836099090808,
+        1826.2111879859713,
+        627.4031020046078
+      ]
+    },
+    {
+      "index": 147,
+      "edge": [
+        208541,
+        208542
+      ],
+      "edge_length_m": 1.5384291556102154,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        54.87837623672026
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.3850641901555397,
+        8.676005926151108,
+        3.1579620951398657
+      ],
+      "facets": [
+        538855,
+        384075,
+        538856
+      ],
+      "midpoint_xyz": [
+        -2644.979329074249,
+        1825.1752511855973,
+        627.3079942224773
+      ]
+    },
+    {
+      "index": 148,
+      "edge": [
+        208542,
+        208543
+      ],
+      "edge_length_m": 0.0733821588248964,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        54.76162609449238
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        8.645378457456681,
+        3.162501314873156,
+        0.3856176771569275
+      ],
+      "facets": [
+        384071,
+        538656,
+        538657
+      ],
+      "midpoint_xyz": [
+        -2645.5365668701725,
+        1824.5954796485348,
+        627.2547546559617
+      ]
+    },
+    {
+      "index": 149,
+      "edge": [
+        208543,
+        208544
+      ],
+      "edge_length_m": 0.6011869891719296,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        54.88530062407349
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.37434246989692327,
+        8.669819996896685,
+        3.1682517891371886
+      ],
+      "facets": [
+        538653,
+        384076,
+        538654
+      ],
+      "midpoint_xyz": [
+        -2645.769983422485,
+        1824.3530145944987,
+        627.2326600260659
+      ]
+    },
+    {
+      "index": 150,
+      "edge": [
+        208544,
+        208545
+      ],
+      "edge_length_m": 0.11248048758581182,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        54.79381703887925
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        8.648025116940682,
+        0.0024289112884278894,
+        0.3747637263097483
+      ],
+      "facets": [
+        384072,
+        538450,
+        538452
+      ],
+      "midpoint_xyz": [
+        -2646.0169613268326,
+        1824.0965247353888,
+        627.2093146281917
+      ]
+    },
+    {
+      "index": 151,
+      "edge": [
+        208553,
+        208554
+      ],
+      "edge_length_m": 0.6100433982490933,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        48.77363110465204
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.4703655786144925,
+        0.380387450930896,
+        0.02617972536879881
+      ],
+      "facets": [
+        384095,
+        540503,
+        540506
+      ],
+      "midpoint_xyz": [
+        -2608.3174078378433,
+        1868.3252487285026,
+        630.0077371036475
+      ]
+    },
+    {
+      "index": 152,
+      "edge": [
+        208554,
+        208555
+      ],
+      "edge_length_m": 0.19524740516185113,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        48.853839796618345
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.659465324412441,
+        2.4629206558994867,
+        0.8546075409857503
+      ],
+      "facets": [
+        540499,
+        384104,
+        540500
+      ],
+      "midpoint_xyz": [
+        -2608.577544904032,
+        1868.0185175560973,
+        629.9885571806657
+      ]
+    },
+    {
+      "index": 153,
+      "edge": [
+        208555,
+        208556
+      ],
+      "edge_length_m": 0.7522410450477766,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        48.7969237305361
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.4705795952690366,
+        0.8553503938760049,
+        2.661777018853697
+      ],
+      "facets": [
+        384096,
+        540300,
+        540301
+      ],
+      "midpoint_xyz": [
+        -2608.8836270579586,
+        1867.6576322209307,
+        629.9659981040957
+      ]
+    },
+    {
+      "index": 154,
+      "edge": [
+        208556,
+        208557
+      ],
+      "edge_length_m": 0.2411504891649699,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        48.882489312606104
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.6568894564537686,
+        2.461032254932366,
+        0.8552680436766554
+      ],
+      "facets": [
+        540297,
+        384105,
+        540298
+      ],
+      "midpoint_xyz": [
+        -2609.2045064336917,
+        1867.2792377662045,
+        629.9423226552572
+      ]
+    },
+    {
+      "index": 155,
+      "edge": [
+        208557,
+        208558
+      ],
+      "edge_length_m": 1.3626918676580941,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        48.804933768446894
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.4743436024505274,
+        0.8562805651694156,
+        2.6600348536177845
+      ],
+      "facets": [
+        384097,
+        540091,
+        540092
+      ],
+      "midpoint_xyz": [
+        -2609.72300596133,
+        1866.6686653287911,
+        629.9044225723258
+      ]
+    },
+    {
+      "index": 156,
+      "edge": [
+        208558,
+        208559
+      ],
+      "edge_length_m": 0.4372369984995192,
+      "collar_side_cosine": -0.9999999999999996,
+      "regional_to_collar_acute_angle_degrees": [
+        48.912677318589274
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.6546131602586835,
+        16.582932377567893,
+        0.8552112158286648
+      ],
+      "facets": [
+        540088,
+        384111,
+        540089
+      ],
+      "midpoint_xyz": [
+        -2610.304837592374,
+        1865.9833958276708,
+        629.861844217721
+      ]
+    },
+    {
+      "index": 157,
+      "edge": [
+        208559,
+        208560
+      ],
+      "edge_length_m": 0.6095036334158939,
+      "collar_side_cosine": -0.9999999999999998,
+      "regional_to_collar_acute_angle_degrees": [
+        48.835950008993635
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        16.572391774682266,
+        0.8562117716710728,
+        2.6577189295201027
+      ],
+      "facets": [
+        384098,
+        539891,
+        539892
+      ],
+      "midpoint_xyz": [
+        -2610.6431990808287,
+        1865.5848806790304,
+        629.837083036357
+      ]
+    },
+    {
+      "index": 158,
+      "edge": [
+        208560,
+        208561
+      ],
+      "edge_length_m": 0.19550454038525028,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        48.91692274455596
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.654691813846076,
+        16.579168807400336,
+        0.8545706007983127
+      ],
+      "facets": [
+        539888,
+        384106,
+        539889
+      ],
+      "midpoint_xyz": [
+        -2610.903600214201,
+        1865.278542470504,
+        629.818174156965
+      ]
+    },
+    {
+      "index": 159,
+      "edge": [
+        208561,
+        208562
+      ],
+      "edge_length_m": 0.7520362901803841,
+      "collar_side_cosine": -0.9999999999999998,
+      "regional_to_collar_acute_angle_degrees": [
+        48.85941242137379
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        16.57300163633733,
+        0.8553195218180244,
+        2.6570183091624986
+      ],
+      "facets": [
+        384099,
+        539690,
+        539691
+      ],
+      "midpoint_xyz": [
+        -2611.210117581361,
+        1864.9179730418223,
+        629.7959249579872
+      ]
+    },
+    {
+      "index": 160,
+      "edge": [
+        208562,
+        208563
+      ],
+      "edge_length_m": 0.24101091285472495,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        48.94577684191386
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.6537858536392815,
+        16.577684971111164,
+        0.8535225564330642
+      ],
+      "facets": [
+        539687,
+        384109,
+        539688
+      ],
+      "midpoint_xyz": [
+        -2611.5313242284747,
+        1864.5400617479172,
+        629.7725838352062
+      ]
+    },
+    {
+      "index": 161,
+      "edge": [
+        208563,
+        208564
+      ],
+      "edge_length_m": 1.3635478509197467,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        48.867361600619134
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        16.572184944111406,
+        0.8545419578374115,
+        2.65695539263332
+      ],
+      "facets": [
+        384100,
+        539479,
+        539480
+      ],
+      "midpoint_xyz": [
+        -2612.050765839471,
+        1863.9297880061577,
+        629.7351956740257
+      ]
+    },
+    {
+      "index": 162,
+      "edge": [
+        208564,
+        208565
+      ],
+      "edge_length_m": 0.43550800875263856,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        48.976023917923214
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.654564576559311,
+        16.57333920536997,
+        0.850352670298507
+      ],
+      "facets": [
+        539476,
+        384113,
+        539477
+      ],
+      "midpoint_xyz": [
+        -2612.633112800345,
+        1863.2454921671529,
+        629.6932315576669
+      ]
+    },
+    {
+      "index": 163,
+      "edge": [
+        208565,
+        208566
+      ],
+      "edge_length_m": 0.6103875117058756,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        48.898185740434435
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        16.573077921910073,
+        0.8513597225622606,
+        2.6577083136916766
+      ],
+      "facets": [
+        384101,
+        539273,
+        539274
+      ],
+      "midpoint_xyz": [
+        -2612.9716678788686,
+        1862.8476741128175,
+        629.6688377839539
+      ]
+    },
+    {
+      "index": 164,
+      "edge": [
+        208566,
+        208573
+      ],
+      "edge_length_m": 0.1943461671012675,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        48.9799473073953
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        16.571933833997022,
+        2.6560258842798334,
+        0.8483199893681294
+      ],
+      "facets": [
+        384115,
+        539270,
+        539271
+      ],
+      "midpoint_xyz": [
+        -2613.232340845301,
+        1862.5417307983998,
+        629.6502039486408
+      ]
+    },
+    {
+      "index": 165,
+      "edge": [
+        208920,
+        208926
+      ],
+      "edge_length_m": 0.011684796755827348,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        12.836509778856248
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.2887464176727833,
+        0.8414709206915374,
+        0.14746801035304058
+      ],
+      "facets": [
+        384822,
+        536946,
+        536948
+      ],
+      "midpoint_xyz": [
+        -2701.2887685322585,
+        2052.215831362813,
+        588.0848921320679
+      ]
+    },
+    {
+      "index": 166,
+      "edge": [
+        208921,
+        208922
+      ],
+      "edge_length_m": 0.22241426626540536,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        12.26057273141365
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.3771510880995477,
+        0.15428165589666312,
+        0.34354058619317784
+      ],
+      "facets": [
+        384819,
+        536940,
+        536938
+      ],
+      "midpoint_xyz": [
+        -2701.078524794272,
+        2052.181183546025,
+        588.0892108848082
+      ]
+    },
+    {
+      "index": 167,
+      "edge": [
+        208921,
+        208926
+      ],
+      "edge_length_m": 0.0964699759697624,
+      "collar_side_cosine": -0.9999999999999998,
+      "regional_to_collar_acute_angle_degrees": [
+        12.81298696476531
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.283088280316875,
+        0.3289612971454843,
+        0.14773419994369447
+      ],
+      "facets": [
+        384824,
+        536950,
+        536953
+      ],
+      "midpoint_xyz": [
+        -2701.23497230128,
+        2052.2104204588495,
+        588.0859082145319
+      ]
+    },
+    {
+      "index": 168,
+      "edge": [
+        208922,
+        208923
+      ],
+      "edge_length_m": 0.030039161575254623,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        12.219144386777574
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.36756935593971585,
+        3.3853304516600167,
+        0.34468753985826894
+      ],
+      "facets": [
+        384823,
+        536942,
+        536943
+      ],
+      "midpoint_xyz": [
+        -2700.9553855986114,
+        2052.1535724616615,
+        588.0919288551393
+      ]
+    },
+    {
+      "index": 169,
+      "edge": [
+        208923,
+        208924
+      ],
+      "edge_length_m": 0.6389512935251265,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        12.260810878504271
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.37552176226089573,
+        0.3435340156180736,
+        0.0019314561856145003
+      ],
+      "facets": [
+        384820,
+        537151,
+        537153
+      ],
+      "midpoint_xyz": [
+        -2700.6289898791238,
+        2052.0807656765573,
+        588.0991233897647
+      ]
+    },
+    {
+      "index": 170,
+      "edge": [
+        208924,
+        208925
+      ],
+      "edge_length_m": 0.04330028543030874,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        12.226877268685527
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.0019367346557912668,
+        0.35653302330059283,
+        0.05292761690462012
+      ],
+      "facets": [
+        537158,
+        384821,
+        537161
+      ],
+      "midpoint_xyz": [
+        -2700.29609694208,
+        2052.0066416011678,
+        588.1064577385782
+      ]
+    },
+    {
+      "index": 171,
+      "edge": [
+        208925,
+        208933
+      ],
+      "edge_length_m": 0.2638906787728029,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        15.519619275030953
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        3.2615820495504706,
+        0.04175816526458719,
+        0.012133903994497524
+      ],
+      "facets": [
+        384835,
+        537160,
+        537154
+      ],
+      "midpoint_xyz": [
+        -2700.144800148322,
+        2051.9806476695903,
+        588.1108554093703
+      ]
+    },
+    {
+      "index": 172,
+      "edge": [
+        208927,
+        208928
+      ],
+      "edge_length_m": 0.05714704012506353,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        14.846122910199169
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.910766733986431,
+        0.11367024081029532,
+        0.004494875733003227
+      ],
+      "facets": [
+        384827,
+        538976,
+        538980
+      ],
+      "midpoint_xyz": [
+        -2694.6470901032585,
+        2050.6433724951444,
+        588.3139083493209
+      ]
+    },
+    {
+      "index": 173,
+      "edge": [
+        208927,
+        208932
+      ],
+      "edge_length_m": 0.44669417468967276,
+      "collar_side_cosine": -0.9999999999999998,
+      "regional_to_collar_acute_angle_degrees": [
+        14.799764523858968
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.11401830686324531,
+        2.903282657175554,
+        0.004508639349982704
+      ],
+      "facets": [
+        538989,
+        384830,
+        538985
+      ],
+      "midpoint_xyz": [
+        -2694.40327317799,
+        2050.5815823249272,
+        588.3279962095437
+      ]
+    },
+    {
+      "index": 174,
+      "edge": [
+        208928,
+        208950
+      ],
+      "edge_length_m": 0.5550300521453865,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        14.661112251481184
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.946677667792425,
+        0.11521438357436448,
+        0.040820593920079175
+      ],
+      "facets": [
+        384845,
+        538977,
+        538983
+      ],
+      "midpoint_xyz": [
+        -2694.936629291599,
+        2050.7414882949574,
+        588.3003495777352
+      ]
+    },
+    {
+      "index": 175,
+      "edge": [
+        208929,
+        208930
+      ],
+      "edge_length_m": 0.42364864179519485,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        14.804081138241667
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.6882618377286962,
+        1.298654733415375,
+        2.8985062126433467
+      ],
+      "facets": [
+        539190,
+        539192,
+        384828
+      ],
+      "midpoint_xyz": [
+        -2693.7743968104323,
+        2050.4218819272924,
+        588.3643633425716
+      ]
+    },
+    {
+      "index": 176,
+      "edge": [
+        208930,
+        208932
+      ],
+      "edge_length_m": 0.21468998691236574,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        14.854586033432426
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.120506920430245,
+        2.91181227545055,
+        1.497304802117594
+      ],
+      "facets": [
+        539187,
+        384832,
+        539188
+      ],
+      "midpoint_xyz": [
+        -2694.0833180077952,
+        2050.500087799287,
+        588.3465215272427
+      ]
+    },
+    {
+      "index": 177,
+      "edge": [
+        208933,
+        208953
+      ],
+      "edge_length_m": 0.26823038760931533,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        15.555726928467944
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        3.2327193260756983,
+        0.04166362209290602,
+        0.012106432055273581
+      ],
+      "facets": [
+        384849,
+        537359,
+        537361
+      ],
+      "midpoint_xyz": [
+        -2699.8825624384717,
+        2051.9364345508784,
+        588.1188618057759
+      ]
+    },
+    {
+      "index": 178,
+      "edge": [
+        208934,
+        208935
+      ],
+      "edge_length_m": 0.11568472292959435,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        15.561038256546588
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        3.2426809322341894,
+        2.426856365497354,
+        1.3652845925699988
+      ],
+      "facets": [
+        384836,
+        537560,
+        537561
+      ],
+      "midpoint_xyz": [
+        -2699.390508423343,
+        2051.8545801638147,
+        588.1337913957221
+      ]
+    },
+    {
+      "index": 179,
+      "edge": [
+        208934,
+        208953
+      ],
+      "edge_length_m": 0.3070852716512351,
+      "collar_side_cosine": -0.9999999999999998,
+      "regional_to_collar_acute_angle_degrees": [
+        15.52395310456573
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        1.3684656293350044,
+        3.2686265866670046,
+        2.432510805139793
+      ],
+      "facets": [
+        537363,
+        384853,
+        537364
+      ],
+      "midpoint_xyz": [
+        -2699.598975810469,
+        2051.889002053239,
+        588.1274879225853
+      ]
+    },
+    {
+      "index": 180,
+      "edge": [
+        208935,
+        208951
+      ],
+      "edge_length_m": 0.24954376494107114,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        15.526604770210938
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.8768271410526559,
+        3.2729083816713436,
+        2.924695898619099
+      ],
+      "facets": [
+        537563,
+        384850,
+        537564
+      ],
+      "midpoint_xyz": [
+        -2699.210397091022,
+        2051.8249510461083,
+        588.1392281187534
+      ]
+    },
+    {
+      "index": 181,
+      "edge": [
+        208936,
+        208937
+      ],
+      "edge_length_m": 0.4916119685497307,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        15.536579987717074
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.3952110884623651,
+        3.281476329480083,
+        0.8762780297713407
+      ],
+      "facets": [
+        537767,
+        384837,
+        537768
+      ],
+      "midpoint_xyz": [
+        -2698.6843087565985,
+        2051.739373799017,
+        588.155026669061
+      ]
+    },
+    {
+      "index": 182,
+      "edge": [
+        208936,
+        208938
+      ],
+      "edge_length_m": 0.22649059367822194,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        15.049929097523211
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.96594935332782,
+        0.9039265177537871,
+        0.4076808625052023
+      ],
+      "facets": [
+        384838,
+        537759,
+        537757
+      ],
+      "midpoint_xyz": [
+        -2698.3322274408065,
+        2051.67192950605,
+        588.1664585499104
+      ]
+    },
+    {
+      "index": 183,
+      "edge": [
+        208937,
+        208951
+      ],
+      "edge_length_m": 0.1626633995470945,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.562693701349128
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.9180807459884663,
+        3.2499401861821124,
+        0.8748439108058437
+      ],
+      "facets": [
+        537764,
+        384847,
+        537765
+      ],
+      "midpoint_xyz": [
+        -2699.007118961132,
+        2051.7915050378515,
+        588.1453646334096
+      ]
+    },
+    {
+      "index": 184,
+      "edge": [
+        208938,
+        208939
+      ],
+      "edge_length_m": 0.08238323715774148,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.00644156436878
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        3.2436656238733197,
+        2.9980483620726517,
+        0.4088350344669683
+      ],
+      "facets": [
+        537761,
+        384856,
+        537762
+      ],
+      "midpoint_xyz": [
+        -2698.1828755955703,
+        2051.6330501950933,
+        588.1721749417526
+      ]
+    },
+    {
+      "index": 185,
+      "edge": [
+        208939,
+        208940
+      ],
+      "edge_length_m": 0.4436540075029952,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.056444494828463
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.9771411980662217,
+        0.4075085232014888,
+        3.233141185828791
+      ],
+      "facets": [
+        384839,
+        537962,
+        537963
+      ],
+      "midpoint_xyz": [
+        -2697.928398632801,
+        2051.567279877512,
+        588.1818748438934
+      ]
+    },
+    {
+      "index": 186,
+      "edge": [
+        208940,
+        208941
+      ],
+      "edge_length_m": 0.1675428083569631,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.009325418156068
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.4390385177806793,
+        3.000644689964504,
+        1.2149350727169332
+      ],
+      "facets": [
+        537965,
+        384857,
+        537966
+      ],
+      "midpoint_xyz": [
+        -2697.632615414121,
+        2051.491287566946,
+        588.1931109107121
+      ]
+    },
+    {
+      "index": 187,
+      "edge": [
+        208941,
+        208942
+      ],
+      "edge_length_m": 0.22648199587202872,
+      "collar_side_cosine": -1.0000000000000002,
+      "regional_to_collar_acute_angle_degrees": [
+        15.06008306649364
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.983785875162127,
+        1.210934586386194,
+        2.431007355895686
+      ],
+      "facets": [
+        384840,
+        538162,
+        538163
+      ],
+      "midpoint_xyz": [
+        -2697.4418009364963,
+        2051.4427968538466,
+        588.2003144661154
+      ]
+    },
+    {
+      "index": 188,
+      "edge": [
+        208942,
+        208943
+      ],
+      "edge_length_m": 0.16137509893065005,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.010696227917482
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        1.9302526707235224,
+        3.0022033540436284,
+        1.7247553372987374
+      ],
+      "facets": [
+        538165,
+        384854,
+        538166
+      ],
+      "midpoint_xyz": [
+        -2697.253947121499,
+        2051.395169268166,
+        588.207396901624
+      ]
+    },
+    {
+      "index": 189,
+      "edge": [
+        208943,
+        208944
+      ],
+      "edge_length_m": 0.3890325371540025,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.060650659192916
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.9883413940727728,
+        1.719166238540521,
+        1.9239976543907797
+      ],
+      "facets": [
+        384841,
+        538363,
+        538364
+      ],
+      "midpoint_xyz": [
+        -2696.987358311022,
+        2051.327598667829,
+        588.2174461799774
+      ]
+    },
+    {
+      "index": 190,
+      "edge": [
+        208944,
+        208952
+      ],
+      "edge_length_m": 0.6190964621063734,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.01900213551701
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.6134718558649808,
+        3.0044202071564534,
+        3.043061737527766
+      ],
+      "facets": [
+        538366,
+        384851,
+        538367
+      ],
+      "midpoint_xyz": [
+        -2696.4985579629356,
+        2051.2058767541184,
+        588.235688589969
+      ]
+    },
+    {
+      "index": 191,
+      "edge": [
+        208945,
+        208946
+      ],
+      "edge_length_m": 0.3873492717282193,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.022292554462508
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        3.005700816876609,
+        0.19343579022306423,
+        0.6133405758381548
+      ],
+      "facets": [
+        384842,
+        538577,
+        538579
+      ],
+      "midpoint_xyz": [
+        -2695.927851258351,
+        2051.065964492669,
+        588.2568015561044
+      ]
+    },
+    {
+      "index": 192,
+      "edge": [
+        208945,
+        208947
+      ],
+      "edge_length_m": 0.12693528305631605,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        14.660274845917753
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.9438976720039576,
+        0.6281419572652517,
+        0.19810386050177836
+      ],
+      "facets": [
+        384843,
+        538569,
+        538567
+      ],
+      "midpoint_xyz": [
+        -2695.6799322834986,
+        2050.9993178224245,
+        588.2664685698297
+      ]
+    },
+    {
+      "index": 193,
+      "edge": [
+        208946,
+        208952
+      ],
+      "edge_length_m": 0.08476538945915783,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        15.067660904164628
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        3.0334611209697644,
+        2.997866337666703,
+        0.6115364011923908
+      ],
+      "facets": [
+        538574,
+        384848,
+        538575
+      ],
+      "midpoint_xyz": [
+        -2696.1570167400637,
+        2051.1219465322456,
+        588.2483405360805
+      ]
+    },
+    {
+      "index": 194,
+      "edge": [
+        208947,
+        208948
+      ],
+      "edge_length_m": 0.030471008383785095,
+      "collar_side_cosine": -1.0,
+      "regional_to_collar_acute_angle_degrees": [
+        14.596467306862012
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        3.281693118996042,
+        2.9501593476214625,
+        0.19895091981109547
+      ],
+      "facets": [
+        538571,
+        384855,
+        538572
+      ],
+      "midpoint_xyz": [
+        -2695.6056985747855,
+        2050.973396852389,
+        588.2698667487009
+      ]
+    },
+    {
+      "index": 195,
+      "edge": [
+        208948,
+        208949
+      ],
+      "edge_length_m": 0.3404883707929772,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        14.661698989902147
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        2.9456650160769535,
+        0.19808503975461955,
+        3.267410437490115
+      ],
+      "facets": [
+        384844,
+        538773,
+        538774
+      ],
+      "midpoint_xyz": [
+        -2695.4306834354584,
+        2050.912500458213,
+        588.2778601818859
+      ]
+    },
+    {
+      "index": 196,
+      "edge": [
+        208949,
+        208950
+      ],
+      "edge_length_m": 0.07554078379712043,
+      "collar_side_cosine": -0.9999999999999999,
+      "regional_to_collar_acute_angle_degrees": [
+        14.59620850983736
+      ],
+      "same_collar_parent": true,
+      "same_regional_parent": true,
+      "face_altitudes_m": [
+        0.04099813746982984,
+        2.9479613725628697,
+        0.7238889918080742
+      ],
+      "facets": [
+        538777,
+        384852,
+        538778
+      ],
+      "midpoint_xyz": [
+        -2695.234332709947,
+        2050.844413518,
+        588.2868083868684
+      ]
+    }
+  ],
+  "unstable": [
+    {
+      "collar_face": 533202,
+      "regional_face": 128771,
+      "collar_parent": 9,
+      "regional_parent": 128702,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 2.652770739843479e-08
+    },
+    {
+      "collar_face": 533202,
+      "regional_face": 128766,
+      "collar_parent": 9,
+      "regional_parent": 128699,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 0.041717999499014655
+    },
+    {
+      "collar_face": 533205,
+      "regional_face": 129525,
+      "collar_parent": 9,
+      "regional_parent": 129451,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 6.323570799621045e-08
+    },
+    {
+      "collar_face": 533206,
+      "regional_face": 128766,
+      "collar_parent": 9,
+      "regional_parent": 128699,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 2.781061882866786e-08
+    },
+    {
+      "collar_face": 533208,
+      "regional_face": 128762,
+      "collar_parent": 9,
+      "regional_parent": 128695,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 7.579566162332638e-08
+    },
+    {
+      "collar_face": 533208,
+      "regional_face": 128773,
+      "collar_parent": 9,
+      "regional_parent": 128704,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 7.579566162332638e-08
+    },
+    {
+      "collar_face": 535766,
+      "regional_face": 141505,
+      "collar_parent": 2481,
+      "regional_parent": 141389,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 0.021538156292992626
+    },
+    {
+      "collar_face": 535768,
+      "regional_face": 141509,
+      "collar_parent": 2481,
+      "regional_parent": 141392,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 6.011371220959122e-09
+    },
+    {
+      "collar_face": 535768,
+      "regional_face": 141511,
+      "collar_parent": 2481,
+      "regional_parent": 141393,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 2.704719729612232e-08
+    },
+    {
+      "collar_face": 535769,
+      "regional_face": 141511,
+      "collar_parent": 2481,
+      "regional_parent": 141393,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 0.00017732223761074778
+    },
+    {
+      "collar_face": 535770,
+      "regional_face": 141509,
+      "collar_parent": 2481,
+      "regional_parent": 141392,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 6.011371220959122e-09
+    },
+    {
+      "collar_face": 535770,
+      "regional_face": 141510,
+      "collar_parent": 2481,
+      "regional_parent": 141392,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 0.003985772975582903
+    },
+    {
+      "collar_face": 535770,
+      "regional_face": 141511,
+      "collar_parent": 2481,
+      "regional_parent": 141393,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 0.003985772975582903
+    },
+    {
+      "collar_face": 535771,
+      "regional_face": 141507,
+      "collar_parent": 2481,
+      "regional_parent": 141390,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 2.040440669864146e-08
+    },
+    {
+      "collar_face": 535771,
+      "regional_face": 141508,
+      "collar_parent": 2481,
+      "regional_parent": 141391,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 2.040440669864146e-08
+    },
+    {
+      "collar_face": 535772,
+      "regional_face": 141503,
+      "collar_parent": 2481,
+      "regional_parent": 141387,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 9.989960477806404e-09
+    },
+    {
+      "collar_face": 535772,
+      "regional_face": 141504,
+      "collar_parent": 2481,
+      "regional_parent": 141388,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 9.989960477806404e-09
+    },
+    {
+      "collar_face": 535772,
+      "regional_face": 141509,
+      "collar_parent": 2481,
+      "regional_parent": 141392,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 1,
+      "robust_edge_distances_m": [
+        2.8369454722948435e-09,
+        0.0
+      ],
+      "robust_points": [
+        [
+          -7095.87972503886,
+          2167.527845336872,
+          666.0648040762176
+        ]
+      ],
+      "minimum_face_altitude_m": 6.011371220959122e-09
+    },
+    {
+      "collar_face": 535772,
+      "regional_face": 141510,
+      "collar_parent": 2481,
+      "regional_parent": 141392,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 2,
+      "robust_edge_distances_m": [
+        2.8369454722948435e-09,
+        0.0
+      ],
+      "robust_points": [
+        [
+          -7095.87972503886,
+          2167.527845336872,
+          666.0648040762176
+        ],
+        [
+          -7095.87972503886,
+          2167.527845336872,
+          666.0648040762176
+        ]
+      ],
+      "minimum_face_altitude_m": 9.989960477806404e-09
+    },
+    {
+      "collar_face": 535772,
+      "regional_face": 141511,
+      "collar_parent": 2481,
+      "regional_parent": 141393,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 9.989960477806404e-09
+    },
+    {
+      "collar_face": 535773,
+      "regional_face": 141511,
+      "collar_parent": 2481,
+      "regional_parent": 141393,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 0.005704181178697322
+    },
+    {
+      "collar_face": 535774,
+      "regional_face": 141511,
+      "collar_parent": 2481,
+      "regional_parent": 141393,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 0.00022449778676715808
+    },
+    {
+      "collar_face": 535775,
+      "regional_face": 141511,
+      "collar_parent": 2481,
+      "regional_parent": 141393,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 0.005704181178697322
+    },
+    {
+      "collar_face": 535777,
+      "regional_face": 141511,
+      "collar_parent": 2481,
+      "regional_parent": 141393,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 0.0011525614107186816
+    },
+    {
+      "collar_face": 535778,
+      "regional_face": 141511,
+      "collar_parent": 2481,
+      "regional_parent": 141393,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 0.005704181178697322
+    },
+    {
+      "collar_face": 535779,
+      "regional_face": 141511,
+      "collar_parent": 2481,
+      "regional_parent": 141393,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 0.001412476939217156
+    },
+    {
+      "collar_face": 535812,
+      "regional_face": 142019,
+      "collar_parent": 2489,
+      "regional_parent": 141894,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 1.6533154882317404e-08
+    },
+    {
+      "collar_face": 535812,
+      "regional_face": 142015,
+      "collar_parent": 2489,
+      "regional_parent": 141891,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 1.6533154882317404e-08
+    },
+    {
+      "collar_face": 535812,
+      "regional_face": 142022,
+      "collar_parent": 2489,
+      "regional_parent": 141897,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 1.6533154882317404e-08
+    },
+    {
+      "collar_face": 535812,
+      "regional_face": 142030,
+      "collar_parent": 2489,
+      "regional_parent": 141905,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 1.6533154882317404e-08
+    },
+    {
+      "collar_face": 535812,
+      "regional_face": 142014,
+      "collar_parent": 2489,
+      "regional_parent": 141890,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 1.6533154882317404e-08
+    },
+    {
+      "collar_face": 535812,
+      "regional_face": 142013,
+      "collar_parent": 2489,
+      "regional_parent": 141889,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 1.6533154882317404e-08
+    },
+    {
+      "collar_face": 535812,
+      "regional_face": 142012,
+      "collar_parent": 2489,
+      "regional_parent": 141888,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 1.6533154882317404e-08
+    },
+    {
+      "collar_face": 535812,
+      "regional_face": 142010,
+      "collar_parent": 2489,
+      "regional_parent": 141886,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 1.6533154882317404e-08
+    },
+    {
+      "collar_face": 535812,
+      "regional_face": 142009,
+      "collar_parent": 2489,
+      "regional_parent": 141885,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 1.6533154882317404e-08
+    },
+    {
+      "collar_face": 535812,
+      "regional_face": 142048,
+      "collar_parent": 2489,
+      "regional_parent": 141923,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 1.6533154882317404e-08
+    },
+    {
+      "collar_face": 535812,
+      "regional_face": 142002,
+      "collar_parent": 2489,
+      "regional_parent": 141878,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 1.6533154882317404e-08
+    },
+    {
+      "collar_face": 535812,
+      "regional_face": 142000,
+      "collar_parent": 2489,
+      "regional_parent": 141876,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 1.6533154882317404e-08
+    },
+    {
+      "collar_face": 535812,
+      "regional_face": 141999,
+      "collar_parent": 2489,
+      "regional_parent": 141875,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 1.6533154882317404e-08
+    },
+    {
+      "collar_face": 535820,
+      "regional_face": 141925,
+      "collar_parent": 2497,
+      "regional_parent": 141801,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 0.06149797538930902
+    },
+    {
+      "collar_face": 536138,
+      "regional_face": 118354,
+      "collar_parent": 2631,
+      "regional_parent": 118294,
+      "shared_vertex_ids": [],
+      "robust_witness_count": 0,
+      "robust_edge_distances_m": [],
+      "robust_points": [],
+      "minimum_face_altitude_m": 0.10929316337324918
+    }
+  ]
+}

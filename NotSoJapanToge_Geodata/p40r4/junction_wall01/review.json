@@ -1,0 +1,126 @@
+{
+  "added_vertices": 2,
+  "geometry_role": "Finite source-owned endcap/interface; vertical facets require actual source-wall role and clearance, not ordinary terrain slope exemption.",
+  "independent_source_and_generated_contact_requery": "Required before complete acceptance",
+  "input_sha256": "f7222f2dc53fea713a0ee2631ead1e95ac8850ddaba412def9de1ce096888f07",
+  "native_ready": false,
+  "new_face_indices": [
+    119954,
+    119955,
+    120360,
+    120361
+  ],
+  "old_incident_faces": [
+    119954,
+    120359
+  ],
+  "original_vertices_changed": 0,
+  "output_sha256": "99c7a721d32e23eb131e3b1b84bc1e5025c7e394ea00c1a4e6ee249478029752",
+  "schema": "nsjt-p40r4-source-fold-interface/1",
+  "seams": [
+    {
+      "coverage": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "generated_edge": [
+        68569,
+        292797
+      ],
+      "source_intervals": [
+        {
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "source_facet": 43757
+        }
+      ]
+    },
+    {
+      "coverage": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "generated_edge": [
+        292797,
+        68570
+      ],
+      "source_intervals": [
+        {
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "source_facet": 44439
+        },
+        {
+          "interval": [
+            0.0,
+            2.6702038696555147e-08
+          ],
+          "source_facet": 44440
+        }
+      ]
+    },
+    {
+      "coverage": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "generated_edge": [
+        68570,
+        292798
+      ],
+      "source_intervals": [
+        {
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "source_facet": 44439
+        }
+      ]
+    },
+    {
+      "coverage": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "generated_edge": [
+        292798,
+        68727
+      ],
+      "source_intervals": [
+        {
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "source_facet": 44742
+        }
+      ]
+    }
+  ],
+  "source_crease_vertices": [
+    [
+      -7355.72095167284,
+      2186.360504033026,
+      673.791
+    ],
+    [
+      -7355.72095167284,
+      2186.360504033026,
+      648.791
+    ]
+  ],
+  "source_sha256": "ec27b68dbf60285169164f6fc18775b3748931f6e88b3e67e880438f79d708a0"
+}

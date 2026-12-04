@@ -1,0 +1,52 @@
+{
+  "accuracy_policy": "Actual positive-weight graph Dirichlet construction with independent weighted-mean residual and exact controls; not a scalar DEM interpolation claim",
+  "band_triangles": 249861,
+  "config": {
+    "band_width_m": 20.0,
+    "control_tolerance_m": 1e-05,
+    "maximum_new_soil_slope_degrees": 45.0,
+    "maximum_residual_m": 1e-07,
+    "source_band_role": 4
+  },
+  "conflict_examples": [
+    {
+      "protected_other_sheet": false,
+      "road_z": 666.693899624148,
+      "source_z": 675.8417424438826,
+      "vertex": 75999,
+      "world_xyz": [
+        -7132.8024021,
+        2164.8520925,
+        666.693899624148
+      ]
+    }
+  ],
+  "construction_gate": "Blocked",
+  "domain_policy": "Fixed20m neighborhood of actual source segments, declared before error screening; not a failed-query relabel",
+  "fixed_control_conflicts": 1,
+  "free_vertices": 114469,
+  "input_hashes": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_harmonic.py": "25ed3c349bdf8013c6195cf3b901160dcd02b58c0c1f60a7944efce33a64fd25",
+    "D:\\NotSoJapanToge_Geodata\\p40r2\\composition02\\geometry.npz": "bc35f611f646aa083d793aa73e128e1414b83b50954056007b7b8756fc059148",
+    "D:\\NotSoJapanToge_Geodata\\p40r\\terrain_seed05\\active_constraints.npz": "9a999d552ffbf918c1e14dccb34a8c86ec83946f8f93e96f2bdf18d6e846f591"
+  },
+  "maximum_discrete_weighted_mean_residual_m": 1.8189894035458565e-12,
+  "maximum_generated_z_change_m": 39.03129732184857,
+  "maximum_slope_after_degrees": 89.99999930407289,
+  "maximum_slope_before_degrees": 89.9999991855136,
+  "new_slope_violations": 54742,
+  "original_road_changed": false,
+  "original_source_changed": false,
+  "outer_controls_unchanged": true,
+  "output_geometry_sha256": "e449f2afb8bdb1012e9547a90f73da5e7b8d9eaf345753e0ebbf87b91afaacc4",
+  "road_pins": 1687,
+  "schema": "nsjt-p40r2-source-band-construction/1",
+  "separate_required_gates": [
+    "Full actual source/Forest/road clearance",
+    "Qualified multivalued collar/source ownership",
+    "Native landscape appearance/contact"
+  ],
+  "source_control_max_error_m": 0.0,
+  "source_rim_pins": 11367,
+  "triangles_added": 0
+}

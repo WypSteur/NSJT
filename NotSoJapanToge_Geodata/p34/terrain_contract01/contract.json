@@ -1,0 +1,274 @@
+{
+  "default_witnesses": [
+    {
+      "class": "TSStatic",
+      "found": true,
+      "kind": "default_witness",
+      "name": "p34_akina_TSStatic_omitted",
+      "sourceOmitted": [
+        "position",
+        "rotationMatrix"
+      ],
+      "transform": {
+        "columns": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "class": "SFXEmitter",
+      "found": true,
+      "kind": "default_witness",
+      "name": "p34_akina_SFXEmitter_omitted",
+      "sourceOmitted": [
+        "position",
+        "rotationMatrix"
+      ],
+      "transform": {
+        "columns": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          100,
+          100,
+          100
+        ]
+      }
+    },
+    {
+      "class": "TSStatic",
+      "found": true,
+      "kind": "default_witness",
+      "name": "p34_akagi_TSStatic_omitted",
+      "sourceOmitted": [
+        "position",
+        "rotationMatrix"
+      ],
+      "transform": {
+        "columns": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "class": "SFXEmitter",
+      "found": true,
+      "kind": "default_witness",
+      "name": "p34_akagi_SFXEmitter_omitted",
+      "sourceOmitted": [
+        "position",
+        "rotationMatrix"
+      ],
+      "transform": {
+        "columns": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          100,
+          100,
+          100
+        ]
+      }
+    },
+    {
+      "class": "SFXSpace",
+      "found": true,
+      "kind": "default_witness",
+      "name": "p34_akagi_SFXSpace_omitted",
+      "sourceOmitted": [
+        "rotationMatrix"
+      ],
+      "transform": {
+        "columns": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1971.3796386719,
+            1048.8172607422,
+            194.59634399414
+          ]
+        ],
+        "position": [
+          1971.3796386719,
+          1048.8172607422,
+          194.59634399414
+        ],
+        "scale": [
+          4000,
+          5000,
+          1000
+        ]
+      }
+    }
+  ],
+  "engine_sha256": "e3d05c05332676aa0b90c869b61002e9ab0aaee020a93611715ae7871a4c929a",
+  "engine_version": "0.40.6.0.312033",
+  "full_world_runtime_ready": false,
+  "inputs": [
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p25_spatial01\\spatial.local.json",
+      "sha256": "7e1aa0142ae1f1aa90e22323eb97d05240a1d5d097b415b0c43f3f036c4a3157"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p34_terrain02\\recovery_diagnostic01\\independent_qa.local.json",
+      "sha256": "626196f2435c8f7c3ddbeb9ad6b38a6d8656fb75729f9560c28a3d6d19e8091a"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p34_terrain02\\recovery_diagnostic01\\observations.local.json",
+      "sha256": "5cd14ad4b8a5db995e5ff1fcb1a90d50bf15fc4b47086e98a2399d744c620deb"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p34_terrain02\\recovery_diagnostic01\\review.local.json",
+      "sha256": "3a9edee34fa1282fba34812f1028e41c69b2031971dd9d5f5ea6ba2f01bb96d6"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p34_terrain02\\session_diagnostic01\\runtime\\beamng.log",
+      "sha256": "72d5a26518893ef00add69f68faa7e365fc71e9d9cfc9bea465e4f73c4390baf"
+    }
+  ],
+  "native_json_nonzero_yaw": "Rejected: not retained in actual native transforms",
+  "native_post_registration_setter_yaw": "Unknown: not tested",
+  "observed_stages": [
+    "akina",
+    "akagi"
+  ],
+  "policy": "Reject unsupported nonzero native TerrainBlock yaw. Do not zero stage yaw or replace terrain implicitly.",
+  "road_terrain_separation": {
+    "akagi": {
+      "primary_road_max_y_m": 1972.03,
+      "scope": "Retained source-relative road category bounds; not every source object or native contact",
+      "source_y_separation_m": 1230.0530099999999,
+      "terrain_min_y_m": 3202.08301
+    },
+    "akina": {
+      "primary_road_max_y_m": 2325.154,
+      "scope": "Retained source-relative road category bounds; not every source object or native contact",
+      "source_y_separation_m": 876.9290099999998,
+      "terrain_min_y_m": 3202.08301
+    }
+  },
+  "schema": "nsjt-native-terrain-contract/1",
+  "source_or_layout_modified": false,
+  "terrain_collision": "Unknown: P34 ray controls did not discriminate footprints",
+  "terrain_visual_footprint": "Unknown: no effective overhead camera evidence",
+  "uniform_height_layer_orientation": "Unknown: source samples cannot discriminate"
+}

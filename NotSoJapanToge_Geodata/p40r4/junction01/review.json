@@ -1,0 +1,43 @@
+{
+  "boundary_disposition": "The exterior protrusion is clipped to the already complete collar. No enclosed hole or new free edge is created.",
+  "collar_opposite_side_cosine": -1.0,
+  "edge_length_m": 4.6804428606556857e-05,
+  "full_source_clearance": "Requires complete composition requery",
+  "gate": "Passed finite local construction only",
+  "input_geometry": "D:\\NotSoJapanToge_Geodata\\p40r3\\coverage_composition03\\geometry.npz",
+  "input_sha256": "4184315c692d0c1114268ac26b1ca1ba81770ed6fd0582bfca5c48f6a3842724",
+  "lineage_sha256": "f75c7023afc723a81fc535b113d76bbf2bdec64df405ca262333fb37e73e3f1b",
+  "maximum_below_collar_plane_m": 5.1140272698003984e-05,
+  "native_ready": false,
+  "new_T_edge": [
+    80105,
+    80110
+  ],
+  "new_exterior_edges": [],
+  "old_exterior_two_edge_chain": [
+    [
+      80039,
+      80110
+    ],
+    [
+      80039,
+      80105
+    ]
+  ],
+  "output_sha256": "f7222f2dc53fea713a0ee2631ead1e95ac8850ddaba412def9de1ce096888f07",
+  "removed_finite_area_m2": 1.431149366668226e-09,
+  "removed_input_face": 141624,
+  "removed_triangle_vertex_ids": [
+    80039,
+    80110,
+    80105
+  ],
+  "retained_collar_faces": [
+    535818,
+    535821
+  ],
+  "retained_regional_face": 141625,
+  "schema": "nsjt-p40r4-finite-junction-trim/1",
+  "unchanged_retained_face_payloads": true,
+  "vertices_changed": 0
+}

@@ -1,0 +1,1013 @@
+{
+  "schema": "nsjt-p40r4-independent-inset-construction/1",
+  "actual_inset_facets": 520,
+  "maximum_inset_vertex_distance_to_finite_P33_parent_m": 3.922521050867521e-09,
+  "ring_faces": 1064,
+  "ring_faces_above45": 107,
+  "inset_faces_above45": 0,
+  "numerical_degenerate_faces": 1,
+  "fixed_edges_with_grade_above1": 51,
+  "maximum_fixed_edge_grade": 3.617415089759697,
+  "maximum_fixed_edge_angle_degrees": 74.54704584422662,
+  "worst_fixed_edge_indices": [
+    818,
+    819
+  ],
+  "worst_fixed_edge_world": [
+    [
+      -7087.940170043688,
+      2168.489033141199,
+      668.9741175291509
+    ],
+    [
+      -7087.949281620556,
+      2168.639601301737,
+      668.4284536126387
+    ]
+  ],
+  "all_original_vertices_preserved": true,
+  "inherited_reversed_faces": [],
+  "conclusion": "Actual finite lower inset is constructed, but51 retained outer fixededges force slope above45degrees independently of the ring solver. Release/reconstruct adjacent generated outerrim required; no physicalcandidateacceptance.",
+  "reviewed_output": "inset02",
+  "geometry_sha256": "b3a80ee1c8a8e90f279778496a03e3591fb8cfe42649b6b3516671d61dc78140",
+  "prior_inset01_geometry_sha256": "b3a80ee1c8a8e90f279778496a03e3591fb8cfe42649b6b3516671d61dc78140",
+  "exact_geometry_repeat": true,
+  "all_array_payloads_repeat": true,
+  "local_construction_payload_repeat": true,
+  "code_sha256": "4e86a37cddf473fcc2b88972950e21729631128a4fdf6e0026d31680f4e2e96c",
+  "necessary_fixed_edge_obstructions_recomputed": 51,
+  "all51obstructions_have_both_endpoints_retained_generated_outer": false,
+  "global_geometric_feasibility": "Notproved; fixedboundaryobstructiononly applies currentconstruction",
+  "new_package_readiness": "Blocked; no native/staging/package authorization follows",
+  "fixed_control_obstruction_types": [
+    {
+      "edge": [
+        6,
+        20
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.2706857631807031
+    },
+    {
+      "edge": [
+        6,
+        38
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.270685763146032
+    },
+    {
+      "edge": [
+        38,
+        40
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.25776893198165
+    },
+    {
+      "edge": [
+        40,
+        42
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.2680811679358999
+    },
+    {
+      "edge": [
+        42,
+        44
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.255199590263444
+    },
+    {
+      "edge": [
+        44,
+        46
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.265483496615832
+    },
+    {
+      "edge": [
+        46,
+        48
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.2526372160557528
+    },
+    {
+      "edge": [
+        48,
+        49
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.2628927358350914
+    },
+    {
+      "edge": [
+        49,
+        51
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.2500817835756326
+    },
+    {
+      "edge": [
+        51,
+        53
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.2603088755892646
+    },
+    {
+      "edge": [
+        53,
+        55
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.247533282201739
+    },
+    {
+      "edge": [
+        55,
+        57
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.0837167736371125
+    },
+    {
+      "edge": [
+        57,
+        59
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.0837957426263407
+    },
+    {
+      "edge": [
+        58,
+        60
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.067404983834847
+    },
+    {
+      "edge": [
+        59,
+        61
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.0712811998245575
+    },
+    {
+      "edge": [
+        60,
+        62
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.0771257178650464
+    },
+    {
+      "edge": [
+        61,
+        63
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.081300066109751
+    },
+    {
+      "edge": [
+        62,
+        64
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.0770492738524764
+    },
+    {
+      "edge": [
+        63,
+        65
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.081378225034738
+    },
+    {
+      "edge": [
+        64,
+        66
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.0692713219744006
+    },
+    {
+      "edge": [
+        65,
+        67
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.0689122258571655
+    },
+    {
+      "edge": [
+        66,
+        68
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.0789690588546617
+    },
+    {
+      "edge": [
+        67,
+        68
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.0788917566454757
+    },
+    {
+      "edge": [
+        776,
+        803
+      ],
+      "labels": [
+        [
+          "",
+          "road",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.258274027083115
+    },
+    {
+      "edge": [
+        776,
+        807
+      ],
+      "labels": [
+        [
+          "",
+          "road",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.49714701022805
+    },
+    {
+      "edge": [
+        776,
+        819
+      ],
+      "labels": [
+        [
+          "",
+          "road",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.7416673960749178
+    },
+    {
+      "edge": [
+        776,
+        822
+      ],
+      "labels": [
+        [
+          "",
+          "road",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.529422480818805
+    },
+    {
+      "edge": [
+        776,
+        824
+      ],
+      "labels": [
+        [
+          "",
+          "road",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.511712177882121
+    },
+    {
+      "edge": [
+        795,
+        805
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.1245033747551505
+    },
+    {
+      "edge": [
+        803,
+        804
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "",
+          "road",
+          ""
+        ]
+      ],
+      "grade": 1.328080809147948
+    },
+    {
+      "edge": [
+        803,
+        807
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 3.441828957604983
+    },
+    {
+      "edge": [
+        803,
+        823
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 3.4653332448617755
+    },
+    {
+      "edge": [
+        804,
+        821
+      ],
+      "labels": [
+        [
+          "",
+          "road",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.0240510895434853
+    },
+    {
+      "edge": [
+        804,
+        823
+      ],
+      "labels": [
+        [
+          "",
+          "road",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.067309322799306
+    },
+    {
+      "edge": [
+        805,
+        808
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.1247813495373415
+    },
+    {
+      "edge": [
+        806,
+        810
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.4873171893787633
+    },
+    {
+      "edge": [
+        807,
+        824
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 3.454955323089589
+    },
+    {
+      "edge": [
+        808,
+        809
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.1146922923171239
+    },
+    {
+      "edge": [
+        809,
+        813
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 2.3614076580692904
+    },
+    {
+      "edge": [
+        810,
+        812
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 1.3029472753397828
+    },
+    {
+      "edge": [
+        812,
+        814
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 2.7433541414494678
+    },
+    {
+      "edge": [
+        813,
+        815
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 2.3402269321032567
+    },
+    {
+      "edge": [
+        814,
+        816
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 2.633556308022716
+    },
+    {
+      "edge": [
+        815,
+        817
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 2.3520209390157842
+    },
+    {
+      "edge": [
+        816,
+        818
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 3.543208272496038
+    },
+    {
+      "edge": [
+        817,
+        820
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 2.330924687260789
+    },
+    {
+      "edge": [
+        818,
+        819
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 3.6174150897683846
+    },
+    {
+      "edge": [
+        819,
+        822
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 3.6154716136584666
+    },
+    {
+      "edge": [
+        820,
+        821
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 3.4757204768024064
+    },
+    {
+      "edge": [
+        821,
+        823
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 3.452193693584653
+    },
+    {
+      "edge": [
+        822,
+        824
+      ],
+      "labels": [
+        [
+          "outer",
+          "",
+          ""
+        ],
+        [
+          "outer",
+          "",
+          ""
+        ]
+      ],
+      "grade": 3.431474504047421
+    }
+  ]
+}

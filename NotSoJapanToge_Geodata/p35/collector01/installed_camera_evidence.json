@@ -1,0 +1,16 @@
+{
+  "schema": "nsjt-p35-installed-camera-evidence/1",
+  "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\camera.lua",
+  "sha256": "a95a24a1d95c98235d7dfa58978c413778e83f129a3abce1f0bc5a0039c168d0",
+  "excerpts": [
+    {
+      "first_line": 1811,
+      "text": "-- getters default to the main (player) context; pass a context id to read another\nlocal function getPosition(ctxId)\n  return vec3(getContext(ctxId).finalCameraData.pos)\nend\n\nlocal function getPositionXYZ(ctxId)\n  local pos = getContext(ctxId).finalCameraData.pos\n  return pos.x, pos.y, pos.z\nend\n\nlocal function getUp(ctxId)\n  local res = vec3(upVec)\n  res:setRotate(getContext(ctxId).finalCameraData.rot)\n  return res\nend\n\nlocal function getRight(ctxId)\n  local res = vec3(rightVec)\n  res:setRotate(getContext(ctxId).finalCameraData.rot)\n  return res\nend\n\nlocal function getForward(ctxId)\n  local res = vec3(fwdVec)\n  res:setRotate(getContext(ctxId).finalCameraData.rot)\n  return res\nend\n\nlocal resVec = vec3()\nlocal function getForwardXYZ(ctxId)\n  resVec:set(fwdVec)\n  resVec:setRotate(getContext(ctxId).finalCameraData.rot)\n  return resVec.x, resVec.y, resVec.z\nend\n\nlocal function getQuat(ctxId)\n  return quat(getContext(ctxId).finalCameraData.rot)\nend\n\n-- Returns yawDeg (+Y = 0), pitchDown (+ when looking down), and rollDeg in one call.\nlocal function getYawPitchRoll()\n  local worldUp = vec3(0, 0, 1)\n  local f = getForward():normalized()\n  local u = getUp():normalized()\n\n  local yawDeg = math.deg(math.atan2(f.x, f.y))\n  local pitchDown = math.deg(math.asin(clamp(-f:dot(worldUp), -1, 1)))\n\n  local wUpProj = (worldUp - f * worldUp:dot(f)):normalized()\n  local uProj = (u - f * u:dot(f)):normalized()\n  local rollDeg = math.deg(math.atan2(wUpProj:cross(uProj):dot(f), wUpProj:dot(uProj)))\n\n  return {yawDeg = yawDeg, pitchDown = pitchDown, rollDeg = rollDeg}\nend\n\nlocal function getQuatXYZW(ctxId)\n  local rot = getContext(ctxId).finalCameraData.rot\n  return rot.x, rot.y, rot.z, rot.w\nend\n\nlocal function getFovDeg(ctxId)\n  return getContext(ctxId).finalCameraData.fovDeg\nend\n\nlocal function getFovRad(ctxId)\n  return (getContext(ctxId).finalCameraData.fovDeg * math.pi) / 180\nend\n"
+    },
+    {
+      "first_line": 2139,
+      "text": "M.getPosition = getPosition\nM.getPositionXYZ = getPositionXYZ\nM.getUp = getUp\nM.getRight = getRight\nM.getForward = getForward\nM.getForwardXYZ = getForwardXYZ\nM.getQuat = getQuat\nM.getQuatXYZW = getQuatXYZW\nM.getYawPitchRoll = getYawPitchRoll\nM.setFreeCameraYawPitchRollDeg = setFreeCameraYawPitchRollDeg\nM.getFovDeg = getFovDeg\nM.getFovRad = getFovRad"
+    }
+  ],
+  "conclusion": "Getters use finalCameraData; delayed readback still requires independently reviewed fixture/runtime observation"
+}

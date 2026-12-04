@@ -1,0 +1,48 @@
+{
+  "verdict": "Passed within scene-only offline scope",
+  "counts": {
+    "DecalRoad": 11,
+    "TSStatic": 2354,
+    "PointLight": 2,
+    "SpotLight": 16,
+    "SpawnSphere": 4,
+    "SFXSpace": 6,
+    "SFXEmitter": 2
+  },
+  "scene_record_count": 2395,
+  "native_captured_matrix_matches": 2382,
+  "old_transform_rejections": 2378,
+  "max_scene_matrix_error": 1.1102230246251565e-16,
+  "max_native_chunk_error": 2.9795070077831554e-08,
+  "orientation_omissions_preserved": 13,
+  "planes": {
+    "akagi": {
+      "corners_error_m": 9.094947017729282e-13,
+      "old_max_displacement_m": 127.5477850682,
+      "shape_payload_sha256": "df770dd3ba875aeb5a051e3d1379d185971051f1a3f97f8c098d46c3b6acd806"
+    },
+    "akina": {
+      "corners_error_m": 2.033691978340166e-12,
+      "old_max_displacement_m": 37.98832902168479,
+      "shape_payload_sha256": "1378848f26512d66e91322dc3a27a6c468e6917e46c4b8705827416b5f120132"
+    }
+  },
+  "canonical_nontransform_fields_and_scale_preserved": true,
+  "asset_payloads_not_reemitted": true,
+  "forest_native_orientation": "Unknown",
+  "integrated_driving_readiness": "Blocked",
+  "code": [
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r_native.py",
+      "sha256": "befaffb528ad6d5da46e85d27cdc4721a02e78ff58479e002e4a5316d488bd24"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r_verify.py",
+      "sha256": "4c2b421320ee4e4f4e165d5a1d2a4df8b8ae4e8729bb6d3ff61f37b04b690733"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r_compile.py",
+      "sha256": "bde0ae646e4a87cb30020451c91a8dd9f6e3c5a9db9bdc9296f33f9dd4684a93"
+    }
+  ]
+}

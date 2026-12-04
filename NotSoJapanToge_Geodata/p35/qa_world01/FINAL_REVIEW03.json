@@ -1,0 +1,45 @@
+{
+  "schema": "nsjt-p35-independent-final-review/1",
+  "build": "D:\\NotSoJapanToge_Geodata\\p35\\integrated03",
+  "manifest_sha256": "c54001f872b84da9e3637e1c2f9787f559eb42ac17af549922d5a02f5200f144",
+  "passed_offline_scope": true,
+  "code_sha256": "48c30e413d7616bdc2e5e3d162f8eb61cab3e15153d25c9cf6b833a518daec65",
+  "world_tests": {
+    "count": 7,
+    "passed": 7,
+    "failures": 0,
+    "errors": 0,
+    "command": "python -B -m unittest discover -s tests -p test_p35_world.py -v",
+    "test_sha256": "431ade7e797dcb49cef2668d0db621730eb3086ff61b0eed950b16a19acc045e"
+  },
+  "collector_tests": {
+    "count": 12,
+    "passed": 12,
+    "reference": "D:\\NotSoJapanToge_Geodata\\p35\\qa_world01\\collector_review01.json"
+  },
+  "independent_actual_overlay_reference": "D:\\NotSoJapanToge_Geodata\\p35\\qa_world01\\integrated03_review02.json",
+  "serialized_plane_corridor_reference": "D:\\NotSoJapanToge_Geodata\\p35\\qa_world01\\plane_clearance01.json",
+  "earlier_input_guard_reference": "D:\\NotSoJapanToge_Geodata\\p35\\qa_world01\\input_guards01.json",
+  "earlier_test_findings": [
+    "Test key translation corrected to source v2 translation_xyz_m",
+    "Per-stage effective counts corrected to1021/1374 from actual source class/ownership policy",
+    "Only TSStatic/SFXSpace require defaults in transformed records; global SFXEmitter owner remains unchanged",
+    "Initial reviewer CK substring check hit No CK comment; original review retained, execution-identifier check replaces it"
+  ],
+  "source_objects_accounted": 2448,
+  "transformed_scene_records_compared": 2395,
+  "world_coordinate_AI_nodes_compared": 1782,
+  "source_forest_placements_compared": 69337,
+  "accepted_registry_entries_exact": 1969,
+  "runtime_ready": false,
+  "source_representation_adopted": false,
+  "native_unknowns": [
+    "Material/shader appearance",
+    "Terrain-query API equivalence",
+    "Terrain/candidate wheel contact",
+    "Complete valley coverage/hydrology",
+    "Full native performance"
+  ],
+  "game_started_or_staged": false,
+  "originals_or_completed_evidence_modified": false
+}

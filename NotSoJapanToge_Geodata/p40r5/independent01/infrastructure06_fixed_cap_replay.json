@@ -1,0 +1,554 @@
+{
+  "schema": "independent-finite-cap-bound-contradiction/1",
+  "input_geometry_sha256": "690003ce8468418f9eeb05ac27ef4092166903d76a11b576076b2fb7afaec4b9",
+  "source_caps_reconstructed": 94,
+  "selected_unique_fixed_pairs": 4,
+  "checks": [
+    {
+      "reported": {
+        "cap_z_m": 675.4918,
+        "fixed_global_vertices": [
+          37169,
+          37172
+        ],
+        "generated_local_face": 5923,
+        "minimum_permitted_soil_z_m": 675.4919542562052,
+        "necessary_cap_or_fixed_height_relaxation_m": 0.0001542562051781715,
+        "source_local_face": 9,
+        "source_z_m": 675.4918,
+        "xy": [
+          -7680.0,
+          2199.4893177112212
+        ]
+      },
+      "source_provenance": {
+        "consumer": "p24_akina_249d492e0e983d9048e2",
+        "source_face": 110,
+        "collisionType": "Visible Mesh Final",
+        "isRenderEnabled": false
+      },
+      "actual_finite_replays": [
+        {
+          "global_generated_face": 60114,
+          "triangle_vertices": [
+            37171,
+            37172,
+            37169
+          ],
+          "fixed_xyz": [
+            [
+              -7680.0,
+              2208.0,
+              675.4807594703262
+            ],
+            [
+              -7680.0,
+              2199.4893177,
+              675.4919542562199
+            ]
+          ],
+          "barycentric": [
+            -2.220446049250313e-16,
+            0.9999999986814988,
+            1.3185013809987971e-09
+          ],
+          "least_soil_z_m": 675.4919542562052,
+          "actual_source_z_m": 675.4918,
+          "finite_source_distance_m": 0.0,
+          "necessary_bound_or_cap_relaxation_m": 0.0001542562051781715,
+          "replayed_minus_reported_minimum_m": 0.0
+        },
+        {
+          "global_generated_face": 80162,
+          "triangle_vertices": [
+            37169,
+            37172,
+            47622
+          ],
+          "fixed_xyz": [
+            [
+              -7680.0,
+              2208.0,
+              675.4807594703262
+            ],
+            [
+              -7680.0,
+              2199.4893177,
+              675.4919542562199
+            ]
+          ],
+          "barycentric": [
+            1.3185013081340458e-09,
+            0.9999999986814987,
+            0.0
+          ],
+          "least_soil_z_m": 675.4919542562051,
+          "actual_source_z_m": 675.4918,
+          "finite_source_distance_m": 0.0,
+          "necessary_bound_or_cap_relaxation_m": 0.00015425620506448467,
+          "replayed_minus_reported_minimum_m": -1.1368683772161603e-13
+        }
+      ],
+      "all_candidates": [
+        {
+          "global_generated_face": 60114,
+          "triangle_vertices": [
+            37171,
+            37172,
+            37169
+          ],
+          "fixed_xyz": [
+            [
+              -7680.0,
+              2208.0,
+              675.4807594703262
+            ],
+            [
+              -7680.0,
+              2199.4893177,
+              675.4919542562199
+            ]
+          ],
+          "barycentric": [
+            -2.220446049250313e-16,
+            0.9999999986814988,
+            1.3185013809987971e-09
+          ],
+          "least_soil_z_m": 675.4919542562052,
+          "actual_source_z_m": 675.4918,
+          "finite_source_distance_m": 0.0,
+          "necessary_bound_or_cap_relaxation_m": 0.0001542562051781715,
+          "replayed_minus_reported_minimum_m": 0.0
+        },
+        {
+          "global_generated_face": 80162,
+          "triangle_vertices": [
+            37169,
+            37172,
+            47622
+          ],
+          "fixed_xyz": [
+            [
+              -7680.0,
+              2208.0,
+              675.4807594703262
+            ],
+            [
+              -7680.0,
+              2199.4893177,
+              675.4919542562199
+            ]
+          ],
+          "barycentric": [
+            1.3185013081340458e-09,
+            0.9999999986814987,
+            0.0
+          ],
+          "least_soil_z_m": 675.4919542562051,
+          "actual_source_z_m": 675.4918,
+          "finite_source_distance_m": 0.0,
+          "necessary_bound_or_cap_relaxation_m": 0.00015425620506448467,
+          "replayed_minus_reported_minimum_m": -1.1368683772161603e-13
+        }
+      ]
+    },
+    {
+      "reported": {
+        "cap_z_m": 675.4918,
+        "fixed_global_vertices": [
+          47606,
+          47620
+        ],
+        "generated_local_face": 14714,
+        "minimum_permitted_soil_z_m": 675.4918849407704,
+        "necessary_cap_or_fixed_height_relaxation_m": 8.494077042087156e-05,
+        "source_local_face": 11,
+        "source_z_m": 675.4918,
+        "xy": [
+          -7678.7462925,
+          2193.2537075
+        ]
+      },
+      "source_provenance": {
+        "consumer": "p24_akina_249d492e0e983d9048e2",
+        "source_face": 112,
+        "collisionType": "Visible Mesh Final",
+        "isRenderEnabled": false
+      },
+      "actual_finite_replays": [
+        {
+          "global_generated_face": 80159,
+          "triangle_vertices": [
+            47606,
+            47619,
+            47620
+          ],
+          "fixed_xyz": [
+            [
+              -7671.9392377,
+              2192.0,
+              675.4918999999999
+            ],
+            [
+              -7678.7462925,
+              2193.2537075,
+              675.4918849407704
+            ]
+          ],
+          "barycentric": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "least_soil_z_m": 675.4918849407704,
+          "actual_source_z_m": 675.4918,
+          "finite_source_distance_m": 0.0,
+          "necessary_bound_or_cap_relaxation_m": 8.494077042087156e-05,
+          "replayed_minus_reported_minimum_m": 0.0
+        },
+        {
+          "global_generated_face": 80160,
+          "triangle_vertices": [
+            47620,
+            47607,
+            47606
+          ],
+          "fixed_xyz": [
+            [
+              -7671.9392377,
+              2192.0,
+              675.4918999999999
+            ],
+            [
+              -7678.7462925,
+              2193.2537075,
+              675.4918849407704
+            ]
+          ],
+          "barycentric": [
+            1.0,
+            -0.0,
+            0.0
+          ],
+          "least_soil_z_m": 675.4918849407704,
+          "actual_source_z_m": 675.4918,
+          "finite_source_distance_m": 0.0,
+          "necessary_bound_or_cap_relaxation_m": 8.494077042087156e-05,
+          "replayed_minus_reported_minimum_m": 0.0
+        }
+      ],
+      "all_candidates": [
+        {
+          "global_generated_face": 80159,
+          "triangle_vertices": [
+            47606,
+            47619,
+            47620
+          ],
+          "fixed_xyz": [
+            [
+              -7671.9392377,
+              2192.0,
+              675.4918999999999
+            ],
+            [
+              -7678.7462925,
+              2193.2537075,
+              675.4918849407704
+            ]
+          ],
+          "barycentric": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "least_soil_z_m": 675.4918849407704,
+          "actual_source_z_m": 675.4918,
+          "finite_source_distance_m": 0.0,
+          "necessary_bound_or_cap_relaxation_m": 8.494077042087156e-05,
+          "replayed_minus_reported_minimum_m": 0.0
+        },
+        {
+          "global_generated_face": 80160,
+          "triangle_vertices": [
+            47620,
+            47607,
+            47606
+          ],
+          "fixed_xyz": [
+            [
+              -7671.9392377,
+              2192.0,
+              675.4918999999999
+            ],
+            [
+              -7678.7462925,
+              2193.2537075,
+              675.4918849407704
+            ]
+          ],
+          "barycentric": [
+            1.0,
+            -0.0,
+            0.0
+          ],
+          "least_soil_z_m": 675.4918849407704,
+          "actual_source_z_m": 675.4918,
+          "finite_source_distance_m": 0.0,
+          "necessary_bound_or_cap_relaxation_m": 8.494077042087156e-05,
+          "replayed_minus_reported_minimum_m": 0.0
+        }
+      ]
+    },
+    {
+      "reported": {
+        "cap_z_m": 675.4918,
+        "fixed_global_vertices": [
+          37169,
+          37172,
+          47622
+        ],
+        "generated_local_face": 14715,
+        "minimum_permitted_soil_z_m": 675.4919533106245,
+        "necessary_cap_or_fixed_height_relaxation_m": 0.00015331062445511634,
+        "source_local_face": 9,
+        "source_z_m": 675.4918,
+        "xy": [
+          -7679.910064768611,
+          2199.5974300067
+        ]
+      },
+      "source_provenance": {
+        "consumer": "p24_akina_249d492e0e983d9048e2",
+        "source_face": 110,
+        "collisionType": "Visible Mesh Final",
+        "isRenderEnabled": false
+      },
+      "actual_finite_replays": [
+        {
+          "global_generated_face": 80162,
+          "triangle_vertices": [
+            37169,
+            37172,
+            47622
+          ],
+          "fixed_xyz": [
+            [
+              -7680.0,
+              2208.0,
+              675.4807594703262
+            ],
+            [
+              -7680.0,
+              2199.4893177,
+              675.4919542562199
+            ],
+            [
+              -7674.8397464,
+              2205.6925254,
+              675.4919000003814
+            ]
+          ],
+          "barycentric": [
+            -3.552713678800501e-15,
+            0.9825715481523923,
+            0.01742845184761124
+          ],
+          "least_soil_z_m": 675.4919533106246,
+          "actual_source_z_m": 675.4918,
+          "finite_source_distance_m": 0.0,
+          "necessary_bound_or_cap_relaxation_m": 0.00015331062456880318,
+          "replayed_minus_reported_minimum_m": 1.1368683772161603e-13
+        }
+      ],
+      "all_candidates": [
+        {
+          "global_generated_face": 80162,
+          "triangle_vertices": [
+            37169,
+            37172,
+            47622
+          ],
+          "fixed_xyz": [
+            [
+              -7680.0,
+              2208.0,
+              675.4807594703262
+            ],
+            [
+              -7680.0,
+              2199.4893177,
+              675.4919542562199
+            ],
+            [
+              -7674.8397464,
+              2205.6925254,
+              675.4919000003814
+            ]
+          ],
+          "barycentric": [
+            -3.552713678800501e-15,
+            0.9825715481523923,
+            0.01742845184761124
+          ],
+          "least_soil_z_m": 675.4919533106246,
+          "actual_source_z_m": 675.4918,
+          "finite_source_distance_m": 0.0,
+          "necessary_bound_or_cap_relaxation_m": 0.00015331062456880318,
+          "replayed_minus_reported_minimum_m": 1.1368683772161603e-13
+        }
+      ]
+    },
+    {
+      "reported": {
+        "cap_z_m": 675.4918,
+        "fixed_global_vertices": [
+          37169,
+          47622
+        ],
+        "generated_local_face": 14716,
+        "minimum_permitted_soil_z_m": 675.4919000003814,
+        "necessary_cap_or_fixed_height_relaxation_m": 0.0001000003813942385,
+        "source_local_face": 30,
+        "source_z_m": 675.4918,
+        "xy": [
+          -7674.8397464,
+          2205.6925254
+        ]
+      },
+      "source_provenance": {
+        "consumer": "p24_akina_249d492e0e983d9048e2",
+        "source_face": 367,
+        "collisionType": "Visible Mesh Final",
+        "isRenderEnabled": false
+      },
+      "actual_finite_replays": [
+        {
+          "global_generated_face": 80162,
+          "triangle_vertices": [
+            37169,
+            37172,
+            47622
+          ],
+          "fixed_xyz": [
+            [
+              -7680.0,
+              2208.0,
+              675.4807594703262
+            ],
+            [
+              -7674.8397464,
+              2205.6925254,
+              675.4919000003814
+            ]
+          ],
+          "barycentric": [
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "least_soil_z_m": 675.4919000003814,
+          "actual_source_z_m": 675.4918,
+          "finite_source_distance_m": 0.0,
+          "necessary_bound_or_cap_relaxation_m": 0.0001000003813942385,
+          "replayed_minus_reported_minimum_m": 0.0
+        },
+        {
+          "global_generated_face": 80163,
+          "triangle_vertices": [
+            47622,
+            47623,
+            37169
+          ],
+          "fixed_xyz": [
+            [
+              -7680.0,
+              2208.0,
+              675.4807594703262
+            ],
+            [
+              -7674.8397464,
+              2205.6925254,
+              675.4919000003814
+            ]
+          ],
+          "barycentric": [
+            1.0,
+            0.0,
+            -0.0
+          ],
+          "least_soil_z_m": 675.4919000003814,
+          "actual_source_z_m": 675.4918,
+          "finite_source_distance_m": 0.0,
+          "necessary_bound_or_cap_relaxation_m": 0.0001000003813942385,
+          "replayed_minus_reported_minimum_m": 0.0
+        }
+      ],
+      "all_candidates": [
+        {
+          "global_generated_face": 80162,
+          "triangle_vertices": [
+            37169,
+            37172,
+            47622
+          ],
+          "fixed_xyz": [
+            [
+              -7680.0,
+              2208.0,
+              675.4807594703262
+            ],
+            [
+              -7674.8397464,
+              2205.6925254,
+              675.4919000003814
+            ]
+          ],
+          "barycentric": [
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "least_soil_z_m": 675.4919000003814,
+          "actual_source_z_m": 675.4918,
+          "finite_source_distance_m": 0.0,
+          "necessary_bound_or_cap_relaxation_m": 0.0001000003813942385,
+          "replayed_minus_reported_minimum_m": 0.0
+        },
+        {
+          "global_generated_face": 80163,
+          "triangle_vertices": [
+            47622,
+            47623,
+            37169
+          ],
+          "fixed_xyz": [
+            [
+              -7680.0,
+              2208.0,
+              675.4807594703262
+            ],
+            [
+              -7674.8397464,
+              2205.6925254,
+              675.4919000003814
+            ]
+          ],
+          "barycentric": [
+            1.0,
+            0.0,
+            -0.0
+          ],
+          "least_soil_z_m": 675.4919000003814,
+          "actual_source_z_m": 675.4918,
+          "finite_source_distance_m": 0.0,
+          "necessary_bound_or_cap_relaxation_m": 0.0001000003813942385,
+          "replayed_minus_reported_minimum_m": 0.0
+        }
+      ]
+    }
+  ],
+  "interpretation": "Actual finite cap and fixed generated soil under current vertex-box preservation model conflict. This is independent of gradient polygon/LP convergence; not proof against alternative generated topology or physical ownership.",
+  "all_replayed": true,
+  "all_positive_gap": true
+}

@@ -1,0 +1,73 @@
+{
+  "generated_triangles": 60016,
+  "input_sha256": "445f68880215d11937b1c5bc055c2df901214318075f0636e2bf6f638542dcf6",
+  "intersections": [
+    {
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:732",
+      "kind": "source_collision",
+      "triangle_pairs": [
+        [
+          0,
+          88
+        ],
+        [
+          30008,
+          90
+        ],
+        [
+          30008,
+          91
+        ]
+      ]
+    },
+    {
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:871",
+      "kind": "source_collision",
+      "triangle_pairs": [
+        [
+          0,
+          144
+        ],
+        [
+          30008,
+          184
+        ]
+      ]
+    },
+    {
+      "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:1143",
+      "kind": "source_collision",
+      "triangle_pairs": [
+        [
+          30000,
+          355
+        ],
+        [
+          30001,
+          355
+        ],
+        [
+          60008,
+          302
+        ],
+        [
+          60008,
+          303
+        ],
+        [
+          60009,
+          302
+        ],
+        [
+          60009,
+          303
+        ]
+      ]
+    }
+  ],
+  "limitation": "Boundary surface intersections only. Closed-volume containment requires separate swept-solid or point-in-solid verification.",
+  "schema": "nsjt-generated-surface-clearance-1",
+  "status": "Blocked",
+  "triangle_count": 60016,
+  "unresolved": []
+}

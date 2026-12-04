@@ -1,0 +1,41 @@
+{
+  "authored_level_lua_members": [
+    "levels/not_so_japan_toge/mainLevel.lua"
+  ],
+  "conclusion": "Original bigmap/exported hidden toggles are not part of this current log-only controller. Disabled soko/mountain05 have no inspected map-code activation and receive no active-support credit.",
+  "current_controller": "levels/not_so_japan_toge/mainLevel.lua",
+  "current_controller_sha256": "07cafc40377c0fef322d207d5214de5894be7b1ec3f3ea28b8353296626f449f",
+  "current_read_only_map_controller_reviewed": true,
+  "engine_global_or_future_controller_activation": "Unknown; no native session or installation change",
+  "original_controller_executed_by_current_world": false,
+  "original_controller_member": "levels/gameproject_akina_day_dry/mainlevel.lua",
+  "original_controller_sha256": "fd0f06848baa216aa3b9fea8d617cebad7dc9389af4720c307738eb2a421ddf9",
+  "original_group_visibility_excerpt": [
+    {
+      "line": 127,
+      "text": "object.hidden = hidden"
+    },
+    {
+      "line": 130,
+      "text": "setHiddenRec(object:at(i), hidden)"
+    },
+    {
+      "line": 1057,
+      "text": "hideGroup(\"exported\", true)"
+    },
+    {
+      "line": 1058,
+      "text": "hideGroup(\"bigmap\", false)"
+    },
+    {
+      "line": 1062,
+      "text": "hideGroup(\"exported\", false)"
+    },
+    {
+      "line": 1063,
+      "text": "hideGroup(\"bigmap\", true)"
+    }
+  ],
+  "schema": "nsjt-p40r5-focused-source-activation/1",
+  "unexpected_mutation_or_import_calls": []
+}

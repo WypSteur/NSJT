@@ -1,0 +1,1106 @@
+{
+  "code_sha256": "e5dae7e8b013efbf28b74accad2a770cc12e3d2e5267f993b5cf2a49130378a9",
+  "config": {
+    "far_error_m": 2.0,
+    "maximum_passes": 3,
+    "maximum_triangles": 600000,
+    "middle_band_m": 500.0,
+    "middle_error_m": 0.5,
+    "near_band_m": 80.0,
+    "near_error_m": 0.1
+  },
+  "history": [
+    {
+      "bands": {
+        "road_80to500m": {
+          "maximum_error_m": 22.869008163606736,
+          "over_tolerance": 11581,
+          "samples": 397524
+        },
+        "road_ge500m": {
+          "maximum_error_m": 28.609944766432704,
+          "over_tolerance": 18469,
+          "samples": 902246
+        },
+        "road_lt80m": {
+          "maximum_error_m": 14.601218331408063,
+          "over_tolerance": 6370,
+          "samples": 610546
+        },
+        "source_lt20m": {
+          "maximum_error_m": 28.609944766432704,
+          "over_tolerance": 36414,
+          "samples": 975218
+        }
+      },
+      "excluded_role_counts": {
+        "1": 12510,
+        "2": 3297
+      },
+      "excluded_roles": "Not accepted by this test; explicit construction and intersection controls required",
+      "iteration": 0,
+      "locked_interface_splits": 57,
+      "maximum_error_m": 28.609944766432704,
+      "ordinary_triangles": 477579,
+      "over_tolerance": 36420,
+      "samples": 1910316,
+      "split_edges": 7617,
+      "triangles": 493386,
+      "worst": [
+        {
+          "actual_z": 772.4324252022137,
+          "error_m": 28.609944766432704,
+          "intended_z": 743.822480435781,
+          "tolerance_m": 0.1,
+          "triangle": 40425,
+          "world_xy": [
+            -8465.977784209896,
+            2300.8778746744792
+          ]
+        },
+        {
+          "actual_z": 773.48660181706,
+          "error_m": 26.468580280575566,
+          "intended_z": 747.0180215364844,
+          "tolerance_m": 0.1,
+          "triangle": 40427,
+          "world_xy": [
+            -8465.975022147397,
+            2300.876657836979
+          ]
+        },
+        {
+          "actual_z": 881.4249641400733,
+          "error_m": 25.99328760825631,
+          "intended_z": 907.4182517483296,
+          "tolerance_m": 0.1,
+          "triangle": 25609,
+          "world_xy": [
+            -8638.12525813229,
+            1551.7004398072916
+          ]
+        },
+        {
+          "actual_z": 894.3707933060981,
+          "error_m": 25.97451258097533,
+          "intended_z": 868.3962807251228,
+          "tolerance_m": 0.1,
+          "triangle": 25592,
+          "world_xy": [
+            -8638.106331044271,
+            1551.6943406005205
+          ]
+        },
+        {
+          "actual_z": 894.3715159311747,
+          "error_m": 25.97428402499554,
+          "intended_z": 868.3972319061792,
+          "tolerance_m": 0.1,
+          "triangle": 25593,
+          "world_xy": [
+            -8638.114337055207,
+            1551.6969210020834
+          ]
+        },
+        {
+          "actual_z": 894.4441228019144,
+          "error_m": 25.881865522455996,
+          "intended_z": 868.5622572794584,
+          "tolerance_m": 0.1,
+          "triangle": 25612,
+          "world_xy": [
+            -8638.10707023177,
+            1551.694575409896
+          ]
+        },
+        {
+          "actual_z": 894.4816343905435,
+          "error_m": 25.7786795253935,
+          "intended_z": 868.70295486515,
+          "tolerance_m": 0.1,
+          "triangle": 25689,
+          "world_xy": [
+            -8638.115076242706,
+            1551.6971558114583
+          ]
+        },
+        {
+          "actual_z": 881.8872882282375,
+          "error_m": 25.529090432553858,
+          "intended_z": 907.4163786607913,
+          "tolerance_m": 0.1,
+          "triangle": 25641,
+          "world_xy": [
+            -8638.117991308854,
+            1551.698094215104
+          ]
+        },
+        {
+          "actual_z": 882.1143876677302,
+          "error_m": 25.303817426832325,
+          "intended_z": 907.4182050945625,
+          "tolerance_m": 0.1,
+          "triangle": 25660,
+          "world_xy": [
+            -8638.12599731979,
+            1551.7006746166664
+          ]
+        },
+        {
+          "actual_z": 895.0598206537633,
+          "error_m": 24.76812849636042,
+          "intended_z": 870.2916921574028,
+          "tolerance_m": 0.1,
+          "triangle": 25647,
+          "world_xy": [
+            -8638.10780941927,
+            1551.694810219271
+          ]
+        },
+        {
+          "actual_z": 895.2473217299874,
+          "error_m": 24.407418208531567,
+          "intended_z": 870.8399035214559,
+          "tolerance_m": 0.1,
+          "triangle": 25648,
+          "world_xy": [
+            -8638.115815430208,
+            1551.6973906208332
+          ]
+        },
+        {
+          "actual_z": 884.380158798062,
+          "error_m": 23.037359449128644,
+          "intended_z": 907.4175182471906,
+          "tolerance_m": 0.1,
+          "triangle": 25877,
+          "world_xy": [
+            -8638.118730496353,
+            1551.6983290244789
+          ]
+        },
+        {
+          "actual_z": 675.2538735293523,
+          "error_m": 22.869008163606736,
+          "intended_z": 652.3848653657456,
+          "tolerance_m": 0.1,
+          "triangle": 102591,
+          "world_xy": [
+            -7439.582652328646,
+            2147.4224555692704
+          ]
+        },
+        {
+          "actual_z": 774.3720993054353,
+          "error_m": 22.750385373927543,
+          "intended_z": 751.6217139315078,
+          "tolerance_m": 0.1,
+          "triangle": 40433,
+          "world_xy": [
+            -8465.972260084896,
+            2300.875440999479
+          ]
+        },
+        {
+          "actual_z": 799.2275059490898,
+          "error_m": 22.698368917583593,
+          "intended_z": 776.5291370315063,
+          "tolerance_m": 0.1,
+          "triangle": 28528,
+          "world_xy": [
+            -8526.79847721354,
+            2070.7535475124996
+          ]
+        },
+        {
+          "actual_z": 799.2284009411193,
+          "error_m": 22.542563818617964,
+          "intended_z": 776.6858371225013,
+          "tolerance_m": 0.1,
+          "triangle": 28529,
+          "world_xy": [
+            -8526.812280347915,
+            2070.753599239062
+          ]
+        },
+        {
+          "actual_z": 673.905698715165,
+          "error_m": 22.53722145422182,
+          "intended_z": 651.3684772609432,
+          "tolerance_m": 0.1,
+          "triangle": 102598,
+          "world_xy": [
+            -7439.584884134375,
+            2147.422038282812
+          ]
+        },
+        {
+          "actual_z": 673.905698715165,
+          "error_m": 22.53722145422182,
+          "intended_z": 651.3684772609432,
+          "tolerance_m": 0.1,
+          "triangle": 102591,
+          "world_xy": [
+            -7439.584884134375,
+            2147.422038282812
+          ]
+        },
+        {
+          "actual_z": 782.1200488169376,
+          "error_m": 22.45517155297796,
+          "intended_z": 759.6648772639596,
+          "tolerance_m": 0.1,
+          "triangle": 48237,
+          "world_xy": [
+            -8385.601987625521,
+            2193.5185886671875
+          ]
+        },
+        {
+          "actual_z": 885.0670167962957,
+          "error_m": 22.35132628433894,
+          "intended_z": 907.4183430806346,
+          "tolerance_m": 0.1,
+          "triangle": 25707,
+          "world_xy": [
+            -8638.12673650729,
+            1551.7009094260418
+          ]
+        }
+      ]
+    },
+    {
+      "bands": {
+        "road_80to500m": {
+          "maximum_error_m": 22.53722145422182,
+          "over_tolerance": 14900,
+          "samples": 416616
+        },
+        "road_ge500m": {
+          "maximum_error_m": 26.90848585158915,
+          "over_tolerance": 22340,
+          "samples": 932870
+        },
+        "road_lt80m": {
+          "maximum_error_m": 16.009082084360216,
+          "over_tolerance": 6421,
+          "samples": 621538
+        },
+        "source_lt20m": {
+          "maximum_error_m": 26.90848585158915,
+          "over_tolerance": 43658,
+          "samples": 1035642
+        }
+      },
+      "excluded_role_counts": {
+        "1": 12510,
+        "2": 3297
+      },
+      "excluded_roles": "Not accepted by this test; explicit construction and intersection controls required",
+      "iteration": 1,
+      "locked_interface_splits": 118,
+      "maximum_error_m": 26.90848585158915,
+      "ordinary_triangles": 492756,
+      "over_tolerance": 43661,
+      "samples": 1971024,
+      "split_edges": 11889,
+      "triangles": 508563,
+      "worst": [
+        {
+          "actual_z": 801.8870398792357,
+          "error_m": 26.90848585158915,
+          "intended_z": 774.9785540276465,
+          "tolerance_m": 0.1,
+          "triangle": 33393,
+          "world_xy": [
+            -8515.880825952083,
+            2121.3027475700524
+          ]
+        },
+        {
+          "actual_z": 881.3706243322114,
+          "error_m": 26.04708616337905,
+          "intended_z": 907.4177104955904,
+          "tolerance_m": 0.1,
+          "triangle": 27398,
+          "world_xy": [
+            -8638.118463258592,
+            1551.6982503377603
+          ]
+        },
+        {
+          "actual_z": 894.3715970313732,
+          "error_m": 25.92953005579909,
+          "intended_z": 868.4420669755741,
+          "tolerance_m": 0.1,
+          "triangle": 27385,
+          "world_xy": [
+            -8638.115548192449,
+            1551.6973119341146
+          ]
+        },
+        {
+          "actual_z": 894.4449123768601,
+          "error_m": 25.836433365195262,
+          "intended_z": 868.6084790116648,
+          "tolerance_m": 0.1,
+          "triangle": 27415,
+          "world_xy": [
+            -8638.116287379946,
+            1551.6975467434895
+          ]
+        },
+        {
+          "actual_z": 881.7555544902506,
+          "error_m": 25.66207707592514,
+          "intended_z": 907.4176315661757,
+          "tolerance_m": 0.1,
+          "triangle": 27454,
+          "world_xy": [
+            -8638.119202446092,
+            1551.6984851471352
+          ]
+        },
+        {
+          "actual_z": 766.742195377391,
+          "error_m": 25.471401099015452,
+          "intended_z": 741.2707942783755,
+          "tolerance_m": 0.1,
+          "triangle": 45514,
+          "world_xy": [
+            -8465.974253061197,
+            2300.878946230989
+          ]
+        },
+        {
+          "actual_z": 799.0859598188536,
+          "error_m": 25.211121728157877,
+          "intended_z": 773.8748380906957,
+          "tolerance_m": 0.1,
+          "triangle": 33393,
+          "world_xy": [
+            -8515.879223075,
+            2121.2999894628906
+          ]
+        },
+        {
+          "actual_z": 799.1149006890901,
+          "error_m": 25.121428958864044,
+          "intended_z": 773.993471730226,
+          "tolerance_m": 0.1,
+          "triangle": 35141,
+          "world_xy": [
+            -8516.649446324998,
+            2119.4857850371095
+          ]
+        },
+        {
+          "actual_z": 895.0605468645963,
+          "error_m": 24.74069794250977,
+          "intended_z": 870.3198489220865,
+          "tolerance_m": 0.1,
+          "triangle": 27460,
+          "world_xy": [
+            -8638.117026567446,
+            1551.6977815528644
+          ]
+        },
+        {
+          "actual_z": 799.0859598188536,
+          "error_m": 24.107218804546733,
+          "intended_z": 774.9787410143068,
+          "tolerance_m": 0.1,
+          "triangle": 33393,
+          "world_xy": [
+            -8515.883143578125,
+            2121.3005553550784
+          ]
+        },
+        {
+          "actual_z": 799.0859598188536,
+          "error_m": 24.107218804546733,
+          "intended_z": 774.9787410143068,
+          "tolerance_m": 0.1,
+          "triangle": 33392,
+          "world_xy": [
+            -8515.883143578125,
+            2121.3005553550784
+          ]
+        },
+        {
+          "actual_z": 883.8268165565573,
+          "error_m": 23.59086358251659,
+          "intended_z": 907.4176801390739,
+          "tolerance_m": 0.1,
+          "triangle": 27744,
+          "world_xy": [
+            -8638.119941633593,
+            1551.6987199565103
+          ]
+        },
+        {
+          "actual_z": 768.9238662085381,
+          "error_m": 23.458141726250915,
+          "intended_z": 745.4657244822872,
+          "tolerance_m": 0.1,
+          "triangle": 45520,
+          "world_xy": [
+            -8465.971030654948,
+            2300.877526587239
+          ]
+        },
+        {
+          "actual_z": 799.2271305451171,
+          "error_m": 22.634538874203145,
+          "intended_z": 776.592591670914,
+          "tolerance_m": 0.1,
+          "triangle": 30652,
+          "world_xy": [
+            -8526.801596801562,
+            2070.7784161484374
+          ]
+        },
+        {
+          "actual_z": 673.905698715165,
+          "error_m": 22.53722145422182,
+          "intended_z": 651.3684772609432,
+          "tolerance_m": 0.1,
+          "triangle": 114076,
+          "world_xy": [
+            -7439.584884134375,
+            2147.422038282812
+          ]
+        },
+        {
+          "actual_z": 673.905698715165,
+          "error_m": 22.53722145422182,
+          "intended_z": 651.3684772609432,
+          "tolerance_m": 0.1,
+          "triangle": 114090,
+          "world_xy": [
+            -7439.584884134375,
+            2147.422038282812
+          ]
+        },
+        {
+          "actual_z": 885.0662411910444,
+          "error_m": 22.20531666807028,
+          "intended_z": 907.2715578591146,
+          "tolerance_m": 0.1,
+          "triangle": 27533,
+          "world_xy": [
+            -8638.117519359113,
+            1551.6979380924477
+          ]
+        },
+        {
+          "actual_z": 762.008736477001,
+          "error_m": 22.068497856687372,
+          "intended_z": 739.9402386203136,
+          "tolerance_m": 0.1,
+          "triangle": 40457,
+          "world_xy": [
+            -8481.643789917709,
+            2306.051441834375
+          ]
+        },
+        {
+          "actual_z": 660.587664678517,
+          "error_m": 22.053205419892493,
+          "intended_z": 638.5344592586245,
+          "tolerance_m": 0.1,
+          "triangle": 89072,
+          "world_xy": [
+            -7647.860924961198,
+            2054.1279410507814
+          ]
+        },
+        {
+          "actual_z": 771.5315376561284,
+          "error_m": 21.921354854398487,
+          "intended_z": 793.4528925105269,
+          "tolerance_m": 0.1,
+          "triangle": 54930,
+          "world_xy": [
+            -8385.600184984896,
+            2193.5230414710936
+          ]
+        }
+      ]
+    },
+    {
+      "bands": {
+        "road_80to500m": {
+          "maximum_error_m": 24.25822568578974,
+          "over_tolerance": 20642,
+          "samples": 449668
+        },
+        "road_ge500m": {
+          "maximum_error_m": 29.412975349517637,
+          "over_tolerance": 25333,
+          "samples": 979942
+        },
+        "road_lt80m": {
+          "maximum_error_m": 17.60998904934388,
+          "over_tolerance": 5940,
+          "samples": 636054
+        },
+        "source_lt20m": {
+          "maximum_error_m": 29.412975349517637,
+          "over_tolerance": 51909,
+          "samples": 1130073
+        }
+      },
+      "excluded_role_counts": {
+        "1": 12510,
+        "2": 3304
+      },
+      "excluded_roles": "Not accepted by this test; explicit construction and intersection controls required",
+      "iteration": 2,
+      "locked_interface_splits": 171,
+      "maximum_error_m": 29.412975349517637,
+      "ordinary_triangles": 516416,
+      "over_tolerance": 51915,
+      "samples": 2065664,
+      "split_edges": 15262,
+      "triangles": 532230,
+      "worst": [
+        {
+          "actual_z": 803.2875799094268,
+          "error_m": 29.412975349517637,
+          "intended_z": 773.8746045599091,
+          "tolerance_m": 0.1,
+          "triangle": 37055,
+          "world_xy": [
+            -8515.8777068875,
+            2121.303560731445
+          ]
+        },
+        {
+          "actual_z": 881.3858128820899,
+          "error_m": 26.03214235430096,
+          "intended_z": 907.4179552363909,
+          "tolerance_m": 0.1,
+          "triangle": 30109,
+          "world_xy": [
+            -8638.121008730988,
+            1551.6990713367186
+          ]
+        },
+        {
+          "actual_z": 894.3783306886585,
+          "error_m": 25.97914820868425,
+          "intended_z": 868.3991824799742,
+          "tolerance_m": 0.1,
+          "triangle": 30118,
+          "world_xy": [
+            -8638.115189019662,
+            1551.6971947378906
+          ]
+        },
+        {
+          "actual_z": 894.4069857586602,
+          "error_m": 25.955689651112152,
+          "intended_z": 868.451296107548,
+          "tolerance_m": 0.1,
+          "triangle": 30129,
+          "world_xy": [
+            -8638.116646552733,
+            1551.6976639397135
+          ]
+        },
+        {
+          "actual_z": 881.7066645691544,
+          "error_m": 25.711200150747572,
+          "intended_z": 907.417864719902,
+          "tolerance_m": 0.1,
+          "triangle": 30179,
+          "world_xy": [
+            -8638.121747918489,
+            1551.6993061460937
+          ]
+        },
+        {
+          "actual_z": 894.5945261092139,
+          "error_m": 25.60808772643975,
+          "intended_z": 868.9864383827742,
+          "tolerance_m": 0.1,
+          "triangle": 30198,
+          "world_xy": [
+            -8638.11592820716,
+            1551.6974295472655
+          ]
+        },
+        {
+          "actual_z": 802.0645065571821,
+          "error_m": 25.5384655076773,
+          "intended_z": 776.5260410495048,
+          "tolerance_m": 0.1,
+          "triangle": 33794,
+          "world_xy": [
+            -8526.794285701562,
+            2070.765960277734
+          ]
+        },
+        {
+          "actual_z": 894.7101013024791,
+          "error_m": 25.415838140698725,
+          "intended_z": 869.2942631617803,
+          "tolerance_m": 0.1,
+          "triangle": 30184,
+          "world_xy": [
+            -8638.117385740234,
+            1551.6978987490884
+          ]
+        },
+        {
+          "actual_z": 799.1149006890901,
+          "error_m": 25.121428958864044,
+          "intended_z": 773.993471730226,
+          "tolerance_m": 0.1,
+          "triangle": 39689,
+          "world_xy": [
+            -8516.649446324998,
+            2119.4857850371095
+          ]
+        },
+        {
+          "actual_z": 838.1201439308252,
+          "error_m": 24.92029959851709,
+          "intended_z": 813.1998443323081,
+          "tolerance_m": 0.1,
+          "triangle": 28493,
+          "world_xy": [
+            -8598.792444483073,
+            1833.9438416158853
+          ]
+        },
+        {
+          "actual_z": 799.0859598188536,
+          "error_m": 24.87628117742088,
+          "intended_z": 774.2096786414327,
+          "tolerance_m": 0.1,
+          "triangle": 37054,
+          "world_xy": [
+            -8515.88183674375,
+            2121.300366724349
+          ]
+        },
+        {
+          "actual_z": 662.7937323392584,
+          "error_m": 24.25822568578974,
+          "intended_z": 638.5355066534687,
+          "tolerance_m": 0.1,
+          "triangle": 103525,
+          "world_xy": [
+            -7647.86359925612,
+            2054.1359409748698
+          ]
+        },
+        {
+          "actual_z": 799.0859598188536,
+          "error_m": 24.107218804546733,
+          "intended_z": 774.9787410143068,
+          "tolerance_m": 0.1,
+          "triangle": 37054,
+          "world_xy": [
+            -8515.883143578125,
+            2121.3005553550784
+          ]
+        },
+        {
+          "actual_z": 799.0859598188536,
+          "error_m": 24.107218804546733,
+          "intended_z": 774.9787410143068,
+          "tolerance_m": 0.1,
+          "triangle": 37052,
+          "world_xy": [
+            -8515.883143578125,
+            2121.3005553550784
+          ]
+        },
+        {
+          "actual_z": 883.4901171480075,
+          "error_m": 23.927785394339367,
+          "intended_z": 907.4179025423468,
+          "tolerance_m": 0.1,
+          "triangle": 30566,
+          "world_xy": [
+            -8638.12248710599,
+            1551.6995409554686
+          ]
+        },
+        {
+          "actual_z": 895.7310780773108,
+          "error_m": 23.654576418034253,
+          "intended_z": 872.0765016592766,
+          "tolerance_m": 0.1,
+          "triangle": 30570,
+          "world_xy": [
+            -8638.116667394659,
+            1551.6976643566406
+          ]
+        },
+        {
+          "actual_z": 804.6881199396179,
+          "error_m": 23.633413891353484,
+          "intended_z": 781.0547060482644,
+          "tolerance_m": 0.1,
+          "triangle": 37055,
+          "world_xy": [
+            -8515.879815160417,
+            2121.305128415755
+          ]
+        },
+        {
+          "actual_z": 783.1180660031443,
+          "error_m": 23.561125491735538,
+          "intended_z": 759.5569405114088,
+          "tolerance_m": 0.1,
+          "triangle": 59355,
+          "world_xy": [
+            -8391.267576666407,
+            2180.971559803906
+          ]
+        },
+        {
+          "actual_z": 763.1196482720959,
+          "error_m": 23.32997399194312,
+          "intended_z": 739.7896742801528,
+          "tolerance_m": 0.1,
+          "triangle": 47743,
+          "world_xy": [
+            -8481.647746337108,
+            2306.0553761007814
+          ]
+        },
+        {
+          "actual_z": 764.230635779652,
+          "error_m": 23.282277134718356,
+          "intended_z": 740.9483586449336,
+          "tolerance_m": 0.1,
+          "triangle": 47743,
+          "world_xy": [
+            -8481.650096159634,
+            2306.053523633854
+          ]
+        }
+      ]
+    },
+    {
+      "bands": {
+        "road_80to500m": {
+          "maximum_error_m": 26.672840557704035,
+          "over_tolerance": 27040,
+          "samples": 498620
+        },
+        "road_ge500m": {
+          "maximum_error_m": 29.412975349517637,
+          "over_tolerance": 26540,
+          "samples": 1038574
+        },
+        "road_lt80m": {
+          "maximum_error_m": 19.043091615934713,
+          "over_tolerance": 6573,
+          "samples": 649882
+        },
+        "source_lt20m": {
+          "maximum_error_m": 29.412975349517637,
+          "over_tolerance": 60151,
+          "samples": 1251298
+        }
+      },
+      "excluded_role_counts": {
+        "1": 12510,
+        "2": 3304
+      },
+      "excluded_roles": "Not accepted by this test; explicit construction and intersection controls required",
+      "iteration": 3,
+      "maximum_error_m": 29.412975349517637,
+      "ordinary_triangles": 546769,
+      "over_tolerance": 60153,
+      "samples": 2187076,
+      "triangles": 562583,
+      "worst": [
+        {
+          "actual_z": 803.2875799094268,
+          "error_m": 29.412975349517637,
+          "intended_z": 773.8746045599091,
+          "tolerance_m": 0.1,
+          "triangle": 41839,
+          "world_xy": [
+            -8515.8777068875,
+            2121.303560731445
+          ]
+        },
+        {
+          "actual_z": 803.3020390463539,
+          "error_m": 29.308333785341347,
+          "intended_z": 773.9937052610126,
+          "tolerance_m": 0.1,
+          "triangle": 45649,
+          "world_xy": [
+            -8516.6509625125,
+            2119.482213768555
+          ]
+        },
+        {
+          "actual_z": 671.6652462875004,
+          "error_m": 26.672840557704035,
+          "intended_z": 644.9924057297964,
+          "tolerance_m": 0.1,
+          "triangle": 86989,
+          "world_xy": [
+            -7681.597730724805,
+            2154.601092127735
+          ]
+        },
+        {
+          "actual_z": 671.7098074724827,
+          "error_m": 26.473860738591952,
+          "intended_z": 645.2359467338907,
+          "tolerance_m": 0.1,
+          "triangle": 90724,
+          "world_xy": [
+            -7686.292026535937,
+            2159.3461271449223
+          ]
+        },
+        {
+          "actual_z": 668.0154946542134,
+          "error_m": 26.45093132920033,
+          "intended_z": 641.5645633250131,
+          "tolerance_m": 0.1,
+          "triangle": 102901,
+          "world_xy": [
+            -7582.006297228516,
+            2041.137374057617
+          ]
+        },
+        {
+          "actual_z": 881.3971563948977,
+          "error_m": 26.020647270021072,
+          "intended_z": 907.4178036649188,
+          "tolerance_m": 0.1,
+          "triangle": 33353,
+          "world_xy": [
+            -8638.11943321048,
+            1551.6985631042317
+          ]
+        },
+        {
+          "actual_z": 881.4256538577009,
+          "error_m": 25.99192181901128,
+          "intended_z": 907.4175756767122,
+          "tolerance_m": 0.1,
+          "triangle": 33373,
+          "world_xy": [
+            -8638.118283672198,
+            1551.6981917396486
+          ]
+        },
+        {
+          "actual_z": 881.4259364566088,
+          "error_m": 25.991187437596523,
+          "intended_z": 907.4171238942054,
+          "tolerance_m": 0.1,
+          "triangle": 33427,
+          "world_xy": [
+            -8638.117919288932,
+            1551.6980744391929
+          ]
+        },
+        {
+          "actual_z": 894.3831847118742,
+          "error_m": 25.985793435096525,
+          "intended_z": 868.3973912767776,
+          "tolerance_m": 0.1,
+          "triangle": 33323,
+          "world_xy": [
+            -8638.115671390364,
+            1551.6973510690102
+          ]
+        },
+        {
+          "actual_z": 894.434526993964,
+          "error_m": 25.951761927407006,
+          "intended_z": 868.482765066557,
+          "tolerance_m": 0.1,
+          "triangle": 33386,
+          "world_xy": [
+            -8638.117375319269,
+            1551.697898540625
+          ]
+        },
+        {
+          "actual_z": 894.4346443289064,
+          "error_m": 25.91391701112184,
+          "intended_z": 868.5207273177846,
+          "tolerance_m": 0.1,
+          "triangle": 33404,
+          "world_xy": [
+            -8638.117134133918,
+            1551.697820375065
+          ]
+        },
+        {
+          "actual_z": 894.5165622684086,
+          "error_m": 25.786097819671795,
+          "intended_z": 868.7304644487368,
+          "tolerance_m": 0.1,
+          "triangle": 33576,
+          "world_xy": [
+            -8638.116410577864,
+            1551.6975858783853
+          ]
+        },
+        {
+          "actual_z": 881.7062871768591,
+          "error_m": 25.707620343787426,
+          "intended_z": 907.4139075206465,
+          "tolerance_m": 0.1,
+          "triangle": 33442,
+          "world_xy": [
+            -8638.117806511978,
+            1551.6980355127605
+          ]
+        },
+        {
+          "actual_z": 674.2821690649637,
+          "error_m": 25.677329586364635,
+          "intended_z": 648.604839478599,
+          "tolerance_m": 0.1,
+          "triangle": 159171,
+          "world_xy": [
+            -7439.605807313086,
+            2147.4181303537107
+          ]
+        },
+        {
+          "actual_z": 881.7647556518132,
+          "error_m": 25.652962353450675,
+          "intended_z": 907.4177180052639,
+          "tolerance_m": 0.1,
+          "triangle": 33466,
+          "world_xy": [
+            -8638.120172397981,
+            1551.6987979136065
+          ]
+        },
+        {
+          "actual_z": 881.8003333511446,
+          "error_m": 25.55102548840466,
+          "intended_z": 907.3513588395492,
+          "tolerance_m": 0.1,
+          "triangle": 33470,
+          "world_xy": [
+            -8638.117565326627,
+            1551.6979573472006
+          ]
+        },
+        {
+          "actual_z": 802.0645065571821,
+          "error_m": 25.5384655076773,
+          "intended_z": 776.5260410495048,
+          "tolerance_m": 0.1,
+          "triangle": 37564,
+          "world_xy": [
+            -8526.794285701562,
+            2070.765960277734
+          ]
+        },
+        {
+          "actual_z": 881.9618912305314,
+          "error_m": 25.455605760941694,
+          "intended_z": 907.4174969914731,
+          "tolerance_m": 0.1,
+          "triangle": 33463,
+          "world_xy": [
+            -8638.118658476431,
+            1551.6983092485677
+          ]
+        },
+        {
+          "actual_z": 882.0014955024575,
+          "error_m": 25.41609242286279,
+          "intended_z": 907.4175879253203,
+          "tolerance_m": 0.1,
+          "triangle": 33450,
+          "world_xy": [
+            -8638.119022859699,
+            1551.6984265490235
+          ]
+        },
+        {
+          "actual_z": 663.8967661696292,
+          "error_m": 25.358467834657745,
+          "intended_z": 638.5382983349715,
+          "tolerance_m": 0.1,
+          "triangle": 122216,
+          "world_xy": [
+            -7647.864936403581,
+            2054.139940936914
+          ]
+        }
+      ]
+    }
+  ],
+  "input_geometry_sha256": "6bc08af8b7835ebcf0592ee3660ae340a652c4000953215de5dba6d6000c696e",
+  "ordinary_error_gate": "Blocked",
+  "output_sha256": "235b755d33ac74e4bb4821470ecefe9a1b97dc976e0db8a71fe9ab057ee7629d",
+  "reference": {
+    "config": {
+      "allow_multisurface_engineering_seed": true,
+      "boundary_spacing_m": 16.0,
+      "chunk_size_m": 512.0,
+      "close_previous_construction_moat_m": 0.081,
+      "design_dem_manifest": "D:/NotSoJapanToge_Geodata/p40r/dem_extension01/manifest.json",
+      "design_dem_path": "D:/NotSoJapanToge_Geodata/p40r/dem_extension01/dem_extended.tif",
+      "design_dem_smoothing_projected_m": 60.0,
+      "far_error_m": 2.0,
+      "far_spacing_m": 96.0,
+      "maximum_refinement_passes": 6,
+      "maximum_triangles": 600000,
+      "middle_band_m": 500.0,
+      "middle_error_m": 0.5,
+      "middle_spacing_m": 32.0,
+      "near_band_m": 80.0,
+      "near_error_m": 0.1,
+      "near_spacing_m": 16.0,
+      "reference_relief_factor": 0.3,
+      "road_adaptation_m": 100.0,
+      "schema": "nsjt-p40r-terrain-config/1",
+      "seed": 4001,
+      "source_adaptation_m": 240.0
+    },
+    "constraints_sha256": "9a999d552ffbf918c1e14dccb34a8c86ec83946f8f93e96f2bdf18d6e846f591",
+    "design_dem_sha256": "5741f9f038dcb72a964945c427701e39b9fae0ddb041177f360f140d7fadc30e",
+    "geodata_factory_current_sha256": "0791648712e84715a0b6b824a9a85be60fe0ac44b4c5a1da1d341e84a181449f",
+    "geodata_factory_embedded_build_sha256": null,
+    "height_function_dependencies_fully_embedded": false,
+    "height_function_dependencies_verified": true,
+    "height_function_version_status": "Matched generating code",
+    "mapping_sha256": "b9852c2f7e2609d661d4ee95cbe1e386260db83082497ed97306c13b0aa9fee9",
+    "mesh_compiler_sha256": "114ea8edca0ee98a6e076379e333c258243895797ed57eb362943320c6cd4130",
+    "minimum_saved_jacobian": 0.26094589754759595,
+    "policy": "Saved successor positive mapping plus current declared ReconstructedField; no extrapolation outside verified map",
+    "supplementary_dependency_policy": "If factory build-time pin is absent, retain separate before/after code receipt; do not rewrite frozen manifest",
+    "supplementary_dependency_receipt": {
+      "hashes": {
+        "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\configs\\p40r_terrain_smooth.json": "a8d0b1cc419093e2ab7f658bce5f6947d96f4d37493a0bbfd0dcf5d09854c4c8",
+        "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40_mapping.py": "a72a1c52ca2427a251278538eeda59046f73f499e1bce7748acc563e40a2d14c",
+        "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40_terrain.py": "13a907ff81c66b89fd798c1342321cf09a06486c6fc7ed14d6bf412b882c066b",
+        "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r_geodata.py": "0791648712e84715a0b6b824a9a85be60fe0ac44b4c5a1da1d341e84a181449f",
+        "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r_terrain.py": "114ea8edca0ee98a6e076379e333c258243895797ed57eb362943320c6cd4130"
+      },
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r\\seed05_code_receipt_during_build.json",
+      "sha256": "58de30b4c4db59df96e9a701f56c6b3c6ffbf900c12be66c41c261f3559e3b39",
+      "status": "Current dependency files match saved during-build receipt; not a pre-build snapshot",
+      "timing": "During seed05 computation; not falsely labelled preflight snapshot"
+    },
+    "terrain_generator_sha256": "114ea8edca0ee98a6e076379e333c258243895797ed57eb362943320c6cd4130"
+  },
+  "roles_changed": false,
+  "schema": "nsjt-p40r2-domain-refinement/1",
+  "whole_world_gate": "Requires all separate 3D, source, road, topology and dependency gates"
+}

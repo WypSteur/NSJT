@@ -1,0 +1,3678 @@
+{
+  "active_consumers": [
+    "p24_akina_592a4ef864f355e82a58",
+    "p24_akina_7addbe3d38b4a39c1114"
+  ],
+  "arrangement": {
+    "cells": 381,
+    "coverage_difference_m2": 0.0,
+    "normalization_area_change_m2": 0.0
+  },
+  "domain_area_m2": 4815.393077375499,
+  "fit": {
+    "candidate_passed": false,
+    "status": "Actual L2-infeasible fully fixed facets",
+    "witnesses": [
+      {
+        "face": 204,
+        "gradient_norm": 4.245291024880893
+      },
+      {
+        "face": 205,
+        "gradient_norm": 54351.60480270629
+      },
+      {
+        "face": 226,
+        "gradient_norm": 4.245291025318781
+      },
+      {
+        "face": 227,
+        "gradient_norm": 4.245291023882941
+      },
+      {
+        "face": 1175,
+        "gradient_norm": 4.205595692262708
+      },
+      {
+        "face": 1176,
+        "gradient_norm": 4.205595692262179
+      },
+      {
+        "face": 1177,
+        "gradient_norm": 4.463313145820517
+      },
+      {
+        "face": 1178,
+        "gradient_norm": 4.754182782888442
+      },
+      {
+        "face": 1179,
+        "gradient_norm": 4.7541827828840795
+      },
+      {
+        "face": 1180,
+        "gradient_norm": 5.382693949013031
+      },
+      {
+        "face": 1181,
+        "gradient_norm": 5.382693949014869
+      },
+      {
+        "face": 1182,
+        "gradient_norm": 5.085642027446051
+      },
+      {
+        "face": 1184,
+        "gradient_norm": 4.463313145819409
+      },
+      {
+        "face": 1185,
+        "gradient_norm": 5.382693949013031
+      },
+      {
+        "face": 1186,
+        "gradient_norm": 4.597122642145719
+      },
+      {
+        "face": 1187,
+        "gradient_norm": 3.974082681982178
+      },
+      {
+        "face": 1188,
+        "gradient_norm": 4.463313145820252
+      },
+      {
+        "face": 1189,
+        "gradient_norm": 4.754716386534528
+      },
+      {
+        "face": 1190,
+        "gradient_norm": 4.150430585857268
+      },
+      {
+        "face": 1191,
+        "gradient_norm": 4.754716386523888
+      },
+      {
+        "face": 1192,
+        "gradient_norm": 4.206545464764778
+      },
+      {
+        "face": 1193,
+        "gradient_norm": 4.754182782886689
+      },
+      {
+        "face": 1194,
+        "gradient_norm": 4.206545464746455
+      },
+      {
+        "face": 1195,
+        "gradient_norm": 4.345066091797457
+      },
+      {
+        "face": 1209,
+        "gradient_norm": 5.382693949012953
+      },
+      {
+        "face": 1210,
+        "gradient_norm": 5.845127443561528
+      },
+      {
+        "face": 1211,
+        "gradient_norm": 6.267560295135621
+      },
+      {
+        "face": 1212,
+        "gradient_norm": 6.590095568805704
+      },
+      {
+        "face": 1213,
+        "gradient_norm": 6.5900955688066745
+      },
+      {
+        "face": 1214,
+        "gradient_norm": 7.550093233446361
+      },
+      {
+        "face": 1215,
+        "gradient_norm": 7.544047966773118
+      },
+      {
+        "face": 1221,
+        "gradient_norm": 5.382693949013279
+      },
+      {
+        "face": 1222,
+        "gradient_norm": 6.590095568809854
+      },
+      {
+        "face": 1223,
+        "gradient_norm": 6.5900955688066345
+      },
+      {
+        "face": 1224,
+        "gradient_norm": 7.081167071890434
+      },
+      {
+        "face": 1227,
+        "gradient_norm": 5.553506913363964
+      },
+      {
+        "face": 1228,
+        "gradient_norm": 6.5900955688048475
+      },
+      {
+        "face": 1231,
+        "gradient_norm": 5.846518171849809
+      },
+      {
+        "face": 1232,
+        "gradient_norm": 6.590095568810031
+      },
+      {
+        "face": 1233,
+        "gradient_norm": 2382.8038405985512
+      },
+      {
+        "face": 1235,
+        "gradient_norm": 5.846518171824183
+      },
+      {
+        "face": 1236,
+        "gradient_norm": 8.18349928547931
+      },
+      {
+        "face": 1238,
+        "gradient_norm": 5.845127443558965
+      },
+      {
+        "face": 1239,
+        "gradient_norm": 7.5440479667157785
+      },
+      {
+        "face": 1241,
+        "gradient_norm": 5.845127443559423
+      },
+      {
+        "face": 1242,
+        "gradient_norm": 6.590095568803413
+      },
+      {
+        "face": 1244,
+        "gradient_norm": 6.590095568802586
+      },
+      {
+        "face": 1245,
+        "gradient_norm": 6.590095568806232
+      }
+    ]
+  },
+  "history": [
+    {
+      "bad_boundary": 0,
+      "iteration": 0,
+      "selected": 23432
+    }
+  ],
+  "release_input": "D:\\NotSoJapanToge_Geodata\\p40r6\\interfaces08\\path_release_faces.npy",
+  "released_fixed_facet_incident_faces": 1,
+  "source_controls": [
+    {
+      "point": 0,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        71
+      ],
+      "z": 668.0028
+    },
+    {
+      "point": 3,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        71
+      ],
+      "z": 668.0028
+    },
+    {
+      "point": 4,
+      "source": [
+        "p24_akina_7addbe3d38b4a39c1114",
+        84
+      ],
+      "z": 668.0063270598157
+    },
+    {
+      "point": 5,
+      "source": [
+        "p24_akina_7addbe3d38b4a39c1114",
+        84
+      ],
+      "z": 668.0066999049238
+    },
+    {
+      "point": 7,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        71
+      ],
+      "z": 668.0028
+    },
+    {
+      "point": 8,
+      "source": [
+        "p24_akina_7addbe3d38b4a39c1114",
+        83
+      ],
+      "z": 668.0061
+    },
+    {
+      "point": 9,
+      "source": [
+        "p24_akina_7addbe3d38b4a39c1114",
+        83
+      ],
+      "z": 668.0057804361016
+    },
+    {
+      "point": 10,
+      "source": [
+        "p24_akina_7addbe3d38b4a39c1114",
+        87
+      ],
+      "z": 668.0386172259014
+    },
+    {
+      "point": 12,
+      "source": [
+        "p24_akina_7addbe3d38b4a39c1114",
+        87
+      ],
+      "z": 668.0378069626233
+    },
+    {
+      "point": 13,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        129
+      ],
+      "z": 668.0427997794739
+    },
+    {
+      "point": 14,
+      "source": [
+        "p24_akina_7addbe3d38b4a39c1114",
+        87
+      ],
+      "z": 668.0388985217998
+    },
+    {
+      "point": 15,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        129
+      ],
+      "z": 668.0417148912234
+    },
+    {
+      "point": 16,
+      "source": [
+        "p24_akina_7addbe3d38b4a39c1114",
+        80
+      ],
+      "z": 668.0366
+    },
+    {
+      "point": 18,
+      "source": [
+        "p24_akina_7addbe3d38b4a39c1114",
+        80
+      ],
+      "z": 668.0353278309833
+    },
+    {
+      "point": 19,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        129
+      ],
+      "z": 668.0393317432657
+    },
+    {
+      "point": 23,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        118
+      ],
+      "z": 673.8016571487603
+    },
+    {
+      "point": 24,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        118
+      ],
+      "z": 673.8018976226765
+    },
+    {
+      "point": 27,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        118
+      ],
+      "z": 673.7997930610952
+    },
+    {
+      "point": 99,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        71
+      ],
+      "z": 668.0028
+    },
+    {
+      "point": 101,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        74
+      ],
+      "z": 668.002463427015
+    },
+    {
+      "point": 102,
+      "source": [
+        "p24_akina_7addbe3d38b4a39c1114",
+        82
+      ],
+      "z": 668.0056
+    },
+    {
+      "point": 103,
+      "source": [
+        "p24_akina_7addbe3d38b4a39c1114",
+        92
+      ],
+      "z": 668.0052082185413
+    },
+    {
+      "point": 104,
+      "source": [
+        "p24_akina_7addbe3d38b4a39c1114",
+        80
+      ],
+      "z": 668.0339
+    },
+    {
+      "point": 105,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        126
+      ],
+      "z": 668.0378339029545
+    },
+    {
+      "point": 106,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        126
+      ],
+      "z": 668.0366486815265
+    },
+    {
+      "point": 107,
+      "source": [
+        "p24_akina_7addbe3d38b4a39c1114",
+        95
+      ],
+      "z": 668.0328635175106
+    },
+    {
+      "point": 108,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        126
+      ],
+      "z": 668.038
+    },
+    {
+      "point": 109,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        118
+      ],
+      "z": 673.799013634163
+    },
+    {
+      "point": 111,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        119
+      ],
+      "z": 673.796370666365
+    },
+    {
+      "point": 112,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        118
+      ],
+      "z": 673.7964
+    },
+    {
+      "point": 135,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        74
+      ],
+      "z": 668.002007460305
+    },
+    {
+      "point": 136,
+      "source": [
+        "p24_akina_7addbe3d38b4a39c1114",
+        91
+      ],
+      "z": 668.005
+    },
+    {
+      "point": 137,
+      "source": [
+        "p24_akina_7addbe3d38b4a39c1114",
+        91
+      ],
+      "z": 668.0046677581737
+    },
+    {
+      "point": 138,
+      "source": [
+        "p24_akina_7addbe3d38b4a39c1114",
+        88
+      ],
+      "z": 668.0317
+    },
+    {
+      "point": 139,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        126
+      ],
+      "z": 668.0335857392799
+    },
+    {
+      "point": 140,
+      "source": [
+        "p24_akina_7addbe3d38b4a39c1114",
+        88
+      ],
+      "z": 668.0305109350159
+    },
+    {
+      "point": 142,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        119
+      ],
+      "z": 673.7937755263282
+    },
+    {
+      "point": 160,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        80
+      ],
+      "z": 675.5816609216558
+    },
+    {
+      "point": 163,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        80
+      ],
+      "z": 678.0541258006241
+    },
+    {
+      "point": 227,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        80
+      ],
+      "z": 673.9405955122094
+    },
+    {
+      "point": 239,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        80
+      ],
+      "z": 673.0587625554333
+    },
+    {
+      "point": 240,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0006739570066
+    },
+    {
+      "point": 242,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 667.9946342655535
+    },
+    {
+      "point": 243,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 667.9964997871243
+    },
+    {
+      "point": 244,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 667.9968155907228
+    },
+    {
+      "point": 245,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 667.9973300395607
+    },
+    {
+      "point": 246,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 667.9983589372363
+    },
+    {
+      "point": 247,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 667.9988733860741
+    },
+    {
+      "point": 248,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 667.999387834912
+    },
+    {
+      "point": 249,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 667.9999022837499
+    },
+    {
+      "point": 250,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0001595081687
+    },
+    {
+      "point": 251,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0004167325877
+    },
+    {
+      "point": 252,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0009311814255
+    },
+    {
+      "point": 253,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0009614570045
+    },
+    {
+      "point": 254,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0010825593201
+    },
+    {
+      "point": 255,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0010976971096
+    },
+    {
+      "point": 256,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.001112834899
+    },
+    {
+      "point": 257,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0011279726886
+    },
+    {
+      "point": 258,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.001143110478
+    },
+    {
+      "point": 259,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0011582482674
+    },
+    {
+      "point": 260,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0011885238463
+    },
+    {
+      "point": 261,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0012036616358
+    },
+    {
+      "point": 262,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0012187994253
+    },
+    {
+      "point": 263,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0012339372147
+    },
+    {
+      "point": 264,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0012642127937
+    },
+    {
+      "point": 265,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0012793505831
+    },
+    {
+      "point": 266,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0012944883725
+    },
+    {
+      "point": 267,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.001309626162
+    },
+    {
+      "point": 268,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.001339901741
+    },
+    {
+      "point": 269,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0013550395304
+    },
+    {
+      "point": 270,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0013701773198
+    },
+    {
+      "point": 271,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0013853151094
+    },
+    {
+      "point": 272,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0014004528988
+    },
+    {
+      "point": 273,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0014155906882
+    },
+    {
+      "point": 274,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0014458662672
+    },
+    {
+      "point": 275,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0014610040566
+    },
+    {
+      "point": 276,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0014761418461
+    },
+    {
+      "point": 277,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0014912796355
+    },
+    {
+      "point": 278,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.001506417425
+    },
+    {
+      "point": 279,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0015215552145
+    },
+    {
+      "point": 280,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0015518307933
+    },
+    {
+      "point": 281,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0015669685829
+    },
+    {
+      "point": 282,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0016275197407
+    },
+    {
+      "point": 283,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0016426575302
+    },
+    {
+      "point": 284,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0016577953196
+    },
+    {
+      "point": 285,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.001672933109
+    },
+    {
+      "point": 286,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0017637598459
+    },
+    {
+      "point": 287,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0017788976353
+    },
+    {
+      "point": 288,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0018243110037
+    },
+    {
+      "point": 289,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0018394487931
+    },
+    {
+      "point": 290,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0018697243721
+    },
+    {
+      "point": 291,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0018848621615
+    },
+    {
+      "point": 292,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        74
+      ],
+      "z": 668.0019
+    },
+    {
+      "point": 293,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        74
+      ],
+      "z": 668.0019000847127
+    },
+    {
+      "point": 294,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        74
+      ],
+      "z": 668.0019001129511
+    },
+    {
+      "point": 295,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        74
+      ],
+      "z": 668.0019001140007
+    },
+    {
+      "point": 296,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0009917325833
+    },
+    {
+      "point": 297,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0010522837412
+    },
+    {
+      "point": 298,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0011733860568
+    },
+    {
+      "point": 299,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0012490750041
+    },
+    {
+      "point": 300,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0013247639515
+    },
+    {
+      "point": 301,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0014307284777
+    },
+    {
+      "point": 302,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0015366930039
+    },
+    {
+      "point": 303,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0015821063723
+    },
+    {
+      "point": 304,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0016880708986
+    },
+    {
+      "point": 305,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0017940354247
+    },
+    {
+      "point": 306,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0018545865826
+    },
+    {
+      "point": 307,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        74
+      ],
+      "z": 668.0019000564743
+    },
+    {
+      "point": 308,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 667.9978444883985
+    },
+    {
+      "point": 309,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0010220081623
+    },
+    {
+      "point": 310,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0015972441618
+    },
+    {
+      "point": 311,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.001703208688
+    },
+    {
+      "point": 312,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0017486220564
+    },
+    {
+      "point": 313,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        74
+      ],
+      "z": 668.0019000282359
+    },
+    {
+      "point": 314,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0016123819512
+    },
+    {
+      "point": 315,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0017183464774
+    },
+    {
+      "point": 316,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0018091732143
+    },
+    {
+      "point": 317,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 668.0017334842669
+    },
+    {
+      "point": 318,
+      "source": [
+        "frozen_physical_road",
+        9
+      ],
+      "z": 668.0045
+    },
+    {
+      "point": 319,
+      "source": [
+        "frozen_physical_road",
+        19
+      ],
+      "z": 668.0036907327474
+    },
+    {
+      "point": 320,
+      "source": [
+        "frozen_physical_road",
+        19
+      ],
+      "z": 668.0034015520357
+    },
+    {
+      "point": 321,
+      "source": [
+        "frozen_physical_road",
+        9
+      ],
+      "z": 668.0044976216185
+    },
+    {
+      "point": 322,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        124
+      ],
+      "z": 668.0319
+    },
+    {
+      "point": 323,
+      "source": [
+        "frozen_physical_road",
+        0
+      ],
+      "z": 668.0292
+    },
+    {
+      "point": 324,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        124
+      ],
+      "z": 668.0305594369181
+    },
+    {
+      "point": 325,
+      "source": [
+        "frozen_physical_road",
+        0
+      ],
+      "z": 668.0279471553165
+    },
+    {
+      "point": 327,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        119
+      ],
+      "z": 673.7911803862993
+    },
+    {
+      "point": 348,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 670.5545333668508
+    },
+    {
+      "point": 349,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 670.5569
+    },
+    {
+      "point": 350,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 670.4144290035703
+    },
+    {
+      "point": 351,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 670.4088248290403
+    },
+    {
+      "point": 352,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 670.3864081309149
+    },
+    {
+      "point": 353,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 670.3976164799782
+    },
+    {
+      "point": 354,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 670.3751997818529
+    },
+    {
+      "point": 356,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 670.416172720643
+    },
+    {
+      "point": 357,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 670.4032206545085
+    },
+    {
+      "point": 359,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 669.7795748405958
+    },
+    {
+      "point": 360,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 668.5883249580827
+    },
+    {
+      "point": 361,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 668.5027497025487
+    },
+    {
+      "point": 362,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 669.4817623699678
+    },
+    {
+      "point": 363,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 668.737231193397
+    },
+    {
+      "point": 364,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 669.1839498993396
+    },
+    {
+      "point": 365,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 668.8861374287115
+    },
+    {
+      "point": 367,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 668.2905124874543
+    },
+    {
+      "point": 368,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        76
+      ],
+      "z": 667.9927
+    },
+    {
+      "point": 369,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 668.2290623044727
+    },
+    {
+      "point": 370,
+      "source": [
+        "frozen_physical_road",
+        19
+      ],
+      "z": 668.0030460986263
+    },
+    {
+      "point": 371,
+      "source": [
+        "frozen_physical_road",
+        29
+      ],
+      "z": 668.0028611076833
+    },
+    {
+      "point": 372,
+      "source": [
+        "frozen_physical_road",
+        39
+      ],
+      "z": 668.0019725328316
+    },
+    {
+      "point": 373,
+      "source": [
+        "frozen_physical_road",
+        39
+      ],
+      "z": 668.0016130951054
+    },
+    {
+      "point": 374,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        77
+      ],
+      "z": 668.2290623115862
+    },
+    {
+      "point": 375,
+      "source": [
+        "frozen_physical_road",
+        19
+      ],
+      "z": 668.0033592005957
+    },
+    {
+      "point": 376,
+      "source": [
+        "frozen_physical_road",
+        19
+      ],
+      "z": 668.0032346773698
+    },
+    {
+      "point": 377,
+      "source": [
+        "frozen_physical_road",
+        19
+      ],
+      "z": 668.0031724157569
+    },
+    {
+      "point": 378,
+      "source": [
+        "frozen_physical_road",
+        19
+      ],
+      "z": 668.0032969389828
+    },
+    {
+      "point": 379,
+      "source": [
+        "frozen_physical_road",
+        10
+      ],
+      "z": 668.0279012827104
+    },
+    {
+      "point": 380,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        123
+      ],
+      "z": 668.0289
+    },
+    {
+      "point": 381,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        123
+      ],
+      "z": 668.3268371627232
+    },
+    {
+      "point": 383,
+      "source": [
+        "frozen_physical_road",
+        20
+      ],
+      "z": 668.0253755032813
+    },
+    {
+      "point": 384,
+      "source": [
+        "frozen_physical_road",
+        20
+      ],
+      "z": 668.026610617876
+    },
+    {
+      "point": 385,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        123
+      ],
+      "z": 668.78182499217
+    },
+    {
+      "point": 386,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 669.0328
+    },
+    {
+      "point": 387,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 669.186215011436
+    },
+    {
+      "point": 389,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 669.4930450632539
+    },
+    {
+      "point": 390,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 669.6464600891626
+    },
+    {
+      "point": 391,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        123
+      ],
+      "z": 668.6588614768878
+    },
+    {
+      "point": 392,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 669.3396300373449
+    },
+    {
+      "point": 393,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 669.7597131905648
+    },
+    {
+      "point": 394,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 669.8729662919669
+    },
+    {
+      "point": 395,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 669.9862193933691
+    },
+    {
+      "point": 396,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 670.0994724947714
+    },
+    {
+      "point": 397,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 670.1560990454726
+    },
+    {
+      "point": 398,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 670.3259786975758
+    },
+    {
+      "point": 399,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 670.382605248277
+    },
+    {
+      "point": 401,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 670.4353174372824
+    },
+    {
+      "point": 402,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 671.2470535883971
+    },
+    {
+      "point": 403,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 670.2693521468746
+    },
+    {
+      "point": 404,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 670.2127255961735
+    },
+    {
+      "point": 405,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        123
+      ],
+      "z": 668.530849997198
+    },
+    {
+      "point": 407,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 672.8476470876317
+    },
+    {
+      "point": 410,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        120
+      ],
+      "z": 672.9639314839426
+    },
+    {
+      "point": 412,
+      "source": [
+        "p24_akina_592a4ef864f355e82a58",
+        119
+      ],
+      "z": 673.791
+    },
+    {
+      "point": 437,
+      "source": [
+        "frozen_physical_road",
+        49
+      ],
+      "z": 668.0009914853111
+    },
+    {
+      "point": 438,
+      "source": [
+        "frozen_physical_road",
+        49
+      ],
+      "z": 668.0003638675631
+    },
+    {
+      "point": 439,
+      "source": [
+        "frozen_physical_road",
+        49
+      ],
+      "z": 668.0001783338282
+    },
+    {
+      "point": 440,
+      "source": [
+        "frozen_physical_road",
+        59
+      ],
+      "z": 667.9999072833554
+    },
+    {
+      "point": 441,
+      "source": [
+        "frozen_physical_road",
+        59
+      ],
+      "z": 667.9994589054685
+    },
+    {
+      "point": 442,
+      "source": [
+        "frozen_physical_road",
+        40
+      ],
+      "z": 668.0241537237472
+    },
+    {
+      "point": 444,
+      "source": [
+        "frozen_physical_road",
+        50
+      ],
+      "z": 668.0230055727206
+    },
+    {
+      "point": 445,
+      "source": [
+        "frozen_physical_road",
+        50
+      ],
+      "z": 668.0230075344118
+    },
+    {
+      "point": 446,
+      "source": [
+        "frozen_physical_road",
+        30
+      ],
+      "z": 668.0253543140698
+    },
+    {
+      "point": 474,
+      "source": [
+        "frozen_physical_road",
+        69
+      ],
+      "z": 667.9987392513943
+    },
+    {
+      "point": 475,
+      "source": [
+        "frozen_physical_road",
+        69
+      ],
+      "z": 667.9985954939265
+    },
+    {
+      "point": 476,
+      "source": [
+        "frozen_physical_road",
+        79
+      ],
+      "z": 667.9975332758926
+    },
+    {
+      "point": 477,
+      "source": [
+        "frozen_physical_road",
+        79
+      ],
+      "z": 667.9971209515708
+    },
+    {
+      "point": 478,
+      "source": [
+        "frozen_physical_road",
+        79
+      ],
+      "z": 667.9970578822533
+    },
+    {
+      "point": 479,
+      "source": [
+        "frozen_physical_road",
+        60
+      ],
+      "z": 668.0218846286742
+    },
+    {
+      "point": 481,
+      "source": [
+        "frozen_physical_road",
+        70
+      ],
+      "z": 668.0207018284088
+    },
+    {
+      "point": 482,
+      "source": [
+        "frozen_physical_road",
+        70
+      ],
+      "z": 668.0207137286312
+    },
+    {
+      "point": 483,
+      "source": [
+        "frozen_physical_road",
+        70
+      ],
+      "z": 668.0207275155107
+    },
+    {
+      "point": 512,
+      "source": [
+        "frozen_physical_road",
+        79
+      ],
+      "z": 667.9967811793438
+    },
+    {
+      "point": 513,
+      "source": [
+        "frozen_physical_road",
+        89
+      ],
+      "z": 667.9959116742787
+    },
+    {
+      "point": 514,
+      "source": [
+        "frozen_physical_road",
+        99
+      ],
+      "z": 667.9952289097978
+    },
+    {
+      "point": 515,
+      "source": [
+        "frozen_physical_road",
+        99
+      ],
+      "z": 667.994788896173
+    },
+    {
+      "point": 516,
+      "source": [
+        "frozen_physical_road",
+        89
+      ],
+      "z": 667.9963477505015
+    },
+    {
+      "point": 517,
+      "source": [
+        "frozen_physical_road",
+        70
+      ],
+      "z": 668.0195686898427
+    },
+    {
+      "point": 520,
+      "source": [
+        "frozen_physical_road",
+        70
+      ],
+      "z": 668.0200022383693
+    },
+    {
+      "point": 521,
+      "source": [
+        "frozen_physical_road",
+        70
+      ],
+      "z": 668.0200840812859
+    },
+    {
+      "point": 560,
+      "source": [
+        "frozen_physical_road",
+        109
+      ],
+      "z": 667.9941755514963
+    },
+    {
+      "point": 561,
+      "source": [
+        "frozen_physical_road",
+        119
+      ],
+      "z": 667.9931243665736
+    },
+    {
+      "point": 562,
+      "source": [
+        "frozen_physical_road",
+        119
+      ],
+      "z": 667.9926578441331
+    },
+    {
+      "point": 563,
+      "source": [
+        "frozen_physical_road",
+        80
+      ],
+      "z": 668.018562493049
+    },
+    {
+      "point": 564,
+      "source": [
+        "frozen_physical_road",
+        80
+      ],
+      "z": 668.0194663341679
+    },
+    {
+      "point": 565,
+      "source": [
+        "frozen_physical_road",
+        90
+      ],
+      "z": 668.017981338366
+    },
+    {
+      "point": 566,
+      "source": [
+        "frozen_physical_road",
+        90
+      ],
+      "z": 668.0180434314304
+    },
+    {
+      "point": 567,
+      "source": [
+        "frozen_physical_road",
+        100
+      ],
+      "z": 668.0164485123785
+    },
+    {
+      "point": 569,
+      "source": [
+        "frozen_physical_road",
+        110
+      ],
+      "z": 668.0146287236452
+    },
+    {
+      "point": 570,
+      "source": [
+        "frozen_physical_road",
+        110
+      ],
+      "z": 668.0147332571688
+    },
+    {
+      "point": 571,
+      "source": [
+        "frozen_physical_road",
+        90
+      ],
+      "z": 668.017512658096
+    },
+    {
+      "point": 602,
+      "source": [
+        "frozen_physical_road",
+        129
+      ],
+      "z": 667.9920493978165
+    },
+    {
+      "point": 603,
+      "source": [
+        "frozen_physical_road",
+        139
+      ],
+      "z": 667.9909429135085
+    },
+    {
+      "point": 604,
+      "source": [
+        "frozen_physical_road",
+        139
+      ],
+      "z": 667.9904273846557
+    },
+    {
+      "point": 605,
+      "source": [
+        "frozen_physical_road",
+        129
+      ],
+      "z": 667.9915961569118
+    },
+    {
+      "point": 606,
+      "source": [
+        "frozen_physical_road",
+        110
+      ],
+      "z": 668.0129565514534
+    },
+    {
+      "point": 608,
+      "source": [
+        "frozen_physical_road",
+        130
+      ],
+      "z": 668.010827175484
+    },
+    {
+      "point": 609,
+      "source": [
+        "frozen_physical_road",
+        130
+      ],
+      "z": 668.0109818802838
+    },
+    {
+      "point": 610,
+      "source": [
+        "frozen_physical_road",
+        120
+      ],
+      "z": 668.0128220678122
+    },
+    {
+      "point": 611,
+      "source": [
+        "frozen_physical_road",
+        120
+      ],
+      "z": 668.0129122187822
+    },
+    {
+      "point": 612,
+      "source": [
+        "frozen_physical_road",
+        110
+      ],
+      "z": 668.0137718140227
+    },
+    {
+      "point": 613,
+      "source": [
+        "frozen_physical_road",
+        110
+      ],
+      "z": 668.0142207418421
+    },
+    {
+      "point": 638,
+      "source": [
+        "frozen_physical_road",
+        149
+      ],
+      "z": 667.9897965538821
+    },
+    {
+      "point": 639,
+      "source": [
+        "frozen_physical_road",
+        149
+      ],
+      "z": 667.9889507523947
+    },
+    {
+      "point": 640,
+      "source": [
+        "frozen_physical_road",
+        159
+      ],
+      "z": 667.9886013907511
+    },
+    {
+      "point": 641,
+      "source": [
+        "frozen_physical_road",
+        159
+      ],
+      "z": 667.9882739131376
+    },
+    {
+      "point": 642,
+      "source": [
+        "frozen_physical_road",
+        159
+      ],
+      "z": 667.9881544399653
+    },
+    {
+      "point": 643,
+      "source": [
+        "frozen_physical_road",
+        159
+      ],
+      "z": 667.9880187508968
+    },
+    {
+      "point": 644,
+      "source": [
+        "frozen_physical_road",
+        140
+      ],
+      "z": 668.0089394403074
+    },
+    {
+      "point": 646,
+      "source": [
+        "frozen_physical_road",
+        140
+      ],
+      "z": 668.0077482977076
+    },
+    {
+      "point": 647,
+      "source": [
+        "frozen_physical_road",
+        150
+      ],
+      "z": 668.0065692740617
+    },
+    {
+      "point": 648,
+      "source": [
+        "frozen_physical_road",
+        150
+      ],
+      "z": 668.006782753202
+    },
+    {
+      "point": 669,
+      "source": [
+        "frozen_physical_road",
+        169
+      ],
+      "z": 667.9862771861516
+    },
+    {
+      "point": 670,
+      "source": [
+        "frozen_physical_road",
+        169
+      ],
+      "z": 667.986259016941
+    },
+    {
+      "point": 671,
+      "source": [
+        "frozen_physical_road",
+        179
+      ],
+      "z": 667.9860264608246
+    },
+    {
+      "point": 672,
+      "source": [
+        "frozen_physical_road",
+        179
+      ],
+      "z": 667.9853554879162
+    },
+    {
+      "point": 673,
+      "source": [
+        "frozen_physical_road",
+        159
+      ],
+      "z": 667.9879312502349
+    },
+    {
+      "point": 674,
+      "source": [
+        "frozen_physical_road",
+        159
+      ],
+      "z": 667.9874712108641
+    },
+    {
+      "point": 675,
+      "source": [
+        "frozen_physical_road",
+        169
+      ],
+      "z": 667.9873479875184
+    },
+    {
+      "point": 676,
+      "source": [
+        "frozen_physical_road",
+        169
+      ],
+      "z": 667.9863722965479
+    },
+    {
+      "point": 677,
+      "source": [
+        "frozen_physical_road",
+        159
+      ],
+      "z": 667.9878230235346
+    },
+    {
+      "point": 678,
+      "source": [
+        "frozen_physical_road",
+        160
+      ],
+      "z": 668.0038054134978
+    },
+    {
+      "point": 680,
+      "source": [
+        "frozen_physical_road",
+        160
+      ],
+      "z": 668.0033156196833
+    },
+    {
+      "point": 681,
+      "source": [
+        "frozen_physical_road",
+        170
+      ],
+      "z": 668.001840380157
+    },
+    {
+      "point": 682,
+      "source": [
+        "frozen_physical_road",
+        170
+      ],
+      "z": 668.0021209705528
+    },
+    {
+      "point": 683,
+      "source": [
+        "frozen_physical_road",
+        160
+      ],
+      "z": 668.0045102688005
+    },
+    {
+      "point": 704,
+      "source": [
+        "frozen_physical_road",
+        179
+      ],
+      "z": 667.9850317275025
+    },
+    {
+      "point": 705,
+      "source": [
+        "frozen_physical_road",
+        179
+      ],
+      "z": 667.9848015344865
+    },
+    {
+      "point": 706,
+      "source": [
+        "frozen_physical_road",
+        189
+      ],
+      "z": 667.984626544996
+    },
+    {
+      "point": 707,
+      "source": [
+        "frozen_physical_road",
+        189
+      ],
+      "z": 667.9840682132414
+    },
+    {
+      "point": 708,
+      "source": [
+        "frozen_physical_road",
+        189
+      ],
+      "z": 667.9842543238294
+    },
+    {
+      "point": 709,
+      "source": [
+        "frozen_physical_road",
+        189
+      ],
+      "z": 667.9838821026532
+    },
+    {
+      "point": 710,
+      "source": [
+        "frozen_physical_road",
+        189
+      ],
+      "z": 667.983695992065
+    },
+    {
+      "point": 711,
+      "source": [
+        "frozen_physical_road",
+        189
+      ],
+      "z": 667.9835098814768
+    },
+    {
+      "point": 712,
+      "source": [
+        "frozen_physical_road",
+        189
+      ],
+      "z": 667.9833237708888
+    },
+    {
+      "point": 713,
+      "source": [
+        "frozen_physical_road",
+        199
+      ],
+      "z": 667.9831376603173
+    },
+    {
+      "point": 714,
+      "source": [
+        "frozen_physical_road",
+        199
+      ],
+      "z": 667.9829390760017
+    },
+    {
+      "point": 715,
+      "source": [
+        "frozen_physical_road",
+        199
+      ],
+      "z": 667.9827404917038
+    },
+    {
+      "point": 716,
+      "source": [
+        "frozen_physical_road",
+        199
+      ],
+      "z": 667.9825419074059
+    },
+    {
+      "point": 717,
+      "source": [
+        "frozen_physical_road",
+        199
+      ],
+      "z": 667.9823545616758
+    },
+    {
+      "point": 718,
+      "source": [
+        "frozen_physical_road",
+        179
+      ],
+      "z": 667.9849765239678
+    },
+    {
+      "point": 719,
+      "source": [
+        "frozen_physical_road",
+        189
+      ],
+      "z": 667.9844404344176
+    },
+    {
+      "point": 720,
+      "source": [
+        "frozen_physical_road",
+        180
+      ],
+      "z": 667.9996143108535
+    },
+    {
+      "point": 722,
+      "source": [
+        "frozen_physical_road",
+        190
+      ],
+      "z": 667.9966347206383
+    },
+    {
+      "point": 723,
+      "source": [
+        "frozen_physical_road",
+        190
+      ],
+      "z": 667.9969901425515
+    },
+    {
+      "point": 724,
+      "source": [
+        "frozen_physical_road",
+        170
+      ],
+      "z": 667.9997938523636
+    },
+    {
+      "point": 725,
+      "source": [
+        "frozen_physical_road",
+        170
+      ],
+      "z": 667.9999576850907
+    },
+    {
+      "point": 726,
+      "source": [
+        "frozen_physical_road",
+        170
+      ],
+      "z": 668.0010393278391
+    },
+    {
+      "point": 746,
+      "source": [
+        "frozen_physical_road",
+        199
+      ],
+      "z": 667.9823433231081
+    },
+    {
+      "point": 747,
+      "source": [
+        "frozen_physical_road",
+        199
+      ],
+      "z": 667.9821447388102
+    },
+    {
+      "point": 748,
+      "source": [
+        "frozen_physical_road",
+        199
+      ],
+      "z": 667.9819461545123
+    },
+    {
+      "point": 749,
+      "source": [
+        "frozen_physical_road",
+        199
+      ],
+      "z": 667.9817475702146
+    },
+    {
+      "point": 750,
+      "source": [
+        "frozen_physical_road",
+        209
+      ],
+      "z": 667.9815489859537
+    },
+    {
+      "point": 752,
+      "source": [
+        "frozen_physical_road",
+        209
+      ],
+      "z": 667.9806992620462
+    },
+    {
+      "point": 753,
+      "source": [
+        "frozen_physical_road",
+        209
+      ],
+      "z": 667.9804868310792
+    },
+    {
+      "point": 754,
+      "source": [
+        "frozen_physical_road",
+        209
+      ],
+      "z": 667.9802744001123
+    },
+    {
+      "point": 755,
+      "source": [
+        "frozen_physical_road",
+        209
+      ],
+      "z": 667.9800619691453
+    },
+    {
+      "point": 757,
+      "source": [
+        "frozen_physical_road",
+        219
+      ],
+      "z": 667.9796218776673
+    },
+    {
+      "point": 758,
+      "source": [
+        "frozen_physical_road",
+        219
+      ],
+      "z": 667.979394217154
+    },
+    {
+      "point": 759,
+      "source": [
+        "frozen_physical_road",
+        219
+      ],
+      "z": 667.9791665566406
+    },
+    {
+      "point": 760,
+      "source": [
+        "frozen_physical_road",
+        219
+      ],
+      "z": 667.9789388961273
+    },
+    {
+      "point": 761,
+      "source": [
+        "frozen_physical_road",
+        219
+      ],
+      "z": 667.9789284767651
+    },
+    {
+      "point": 762,
+      "source": [
+        "frozen_physical_road",
+        209
+      ],
+      "z": 667.9809116930131
+    },
+    {
+      "point": 763,
+      "source": [
+        "frozen_physical_road",
+        209
+      ],
+      "z": 667.9813365549471
+    },
+    {
+      "point": 764,
+      "source": [
+        "frozen_physical_road",
+        209
+      ],
+      "z": 667.9811241239802
+    },
+    {
+      "point": 765,
+      "source": [
+        "frozen_physical_road",
+        200
+      ],
+      "z": 667.9942486458032
+    },
+    {
+      "point": 767,
+      "source": [
+        "frozen_physical_road",
+        200
+      ],
+      "z": 667.9928194477332
+    },
+    {
+      "point": 786,
+      "source": [
+        "frozen_physical_road",
+        219
+      ],
+      "z": 667.9787112356139
+    },
+    {
+      "point": 787,
+      "source": [
+        "frozen_physical_road",
+        219
+      ],
+      "z": 667.9782559145872
+    },
+    {
+      "point": 788,
+      "source": [
+        "frozen_physical_road",
+        229
+      ],
+      "z": 667.9780282540444
+    },
+    {
+      "point": 789,
+      "source": [
+        "frozen_physical_road",
+        229
+      ],
+      "z": 667.9777839824775
+    },
+    {
+      "point": 790,
+      "source": [
+        "frozen_physical_road",
+        229
+      ],
+      "z": 667.9775397108791
+    },
+    {
+      "point": 791,
+      "source": [
+        "frozen_physical_road",
+        229
+      ],
+      "z": 667.9770511676822
+    },
+    {
+      "point": 792,
+      "source": [
+        "frozen_physical_road",
+        229
+      ],
+      "z": 667.9768068960839
+    },
+    {
+      "point": 793,
+      "source": [
+        "frozen_physical_road",
+        229
+      ],
+      "z": 667.976318352887
+    },
+    {
+      "point": 794,
+      "source": [
+        "frozen_physical_road",
+        239
+      ],
+      "z": 667.9760740813358
+    },
+    {
+      "point": 795,
+      "source": [
+        "frozen_physical_road",
+        239
+      ],
+      "z": 667.9756669394271
+    },
+    {
+      "point": 796,
+      "source": [
+        "frozen_physical_road",
+        239
+      ],
+      "z": 667.9755312254745
+    },
+    {
+      "point": 797,
+      "source": [
+        "frozen_physical_road",
+        239
+      ],
+      "z": 667.975259797569
+    },
+    {
+      "point": 798,
+      "source": [
+        "frozen_physical_road",
+        239
+      ],
+      "z": 667.9751240836164
+    },
+    {
+      "point": 799,
+      "source": [
+        "frozen_physical_road",
+        239
+      ],
+      "z": 667.9749883696637
+    },
+    {
+      "point": 800,
+      "source": [
+        "frozen_physical_road",
+        219
+      ],
+      "z": 667.9784835751005
+    },
+    {
+      "point": 801,
+      "source": [
+        "frozen_physical_road",
+        229
+      ],
+      "z": 667.9772954392806
+    },
+    {
+      "point": 802,
+      "source": [
+        "frozen_physical_road",
+        229
+      ],
+      "z": 667.9765626244854
+    },
+    {
+      "point": 803,
+      "source": [
+        "frozen_physical_road",
+        239
+      ],
+      "z": 667.9758026533798
+    },
+    {
+      "point": 804,
+      "source": [
+        "frozen_physical_road",
+        239
+      ],
+      "z": 667.9753955115217
+    },
+    {
+      "point": 805,
+      "source": [
+        "frozen_physical_road",
+        239
+      ],
+      "z": 667.9759383673324
+    },
+    {
+      "point": 824,
+      "source": [
+        "frozen_physical_road",
+        239
+      ],
+      "z": 667.9748618326403
+    },
+    {
+      "point": 825,
+      "source": [
+        "frozen_physical_road",
+        239
+      ],
+      "z": 667.9747897573958
+    },
+    {
+      "point": 826,
+      "source": [
+        "frozen_physical_road",
+        239
+      ],
+      "z": 667.9741026104996
+    },
+    {
+      "point": 828,
+      "source": [
+        "frozen_physical_road",
+        249
+      ],
+      "z": 667.973694500584
+    },
+    {
+      "point": 829,
+      "source": [
+        "frozen_physical_road",
+        249
+      ],
+      "z": 667.9720050632402
+    },
+    {
+      "point": 831,
+      "source": [
+        "frozen_physical_road",
+        259
+      ],
+      "z": 667.9714212919512
+    },
+    {
+      "point": 832,
+      "source": [
+        "frozen_physical_road",
+        259
+      ],
+      "z": 667.9704462976796
+    },
+    {
+      "point": 840,
+      "source": [
+        "frozen_physical_road",
+        269
+      ],
+      "z": 667.969305903117
+    },
+    {
+      "point": 841,
+      "source": [
+        "frozen_physical_road",
+        279
+      ],
+      "z": 667.9667133036959
+    },
+    {
+      "point": 842,
+      "source": [
+        "frozen_physical_road",
+        279
+      ],
+      "z": 667.9652190709774
+    },
+    {
+      "point": 849,
+      "source": [
+        "frozen_physical_road",
+        289
+      ],
+      "z": 667.96393621618
+    },
+    {
+      "point": 850,
+      "source": [
+        "frozen_physical_road",
+        289
+      ],
+      "z": 667.9620797125837
+    },
+    {
+      "point": 851,
+      "source": [
+        "frozen_physical_road",
+        289
+      ],
+      "z": 667.9617084118688
+    },
+    {
+      "point": 852,
+      "source": [
+        "frozen_physical_road",
+        289
+      ],
+      "z": 667.961337111154
+    },
+    {
+      "point": 853,
+      "source": [
+        "frozen_physical_road",
+        299
+      ],
+      "z": 667.9602172137538
+    },
+    {
+      "point": 854,
+      "source": [
+        "frozen_physical_road",
+        299
+      ],
+      "z": 667.9598429154112
+    },
+    {
+      "point": 855,
+      "source": [
+        "frozen_physical_road",
+        299
+      ],
+      "z": 667.959536481833
+    },
+    {
+      "point": 856,
+      "source": [
+        "frozen_physical_road",
+        299
+      ],
+      "z": 667.9592320216315
+    },
+    {
+      "point": 857,
+      "source": [
+        "frozen_physical_road",
+        289
+      ],
+      "z": 667.9622289660105
+    },
+    {
+      "point": 858,
+      "source": [
+        "frozen_physical_road",
+        299
+      ],
+      "z": 667.9609658104425
+    },
+    {
+      "point": 859,
+      "source": [
+        "frozen_physical_road",
+        299
+      ],
+      "z": 667.9605915120964
+    },
+    {
+      "point": 866,
+      "source": [
+        "frozen_physical_road",
+        309
+      ],
+      "z": 667.9577940159228
+    },
+    {
+      "point": 867,
+      "source": [
+        "frozen_physical_road",
+        309
+      ],
+      "z": 667.9552587299281
+    },
+    {
+      "point": 868,
+      "source": [
+        "frozen_physical_road",
+        309
+      ],
+      "z": 667.9556812776019
+    },
+    {
+      "point": 869,
+      "source": [
+        "frozen_physical_road",
+        309
+      ],
+      "z": 667.9548361822542
+    },
+    {
+      "point": 870,
+      "source": [
+        "frozen_physical_road",
+        319
+      ],
+      "z": 667.9544136345098
+    },
+    {
+      "point": 871,
+      "source": [
+        "frozen_physical_road",
+        319
+      ],
+      "z": 667.9541646287865
+    },
+    {
+      "point": 872,
+      "source": [
+        "frozen_physical_road",
+        319
+      ],
+      "z": 667.9539156229881
+    },
+    {
+      "point": 873,
+      "source": [
+        "frozen_physical_road",
+        319
+      ],
+      "z": 667.9536666171897
+    },
+    {
+      "point": 874,
+      "source": [
+        "frozen_physical_road",
+        319
+      ],
+      "z": 667.9534176113914
+    },
+    {
+      "point": 875,
+      "source": [
+        "frozen_physical_road",
+        319
+      ],
+      "z": 667.953168605593
+    },
+    {
+      "point": 876,
+      "source": [
+        "frozen_physical_road",
+        319
+      ],
+      "z": 667.9529195997945
+    },
+    {
+      "point": 877,
+      "source": [
+        "frozen_physical_road",
+        319
+      ],
+      "z": 667.9526705939962
+    },
+    {
+      "point": 878,
+      "source": [
+        "frozen_physical_road",
+        319
+      ],
+      "z": 667.9524215881978
+    },
+    {
+      "point": 879,
+      "source": [
+        "frozen_physical_road",
+        309
+      ],
+      "z": 667.9558603437267
+    },
+    {
+      "point": 886,
+      "source": [
+        "frozen_physical_road",
+        319
+      ],
+      "z": 667.9522211960763
+    },
+    {
+      "point": 887,
+      "source": [
+        "frozen_physical_road",
+        319
+      ],
+      "z": 667.9516200197115
+    },
+    {
+      "point": 888,
+      "source": [
+        "frozen_physical_road",
+        319
+      ],
+      "z": 667.95141962759
+    },
+    {
+      "point": 889,
+      "source": [
+        "frozen_physical_road",
+        329
+      ],
+      "z": 667.9493877850496
+    },
+    {
+      "point": 890,
+      "source": [
+        "frozen_physical_road",
+        329
+      ],
+      "z": 667.9489108963242
+    },
+    {
+      "point": 891,
+      "source": [
+        "frozen_physical_road",
+        329
+      ],
+      "z": 667.9484340075987
+    },
+    {
+      "point": 892,
+      "source": [
+        "frozen_physical_road",
+        329
+      ],
+      "z": 667.9479571188733
+    },
+    {
+      "point": 893,
+      "source": [
+        "frozen_physical_road",
+        339
+      ],
+      "z": 667.9470033414652
+    },
+    {
+      "point": 894,
+      "source": [
+        "frozen_physical_road",
+        339
+      ],
+      "z": 667.94474038327
+    },
+    {
+      "point": 895,
+      "source": [
+        "frozen_physical_road",
+        319
+      ],
+      "z": 667.9520208039547
+    },
+    {
+      "point": 896,
+      "source": [
+        "frozen_physical_road",
+        319
+      ],
+      "z": 667.9512192354683
+    },
+    {
+      "point": 897,
+      "source": [
+        "frozen_physical_road",
+        329
+      ],
+      "z": 667.949864673775
+    },
+    {
+      "point": 898,
+      "source": [
+        "frozen_physical_road",
+        329
+      ],
+      "z": 667.9476751619795
+    },
+    {
+      "point": 899,
+      "source": [
+        "frozen_physical_road",
+        319
+      ],
+      "z": 667.9518204118331
+    },
+    {
+      "point": 900,
+      "source": [
+        "frozen_physical_road",
+        319
+      ],
+      "z": 667.9510188433468
+    },
+    {
+      "point": 901,
+      "source": [
+        "frozen_physical_road",
+        329
+      ],
+      "z": 667.9503415625004
+    },
+    {
+      "point": 902,
+      "source": [
+        "frozen_physical_road",
+        329
+      ],
+      "z": 667.9508184512177
+    },
+    {
+      "point": 904,
+      "source": [
+        "frozen_physical_road",
+        339
+      ],
+      "z": 667.9445964367525
+    },
+    {
+      "point": 905,
+      "source": [
+        "frozen_physical_road",
+        349
+      ],
+      "z": 667.9424311908175
+    },
+    {
+      "point": 907,
+      "source": [
+        "frozen_physical_road",
+        349
+      ],
+      "z": 667.9429643739597
+    },
+    {
+      "point": 908,
+      "source": [
+        "frozen_physical_road",
+        349
+      ],
+      "z": 667.9418980076288
+    },
+    {
+      "point": 910,
+      "source": [
+        "frozen_physical_road",
+        349
+      ],
+      "z": 667.94136482444
+    },
+    {
+      "point": 911,
+      "source": [
+        "frozen_physical_road",
+        349
+      ],
+      "z": 667.9408316412513
+    },
+    {
+      "point": 913,
+      "source": [
+        "frozen_physical_road",
+        349
+      ],
+      "z": 667.9402984580626
+    },
+    {
+      "point": 914,
+      "source": [
+        "frozen_physical_road",
+        349
+      ],
+      "z": 667.9397652748738
+    },
+    {
+      "point": 915,
+      "source": [
+        "frozen_physical_road",
+        349
+      ],
+      "z": 667.9392320916851
+    },
+    {
+      "point": 916,
+      "source": [
+        "frozen_physical_road",
+        359
+      ],
+      "z": 667.9386989084536
+    },
+    {
+      "point": 918,
+      "source": [
+        "frozen_physical_road",
+        359
+      ],
+      "z": 667.9375756033965
+    },
+    {
+      "point": 919,
+      "source": [
+        "frozen_physical_road",
+        359
+      ],
+      "z": 667.9370139508453
+    },
+    {
+      "point": 920,
+      "source": [
+        "frozen_physical_road",
+        359
+      ],
+      "z": 667.9364522982942
+    },
+    {
+      "point": 921,
+      "source": [
+        "frozen_physical_road",
+        359
+      ],
+      "z": 667.9361587688495
+    },
+    {
+      "point": 922,
+      "source": [
+        "frozen_physical_road",
+        339
+      ],
+      "z": 667.9432452440651
+    },
+    {
+      "point": 923,
+      "source": [
+        "frozen_physical_road",
+        359
+      ],
+      "z": 667.9381372559476
+    },
+    {
+      "point": 924,
+      "source": [
+        "frozen_physical_road",
+        339
+      ],
+      "z": 667.9431884928515
+    },
+    {
+      "point": 938,
+      "source": [
+        "frozen_physical_road",
+        359
+      ],
+      "z": 667.935890645743
+    },
+    {
+      "point": 939,
+      "source": [
+        "frozen_physical_road",
+        369
+      ],
+      "z": 667.9330254975351
+    },
+    {
+      "point": 941,
+      "source": [
+        "frozen_physical_road",
+        369
+      ],
+      "z": 667.9336155928144
+    },
+    {
+      "point": 942,
+      "source": [
+        "frozen_physical_road",
+        369
+      ],
+      "z": 667.9324354022558
+    },
+    {
+      "point": 944,
+      "source": [
+        "frozen_physical_road",
+        369
+      ],
+      "z": 667.9315502593369
+    },
+    {
+      "point": 945,
+      "source": [
+        "frozen_physical_road",
+        369
+      ],
+      "z": 667.9318453069766
+    },
+    {
+      "point": 946,
+      "source": [
+        "frozen_physical_road",
+        369
+      ],
+      "z": 667.930665116418
+    },
+    {
+      "point": 947,
+      "source": [
+        "frozen_physical_road",
+        369
+      ],
+      "z": 667.9309601640576
+    },
+    {
+      "point": 948,
+      "source": [
+        "frozen_physical_road",
+        379
+      ],
+      "z": 667.9294849259323
+    },
+    {
+      "point": 950,
+      "source": [
+        "frozen_physical_road",
+        369
+      ],
+      "z": 667.9297799734991
+    },
+    {
+      "point": 951,
+      "source": [
+        "frozen_physical_road",
+        379
+      ],
+      "z": 667.9288666086056
+    },
+    {
+      "point": 952,
+      "source": [
+        "frozen_physical_road",
+        379
+      ],
+      "z": 667.9291757672308
+    },
+    {
+      "point": 954,
+      "source": [
+        "frozen_physical_road",
+        379
+      ],
+      "z": 667.9282482913553
+    },
+    {
+      "point": 955,
+      "source": [
+        "frozen_physical_road",
+        379
+      ],
+      "z": 667.9279391327301
+    },
+    {
+      "point": 956,
+      "source": [
+        "frozen_physical_road",
+        379
+      ],
+      "z": 667.927629974105
+    },
+    {
+      "point": 957,
+      "source": [
+        "frozen_physical_road",
+        379
+      ],
+      "z": 667.9273208154798
+    },
+    {
+      "point": 959,
+      "source": [
+        "frozen_physical_road",
+        379
+      ],
+      "z": 667.9266689333505
+    },
+    {
+      "point": 962,
+      "source": [
+        "frozen_physical_road",
+        359
+      ],
+      "z": 667.9353289931919
+    },
+    {
+      "point": 963,
+      "source": [
+        "frozen_physical_road",
+        369
+      ],
+      "z": 667.9321403546162
+    },
+    {
+      "point": 964,
+      "source": [
+        "frozen_physical_road",
+        369
+      ],
+      "z": 667.9312552116972
+    },
+    {
+      "point": 965,
+      "source": [
+        "frozen_physical_road",
+        379
+      ],
+      "z": 667.9285574499805
+    },
+    {
+      "point": 967,
+      "source": [
+        "frozen_physical_road",
+        379
+      ],
+      "z": 667.9272074643595
+    },
+    {
+      "point": 968,
+      "source": [
+        "frozen_physical_road",
+        359
+      ],
+      "z": 667.9347673406407
+    },
+    {
+      "point": 969,
+      "source": [
+        "frozen_physical_road",
+        369
+      ],
+      "z": 667.9300750211387
+    },
+    {
+      "point": 970,
+      "source": [
+        "frozen_physical_road",
+        369
+      ],
+      "z": 667.9342056880147
+    },
+    {
+      "point": 972,
+      "source": [
+        "frozen_physical_road",
+        369
+      ],
+      "z": 667.9303700687783
+    },
+    {
+      "point": 989,
+      "source": [
+        "frozen_physical_road",
+        389
+      ],
+      "z": 667.9245383879789
+    },
+    {
+      "point": 990,
+      "source": [
+        "frozen_physical_road",
+        399
+      ],
+      "z": 667.9190641421491
+    },
+    {
+      "point": 991,
+      "source": [
+        "frozen_physical_road",
+        399
+      ],
+      "z": 667.918302122568
+    },
+    {
+      "point": 992,
+      "source": [
+        "frozen_physical_road",
+        399
+      ],
+      "z": 667.9182139902999
+    },
+    {
+      "point": 993,
+      "source": [
+        "frozen_physical_road",
+        399
+      ],
+      "z": 667.9178288298963
+    },
+    {
+      "point": 994,
+      "source": [
+        "frozen_physical_road",
+        399
+      ],
+      "z": 667.9174436694926
+    },
+    {
+      "point": 995,
+      "source": [
+        "frozen_physical_road",
+        399
+      ],
+      "z": 667.917058509089
+    },
+    {
+      "point": 996,
+      "source": [
+        "frozen_physical_road",
+        399
+      ],
+      "z": 667.9168896058545
+    },
+    {
+      "point": 997,
+      "source": [
+        "frozen_physical_road",
+        399
+      ],
+      "z": 667.9162881882817
+    },
+    {
+      "point": 998,
+      "source": [
+        "frozen_physical_road",
+        399
+      ],
+      "z": 667.9193694714733
+    },
+    {
+      "point": 999,
+      "source": [
+        "frozen_physical_road",
+        399
+      ],
+      "z": 667.9190668446322
+    },
+    {
+      "point": 1008,
+      "source": [
+        "frozen_physical_road",
+        409
+      ],
+      "z": 667.9139832834509
+    },
+    {
+      "point": 1009,
+      "source": [
+        "frozen_physical_road",
+        419
+      ],
+      "z": 667.908384605059
+    },
+    {
+      "point": 1010,
+      "source": [
+        "frozen_physical_road",
+        419
+      ],
+      "z": 667.9050486594501
+    },
+    {
+      "point": 1011,
+      "source": [
+        "frozen_physical_road",
+        409
+      ],
+      "z": 667.9130091743841
+    },
+    {
+      "point": 1012,
+      "source": [
+        "frozen_physical_road",
+        409
+      ],
+      "z": 667.9112257406603
+    },
+    {
+      "point": 1021,
+      "source": [
+        "frozen_physical_road",
+        429
+      ],
+      "z": 667.9025709993017
+    },
+    {
+      "point": 1022,
+      "source": [
+        "frozen_physical_road",
+        439
+      ],
+      "z": 667.8965381064977
+    },
+    {
+      "point": 1023,
+      "source": [
+        "frozen_physical_road",
+        439
+      ],
+      "z": 667.8929443798684
+    },
+    {
+      "point": 1029,
+      "source": [
+        "frozen_physical_road",
+        449
+      ],
+      "z": 667.8902816074062
+    },
+    {
+      "point": 1030,
+      "source": [
+        "frozen_physical_road",
+        459
+      ],
+      "z": 667.8837972231162
+    },
+    {
+      "point": 1031,
+      "source": [
+        "frozen_physical_road",
+        459
+      ],
+      "z": 667.8807048402361
+    }
+  ],
+  "tool_sha256": "2e19a2900517e2fa288e75c322d825b218ec62738f9b5f0a5aa7d0d4d002644e"
+}

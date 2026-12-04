@@ -1,0 +1,38 @@
+{
+  "artifacts": {
+    "boundary_nearest_diagnostic.json": "d6487ba03e2165f8c8848e3f00c9a20b939762f53cfc345e512069b1554fcf47",
+    "result.json": "d516ec66dd585dae4df37697acba578e329768bde030ddd8fc70808076a62e22",
+    "retained_screenshots_contact.png": "f56e0ec9c005aa10fa641c3757169151deddfae0f53881f5b58a50b7858ed6ad",
+    "review.py": "5851fd198a9f385aa02e688134a131cb589bda5c81d47653cc00384faeef033b",
+    "review.stdout.json": "3306b62471592f5ad2e6c3ed83111cbd8a32bbdc1381c384d7ef77f9f0fbd40f",
+    "road_lane_intrusion.json": "cd0993c0a8d36fae5a9bcf2f67bc48bf8ac2cfc79f6e0f4d207a3232282d5a75"
+  },
+  "mandatory_findings": [
+    {
+      "detail": "39,764.1078 m\u00b2 XY overlap; 3313 road center samples contain new terrain; max intrusion +0.0343283 m. Missing explicit road_lane union when protected_exclusions is supplied.",
+      "evidence": "result.json / road_lane_intrusion.json",
+      "id": "terrain_enters_driving_lane"
+    },
+    {
+      "detail": "Maximum exposed source boundary residual 78.5331545 m. Nearest-midpoint 12 search misses actual long source segment 0.08 m away and selects foundation segment 31.95 m away.",
+      "evidence": "result.json / boundary_nearest_diagnostic.json",
+      "id": "nearest_boundary_query_not_conservative"
+    }
+  ],
+  "schema": "nsjt-p40-independent-review-disposition/1",
+  "scope": "Actual context01, audit01 and terrain01 serialized artifacts; no game run",
+  "unverified": [
+    "Actual driver-view horizon and terrain visibility.",
+    "Native material, collision, culling, rendering and contact.",
+    "Complete non-ground scenery collision clearance.",
+    "Post-fix terrain02 or integrated package not yet reviewed."
+  ],
+  "verdict": "Blocked",
+  "verified_limits": [
+    "All 68 serialized world\u2192geographic mapping Jacobians positive; minimum 0.2609459.",
+    "Triangle union covers intended domain with <0.00055 m\u00b2 residual per side; no internal open edge farther than 1e-5 m from declared boundary.",
+    "No terrain overlap with selected source-ground projection; small sub-mm\u00b2 numerical foundation slivers retained.",
+    "69,337 original forest positions read from actual frozen package; 5 overlap new terrain, all generated terrain within 0.09 m below source root.",
+    "Audit categories correspond to independently reviewed actual ten screenshot pixels; no actual camera poses recovered."
+  ]
+}

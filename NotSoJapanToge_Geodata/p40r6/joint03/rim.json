@@ -1,0 +1,239 @@
+{
+  "edges": [
+    {
+      "finite_target_coverage": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "maximum_width_m": 0.0002498766151627594,
+      "new_faces": [
+        554943,
+        554944
+      ],
+      "old_edge": [
+        37172,
+        47624
+      ],
+      "source_consumer": "p24_akina_98cf72ca0ade7ba5a880",
+      "source_policy": {
+        "collision_enabled": true,
+        "current_map_activation_reviewed": true
+      },
+      "source_target_facet_ids": [
+        140,
+        140
+      ],
+      "status": "Generated finite physical/visible seam continuation",
+      "target_edge": [
+        292801,
+        292802
+      ]
+    },
+    {
+      "finite_target_coverage": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "maximum_width_m": 0.00015000000647948764,
+      "new_faces": [
+        554945,
+        554946
+      ],
+      "old_edge": [
+        47606,
+        47619
+      ],
+      "source_consumer": "p24_akina_98cf72ca0ade7ba5a880",
+      "source_policy": {
+        "collision_enabled": true,
+        "current_map_activation_reviewed": true
+      },
+      "source_target_facet_ids": [
+        213,
+        213
+      ],
+      "status": "Generated finite physical/visible seam continuation",
+      "target_edge": [
+        292803,
+        292804
+      ]
+    },
+    {
+      "finite_target_coverage": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "maximum_width_m": 0.00015000000647948764,
+      "new_faces": [
+        554947,
+        554948
+      ],
+      "old_edge": [
+        47619,
+        47621
+      ],
+      "source_consumer": "p24_akina_98cf72ca0ade7ba5a880",
+      "source_policy": {
+        "collision_enabled": true,
+        "current_map_activation_reviewed": true
+      },
+      "source_target_facet_ids": [
+        213,
+        215
+      ],
+      "status": "Generated finite physical/visible seam continuation",
+      "target_edge": [
+        292804,
+        292805
+      ]
+    },
+    {
+      "finite_target_coverage": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "maximum_width_m": 0.000249785106332272,
+      "new_faces": [
+        554949,
+        554950
+      ],
+      "old_edge": [
+        47624,
+        47620
+      ],
+      "source_consumer": "p24_akina_98cf72ca0ade7ba5a880",
+      "source_policy": {
+        "collision_enabled": true,
+        "current_map_activation_reviewed": true
+      },
+      "source_target_facet_ids": [
+        142,
+        142
+      ],
+      "status": "Generated finite physical/visible seam continuation",
+      "target_edge": [
+        292806,
+        292807
+      ]
+    },
+    {
+      "finite_target_coverage": [
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "maximum_width_m": 0.00015000000270191328,
+      "new_faces": [
+        554951,
+        554952
+      ],
+      "old_edge": [
+        47621,
+        47622
+      ],
+      "source_consumer": "p24_akina_98cf72ca0ade7ba5a880",
+      "source_policy": {
+        "collision_enabled": true,
+        "current_map_activation_reviewed": true
+      },
+      "source_target_facet_ids": [
+        215,
+        215
+      ],
+      "status": "Generated finite physical/visible seam continuation",
+      "target_edge": [
+        292805,
+        292808
+      ]
+    }
+  ],
+  "final_new_face_indices": [
+    554943,
+    554944,
+    554945,
+    554946,
+    554947,
+    554948,
+    554949,
+    554950,
+    554951,
+    554952,
+    554953,
+    554954,
+    554955,
+    554956,
+    554957,
+    554958,
+    554959,
+    554960,
+    554961,
+    554962,
+    554963,
+    554964,
+    554965,
+    554966,
+    554967,
+    554968,
+    554969,
+    554970,
+    554971,
+    554972,
+    554973,
+    554974,
+    554975,
+    554976,
+    554977,
+    554978
+  ],
+  "finite_source_crease_fans": [
+    {
+      "new_faces": [
+        554953,
+        554954
+      ],
+      "old_vertex": 47624,
+      "source_corner": [
+        -7679.08256136485,
+        2196.143358135593,
+        675.492
+      ],
+      "source_facets": [
+        140,
+        142
+      ]
+    }
+  ],
+  "generated_material_role": "p40r/terrain/forest",
+  "new_face_indices": [
+    554943,
+    554944,
+    554945,
+    554946,
+    554947,
+    554948,
+    554949,
+    554950,
+    554951,
+    554952,
+    554953,
+    554954
+  ],
+  "new_face_role": 7,
+  "new_faces": 12,
+  "new_physical_owner": "Generated finite interface; Visible Mesh Final",
+  "new_render_owner": "Generated interface, not hidden source",
+  "old_faces_changed": 0,
+  "old_vertices_changed": 0,
+  "qualification": "Requires actual old/generated/source/road requery",
+  "schema": "nsjt-p40r5-active-source-seam-ribbon/1",
+  "source_changed": false
+}

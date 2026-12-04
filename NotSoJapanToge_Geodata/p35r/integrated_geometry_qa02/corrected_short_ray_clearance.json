@@ -1,0 +1,106 @@
+{
+  "generated_collision_bounds": 3,
+  "native_column_forest_bounds": 69337,
+  "native_target_attribution": "Unknown; castRay distance does not identify consumer",
+  "probes": [
+    {
+      "expected_hit": true,
+      "id": "akina_inside",
+      "margin_m": 0.02,
+      "native_target_attribution": "Unknown; static exclusion only",
+      "static_candidate_consumers": [
+        "p35_akina_terrain_planar_v1"
+      ]
+    },
+    {
+      "expected_hit": true,
+      "id": "akina_edge_inside",
+      "margin_m": 0.02,
+      "native_target_attribution": "Unknown; static exclusion only",
+      "static_candidate_consumers": [
+        "p35_akina_terrain_planar_v1"
+      ]
+    },
+    {
+      "expected_hit": false,
+      "id": "akina_outside",
+      "margin_m": 0.02,
+      "native_target_attribution": "Unknown; static exclusion only",
+      "static_candidate_consumers": []
+    },
+    {
+      "expected_hit": true,
+      "id": "akina_rotated_only",
+      "margin_m": 0.02,
+      "native_target_attribution": "Unknown; static exclusion only",
+      "static_candidate_consumers": [
+        "p35_akina_terrain_planar_v1"
+      ]
+    },
+    {
+      "expected_hit": false,
+      "id": "akina_unrotated_only",
+      "margin_m": 0.02,
+      "native_target_attribution": "Unknown; static exclusion only",
+      "static_candidate_consumers": []
+    },
+    {
+      "expected_hit": true,
+      "id": "akagi_inside",
+      "margin_m": 0.02,
+      "native_target_attribution": "Unknown; static exclusion only",
+      "static_candidate_consumers": [
+        "p35_akagi_terrain_planar_v1"
+      ]
+    },
+    {
+      "expected_hit": true,
+      "id": "akagi_edge_inside",
+      "margin_m": 0.02,
+      "native_target_attribution": "Unknown; static exclusion only",
+      "static_candidate_consumers": [
+        "p35_akagi_terrain_planar_v1"
+      ]
+    },
+    {
+      "expected_hit": false,
+      "id": "akagi_outside",
+      "margin_m": 0.02,
+      "native_target_attribution": "Unknown; static exclusion only",
+      "static_candidate_consumers": []
+    },
+    {
+      "expected_hit": true,
+      "id": "akagi_rotated_only",
+      "margin_m": 0.02,
+      "native_target_attribution": "Unknown; static exclusion only",
+      "static_candidate_consumers": [
+        "p35_akagi_terrain_planar_v1"
+      ]
+    },
+    {
+      "expected_hit": false,
+      "id": "akagi_unrotated_only",
+      "margin_m": 0.02,
+      "native_target_attribution": "Unknown; static exclusion only",
+      "static_candidate_consumers": []
+    },
+    {
+      "expected_hit": true,
+      "id": "independent_positive_control",
+      "margin_m": 0.02,
+      "native_target_attribution": "Unknown; static exclusion only",
+      "static_candidate_consumers": [
+        "p35i_positive_control"
+      ]
+    },
+    {
+      "expected_hit": false,
+      "id": "independent_negative_control",
+      "margin_m": 0.02,
+      "native_target_attribution": "Unknown; static exclusion only",
+      "static_candidate_consumers": []
+    }
+  ],
+  "source_scene_bounds": 701
+}

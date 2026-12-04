@@ -1,0 +1,666 @@
+{
+  "all_nine_have_finite_land_and_ray_hit": true,
+  "geometry_sha256": "7cfc5d1d5e1fc5ca41ff50db52caa932e4603de761b1e9ecd31c56f5e8027eca",
+  "input_hashes": {
+    "D:\\NotSoJapanToge_Geodata\\p33\\engineering03\\haruna_akagi_3_7500_3301\\candidate.json": "b65191d1196b2cdcf2418ead46e4a4b2aa6d438d04f38226564420a63a10d93f",
+    "D:\\NotSoJapanToge_Geodata\\p33\\engineering03\\haruna_akagi_3_7500_3301\\geometry.npz": "eb967921872381d12de7649b41ee7f84d1e960ad1851454863737b03305eebed",
+    "D:\\NotSoJapanToge_Geodata\\p40r2\\coverage01\\missing_witnesses.json": "c1d25b120787ee5192535ee92c6758a83481489ea58e310e05c0023f440c9f59",
+    "D:\\NotSoJapanToge_Geodata\\p40r6\\independent01\\review_nine_witnesses.py": "6e64a2e90e99f6a984522b86b8cdf01aa7e3ad2bae28f54f63b2861c34cc6dc9",
+    "D:\\NotSoJapanToge_Geodata\\p40r6\\joint05\\geometry.npz": "7cfc5d1d5e1fc5ca41ff50db52caa932e4603de761b1e9ecd31c56f5e8027eca",
+    "D:\\NotSoJapanToge_Geodata\\p40r\\inputs01\\source_planes.npz": "5ecc94cf6cbdc1554560ddc58f9ab23767df2a4a7cd101e86f5f2742dc75193c"
+  },
+  "native_acceptance": "Unknown",
+  "rows": [
+    {
+      "actual_height_minus_expected_m": -0.6077344017544419,
+      "actual_upward_generated_surfaces": [
+        {
+          "face": 544943,
+          "z": 780.4935327121736
+        }
+      ],
+      "camera": {
+        "chainage_m": 600.0,
+        "eye_xyz": [
+          -6838.739749332055,
+          2376.2405467322483,
+          654.3179918387602
+        ],
+        "forward_xy": [
+          0.5882075979450966,
+          0.8087099737975659
+        ],
+        "id": "frame300_1_cockpit",
+        "kind": "cockpit",
+        "road_frame": 300,
+        "selection": [
+          "route_interval_or_geometric_extremum"
+        ],
+        "status": "Declared approximate offline camera, not recovered native pose",
+        "travel_direction": 1
+      },
+      "finite_first_ray_hit": {
+        "distance_m": 2503.1820283620423,
+        "layer": "actual_generated",
+        "normal_dot_ray": -0.07537730248261698,
+        "normal_xyz": [
+          0.24773203141936861,
+          -0.15063271644617907,
+          0.9570468250534443
+        ],
+        "point": [
+          -6576.120410280319,
+          4862.408498169971,
+          780.4935327121738
+        ],
+        "triangle": 544943
+      },
+      "finite_ray_hit_at_or_before_actual_target": true,
+      "frozen_witness": {
+        "actual_expected_height_error_m": null,
+        "actual_full_ray_hit": null,
+        "actual_vertical_surface": null,
+        "camera": "frame300_1_cockpit",
+        "declared_height_tolerance_m": 2.0,
+        "expected_elevation_degrees": 2.90317150835032,
+        "expected_xyz": [
+          -6576.120410280319,
+          4862.408498169969,
+          781.1012671139281
+        ],
+        "lateral_degrees": 30,
+        "occluder": null,
+        "range_xy_m": 2500.0,
+        "status": "uncovered_expected_ground_visible",
+        "target_inside_actual_XY_footprint": false
+      },
+      "height_passed": true,
+      "qualified_finite_land_witness": true,
+      "selected_actual_xyz": [
+        -6576.120410280319,
+        4862.408498169969,
+        780.4935327121736
+      ],
+      "target_range_3d_m": 2503.182028362041
+    },
+    {
+      "actual_height_minus_expected_m": 0.4118625733169665,
+      "actual_upward_generated_surfaces": [
+        {
+          "face": 549665,
+          "z": 759.4071411216104
+        }
+      ],
+      "camera": {
+        "chainage_m": 600.0,
+        "eye_xyz": [
+          -6838.739749332055,
+          2376.2405467322483,
+          654.3179918387602
+        ],
+        "forward_xy": [
+          0.5882075979450966,
+          0.8087099737975659
+        ],
+        "id": "frame300_1_cockpit",
+        "kind": "cockpit",
+        "road_frame": 300,
+        "selection": [
+          "route_interval_or_geometric_extremum"
+        ],
+        "status": "Declared approximate offline camera, not recovered native pose",
+        "travel_direction": 1
+      },
+      "finite_first_ray_hit": {
+        "distance_m": 3001.8400572477144,
+        "layer": "actual_generated",
+        "normal_dot_ray": 0.2152017470055409,
+        "normal_xyz": [
+          0.2142282996836099,
+          0.15996004702223707,
+          0.9635969172695152
+        ],
+        "point": [
+          -6523.596542469973,
+          5359.642088457507,
+          759.4071411216102
+        ],
+        "triangle": 549665
+      },
+      "finite_ray_hit_at_or_before_actual_target": true,
+      "frozen_witness": {
+        "actual_expected_height_error_m": null,
+        "actual_full_ray_hit": null,
+        "actual_vertical_surface": null,
+        "camera": "frame300_1_cockpit",
+        "declared_height_tolerance_m": 2.0,
+        "expected_elevation_degrees": 1.9983781800261964,
+        "expected_xyz": [
+          -6523.5965424699725,
+          5359.642088457513,
+          758.9952785482934
+        ],
+        "lateral_degrees": 30,
+        "occluder": null,
+        "range_xy_m": 3000.0,
+        "status": "uncovered_expected_ground_visible",
+        "target_inside_actual_XY_footprint": false
+      },
+      "height_passed": true,
+      "qualified_finite_land_witness": true,
+      "selected_actual_xyz": [
+        -6523.5965424699725,
+        5359.642088457513,
+        759.4071411216104
+      ],
+      "target_range_3d_m": 3001.84005724772
+    },
+    {
+      "actual_height_minus_expected_m": 0.07376820512990889,
+      "actual_upward_generated_surfaces": [
+        {
+          "face": 551301,
+          "z": 716.8314052660221
+        }
+      ],
+      "camera": {
+        "chainage_m": 600.0,
+        "eye_xyz": [
+          -6838.739749332055,
+          2376.2405467322483,
+          654.3179918387602
+        ],
+        "forward_xy": [
+          0.5882075979450966,
+          0.8087099737975659
+        ],
+        "id": "frame300_1_cockpit",
+        "kind": "cockpit",
+        "road_frame": 300,
+        "selection": [
+          "route_interval_or_geometric_extremum"
+        ],
+        "status": "Declared approximate offline camera, not recovered native pose",
+        "travel_direction": 1
+      },
+      "finite_first_ray_hit": {
+        "distance_m": 3500.5582307481213,
+        "layer": "actual_generated",
+        "normal_dot_ray": 0.03891721422671175,
+        "normal_xyz": [
+          0.12840160190139763,
+          0.0077655053120528495,
+          0.9916918501008283
+        ],
+        "point": [
+          -6471.072674659625,
+          5856.875678745069,
+          716.8314052660223
+        ],
+        "triangle": 551301
+      },
+      "finite_ray_hit_at_or_before_actual_target": true,
+      "frozen_witness": {
+        "actual_expected_height_error_m": null,
+        "actual_full_ray_hit": null,
+        "actual_vertical_surface": null,
+        "camera": "frame300_1_cockpit",
+        "declared_height_tolerance_m": 2.0,
+        "expected_elevation_degrees": 1.0220424821654206,
+        "expected_xyz": [
+          -6471.072674659626,
+          5856.875678745057,
+          716.7576370608922
+        ],
+        "lateral_degrees": 30,
+        "occluder": null,
+        "range_xy_m": 3500.0,
+        "status": "uncovered_expected_ground_visible",
+        "target_inside_actual_XY_footprint": false
+      },
+      "height_passed": true,
+      "qualified_finite_land_witness": true,
+      "selected_actual_xyz": [
+        -6471.072674659626,
+        5856.875678745057,
+        716.8314052660221
+      ],
+      "target_range_3d_m": 3500.558230748109
+    },
+    {
+      "actual_height_minus_expected_m": -0.22518221559221274,
+      "actual_upward_generated_surfaces": [
+        {
+          "face": 544943,
+          "z": 780.6433666534563
+        }
+      ],
+      "camera": {
+        "chainage_m": 600.0,
+        "eye_xyz": [
+          -6842.268994919726,
+          2371.388286889463,
+          656.0679918387602
+        ],
+        "forward_xy": [
+          0.5882075979450966,
+          0.8087099737975659
+        ],
+        "id": "frame300_1_chase",
+        "kind": "chase",
+        "road_frame": 300,
+        "selection": [
+          "route_interval_or_geometric_extremum"
+        ],
+        "status": "Declared approximate offline camera, not recovered native pose",
+        "travel_direction": 1
+      },
+      "finite_first_ray_hit": {
+        "distance_m": 2503.1018804695545,
+        "layer": "actual_generated",
+        "normal_dot_ray": -0.07599153044911929,
+        "normal_xyz": [
+          0.24773203141936861,
+          -0.15063271644617907,
+          0.9570468250534443
+        ],
+        "point": [
+          -6579.64965586799,
+          4857.556238327183,
+          780.6433666534563
+        ],
+        "triangle": 544943
+      },
+      "finite_ray_hit_at_or_before_actual_target": true,
+      "frozen_witness": {
+        "actual_expected_height_error_m": null,
+        "actual_full_ray_hit": null,
+        "actual_vertical_surface": null,
+        "camera": "frame300_1_chase",
+        "declared_height_tolerance_m": 2.0,
+        "expected_elevation_degrees": 2.857845710555804,
+        "expected_xyz": [
+          -6579.64965586799,
+          4857.556238327183,
+          780.8685488690485
+        ],
+        "lateral_degrees": 30,
+        "occluder": null,
+        "range_xy_m": 2500.0,
+        "status": "uncovered_expected_ground_visible",
+        "target_inside_actual_XY_footprint": false
+      },
+      "height_passed": true,
+      "qualified_finite_land_witness": true,
+      "selected_actual_xyz": [
+        -6579.64965586799,
+        4857.556238327183,
+        780.6433666534563
+      ],
+      "target_range_3d_m": 2503.1018804695545
+    },
+    {
+      "actual_height_minus_expected_m": 0.3123623931340944,
+      "actual_upward_generated_surfaces": [
+        {
+          "face": 549924,
+          "z": 760.9867376304186
+        }
+      ],
+      "camera": {
+        "chainage_m": 600.0,
+        "eye_xyz": [
+          -6842.268994919726,
+          2371.388286889463,
+          656.0679918387602
+        ],
+        "forward_xy": [
+          0.5882075979450966,
+          0.8087099737975659
+        ],
+        "id": "frame300_1_chase",
+        "kind": "chase",
+        "road_frame": 300,
+        "selection": [
+          "route_interval_or_geometric_extremum"
+        ],
+        "status": "Declared approximate offline camera, not recovered native pose",
+        "travel_direction": 1
+      },
+      "finite_first_ray_hit": {
+        "distance_m": 3001.8340965513894,
+        "layer": "actual_generated",
+        "normal_dot_ray": 0.1799567820793397,
+        "normal_xyz": [
+          0.22000879306601134,
+          0.12380018784713806,
+          0.9676102750915011
+        ],
+        "point": [
+          -6527.125788057643,
+          5354.789828614727,
+          760.9867376304186
+        ],
+        "triangle": 549924
+      },
+      "finite_ray_hit_at_or_before_actual_target": true,
+      "frozen_witness": {
+        "actual_expected_height_error_m": null,
+        "actual_full_ray_hit": null,
+        "actual_vertical_surface": null,
+        "camera": "frame300_1_chase",
+        "declared_height_tolerance_m": 2.0,
+        "expected_elevation_degrees": 1.997025672073186,
+        "expected_xyz": [
+          -6527.125788057643,
+          5354.7898286147265,
+          760.6743752372845
+        ],
+        "lateral_degrees": 30,
+        "occluder": null,
+        "range_xy_m": 3000.0,
+        "status": "uncovered_expected_ground_visible",
+        "target_inside_actual_XY_footprint": false
+      },
+      "height_passed": true,
+      "qualified_finite_land_witness": true,
+      "selected_actual_xyz": [
+        -6527.125788057643,
+        5354.7898286147265,
+        760.9867376304186
+      ],
+      "target_range_3d_m": 3001.8340965513885
+    },
+    {
+      "actual_height_minus_expected_m": 0.023190804792534436,
+      "actual_upward_generated_surfaces": [
+        {
+          "face": 551302,
+          "z": 717.2954176257673
+        }
+      ],
+      "camera": {
+        "chainage_m": 600.0,
+        "eye_xyz": [
+          -6842.268994919726,
+          2371.388286889463,
+          656.0679918387602
+        ],
+        "forward_xy": [
+          0.5882075979450966,
+          0.8087099737975659
+        ],
+        "id": "frame300_1_chase",
+        "kind": "chase",
+        "road_frame": 300,
+        "selection": [
+          "route_interval_or_geometric_extremum"
+        ],
+        "status": "Declared approximate offline camera, not recovered native pose",
+        "travel_direction": 1
+      },
+      "finite_first_ray_hit": {
+        "distance_m": 3500.535501558055,
+        "layer": "actual_generated",
+        "normal_dot_ray": 0.02644001001779214,
+        "normal_xyz": [
+          0.12319200821433998,
+          -0.0038786125278323083,
+          0.9923752745191594
+        ],
+        "point": [
+          -6474.601920247299,
+          5852.023418902243,
+          717.2954176257668
+        ],
+        "triangle": 551302
+      },
+      "finite_ray_hit_at_or_before_actual_target": true,
+      "frozen_witness": {
+        "actual_expected_height_error_m": null,
+        "actual_full_ray_hit": null,
+        "actual_vertical_surface": null,
+        "camera": "frame300_1_chase",
+        "declared_height_tolerance_m": 2.0,
+        "expected_elevation_degrees": 1.001824849422149,
+        "expected_xyz": [
+          -6474.601920247296,
+          5852.02341890227,
+          717.2722268209748
+        ],
+        "lateral_degrees": 30,
+        "occluder": null,
+        "range_xy_m": 3500.0,
+        "status": "uncovered_expected_ground_visible",
+        "target_inside_actual_XY_footprint": false
+      },
+      "height_passed": true,
+      "qualified_finite_land_witness": true,
+      "selected_actual_xyz": [
+        -6474.601920247296,
+        5852.02341890227,
+        717.2954176257673
+      ],
+      "target_range_3d_m": 3500.5355015580826
+    },
+    {
+      "actual_height_minus_expected_m": -0.025600591636248282,
+      "actual_upward_generated_surfaces": [
+        {
+          "face": 554025,
+          "z": 516.6986941758356
+        }
+      ],
+      "camera": {
+        "chainage_m": 5400.0,
+        "eye_xyz": [
+          -3378.6303897866683,
+          1849.7592789646717,
+          629.6255403140768
+        ],
+        "forward_xy": [
+          0.589540412567177,
+          -0.8077388822819678
+        ],
+        "id": "frame2700_1_chase",
+        "kind": "chase",
+        "road_frame": 2700,
+        "selection": [
+          "route_interval_or_geometric_extremum"
+        ],
+        "status": "Declared approximate offline camera, not recovered native pose",
+        "travel_direction": 1
+      },
+      "finite_first_ray_hit": {
+        "distance_m": 5001.275084673779,
+        "layer": "actual_generated",
+        "normal_dot_ray": -0.022461626228131148,
+        "normal_xyz": [
+          0.002897840761634144,
+          0.0001923415954646325,
+          0.9999957827529229
+        ],
+        "point": [
+          -2845.192726287917,
+          -3121.703710856431,
+          516.6986941758356
+        ],
+        "triangle": 554025
+      },
+      "finite_ray_hit_at_or_before_actual_target": true,
+      "frozen_witness": {
+        "actual_expected_height_error_m": null,
+        "actual_full_ray_hit": null,
+        "actual_vertical_surface": null,
+        "camera": "frame2700_1_chase",
+        "declared_height_tolerance_m": 2.0,
+        "expected_elevation_degrees": -1.293533160630249,
+        "expected_xyz": [
+          -2845.1927262879167,
+          -3121.7037108564327,
+          516.7242947674719
+        ],
+        "lateral_degrees": -30,
+        "occluder": null,
+        "range_xy_m": 5000.0,
+        "status": "uncovered_expected_ground_visible",
+        "target_inside_actual_XY_footprint": false
+      },
+      "height_passed": true,
+      "qualified_finite_land_witness": true,
+      "selected_actual_xyz": [
+        -2845.1927262879167,
+        -3121.7037108564327,
+        516.6986941758356
+      ],
+      "target_range_3d_m": 5001.275084673781
+    },
+    {
+      "actual_height_minus_expected_m": 0.003148316131273532,
+      "actual_upward_generated_surfaces": [
+        {
+          "face": 552955,
+          "z": 514.382652677388
+        }
+      ],
+      "camera": {
+        "chainage_m": 5400.0,
+        "eye_xyz": [
+          -3378.6303897866683,
+          1849.7592789646717,
+          629.6255403140768
+        ],
+        "forward_xy": [
+          0.589540412567177,
+          -0.8077388822819678
+        ],
+        "id": "frame2700_1_chase",
+        "kind": "chase",
+        "road_frame": 2700,
+        "selection": [
+          "route_interval_or_geometric_extremum"
+        ],
+        "status": "Declared approximate offline camera, not recovered native pose",
+        "travel_direction": 1
+      },
+      "finite_first_ray_hit": {
+        "distance_m": 6001.1066415412815,
+        "layer": "actual_generated",
+        "normal_dot_ray": -0.01555136599303723,
+        "normal_xyz": [
+          -0.0017591804265955605,
+          -0.003862467931543567,
+          0.9999909932722916
+        ],
+        "point": [
+          -2738.5051935881665,
+          -4115.996308820656,
+          514.382652677388
+        ],
+        "triangle": 552955
+      },
+      "finite_ray_hit_at_or_before_actual_target": true,
+      "frozen_witness": {
+        "actual_expected_height_error_m": null,
+        "actual_full_ray_hit": null,
+        "actual_vertical_surface": null,
+        "camera": "frame2700_1_chase",
+        "declared_height_tolerance_m": 2.0,
+        "expected_elevation_degrees": -1.1003832677429186,
+        "expected_xyz": [
+          -2738.5051935881665,
+          -4115.996308820654,
+          514.3795043612567
+        ],
+        "lateral_degrees": -30,
+        "occluder": null,
+        "range_xy_m": 6000.0,
+        "status": "uncovered_expected_ground_visible",
+        "target_inside_actual_XY_footprint": false
+      },
+      "height_passed": true,
+      "qualified_finite_land_witness": true,
+      "selected_actual_xyz": [
+        -2738.5051935881665,
+        -4115.996308820654,
+        514.382652677388
+      ],
+      "target_range_3d_m": 6001.10664154128
+    },
+    {
+      "actual_height_minus_expected_m": 0.04400920083037363,
+      "actual_upward_generated_surfaces": [
+        {
+          "face": 553238,
+          "z": 514.7965725728784
+        }
+      ],
+      "camera": {
+        "chainage_m": 6600.0,
+        "eye_xyz": [
+          -2421.7945278469233,
+          1931.3963405061638,
+          658.6596589690577
+        ],
+        "forward_xy": [
+          -0.5769528096526619,
+          -0.8167774822030166
+        ],
+        "id": "frame3300_-1_chase",
+        "kind": "chase",
+        "road_frame": 3300,
+        "selection": [
+          "route_interval_or_geometric_extremum"
+        ],
+        "status": "Declared approximate offline camera, not recovered native pose",
+        "travel_direction": -1
+      },
+      "finite_first_ray_hit": {
+        "distance_m": 6001.724467819851,
+        "layer": "actual_generated",
+        "normal_dot_ray": -0.02650331406131269,
+        "normal_xyz": [
+          0.0001729580207118521,
+          0.0025285951997841755,
+          0.9999967881407613
+        ],
+        "point": [
+          -2969.3968209019527,
+          -4043.562381413253,
+          514.7965725728783
+        ],
+        "triangle": 553238
+      },
+      "finite_ray_hit_at_or_before_actual_target": true,
+      "frozen_witness": {
+        "actual_expected_height_error_m": null,
+        "actual_full_ray_hit": null,
+        "actual_vertical_surface": null,
+        "camera": "frame3300_-1_chase",
+        "declared_height_tolerance_m": 2.0,
+        "expected_elevation_degrees": -1.3739481192586371,
+        "expected_xyz": [
+          -2969.396820901952,
+          -4043.5623814132496,
+          514.752563372048
+        ],
+        "lateral_degrees": 30,
+        "occluder": null,
+        "range_xy_m": 6000.0,
+        "status": "uncovered_expected_ground_visible",
+        "target_inside_actual_XY_footprint": false
+      },
+      "height_passed": true,
+      "qualified_finite_land_witness": true,
+      "selected_actual_xyz": [
+        -2969.396820901952,
+        -4043.5623814132496,
+        514.7965725728784
+      ],
+      "target_range_3d_m": 6001.724467819848
+    }
+  ],
+  "scene_policy": "Actual generated complete mesh, frozen road, accepted finite OptionB planes; omit uncertain source occluders and superseded foundation",
+  "schema": "nsjt-p40r6-independent-nine-witness-replay/1",
+  "scope": "Nine frozen sampled expected-land witnesses; not complete regional/camera coverage, native rendering or artistic acceptance"
+}

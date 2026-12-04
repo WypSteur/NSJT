@@ -1,0 +1,2003 @@
+{
+  "grouping_distance_m": 250.0,
+  "groups": [
+    {
+      "bounds_xyz_m": [
+        [
+          -2657.47971,
+          1625.4479066,
+          638.7290391913958
+        ],
+        [
+          -2248.2374676,
+          2142.2794167,
+          663.6956006078267
+        ]
+      ],
+      "collision_policy": "No original collision change; successor terrain needs actual intersection/clearance QA",
+      "id": "p40r_region_76414f801ac2",
+      "maximum_old_height_residual_m": 75.20739319472978,
+      "minimum_road_edge_xy_distance_m": 29.999966655275728,
+      "old_foundation_coincident_samples": 6,
+      "potential_visual_exposure": "Source perimeter, not native visibility proof",
+      "proposed_disposition": "Remove old generated-only foundation constraint; rebuild against source-qualified exposed edges and frozen physical road. Source multivalue checks remain mandatory.",
+      "sample_count": 6,
+      "sample_ids": [
+        "p40r_boundary_sample_43076",
+        "p40r_boundary_sample_42842",
+        "p40r_boundary_sample_43081",
+        "p40r_boundary_sample_43078",
+        "p40r_boundary_sample_42376",
+        "p40r_boundary_sample_40433"
+      ],
+      "source_consumers": [
+        "p25_akagi_980eb7be846e0f7a4642"
+      ],
+      "stage": "akagi"
+    },
+    {
+      "bounds_xyz_m": [
+        [
+          -6561.5712545,
+          1685.8506854,
+          720.7068932016315
+        ],
+        [
+          -6523.8792951,
+          1728.0,
+          736.2022589786012
+        ]
+      ],
+      "collision_policy": "No original collision change; successor terrain needs actual intersection/clearance QA",
+      "id": "p40r_region_30f6b5bce078",
+      "maximum_old_height_residual_m": 27.206106798368523,
+      "minimum_road_edge_xy_distance_m": 648.7136323633567,
+      "old_foundation_coincident_samples": 0,
+      "potential_visual_exposure": "Source perimeter, not native visibility proof",
+      "proposed_disposition": "Remove old generated-only foundation constraint; rebuild against source-qualified exposed edges and frozen physical road. Source multivalue checks remain mandatory.",
+      "sample_count": 9,
+      "sample_ids": [
+        "p40r_boundary_sample_6895",
+        "p40r_boundary_sample_6894",
+        "p40r_boundary_sample_6890",
+        "p40r_boundary_sample_6891",
+        "p40r_boundary_sample_6893",
+        "p40r_boundary_sample_6908",
+        "p40r_boundary_sample_6886",
+        "p40r_boundary_sample_6885",
+        "p40r_boundary_sample_6880"
+      ],
+      "source_consumers": [
+        "p24_akina_fadba82c27312994c3e3"
+      ],
+      "stage": "akina"
+    },
+    {
+      "bounds_xyz_m": [
+        [
+          -8758.227671,
+          1194.6174558,
+          1006.6497185468952
+        ],
+        [
+          -8758.2251616,
+          1194.6195796,
+          1006.6497185481015
+        ]
+      ],
+      "collision_policy": "No original collision change; successor terrain needs actual intersection/clearance QA",
+      "id": "p40r_region_6b6c794dea1b",
+      "maximum_old_height_residual_m": 24.999718548283,
+      "minimum_road_edge_xy_distance_m": 1702.7532352410076,
+      "old_foundation_coincident_samples": 0,
+      "potential_visual_exposure": "Source perimeter, not native visibility proof",
+      "proposed_disposition": "Remove old generated-only foundation constraint; rebuild against source-qualified exposed edges and frozen physical road. Source multivalue checks remain mandatory.",
+      "sample_count": 2,
+      "sample_ids": [
+        "p40r_boundary_sample_15",
+        "p40r_boundary_sample_3"
+      ],
+      "source_consumers": [
+        "p24_akina_b9a70580f505e0723fb9"
+      ],
+      "stage": "akina"
+    },
+    {
+      "bounds_xyz_m": [
+        [
+          -7360.188911,
+          2149.776699,
+          667.6169465148156
+        ],
+        [
+          -7339.4951906,
+          2186.4665148,
+          668.0016494191868
+        ]
+      ],
+      "collision_policy": "No original collision change; successor terrain needs actual intersection/clearance QA",
+      "id": "p40r_region_670ef600a950",
+      "maximum_old_height_residual_m": 18.932575205487865,
+      "minimum_road_edge_xy_distance_m": 11.999969410652414,
+      "old_foundation_coincident_samples": 3,
+      "potential_visual_exposure": "Source perimeter, not native visibility proof",
+      "proposed_disposition": "Remove old generated-only foundation constraint; rebuild against source-qualified exposed edges and frozen physical road. Source multivalue checks remain mandatory.",
+      "sample_count": 3,
+      "sample_ids": [
+        "p40r_boundary_sample_1799",
+        "p40r_boundary_sample_1815",
+        "p40r_boundary_sample_1822"
+      ],
+      "source_consumers": [
+        "p24_akina_4456273f90279ab7030c",
+        "p24_akina_b9a70580f505e0723fb9",
+        "p24_akina_fadba82c27312994c3e3"
+      ],
+      "stage": "akina"
+    },
+    {
+      "bounds_xyz_m": [
+        [
+          -7053.6481097,
+          2169.7222317,
+          665.2941890661654
+        ],
+        [
+          -7053.6481097,
+          2169.7222317,
+          665.2941890661654
+        ]
+      ],
+      "collision_policy": "No original collision change; successor terrain needs actual intersection/clearance QA",
+      "id": "p40r_region_c9d519a03f2e",
+      "maximum_old_height_residual_m": 0.8222421268230846,
+      "minimum_road_edge_xy_distance_m": 11.999954374275358,
+      "old_foundation_coincident_samples": 1,
+      "potential_visual_exposure": "Source perimeter, not native visibility proof",
+      "proposed_disposition": "Remove old generated-only foundation constraint; rebuild against source-qualified exposed edges and frozen physical road. Source multivalue checks remain mandatory.",
+      "sample_count": 1,
+      "sample_ids": [
+        "p40r_boundary_sample_3144"
+      ],
+      "source_consumers": [
+        "p24_akina_fadba82c27312994c3e3"
+      ],
+      "stage": "akina"
+    }
+  ],
+  "old_foundation_constraints_removed": true,
+  "samples": [
+    {
+      "classification": "Frozen generated foundation versus protected source edge incompatible height constraints",
+      "competing_nearest_source_heights_m": [
+        588.008350025001
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akagi_dry_mountain_00_4476debf_2b661dcf-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_2b921fcce08536a9b33e6abefc77cc711ea181cf3b84988c5ac38fa86304dc45-material",
+        "triangle_within_primitive": 4494
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 0.0800000122942587,
+          "segment": 916,
+          "z": 588.008350025001
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 0.0800000122942587,
+      "frozen_foundation_boundary_gap_m": 2.6562236184727383e-08,
+      "generated_vertex": 43076,
+      "height_difference_m": 75.20739319472978,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -2308.2658540661164,
+        2112.160360128407,
+        662.9550163005005
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -2333.9114741,
+        2127.7264172,
+        663.2157432197308
+      ],
+      "road_edge_xy_distance_m": 29.999999327973658,
+      "sample_id": "p40r_boundary_sample_43076",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/e753262ed86ce1d2fbaed6662711c39c756e83a8f49f642cf85e02a6871bdde7.dae",
+        "id": "p25_akagi_980eb7be846e0f7a4642",
+        "source_names": [
+          "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_mountain_00_4476debf_2b661dcf.dae"
+        ],
+        "stage": "akagi"
+      },
+      "source_facet_normal": [
+        0.03377767455650453,
+        -0.20608567246158005,
+        0.9779507985106476
+      ],
+      "source_surface_z_m": 588.008350025001,
+      "source_to_road_vertical_difference_m": 74.94666627549941,
+      "source_triangle_index": 97431,
+      "source_triangle_world_xyz_m": [
+        [
+          -2296.7552227716455,
+          2133.8974362071403,
+          588.008350025001
+        ],
+        [
+          -2418.9500591925926,
+          2355.0920379611343,
+          638.8416800250011
+        ],
+        [
+          -2352.9685988387855,
+          2124.6840003586476,
+          588.008350025001
+        ]
+      ],
+      "source_xy_gap_m": 0.08000001229425882
+    },
+    {
+      "classification": "Frozen generated foundation versus protected source edge incompatible height constraints",
+      "competing_nearest_source_heights_m": [
+        588.008350025001
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akagi_dry_mountain_00_4476debf_2b661dcf-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_2b921fcce08536a9b33e6abefc77cc711ea181cf3b84988c5ac38fa86304dc45-material",
+        "triangle_within_primitive": 4478
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 0.07999995507306253,
+          "segment": 913,
+          "z": 588.008350025001
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 0.07999995507306253,
+      "frozen_foundation_boundary_gap_m": 4.671644772709407e-08,
+      "generated_vertex": 42842,
+      "height_difference_m": 69.15325390549481,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -2395.583968648128,
+        1964.1392010972068,
+        657.2032676671506
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -2370.7498522,
+        1947.3086773,
+        657.1616039304959
+      ],
+      "road_edge_xy_distance_m": 29.99999785079203,
+      "sample_id": "p40r_boundary_sample_42842",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/e753262ed86ce1d2fbaed6662711c39c756e83a8f49f642cf85e02a6871bdde7.dae",
+        "id": "p25_akagi_980eb7be846e0f7a4642",
+        "source_names": [
+          "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_mountain_00_4476debf_2b661dcf.dae"
+        ],
+        "stage": "akagi"
+      },
+      "source_facet_normal": [
+        -0.20045764007758354,
+        0.09035826275431862,
+        0.9755265854329893
+      ],
+      "source_surface_z_m": 588.008350025001,
+      "source_to_road_vertical_difference_m": 69.19491764214956,
+      "source_triangle_index": 97415,
+      "source_triangle_world_xyz_m": [
+        [
+          -2376.0886936940747,
+          1935.2699102310057,
+          588.008350025001
+        ],
+        [
+          -2108.861440067989,
+          1988.2967747212767,
+          638.008350025001
+        ],
+        [
+          -2352.346073938399,
+          1987.9423430601182,
+          588.008350025001
+        ]
+      ],
+      "source_xy_gap_m": 0.07999995507300899
+    },
+    {
+      "classification": "Frozen generated foundation versus protected source edge incompatible height constraints",
+      "competing_nearest_source_heights_m": [
+        594.5322665131162
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akagi_dry_mountain_00_4476debf_2b661dcf-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_2b921fcce08536a9b33e6abefc77cc711ea181cf3b84988c5ac38fa86304dc45-material",
+        "triangle_within_primitive": 4479
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 0.07999996993127605,
+          "segment": 914,
+          "z": 594.5322665131162
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 0.07999996993127605,
+      "frozen_foundation_boundary_gap_m": 3.200979166906199e-08,
+      "generated_vertex": 43081,
+      "height_difference_m": 69.10963540358864,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -2276.0197286225643,
+        2154.2469308685504,
+        664.7793761230965
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -2250.2213234,
+        2138.9354232,
+        663.6419019167048
+      ],
+      "road_edge_xy_distance_m": 29.99999965186179,
+      "sample_id": "p40r_boundary_sample_43081",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/e753262ed86ce1d2fbaed6662711c39c756e83a8f49f642cf85e02a6871bdde7.dae",
+        "id": "p25_akagi_980eb7be846e0f7a4642",
+        "source_names": [
+          "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_mountain_00_4476debf_2b661dcf.dae"
+        ],
+        "stage": "akagi"
+      },
+      "source_facet_normal": [
+        -0.20040329347657782,
+        0.09352233637612983,
+        0.9752395052306335
+      ],
+      "source_surface_z_m": 594.5322665131162,
+      "source_to_road_vertical_difference_m": 70.24710960998038,
+      "source_triangle_index": 97416,
+      "source_triangle_world_xyz_m": [
+        [
+          -2352.346073938399,
+          1987.9423430601182,
+          588.008350025001
+        ],
+        [
+          -2108.861440067989,
+          1988.2967747212767,
+          638.008350025001
+        ],
+        [
+          -2247.7480828910907,
+          2142.4459904397427,
+          594.6859300250011
+        ]
+      ],
+      "source_xy_gap_m": 0.07999996993129609
+    },
+    {
+      "classification": "Frozen generated foundation versus protected source edge incompatible height constraints",
+      "competing_nearest_source_heights_m": [
+        594.6173746339268
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akagi_dry_mountain_00_4476debf_2b661dcf-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_2b921fcce08536a9b33e6abefc77cc711ea181cf3b84988c5ac38fa86304dc45-material",
+        "triangle_within_primitive": 4489
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 0.07999999920470066,
+          "segment": 915,
+          "z": 594.6173746339267
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 0.07999999920470066,
+      "frozen_foundation_boundary_gap_m": 1.4698369276521347e-08,
+      "generated_vertex": 43078,
+      "height_difference_m": 69.07822597389986,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -2274.0454924552205,
+        2157.574704549129,
+        664.9143494790385
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -2248.2374676,
+        2142.2794167,
+        663.6956006078267
+      ],
+      "road_edge_xy_distance_m": 29.999999621923095,
+      "sample_id": "p40r_boundary_sample_43078",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/e753262ed86ce1d2fbaed6662711c39c756e83a8f49f642cf85e02a6871bdde7.dae",
+        "id": "p25_akagi_980eb7be846e0f7a4642",
+        "source_names": [
+          "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_mountain_00_4476debf_2b661dcf.dae"
+        ],
+        "stage": "akagi"
+      },
+      "source_facet_normal": [
+        -0.12619254179015665,
+        -0.05045178193049146,
+        0.9907219893070798
+      ],
+      "source_surface_z_m": 594.6173746339268,
+      "source_to_road_vertical_difference_m": 70.29697484511166,
+      "source_triangle_index": 97426,
+      "source_triangle_world_xyz_m": [
+        [
+          -2247.7480828910907,
+          2142.4459904397427,
+          594.6859300250011
+        ],
+        [
+          -2048.912738993521,
+          2495.8316588469734,
+          638.008350025001
+        ],
+        [
+          -2296.7552227716455,
+          2133.8974362071403,
+          588.008350025001
+        ]
+      ],
+      "source_xy_gap_m": 0.0799999992049028
+    },
+    {
+      "classification": "Frozen generated foundation versus protected source edge incompatible height constraints",
+      "competing_nearest_source_heights_m": [
+        588.008350025001
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akagi_dry_mountain_00_4476debf_2b661dcf-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_2b921fcce08536a9b33e6abefc77cc711ea181cf3b84988c5ac38fa86304dc45-material",
+        "triangle_within_primitive": 4464
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 0.0799999485050217,
+          "segment": 909,
+          "z": 588.008350025001
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 0.0799999485050217,
+      "frozen_foundation_boundary_gap_m": 5.432927647964112e-08,
+      "generated_vertex": 42376,
+      "height_difference_m": 60.764014625531786,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -2538.5131450341696,
+        1777.408276721077,
+        649.8798363204401
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -2516.0985478,
+        1757.4687364,
+        648.7723646505328
+      ],
+      "road_edge_xy_distance_m": 29.99999062309714,
+      "sample_id": "p40r_boundary_sample_42376",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/e753262ed86ce1d2fbaed6662711c39c756e83a8f49f642cf85e02a6871bdde7.dae",
+        "id": "p25_akagi_980eb7be846e0f7a4642",
+        "source_names": [
+          "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_mountain_00_4476debf_2b661dcf.dae"
+        ],
+        "stage": "akagi"
+      },
+      "source_facet_normal": [
+        -0.19756335140133363,
+        0.3821401155952524,
+        0.9027389734778932
+      ],
+      "source_surface_z_m": 588.008350025001,
+      "source_to_road_vertical_difference_m": 61.87148629543901,
+      "source_triangle_index": 97401,
+      "source_triangle_world_xyz_m": [
+        [
+          -2516.7976605704503,
+          1757.017241957616,
+          588.008350025001
+        ],
+        [
+          -2399.5418091503625,
+          1699.5213424190379,
+          638.008350025001
+        ],
+        [
+          -2465.038875189206,
+          1783.7761156980835,
+          588.008350025001
+        ]
+      ],
+      "source_xy_gap_m": 0.0799999485050379
+    },
+    {
+      "classification": "Frozen generated foundation versus protected source edge incompatible height constraints",
+      "competing_nearest_source_heights_m": [
+        588.008350025001
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akagi_dry_mountain_00_4476debf_2b661dcf-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_2b921fcce08536a9b33e6abefc77cc711ea181cf3b84988c5ac38fa86304dc45-material",
+        "triangle_within_primitive": 4458
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 0.08000000518636674,
+          "segment": 905,
+          "z": 588.008350025001
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 0.08000000518636674,
+      "frozen_foundation_boundary_gap_m": 1.2939659570546503e-08,
+      "generated_vertex": 40433,
+      "height_difference_m": 50.72068916639478,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -2675.312806899448,
+        1649.5721403555528,
+        644.547206848905
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -2657.47971,
+        1625.4479066,
+        638.7290391913958
+      ],
+      "road_edge_xy_distance_m": 29.999966655275728,
+      "sample_id": "p40r_boundary_sample_40433",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/e753262ed86ce1d2fbaed6662711c39c756e83a8f49f642cf85e02a6871bdde7.dae",
+        "id": "p25_akagi_980eb7be846e0f7a4642",
+        "source_names": [
+          "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_mountain_00_4476debf_2b661dcf.dae"
+        ],
+        "stage": "akagi"
+      },
+      "source_facet_normal": [
+        -0.23414484158218382,
+        0.21537972739013905,
+        0.9480441794504112
+      ],
+      "source_surface_z_m": 588.008350025001,
+      "source_to_road_vertical_difference_m": 56.538856823903984,
+      "source_triangle_index": 97395,
+      "source_triangle_world_xyz_m": [
+        [
+          -2659.7084914154966,
+          1622.9067725020636,
+          588.008350025001
+        ],
+        [
+          -2510.6133818446465,
+          1564.9052218791173,
+          638.008350025001
+        ],
+        [
+          -2619.0936242236453,
+          1667.060239310439,
+          588.008350025001
+        ]
+      ],
+      "source_xy_gap_m": 0.08000000518635256
+    },
+    {
+      "classification": "Protected source LOD/boundary-junction height ambiguity; active native surface Unknown",
+      "competing_nearest_source_heights_m": [
+        747.913,
+        747.913,
+        747.913,
+        747.913,
+        747.913
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akina_dry_Mountain_04_4a7d2283_4f31a85d-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+        "triangle_within_primitive": 2144
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 40.96725502248738,
+          "segment": 434,
+          "z": 750.6827951403334
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 40.96725502248738,
+      "frozen_foundation_boundary_gap_m": 661.861781417921,
+      "generated_vertex": 6895,
+      "height_difference_m": -27.206106798368523,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -6962.746697790636,
+        2237.7923115985027,
+        661.8257437391776
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -6532.1652562,
+        1696.2824288,
+        720.7068932016315
+      ],
+      "road_edge_xy_distance_m": 691.833311579255,
+      "sample_id": "p40r_boundary_sample_6895",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/526ebf2a96e1e07046c8d85daf25991189d7c0dd629b86e46cf8e5abfaec97d7.dae",
+        "id": "p24_akina_fadba82c27312994c3e3",
+        "source_names": [
+          "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_04_4a7d2283_4f31a85d.dae"
+        ],
+        "stage": "akina"
+      },
+      "source_facet_normal": [
+        0.7594450198593552,
+        0.5773102150753124,
+        -0.29992695340785885
+      ],
+      "source_surface_z_m": 747.913,
+      "source_to_road_vertical_difference_m": -86.08725626082241,
+      "source_triangle_index": 32908,
+      "source_triangle_world_xyz_m": [
+        [
+          -6563.246744320941,
+          1729.6895302609037,
+          733.768
+        ],
+        [
+          -6532.223922161862,
+          1696.2280384488793,
+          747.913
+        ],
+        [
+          -6525.414928863927,
+          1685.8064488259529,
+          745.0942
+        ]
+      ],
+      "source_xy_gap_m": 0.08000003360143679
+    },
+    {
+      "classification": "Protected source LOD/boundary-junction height ambiguity; active native surface Unknown",
+      "competing_nearest_source_heights_m": [
+        747.9130000001978
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akina_dry_Mountain_04_4a7d2283_4f31a85d-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+        "triangle_within_primitive": 1648
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 40.96115277829998,
+          "segment": 434,
+          "z": 750.6827951403334
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 40.96115277829998,
+      "frozen_foundation_boundary_gap_m": 661.8678826872583,
+      "generated_vertex": 6894,
+      "height_difference_m": -27.19847818154608,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -6962.746517957408,
+        2237.7924545928463,
+        661.8257352242091
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -6532.1612781,
+        1696.277795,
+        720.7145218186517
+      ],
+      "road_edge_xy_distance_m": 691.839414414225,
+      "sample_id": "p40r_boundary_sample_6894",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/526ebf2a96e1e07046c8d85daf25991189d7c0dd629b86e46cf8e5abfaec97d7.dae",
+        "id": "p24_akina_fadba82c27312994c3e3",
+        "source_names": [
+          "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_04_4a7d2283_4f31a85d.dae"
+        ],
+        "stage": "akina"
+      },
+      "source_facet_normal": [
+        0.29466152619864505,
+        0.31203677446651534,
+        0.9032207019100139
+      ],
+      "source_surface_z_m": 747.9130000001978,
+      "source_to_road_vertical_difference_m": -86.08726477598873,
+      "source_triangle_index": 32412,
+      "source_triangle_world_xyz_m": [
+        [
+          -6523.941939206982,
+          1685.8009288141302,
+          748.8134
+        ],
+        [
+          -6532.223922161862,
+          1696.2280384488793,
+          747.913
+        ],
+        [
+          -6532.25333436737,
+          1678.7730261050806,
+          753.9528
+        ]
+      ],
+      "source_xy_gap_m": 0.07999995541219675
+    },
+    {
+      "classification": "Protected source LOD/boundary-junction height ambiguity; active native surface Unknown",
+      "competing_nearest_source_heights_m": [
+        747.9369881081462
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akina_dry_Mountain_04_4a7d2283_4f31a85d-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+        "triangle_within_primitive": 2145
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 40.60639374863822,
+          "segment": 434,
+          "z": 750.6827951403334
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 40.60639374863822,
+      "frozen_foundation_boundary_gap_m": 662.2226365350217,
+      "generated_vertex": 6890,
+      "height_difference_m": -26.780041535501823,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -6962.746666966197,
+        2237.792336108547,
+        661.8257422796635
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -6531.9406327,
+        1696.0,
+        721.1569465726444
+      ],
+      "road_edge_xy_distance_m": 692.1941740769888,
+      "sample_id": "p40r_boundary_sample_6890",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/526ebf2a96e1e07046c8d85daf25991189d7c0dd629b86e46cf8e5abfaec97d7.dae",
+        "id": "p24_akina_fadba82c27312994c3e3",
+        "source_names": [
+          "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_04_4a7d2283_4f31a85d.dae"
+        ],
+        "stage": "akina"
+      },
+      "source_facet_normal": [
+        0.7594469212522248,
+        0.5773101756546933,
+        -0.29992221472585884
+      ],
+      "source_surface_z_m": 747.9369881081462,
+      "source_to_road_vertical_difference_m": -86.11124582848277,
+      "source_triangle_index": 32909,
+      "source_triangle_world_xyz_m": [
+        [
+          -6532.223922161862,
+          1696.2280384488793,
+          747.913
+        ],
+        [
+          -6523.941939206982,
+          1685.8009288141302,
+          748.8134
+        ],
+        [
+          -6525.414928863927,
+          1685.8064488259529,
+          745.0942
+        ]
+      ],
+      "source_xy_gap_m": 0.07999997953800368
+    },
+    {
+      "classification": "Protected source LOD/boundary-junction height ambiguity; active native surface Unknown",
+      "competing_nearest_source_heights_m": [
+        981.6499999986122
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akina_dry_Mountain_soko_60221281_4f31a85d-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+        "triangle_within_primitive": 1230
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 0.08000000400899322,
+          "segment": 661,
+          "z": 1006.6499999986122
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 0.08000000400899322,
+      "frozen_foundation_boundary_gap_m": 1694.6810887300549,
+      "generated_vertex": 15,
+      "height_difference_m": 24.999718548283,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -7358.672982205286,
+        2164.4764129910036,
+        668.0045
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -8758.2251616,
+        1194.6195796,
+        1006.6497185468952
+      ],
+      "road_edge_xy_distance_m": 1702.7532352410076,
+      "sample_id": "p40r_boundary_sample_15",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/04bb0fd7f32e574fbe99a991dab7fe2e02055ba202fabf745c2b2dc6934cd4de.dae",
+        "id": "p24_akina_b9a70580f505e0723fb9",
+        "source_names": [
+          "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_soko_60221281_4f31a85d.dae"
+        ],
+        "stage": "akina"
+      },
+      "source_facet_normal": [
+        0.018585325386980166,
+        0.013334876060917152,
+        0.9997383491497664
+      ],
+      "source_surface_z_m": 981.6499999986122,
+      "source_to_road_vertical_difference_m": -313.6454999986122,
+      "source_triangle_index": 45669,
+      "source_triangle_world_xyz_m": [
+        [
+          -8758.278086908134,
+          1194.6795705359848,
+          981.65
+        ],
+        [
+          -8745.760615155814,
+          1205.7227393262292,
+          981.27
+        ],
+        [
+          -8778.911464053852,
+          1223.4370952653946,
+          981.65
+        ]
+      ],
+      "source_xy_gap_m": 0.08000000400945399
+    },
+    {
+      "classification": "Protected source LOD/boundary-junction height ambiguity; active native surface Unknown",
+      "competing_nearest_source_heights_m": [
+        981.65,
+        981.65,
+        981.65
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akina_dry_Mountain_soko_60221281_4f31a85d-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+        "triangle_within_primitive": 1228
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 0.08000002637133623,
+          "segment": 660,
+          "z": 1006.65
+        },
+        {
+          "distance_m": 0.08000002637133623,
+          "segment": 661,
+          "z": 1006.65
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 0.08000002637133623,
+      "frozen_foundation_boundary_gap_m": 1694.6843592725431,
+      "generated_vertex": 3,
+      "height_difference_m": 24.999718548101555,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -7358.672982205286,
+        2164.4764129910036,
+        668.0045
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -8758.227671,
+        1194.6174558,
+        1006.6497185481015
+      ],
+      "road_edge_xy_distance_m": 1702.756507481587,
+      "sample_id": "p40r_boundary_sample_3",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/04bb0fd7f32e574fbe99a991dab7fe2e02055ba202fabf745c2b2dc6934cd4de.dae",
+        "id": "p24_akina_b9a70580f505e0723fb9",
+        "source_names": [
+          "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_soko_60221281_4f31a85d.dae"
+        ],
+        "stage": "akina"
+      },
+      "source_facet_normal": [
+        0.0186048470625927,
+        0.012301965095034888,
+        0.9997512297169621
+      ],
+      "source_surface_z_m": 981.65,
+      "source_to_road_vertical_difference_m": -313.64549999999997,
+      "source_triangle_index": 45667,
+      "source_triangle_world_xyz_m": [
+        [
+          -8771.216532060664,
+          1184.1779831305003,
+          982.02
+        ],
+        [
+          -8758.278086908134,
+          1194.6795705359848,
+          981.65
+        ],
+        [
+          -8791.453979132772,
+          1214.784037106856,
+          982.02
+        ]
+      ],
+      "source_xy_gap_m": 0.08000002637133623
+    },
+    {
+      "classification": "Protected source LOD/boundary-junction height ambiguity; active native surface Unknown",
+      "competing_nearest_source_heights_m": [
+        748.1266363051648
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akina_dry_Mountain_04_4a7d2283_4f31a85d-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+        "triangle_within_primitive": 1648
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 37.80169570166275,
+          "segment": 434,
+          "z": 750.6827951403334
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 37.80169570166275,
+      "frozen_foundation_boundary_gap_m": 665.0272942872613,
+      "generated_vertex": 6891,
+      "height_difference_m": -23.34703626189264,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -6962.7478451376155,
+        2237.791399285852,
+        661.8257980651965
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -6530.1962267,
+        1693.8037733,
+        724.7796000432721
+      ],
+      "road_edge_xy_distance_m": 694.9988775809094,
+      "sample_id": "p40r_boundary_sample_6891",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/526ebf2a96e1e07046c8d85daf25991189d7c0dd629b86e46cf8e5abfaec97d7.dae",
+        "id": "p24_akina_fadba82c27312994c3e3",
+        "source_names": [
+          "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_04_4a7d2283_4f31a85d.dae"
+        ],
+        "stage": "akina"
+      },
+      "source_facet_normal": [
+        0.29466152619864505,
+        0.31203677446651534,
+        0.9032207019100139
+      ],
+      "source_surface_z_m": 748.1266363051648,
+      "source_to_road_vertical_difference_m": -86.30083823996824,
+      "source_triangle_index": 32412,
+      "source_triangle_world_xyz_m": [
+        [
+          -6523.941939206982,
+          1685.8009288141302,
+          748.8134
+        ],
+        [
+          -6532.223922161862,
+          1696.2280384488793,
+          747.913
+        ],
+        [
+          -6532.25333436737,
+          1678.7730261050806,
+          753.9528
+        ]
+      ],
+      "source_xy_gap_m": 0.08000001821785126
+    },
+    {
+      "classification": "Protected source LOD/boundary-junction height ambiguity; active native surface Unknown",
+      "competing_nearest_source_heights_m": [
+        748.3654055142387,
+        748.3654055142396
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akina_dry_Mountain_04_4a7d2283_4f31a85d-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+        "triangle_within_primitive": 1648
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 34.27055073850526,
+          "segment": 434,
+          "z": 750.6827951403334
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 34.27055073850526,
+      "frozen_foundation_boundary_gap_m": 668.5583904339445,
+      "generated_vertex": 6893,
+      "height_difference_m": -19.18620373014528,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -6962.749328505688,
+        2237.7902197861176,
+        661.8258683015623
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -6528.0,
+        1691.0386992,
+        729.1792017840934
+      ],
+      "road_edge_xy_distance_m": 698.5300307784757,
+      "sample_id": "p40r_boundary_sample_6893",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/526ebf2a96e1e07046c8d85daf25991189d7c0dd629b86e46cf8e5abfaec97d7.dae",
+        "id": "p24_akina_fadba82c27312994c3e3",
+        "source_names": [
+          "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_04_4a7d2283_4f31a85d.dae"
+        ],
+        "stage": "akina"
+      },
+      "source_facet_normal": [
+        0.29466152619864505,
+        0.31203677446651534,
+        0.9032207019100139
+      ],
+      "source_surface_z_m": 748.3654055142387,
+      "source_to_road_vertical_difference_m": -86.53953721267635,
+      "source_triangle_index": 32412,
+      "source_triangle_world_xyz_m": [
+        [
+          -6523.941939206982,
+          1685.8009288141302,
+          748.8134
+        ],
+        [
+          -6532.223922161862,
+          1696.2280384488793,
+          747.913
+        ],
+        [
+          -6532.25333436737,
+          1678.7730261050806,
+          753.9528
+        ]
+      ],
+      "source_xy_gap_m": 0.08000001960584012
+    },
+    {
+      "classification": "Frozen generated foundation versus protected source edge incompatible height constraints",
+      "competing_nearest_source_heights_m": [
+        648.791
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akina_dry_Mountain_soko_60221281_4f31a85d-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+        "triangle_within_primitive": 303
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 0.07999997011832473,
+          "segment": 639,
+          "z": 648.791
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 0.07999997011832473,
+      "frozen_foundation_boundary_gap_m": 9.03737466222866e-10,
+      "generated_vertex": 1799,
+      "height_difference_m": 18.932575205487865,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -7358.58052037181,
+        2164.4639072553346,
+        668.0044622479995
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -7360.188911,
+        2152.5721841,
+        667.7235752054879
+      ],
+      "road_edge_xy_distance_m": 12.000000000665459,
+      "sample_id": "p40r_boundary_sample_1799",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/04bb0fd7f32e574fbe99a991dab7fe2e02055ba202fabf745c2b2dc6934cd4de.dae",
+        "id": "p24_akina_b9a70580f505e0723fb9",
+        "source_names": [
+          "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_soko_60221281_4f31a85d.dae"
+        ],
+        "stage": "akina"
+      },
+      "source_facet_normal": [
+        0.0007157181459195208,
+        -9.63520388122953e-05,
+        0.999999739231876
+      ],
+      "source_surface_z_m": 648.791,
+      "source_to_road_vertical_difference_m": 19.213462247999473,
+      "source_triangle_index": 44742,
+      "source_triangle_world_xyz_m": [
+        [
+          -7355.72095167284,
+          2186.360504033026,
+          648.791
+        ],
+        [
+          -7375.997705048788,
+          2149.9062344266963,
+          648.802
+        ],
+        [
+          -7360.87444429613,
+          2148.0795477521065,
+          648.791
+        ]
+      ],
+      "source_xy_gap_m": 0.07999997011856937
+    },
+    {
+      "classification": "Protected source LOD/boundary-junction height ambiguity; active native surface Unknown",
+      "competing_nearest_source_heights_m": [
+        748.8134,
+        748.8134,
+        748.8134,
+        748.8134
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akina_dry_Mountain_04_4a7d2283_4f31a85d-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+        "triangle_within_primitive": 2147
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 27.645190458699787,
+          "segment": 434,
+          "z": 750.6827951403334
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 27.645190458699787,
+      "frozen_foundation_boundary_gap_m": 675.1836667723306,
+      "generated_vertex": 6908,
+      "height_difference_m": -12.611141021398794,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -6962.75211170609,
+        2237.7880067250467,
+        661.8260000840139
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -6523.8792951,
+        1685.8506854,
+        736.2022589786012
+      ],
+      "road_edge_xy_distance_m": 705.1554125348756,
+      "sample_id": "p40r_boundary_sample_6908",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/526ebf2a96e1e07046c8d85daf25991189d7c0dd629b86e46cf8e5abfaec97d7.dae",
+        "id": "p24_akina_fadba82c27312994c3e3",
+        "source_names": [
+          "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_04_4a7d2283_4f31a85d.dae"
+        ],
+        "stage": "akina"
+      },
+      "source_facet_normal": [
+        0.29466039487867574,
+        0.3120380580208342,
+        0.9032206275526095
+      ],
+      "source_surface_z_m": 748.8134,
+      "source_to_road_vertical_difference_m": -86.98739991598609,
+      "source_triangle_index": 32911,
+      "source_triangle_world_xyz_m": [
+        [
+          -6523.941939206982,
+          1685.8009288141302,
+          748.8134
+        ],
+        [
+          -6532.25333436737,
+          1678.7730261050806,
+          753.9528
+        ],
+        [
+          -6506.747941984598,
+          1664.1533429552715,
+          750.6828
+        ]
+      ],
+      "source_xy_gap_m": 0.080000012356637
+    },
+    {
+      "classification": "Frozen generated foundation versus protected source edge incompatible height constraints",
+      "competing_nearest_source_heights_m": [
+        678.2365403784638
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akina_dry_Mountain_04_4a7d2283_4f31a85d-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+        "triangle_within_primitive": 2117
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 0.07999999966366188,
+          "segment": 426,
+          "z": 678.2365403784638
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 0.07999999966366188,
+      "frozen_foundation_boundary_gap_m": 9.161678445536168e-09,
+      "generated_vertex": 1815,
+      "height_difference_m": -10.61959386364822,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -7337.8972918345235,
+        2161.6698056333353,
+        667.9936734113201
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -7339.4951906,
+        2149.776699,
+        667.6169465148156
+      ],
+      "road_edge_xy_distance_m": 11.999969410652414,
+      "sample_id": "p40r_boundary_sample_1815",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/526ebf2a96e1e07046c8d85daf25991189d7c0dd629b86e46cf8e5abfaec97d7.dae",
+        "id": "p24_akina_fadba82c27312994c3e3",
+        "source_names": [
+          "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_04_4a7d2283_4f31a85d.dae"
+        ],
+        "stage": "akina"
+      },
+      "source_facet_normal": [
+        -0.002990835155449681,
+        -0.07117954410637621,
+        0.9974590354525249
+      ],
+      "source_surface_z_m": 678.2365403784638,
+      "source_to_road_vertical_difference_m": -10.242866967143755,
+      "source_triangle_index": 32881,
+      "source_triangle_world_xyz_m": [
+        [
+          -7360.87444429613,
+          2148.0795477521065,
+          678.057
+        ],
+        [
+          -7297.111968441333,
+          2145.4185815993046,
+          678.0583
+        ],
+        [
+          -7262.571892905125,
+          2155.5142148609243,
+          678.8823
+        ]
+      ],
+      "source_xy_gap_m": 0.07999999966384358
+    },
+    {
+      "classification": "Frozen generated foundation versus protected source edge incompatible height constraints",
+      "competing_nearest_source_heights_m": [
+        673.7647807014705
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akina_dry_Mountain_05_4a7d2284_4f31a85d-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+        "triangle_within_primitive": 10459
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 0.0799999921001452,
+          "segment": 578,
+          "z": 673.7647807014706
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 0.0799999921001452,
+      "frozen_foundation_boundary_gap_m": 6.775563606472206e-09,
+      "generated_vertex": 1822,
+      "height_difference_m": -5.763131282283666,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -7357.9114952209,
+        2170.103547060792,
+        668.0291997418359
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -7355.6987587,
+        2186.4665148,
+        668.0016494191868
+      ],
+      "road_edge_xy_distance_m": 16.511902257016843,
+      "sample_id": "p40r_boundary_sample_1822",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/7c176f2b8718a2faeebb34453fad85639d4c1637c08024dccba0d06b3003f422.dae",
+        "id": "p24_akina_4456273f90279ab7030c",
+        "source_names": [
+          "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_05_4a7d2284_4f31a85d.dae"
+        ],
+        "stage": "akina"
+      },
+      "source_facet_normal": [
+        0.05389382846014706,
+        0.43645787447535955,
+        0.8981091131161957
+      ],
+      "source_surface_z_m": 673.7647807014705,
+      "source_to_road_vertical_difference_m": -5.7355809596346035,
+      "source_triangle_index": 43757,
+      "source_triangle_world_xyz_m": [
+        [
+          -7355.72095167284,
+          2186.360504033026,
+          673.791
+        ],
+        [
+          -7371.491093223422,
+          2208.2337556311454,
+          664.1075
+        ],
+        [
+          -7372.3634522599805,
+          2188.39288544581,
+          673.802
+        ]
+      ],
+      "source_xy_gap_m": 0.07999999210013926
+    },
+    {
+      "classification": "Protected source LOD/boundary-junction height ambiguity; active native surface Unknown",
+      "competing_nearest_source_heights_m": [
+        735.2216191708791
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akina_dry_Mountain_04_4a7d2283_4f31a85d-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+        "triangle_within_primitive": 2144
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 4.689837040644406,
+          "segment": 433,
+          "z": 733.7680054134676
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 4.689837040644406,
+      "frozen_foundation_boundary_gap_m": 621.0680885453015,
+      "generated_vertex": 6886,
+      "height_difference_m": -1.8549719599059245,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -6963.019801913949,
+        2237.576760406817,
+        661.8385556193439
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -6560.0,
+        1726.3052309,
+        733.3666472109732
+      ],
+      "road_edge_xy_distance_m": 651.0173097691018,
+      "sample_id": "p40r_boundary_sample_6886",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/526ebf2a96e1e07046c8d85daf25991189d7c0dd629b86e46cf8e5abfaec97d7.dae",
+        "id": "p24_akina_fadba82c27312994c3e3",
+        "source_names": [
+          "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_04_4a7d2283_4f31a85d.dae"
+        ],
+        "stage": "akina"
+      },
+      "source_facet_normal": [
+        0.7594450198593552,
+        0.5773102150753124,
+        -0.29992695340785885
+      ],
+      "source_surface_z_m": 735.2216191708791,
+      "source_to_road_vertical_difference_m": -73.3830635515352,
+      "source_triangle_index": 32908,
+      "source_triangle_world_xyz_m": [
+        [
+          -6563.246744320941,
+          1729.6895302609037,
+          733.768
+        ],
+        [
+          -6532.223922161862,
+          1696.2280384488793,
+          747.913
+        ],
+        [
+          -6525.414928863927,
+          1685.8064488259529,
+          745.0942
+        ]
+      ],
+      "source_xy_gap_m": 0.08000000099159263
+    },
+    {
+      "classification": "Protected source LOD/boundary-junction height ambiguity; active native surface Unknown",
+      "competing_nearest_source_heights_m": [
+        734.8498619561047
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akina_dry_Mountain_04_4a7d2283_4f31a85d-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+        "triangle_within_primitive": 2143
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 3.490832094460475,
+          "segment": 433,
+          "z": 733.7680054134676
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 3.490832094460475,
+      "frozen_foundation_boundary_gap_m": 619.8734477812798,
+      "generated_vertex": 6885,
+      "height_difference_m": -1.30241709305119,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -6963.095114433446,
+        2237.5173938375137,
+        661.8420831243783
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -6560.8153381,
+        1727.1846619,
+        733.5474448630536
+      ],
+      "road_edge_xy_distance_m": 649.8219107830186,
+      "sample_id": "p40r_boundary_sample_6885",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/526ebf2a96e1e07046c8d85daf25991189d7c0dd629b86e46cf8e5abfaec97d7.dae",
+        "id": "p24_akina_fadba82c27312994c3e3",
+        "source_names": [
+          "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_04_4a7d2283_4f31a85d.dae"
+        ],
+        "stage": "akina"
+      },
+      "source_facet_normal": [
+        0.16203977948517187,
+        0.5078773661328607,
+        0.846051825146867
+      ],
+      "source_surface_z_m": 734.8498619561047,
+      "source_to_road_vertical_difference_m": -73.00777883172645,
+      "source_triangle_index": 32907,
+      "source_triangle_world_xyz_m": [
+        [
+          -6556.200931286244,
+          1704.2759478947733,
+          747.6741
+        ],
+        [
+          -6532.223922161862,
+          1696.2280384488793,
+          747.913
+        ],
+        [
+          -6563.246744320941,
+          1729.6895302609037,
+          733.768
+        ]
+      ],
+      "source_xy_gap_m": 0.08000005264621739
+    },
+    {
+      "classification": "Protected source LOD/boundary-junction height ambiguity; active native surface Unknown",
+      "competing_nearest_source_heights_m": [
+        734.5051983703721
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akina_dry_Mountain_04_4a7d2283_4f31a85d-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+        "triangle_within_primitive": 2144
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 2.3794216055739748,
+          "segment": 433,
+          "z": 733.7680054134676
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 2.3794216055739748,
+      "frozen_foundation_boundary_gap_m": 618.7658882186242,
+      "generated_vertex": 6880,
+      "height_difference_m": -0.8366571350654795,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -6963.16493824811,
+        2237.4623538473506,
+        661.8453535481989
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -6561.5712545,
+        1728.0,
+        733.6685412353066
+      ],
+      "road_edge_xy_distance_m": 648.7136323633567,
+      "sample_id": "p40r_boundary_sample_6880",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/526ebf2a96e1e07046c8d85daf25991189d7c0dd629b86e46cf8e5abfaec97d7.dae",
+        "id": "p24_akina_fadba82c27312994c3e3",
+        "source_names": [
+          "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_04_4a7d2283_4f31a85d.dae"
+        ],
+        "stage": "akina"
+      },
+      "source_facet_normal": [
+        0.7594450198593552,
+        0.5773102150753124,
+        -0.29992695340785885
+      ],
+      "source_surface_z_m": 734.5051983703721,
+      "source_to_road_vertical_difference_m": -72.65984482217323,
+      "source_triangle_index": 32908,
+      "source_triangle_world_xyz_m": [
+        [
+          -6563.246744320941,
+          1729.6895302609037,
+          733.768
+        ],
+        [
+          -6532.223922161862,
+          1696.2280384488793,
+          747.913
+        ],
+        [
+          -6525.414928863927,
+          1685.8064488259529,
+          745.0942
+        ]
+      ],
+      "source_xy_gap_m": 0.08000001860411421
+    },
+    {
+      "classification": "Frozen generated foundation versus protected source edge incompatible height constraints",
+      "competing_nearest_source_heights_m": [
+        666.1164311929884
+      ],
+      "declared_geometry": {
+        "geometry_id": "SM_akina_dry_Mountain_04_4a7d2283_4f31a85d-mesh",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a200"
+        ],
+        "primitive_index": 0,
+        "primitive_material": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+        "triangle_within_primitive": 2129
+      },
+      "exposed_boundary_alternatives": [
+        {
+          "distance_m": 0.07999998445556902,
+          "segment": 428,
+          "z": 666.1164311929884
+        }
+      ],
+      "exposed_boundary_nearest_distance_m": 0.07999998445556902,
+      "frozen_foundation_boundary_gap_m": 2.4005678809985605e-08,
+      "generated_vertex": 3144,
+      "height_difference_m": -0.8222421268230846,
+      "native_collision_consequence": "Unknown",
+      "native_visibility": "Unknown",
+      "nearest_road_edge_xyz": [
+        -7058.245464900473,
+        2180.806600430125,
+        665.2100398442393
+      ],
+      "old_foundation_reconstruction_authorized": true,
+      "point_world_xyz_m": [
+        -7053.6481097,
+        2169.7222317,
+        665.2941890661654
+      ],
+      "road_edge_xy_distance_m": 11.999954374275358,
+      "sample_id": "p40r_boundary_sample_3144",
+      "source_consumer": {
+        "canonical_member": "levels/not_so_japan_toge/art/canonical/mesh/526ebf2a96e1e07046c8d85daf25991189d7c0dd629b86e46cf8e5abfaec97d7.dae",
+        "id": "p24_akina_fadba82c27312994c3e3",
+        "source_names": [
+          "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_04_4a7d2283_4f31a85d.dae"
+        ],
+        "stage": "akina"
+      },
+      "source_facet_normal": [
+        0.10827231824114655,
+        0.191348103619404,
+        0.9755321667397472
+      ],
+      "source_surface_z_m": 666.1164311929884,
+      "source_to_road_vertical_difference_m": -0.9063913487491391,
+      "source_triangle_index": 32893,
+      "source_triangle_world_xyz_m": [
+        [
+          -7164.269345261584,
+          2162.9478819767646,
+          679.7077
+        ],
+        [
+          -7040.832550732249,
+          1949.4508081295503,
+          707.8846
+        ],
+        [
+          -6953.506069216903,
+          2175.702144123727,
+          653.8138
+        ]
+      ],
+      "source_xy_gap_m": 0.07999998445542596
+    }
+  ],
+  "schema": "nsjt-p40r-boundary-regions/1",
+  "source_details": {
+    "p24_akina_4456273f90279ab7030c": {
+      "active_native_detail": "Unknown; one declared geometry instance is not competing instantiated LOD geometry",
+      "instance_count": 1,
+      "instances": [
+        {
+          "geometry_id": "SM_akina_dry_Mountain_05_4a7d2284_4f31a85d-mesh",
+          "name_numeric_suffixes": [
+            {
+              "node_name": "base00",
+              "numeric_suffix": 0
+            },
+            {
+              "node_name": "start01",
+              "numeric_suffix": 1
+            },
+            {
+              "node_name": "node_a200",
+              "numeric_suffix": 200
+            }
+          ],
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a200"
+          ],
+          "triangles": 11141
+        }
+      ],
+      "source_flags": {
+        "collisionType": "None",
+        "isRenderEnabled": false,
+        "position": [
+          -9440.535050117756,
+          49.0582584380536,
+          0.0
+        ],
+        "rotationMatrix": [
+          0.999992978238872,
+          -0.0037474622013934956,
+          0.0,
+          0.0037474622013934956,
+          0.999992978238872,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "p24_akina_b9a70580f505e0723fb9": {
+      "active_native_detail": "Unknown; one declared geometry instance is not competing instantiated LOD geometry",
+      "instance_count": 1,
+      "instances": [
+        {
+          "geometry_id": "SM_akina_dry_Mountain_soko_60221281_4f31a85d-mesh",
+          "name_numeric_suffixes": [
+            {
+              "node_name": "base00",
+              "numeric_suffix": 0
+            },
+            {
+              "node_name": "start01",
+              "numeric_suffix": 1
+            },
+            {
+              "node_name": "node_a200",
+              "numeric_suffix": 200
+            }
+          ],
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a200"
+          ],
+          "triangles": 3020
+        }
+      ],
+      "source_flags": {
+        "collisionType": "None",
+        "isRenderEnabled": false,
+        "position": [
+          -9440.535050117756,
+          49.0582584380536,
+          0.0
+        ],
+        "rotationMatrix": [
+          0.999992978238872,
+          -0.0037474622013934956,
+          0.0,
+          0.0037474622013934956,
+          0.999992978238872,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "p24_akina_fadba82c27312994c3e3": {
+      "active_native_detail": "Unknown; one declared geometry instance is not competing instantiated LOD geometry",
+      "instance_count": 1,
+      "instances": [
+        {
+          "geometry_id": "SM_akina_dry_Mountain_04_4a7d2283_4f31a85d-mesh",
+          "name_numeric_suffixes": [
+            {
+              "node_name": "base00",
+              "numeric_suffix": 0
+            },
+            {
+              "node_name": "start01",
+              "numeric_suffix": 1
+            },
+            {
+              "node_name": "node_a200",
+              "numeric_suffix": 200
+            }
+          ],
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a200"
+          ],
+          "triangles": 2534
+        }
+      ],
+      "source_flags": {
+        "collisionType": "None",
+        "isRenderEnabled": false,
+        "position": [
+          -9440.535050117756,
+          49.0582584380536,
+          0.0
+        ],
+        "rotationMatrix": [
+          0.999992978238872,
+          -0.0037474622013934956,
+          0.0,
+          0.0037474622013934956,
+          0.999992978238872,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "p25_akagi_980eb7be846e0f7a4642": {
+      "active_native_detail": "Unknown; one declared geometry instance is not competing instantiated LOD geometry",
+      "instance_count": 1,
+      "instances": [
+        {
+          "geometry_id": "SM_akagi_dry_mountain_00_4476debf_2b661dcf-mesh",
+          "name_numeric_suffixes": [
+            {
+              "node_name": "base00",
+              "numeric_suffix": 0
+            },
+            {
+              "node_name": "start01",
+              "numeric_suffix": 1
+            },
+            {
+              "node_name": "node_a200",
+              "numeric_suffix": 200
+            }
+          ],
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a200"
+          ],
+          "triangles": 4652
+        }
+      ],
+      "source_flags": {
+        "collisionType": "Visible Mesh Final",
+        "isRenderEnabled": false,
+        "position": [
+          -1937.9754357450165,
+          2682.166562877188,
+          688.008350025001
+        ],
+        "rotationMatrix": [
+          0.999920839746357,
+          -0.012582298714473562,
+          0.0,
+          0.012582298714473562,
+          0.999920839746357,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "source_original_changed": false
+}

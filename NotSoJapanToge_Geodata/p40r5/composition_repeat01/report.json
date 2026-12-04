@@ -1,0 +1,52 @@
+{
+  "branches": [
+    {
+      "added_faces": 12,
+      "added_vertices": 4,
+      "branch": "infrastructure",
+      "branch_owner_remapping": {},
+      "changed_original_vertices": 811,
+      "explicit_superseded_deletions": [],
+      "replaced_original_faces": 6
+    },
+    {
+      "added_faces": 2421,
+      "added_vertices": 1401,
+      "branch": "adaptive",
+      "branch_owner_remapping": {
+        "280": 280
+      },
+      "changed_original_vertices": 0,
+      "explicit_superseded_deletions": [],
+      "replaced_original_faces": 9205
+    },
+    {
+      "added_faces": 33,
+      "added_vertices": 18,
+      "branch": "lower_interfaces",
+      "branch_owner_remapping": {
+        "280": 281
+      },
+      "changed_original_vertices": 0,
+      "explicit_superseded_deletions": [
+        141624
+      ],
+      "replaced_original_faces": 1
+    }
+  ],
+  "changed_original_generated_vertices": 811,
+  "excluded_blocked_patch": "interfaces03 sample1822; incomplete boundary closure, not silently accepted",
+  "faces": 548192,
+  "geometry_sha256": "003d69074e21180c0b5b094c05287d8d48dbc2c9a20591837cfd67649c184da3",
+  "inputs": {
+    "D:\\NotSoJapanToge_Geodata\\p40r3\\coverage_composition03\\geometry.npz": "4184315c692d0c1114268ac26b1ca1ba81770ed6fd0582bfca5c48f6a3842724",
+    "D:\\NotSoJapanToge_Geodata\\p40r5\\adaptive12\\geometry.npz": "7c5a42de784a92e5c15b6d0216a55e10a4c21428576e635aa4513ac89993e5cb",
+    "D:\\NotSoJapanToge_Geodata\\p40r5\\infrastructure04\\geometry.npz": "1b978276c35905fa1795522825057f05af3349cf54de150d3d487b4b0c13843d",
+    "D:\\NotSoJapanToge_Geodata\\p40r5\\interfaces03\\lower_geometry.npz": "f475a7363672317763144f117671a439253cfa43505f1124250a575aaed3fcc9"
+  },
+  "native_ready": false,
+  "readiness": "Partial engineering composition; mandatory interfaces/contacts unresolved",
+  "schema": "nsjt-p40r5-partial-composition/1",
+  "tool_sha256": "3fd1d9d8e09d49ba266820e199192a2442e8ae0cac79e654491c0db5ddbf7f17",
+  "vertices": 294220
+}

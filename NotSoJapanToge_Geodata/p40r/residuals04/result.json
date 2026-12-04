@@ -1,0 +1,72 @@
+{
+  "bands": {
+    "road_1to80m": {
+      "max_m": 29.287455404941852,
+      "over_tolerance": 38790,
+      "samples": 280047
+    },
+    "road_ge80m": {
+      "max_m": 26.36959102995229,
+      "over_tolerance": 104174,
+      "samples": 1462198
+    },
+    "road_lt1m": {
+      "max_m": 49.34710304286102,
+      "over_tolerance": 3539,
+      "samples": 21783
+    },
+    "source_1to20m": {
+      "max_m": 12.32117407170972,
+      "over_tolerance": 31015,
+      "samples": 78727
+    },
+    "source_ge20m": {
+      "max_m": 16.86184624760847,
+      "over_tolerance": 110534,
+      "samples": 1670114
+    },
+    "source_lt1m": {
+      "max_m": 49.34710304286102,
+      "over_tolerance": 4954,
+      "samples": 15187
+    }
+  },
+  "field": {
+    "config": {
+      "allow_multisurface_engineering_seed": true,
+      "boundary_spacing_m": 16.0,
+      "chunk_size_m": 512.0,
+      "close_previous_construction_moat_m": 0.081,
+      "design_dem_manifest": "D:/NotSoJapanToge_Geodata/p40r/dem_extension01/manifest.json",
+      "design_dem_path": "D:/NotSoJapanToge_Geodata/p40r/dem_extension01/dem_extended.tif",
+      "far_error_m": 2.0,
+      "far_spacing_m": 96.0,
+      "maximum_refinement_passes": 6,
+      "maximum_triangles": 600000,
+      "middle_band_m": 500.0,
+      "middle_error_m": 0.5,
+      "middle_spacing_m": 32.0,
+      "near_band_m": 80.0,
+      "near_error_m": 0.1,
+      "near_spacing_m": 16.0,
+      "reference_relief_factor": 0.3,
+      "road_adaptation_m": 100.0,
+      "schema": "nsjt-p40r-terrain-config/1",
+      "seed": 4001,
+      "source_adaptation_m": 240.0
+    },
+    "constraints_sha256": "9a999d552ffbf918c1e14dccb34a8c86ec83946f8f93e96f2bdf18d6e846f591",
+    "design_dem_sha256": "5741f9f038dcb72a964945c427701e39b9fae0ddb041177f360f140d7fadc30e",
+    "height_function_version_status": "Matched generating code",
+    "mapping_sha256": "b9852c2f7e2609d661d4ee95cbe1e386260db83082497ed97306c13b0aa9fee9",
+    "mesh_compiler_sha256": "87cec7a1fa5c790577d3804a79edc5a022fccc6934190445018acb6fb5c79dff",
+    "minimum_saved_jacobian": 0.26094589754759595,
+    "policy": "Saved successor positive mapping plus current declared ReconstructedField; no extrapolation outside verified map",
+    "terrain_generator_sha256": "87cec7a1fa5c790577d3804a79edc5a022fccc6934190445018acb6fb5c79dff"
+  },
+  "native_acceptance": "Unknown",
+  "over_tolerance": 146503,
+  "samples": 1764028,
+  "schema": "nsjt-p40r-residual-attribution/1",
+  "terrain_sha256": "da601aef1176793d572da5a2d66d1598760270a8580e74b2e6c3842b794115d0"
+}

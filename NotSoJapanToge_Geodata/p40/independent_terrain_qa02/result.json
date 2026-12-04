@@ -1,0 +1,184 @@
+{
+  "bad_open_edge_examples": [],
+  "domain_area_m2": 23797916.95205669,
+  "finite": true,
+  "frozen_landscape_overlap_area_m2": 0.00012252520601875878,
+  "inputs": {
+    "D:\\NotSoJapanToge_Geodata\\p40\\context01\\boundaries.npz": "ec27b68dbf60285169164f6fc18775b3748931f6e88b3e67e880438f79d708a0",
+    "D:\\NotSoJapanToge_Geodata\\p40\\context01\\context.json": "e4a7f7861fcb3fa67294594216c85533796f574c8c0be6271d43bbc46beca33d",
+    "D:\\NotSoJapanToge_Geodata\\p40\\terrain02\\manifest.json": "b3adc5440515af7a00a42a8370563014fa3f2f237277443f0bca4774f12173d6",
+    "D:\\NotSoJapanToge_Geodata\\p40\\terrain02\\regional_geometry.npz": "7c54a7a314348abfab39e5a84436610cc6519c407065b5b1f54fc07bc3cae380"
+  },
+  "known_limitations": [
+    "No native rendering/contact check.",
+    "Triangle area/extent does not prove horizon or driver-view coverage.",
+    "Protected ground/road projection is a conservative selected-source subset; other scenery needs separate verification.",
+    "Boundary fit compares nearest actual exposed source segment; overlapping source LOD boundaries can remain ambiguous."
+  ],
+  "mapping": {
+    "all_positive": true,
+    "anchor_residual_source_metres_max": 571.4234216856818,
+    "cells": 68,
+    "interpretation": "Continuous fold-free geographic reference adaptation; up to recorded residual, not exact route feature attribution.",
+    "minimum_jacobian": 0.2609458975475949
+  },
+  "maximum_open_edge_distance_from_boundary_m": 6.386397933913525e-08,
+  "missing_domain_area_m2": 0.0004202173353195916,
+  "open_edges_away_from_intended_domain_boundary": 0,
+  "original_forest_vs_new_terrain": {
+    "examples": [
+      {
+        "delta_m": -0.08913126833419938,
+        "generated_z": 792.7535807316658,
+        "source_position": [
+          -8397.198811600818,
+          2187.9890943822666,
+          792.842712
+        ]
+      },
+      {
+        "delta_m": -0.08272506541788971,
+        "generated_z": 792.7599869345821,
+        "source_position": [
+          -8397.124271032315,
+          2190.321351420855,
+          792.842712
+        ]
+      },
+      {
+        "delta_m": -0.07965691109677664,
+        "generated_z": 792.7630550889032,
+        "source_position": [
+          -8394.418741711806,
+          2190.468203583153,
+          792.842712
+        ]
+      },
+      {
+        "delta_m": -0.06012013642055081,
+        "generated_z": 792.7826528635794,
+        "source_position": [
+          -8393.047883816418,
+          2195.810023853993,
+          792.842773
+        ]
+      },
+      {
+        "delta_m": -0.058220675732059135,
+        "generated_z": 792.784430324268,
+        "source_position": [
+          -8391.160803351333,
+          2195.806612067322,
+          792.842651
+        ]
+      }
+    ],
+    "height_delta_range_m": [
+      -0.08913126833419938,
+      -0.058220675732059135
+    ],
+    "inside_new_generated_terrain": 5,
+    "new_ground_above_original_root_over_10cm": 0,
+    "new_ground_below_root_over_10cm": 0,
+    "source_count": 69337
+  },
+  "outside_domain_area_m2": 0.00039342781561896273,
+  "positive_xy_triangles": true,
+  "road_lane_overlap_area_m2": 0.0,
+  "schema": "nsjt-p40-independent-terrain-review/1",
+  "serialized_triangle_area_m2": 23797916.952029906,
+  "source_boundary_samples": {
+    "above_10cm": 19,
+    "above_1cm": 19,
+    "count": 1572,
+    "examples": [
+      {
+        "point": [
+          -2333.9114741,
+          2127.7264172,
+          663.2157432197308
+        ],
+        "residual_m": 75.20739319472978,
+        "source_boundary_z": 588.008350025001,
+        "xy_gap_m": 0.08000001229425882
+      },
+      {
+        "point": [
+          -2370.7498522,
+          1947.3086773,
+          657.1616039304959
+        ],
+        "residual_m": 69.15325390549481,
+        "source_boundary_z": 588.008350025001,
+        "xy_gap_m": 0.07999995507300899
+      },
+      {
+        "point": [
+          -2250.2213234,
+          2138.9354232,
+          663.6419019167048
+        ],
+        "residual_m": 69.10963540358864,
+        "source_boundary_z": 594.5322665131162,
+        "xy_gap_m": 0.07999996993129609
+      },
+      {
+        "point": [
+          -2248.2374676,
+          2142.2794167,
+          663.6956006078267
+        ],
+        "residual_m": 69.07822597389998,
+        "source_boundary_z": 594.6173746339267,
+        "xy_gap_m": 0.0799999992049028
+      },
+      {
+        "point": [
+          -2516.0985478,
+          1757.4687364,
+          648.7723646505328
+        ],
+        "residual_m": 60.764014625531786,
+        "source_boundary_z": 588.008350025001,
+        "xy_gap_m": 0.0799999485050379
+      },
+      {
+        "point": [
+          -2657.47971,
+          1625.4479066,
+          638.7290391913958
+        ],
+        "residual_m": 50.72068916639478,
+        "source_boundary_z": 588.008350025001,
+        "xy_gap_m": 0.08000000518635256
+      },
+      {
+        "point": [
+          -6532.1652562,
+          1696.2824288,
+          720.7068932016315
+        ],
+        "residual_m": -21.974621816548733,
+        "source_boundary_z": 742.6815150181802,
+        "xy_gap_m": 1.7276710022642925
+      },
+      {
+        "point": [
+          -6532.1612781,
+          1696.277795,
+          720.7145218186517
+        ],
+        "residual_m": -21.968187046510593,
+        "source_boundary_z": 742.6827088651623,
+        "xy_gap_m": 1.7276583376431476
+      }
+    ],
+    "maximum_abs_height_residual_m": 75.20739319472978,
+    "p95_abs_height_residual_m": 0.0005461671928628646
+  },
+  "source_ground_overlap_area_m2": 0.0,
+  "triangle_overlap_area_m2": -2.2351741790771484e-08,
+  "triangle_union_area_m2": 23797916.95202993,
+  "triangles": 75824,
+  "vertices": 44781
+}

@@ -1,0 +1,2458 @@
+{
+  "blocked_physical_regions": [],
+  "evidence_hashes": {
+    "D:\\NotSoJapanToge_Geodata\\p33\\engineering03\\haruna_akagi_3_7500_3301\\candidate.json": "b65191d1196b2cdcf2418ead46e4a4b2aa6d438d04f38226564420a63a10d93f",
+    "D:\\NotSoJapanToge_Geodata\\p40\\context01\\boundaries.npz": "ec27b68dbf60285169164f6fc18775b3748931f6e88b3e67e880438f79d708a0",
+    "D:\\NotSoJapanToge_Geodata\\p40\\context01\\source_boundary_ledger.json": "4e6904a70822c199beeec4ac516e7d5ee944599a8314eb8480f394e8249aac2b",
+    "D:\\NotSoJapanToge_Geodata\\p40r3\\source_collision_owner01\\contacts.json": "59767f32f18e8a3e78f3d7d0f8e688d974e096d461dbd1be6b505c9fe59c96b6",
+    "D:\\NotSoJapanToge_Geodata\\p40r3\\source_collision_owner01\\geometry.npz": "690003ce8468418f9eeb05ac27ef4092166903d76a11b576076b2fb7afaec4b9"
+  },
+  "forest_placements_changed": false,
+  "native_acceptance": "Unknown",
+  "physical_regions": 1,
+  "protected_access_scope": "Actual original road triangles and entire frozen connector lane; no claim to enumerate future/new gameplay access areas",
+  "qualified_physical_regions": 1,
+  "query_scope": "All actual collision facets of the seven retained Forest contact regions; not an enumeration of every original placement",
+  "regions": [
+    {
+      "actual_physical_generated_contact_pairs": 0,
+      "actual_requeried_contact_pairs": [
+        {
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.6741917644811884,
+              1.5678414671323295e-05
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8778.185292532104,
+                1444.0857697636582,
+                955.2521464199589
+              ],
+              [
+                -8778.18528549065,
+                1444.0857873924208,
+                955.2521198395891
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 8700,
+          "source_facet": 6324
+        }
+      ],
+      "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_2a9d1bfc387db6fe73319629e677e92c8cdad2f2e08514e49f9e4771b6145c54.forest4.json:402",
+      "historical_contact_pairs": [
+        {
+          "attribution": "Unresolved new contact extent",
+          "classification": "transverse interior/interior crossing",
+          "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_2a9d1bfc387db6fe73319629e677e92c8cdad2f2e08514e49f9e4771b6145c54.forest4.json:402",
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.6741917644811884,
+              1.5678414671323295e-05
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8778.185292532104,
+                1444.0857697636582,
+                955.2521464199589
+              ],
+              [
+                -8778.18528549065,
+                1444.0857873924208,
+                955.2521198395891
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 8700,
+          "kind": "original_forest",
+          "maximum_contact_local_up_m": 5.544871419958895,
+          "same_facet_source_segment_coverage": {
+            "covered": false,
+            "segment_length_m": 3.2662997354189484e-05,
+            "tolerance_m": 1e-05,
+            "uncovered_length_m": 3.26520751700254e-05,
+            "uncovered_parameter_intervals_m": [
+              [
+                9.727423276484972e-09,
+                3.266180259330189e-05
+              ]
+            ]
+          },
+          "source_collisionType": "omitted",
+          "source_facet": 6324,
+          "source_geometry_changed": false,
+          "source_near_horizontal": false,
+          "source_node_path": [
+            "base00",
+            "start01",
+            "colmesh-1"
+          ],
+          "source_normal": [
+            0.9012353181254829,
+            -0.43077849812070085,
+            -0.04695515861045584
+          ],
+          "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/421f8ebe789733bd9514c02843130e27a9e1b2950ca3106cca35ce9ab2ede9c4.dae"
+        }
+      ],
+      "new_collision_disable": false,
+      "physical_disposition": "Source node and native support remain immutable; these generated render-only contacts are not physical terrain/collider penetrations. Visual burial/appearance remains Unknown.",
+      "source_and_forest_unchanged": true,
+      "source_collision_facet_ids": [
+        6294,
+        6295,
+        6296,
+        6297,
+        6298,
+        6299,
+        6300,
+        6301,
+        6302,
+        6303,
+        6304,
+        6305,
+        6306,
+        6307,
+        6308,
+        6309,
+        6310,
+        6311,
+        6312,
+        6313,
+        6314,
+        6315,
+        6316,
+        6317,
+        6318,
+        6319,
+        6320,
+        6321,
+        6322,
+        6323,
+        6324,
+        6325,
+        6326,
+        6327,
+        6328,
+        6329,
+        6330,
+        6331,
+        6332,
+        6333,
+        6334,
+        6335,
+        6336,
+        6337,
+        6338,
+        6339,
+        6340,
+        6341,
+        6342,
+        6343,
+        6344,
+        6345,
+        6346,
+        6347,
+        6348,
+        6349,
+        6350,
+        6351,
+        6352,
+        6353,
+        6354,
+        6355,
+        6356,
+        6357,
+        6358,
+        6359,
+        6360,
+        6361,
+        6362,
+        6363,
+        6364,
+        6365,
+        6366,
+        6367,
+        6368,
+        6369
+      ],
+      "source_node_path": [
+        "base00",
+        "start01",
+        "colmesh-1"
+      ],
+      "source_node_topology": {
+        "closed_two_manifold": true,
+        "connected_components": 1,
+        "consistent_edge_orientation": true,
+        "facet_count": 76,
+        "nonadjacent_self_contacts": [],
+        "qualified": true,
+        "signed_volume_m3": 247.05759042174304,
+        "vertex_count": 40
+      },
+      "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/421f8ebe789733bd9514c02843130e27a9e1b2950ca3106cca35ce9ab2ede9c4.dae",
+      "status": "No active generated collision contact under inherited whole-chunk policy"
+    },
+    {
+      "actual_physical_generated_contact_pairs": 0,
+      "actual_requeried_contact_pairs": [
+        {
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.27438219105623146,
+              1.3606789675775408e-05
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8728.624370724292,
+                1466.0228579824836,
+                962.9986003694828
+              ],
+              [
+                -8728.624361898685,
+                1466.0228338480188,
+                962.998591404699
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 3719,
+          "source_facet": 6324
+        },
+        {
+          "contact": {
+            "classification": "edge/face T-contact",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.35759012788535766,
+              6.326957318360894e-07
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8733.31140979248,
+                1464.4487695411392,
+                962.4053455176214
+              ],
+              [
+                -8733.311409622753,
+                1464.4487682632957,
+                962.405345488114
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 3720,
+          "source_facet": 6344
+        },
+        {
+          "contact": {
+            "classification": "edge/face T-contact",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.35759769857080265,
+              7.567780085965107e-06
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8733.31141315276,
+                1464.4487834841452,
+                962.4053506995991
+              ],
+              [
+                -8733.31140979248,
+                1464.4487695411392,
+                962.4053455176214
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 3719,
+          "source_facet": 6344
+        }
+      ],
+      "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_2a9d1bfc387db6fe73319629e677e92c8cdad2f2e08514e49f9e4771b6145c54.forest4.json:413",
+      "historical_contact_pairs": [
+        {
+          "attribution": "Unresolved new contact extent",
+          "classification": "transverse interior/interior crossing",
+          "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_2a9d1bfc387db6fe73319629e677e92c8cdad2f2e08514e49f9e4771b6145c54.forest4.json:413",
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.27438219105623146,
+              1.3606789675775408e-05
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8728.624370724292,
+                1466.0228579824836,
+                962.9986003694828
+              ],
+              [
+                -8728.624361898685,
+                1466.0228338480188,
+                962.998591404699
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 3719,
+          "kind": "original_forest",
+          "maximum_contact_local_up_m": 5.412801863986156,
+          "same_facet_source_segment_coverage": {
+            "covered": false,
+            "segment_length_m": 2.721637538530806e-05,
+            "tolerance_m": 1e-05,
+            "uncovered_length_m": 2.721637538530806e-05,
+            "uncovered_parameter_intervals_m": [
+              [
+                0.0,
+                2.721637538530806e-05
+              ]
+            ]
+          },
+          "source_collisionType": "omitted",
+          "source_facet": 6324,
+          "source_geometry_changed": false,
+          "source_near_horizontal": false,
+          "source_node_path": [
+            "base00",
+            "start01",
+            "colmesh-1"
+          ],
+          "source_normal": [
+            0.822953482526869,
+            0.4361586960195767,
+            -0.36402356720877443
+          ],
+          "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/421f8ebe789733bd9514c02843130e27a9e1b2950ca3106cca35ce9ab2ede9c4.dae"
+        },
+        {
+          "attribution": "Boundary contact; not a positive-area/interior penetration",
+          "classification": "edge/face T-contact",
+          "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_2a9d1bfc387db6fe73319629e677e92c8cdad2f2e08514e49f9e4771b6145c54.forest4.json:413",
+          "contact": {
+            "classification": "edge/face T-contact",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.35759012788535766,
+              6.326957318360894e-07
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8733.31140979248,
+                1464.4487695411392,
+                962.4053455176214
+              ],
+              [
+                -8733.311409622753,
+                1464.4487682632957,
+                962.405345488114
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 3720,
+          "kind": "original_forest",
+          "maximum_contact_local_up_m": 3.7687251382734304,
+          "same_facet_source_segment_coverage": null,
+          "source_collisionType": "omitted",
+          "source_facet": 6344,
+          "source_geometry_changed": false,
+          "source_near_horizontal": false,
+          "source_node_path": [
+            "base00",
+            "start01",
+            "colmesh-1"
+          ],
+          "source_normal": [
+            -0.948257591255238,
+            -0.11915511544411328,
+            -0.29429508845768054
+          ],
+          "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/421f8ebe789733bd9514c02843130e27a9e1b2950ca3106cca35ce9ab2ede9c4.dae"
+        },
+        {
+          "attribution": "Boundary contact; not a positive-area/interior penetration",
+          "classification": "edge/face T-contact",
+          "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_2a9d1bfc387db6fe73319629e677e92c8cdad2f2e08514e49f9e4771b6145c54.forest4.json:413",
+          "contact": {
+            "classification": "edge/face T-contact",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.35759769857080265,
+              7.567780085965107e-06
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8733.31141315276,
+                1464.4487834841452,
+                962.4053506995991
+              ],
+              [
+                -8733.31140979248,
+                1464.4487695411392,
+                962.4053455176214
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 3719,
+          "kind": "original_forest",
+          "maximum_contact_local_up_m": 3.7687359946029075,
+          "same_facet_source_segment_coverage": null,
+          "source_collisionType": "omitted",
+          "source_facet": 6344,
+          "source_geometry_changed": false,
+          "source_near_horizontal": false,
+          "source_node_path": [
+            "base00",
+            "start01",
+            "colmesh-1"
+          ],
+          "source_normal": [
+            -0.948257591255238,
+            -0.11915511544411328,
+            -0.29429508845768054
+          ],
+          "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/421f8ebe789733bd9514c02843130e27a9e1b2950ca3106cca35ce9ab2ede9c4.dae"
+        }
+      ],
+      "new_collision_disable": false,
+      "physical_disposition": "Source node and native support remain immutable; these generated render-only contacts are not physical terrain/collider penetrations. Visual burial/appearance remains Unknown.",
+      "source_and_forest_unchanged": true,
+      "source_collision_facet_ids": [
+        6294,
+        6295,
+        6296,
+        6297,
+        6298,
+        6299,
+        6300,
+        6301,
+        6302,
+        6303,
+        6304,
+        6305,
+        6306,
+        6307,
+        6308,
+        6309,
+        6310,
+        6311,
+        6312,
+        6313,
+        6314,
+        6315,
+        6316,
+        6317,
+        6318,
+        6319,
+        6320,
+        6321,
+        6322,
+        6323,
+        6324,
+        6325,
+        6326,
+        6327,
+        6328,
+        6329,
+        6330,
+        6331,
+        6332,
+        6333,
+        6334,
+        6335,
+        6336,
+        6337,
+        6338,
+        6339,
+        6340,
+        6341,
+        6342,
+        6343,
+        6344,
+        6345,
+        6346,
+        6347,
+        6348,
+        6349,
+        6350,
+        6351,
+        6352,
+        6353,
+        6354,
+        6355,
+        6356,
+        6357,
+        6358,
+        6359,
+        6360,
+        6361,
+        6362,
+        6363,
+        6364,
+        6365,
+        6366,
+        6367,
+        6368,
+        6369
+      ],
+      "source_node_path": [
+        "base00",
+        "start01",
+        "colmesh-1"
+      ],
+      "source_node_topology": {
+        "closed_two_manifold": true,
+        "connected_components": 1,
+        "consistent_edge_orientation": true,
+        "facet_count": 76,
+        "nonadjacent_self_contacts": [],
+        "qualified": true,
+        "signed_volume_m3": 247.0576151161919,
+        "vertex_count": 40
+      },
+      "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/421f8ebe789733bd9514c02843130e27a9e1b2950ca3106cca35ce9ab2ede9c4.dae",
+      "status": "No active generated collision contact under inherited whole-chunk policy"
+    },
+    {
+      "actual_physical_generated_contact_pairs": 0,
+      "actual_requeried_contact_pairs": [
+        {
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.6177868391521326,
+              1.2696471572439298e-05
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8728.276165131523,
+                1466.1397977269216,
+                963.042673546996
+              ],
+              [
+                -8728.27614333145,
+                1466.1397797626744,
+                963.0426668989148
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 3719,
+          "source_facet": 6318
+        }
+      ],
+      "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_86f7ad5e57e34890881ddec3f386273b4a6dfdef948c1b9f148ece3d8bb74a9a.forest4.json:140",
+      "historical_contact_pairs": [
+        {
+          "attribution": "Unresolved new contact extent",
+          "classification": "transverse interior/interior crossing",
+          "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_86f7ad5e57e34890881ddec3f386273b4a6dfdef948c1b9f148ece3d8bb74a9a.forest4.json:140",
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.6177868391521326,
+              1.2696471572439298e-05
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8728.276165131523,
+                1466.1397977269216,
+                963.042673546996
+              ],
+              [
+                -8728.27614333145,
+                1466.1397797626744,
+                963.0426668989148
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 3719,
+          "kind": "original_forest",
+          "maximum_contact_local_up_m": 4.738352546995998,
+          "same_facet_source_segment_coverage": {
+            "covered": false,
+            "segment_length_m": 2.901989584932873e-05,
+            "tolerance_m": 1e-05,
+            "uncovered_length_m": 2.901989584932873e-05,
+            "uncovered_parameter_intervals_m": [
+              [
+                0.0,
+                2.901989584932873e-05
+              ]
+            ]
+          },
+          "source_collisionType": "omitted",
+          "source_facet": 6318,
+          "source_geometry_changed": false,
+          "source_near_horizontal": true,
+          "source_node_path": [
+            "base00",
+            "start01",
+            "colmesh-1"
+          ],
+          "source_normal": [
+            -0.41085984754311233,
+            -0.16689536316714135,
+            -0.8962924318715173
+          ],
+          "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/dbcd839c9c0409bcc10909217e55481192c0ece65120e33432c471dc63a454c3.dae"
+        }
+      ],
+      "new_collision_disable": false,
+      "physical_disposition": "Source node and native support remain immutable; these generated render-only contacts are not physical terrain/collider penetrations. Visual burial/appearance remains Unknown.",
+      "source_and_forest_unchanged": true,
+      "source_collision_facet_ids": [
+        6294,
+        6295,
+        6296,
+        6297,
+        6298,
+        6299,
+        6300,
+        6301,
+        6302,
+        6303,
+        6304,
+        6305,
+        6306,
+        6307,
+        6308,
+        6309,
+        6310,
+        6311,
+        6312,
+        6313,
+        6314,
+        6315,
+        6316,
+        6317,
+        6318,
+        6319,
+        6320,
+        6321,
+        6322,
+        6323,
+        6324,
+        6325,
+        6326,
+        6327,
+        6328,
+        6329,
+        6330,
+        6331,
+        6332,
+        6333,
+        6334,
+        6335,
+        6336,
+        6337,
+        6338,
+        6339,
+        6340,
+        6341,
+        6342,
+        6343,
+        6344,
+        6345,
+        6346,
+        6347,
+        6348,
+        6349,
+        6350,
+        6351,
+        6352,
+        6353,
+        6354,
+        6355,
+        6356,
+        6357,
+        6358,
+        6359,
+        6360,
+        6361,
+        6362,
+        6363,
+        6364,
+        6365,
+        6366,
+        6367,
+        6368,
+        6369
+      ],
+      "source_node_path": [
+        "base00",
+        "start01",
+        "colmesh-1"
+      ],
+      "source_node_topology": {
+        "closed_two_manifold": true,
+        "connected_components": 1,
+        "consistent_edge_orientation": true,
+        "facet_count": 76,
+        "nonadjacent_self_contacts": [],
+        "qualified": true,
+        "signed_volume_m3": 289.4290590092846,
+        "vertex_count": 40
+      },
+      "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/dbcd839c9c0409bcc10909217e55481192c0ece65120e33432c471dc63a454c3.dae",
+      "status": "No active generated collision contact under inherited whole-chunk policy"
+    },
+    {
+      "actual_node_projected_area_m2": 53.10068704241068,
+      "actual_physical_generated_contact_pairs": 2,
+      "actual_requeried_contact_pairs": [
+        {
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.036195660689020276,
+              0.01623254307779321
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -7673.545557578115,
+                2200.8500162898395,
+                675.4919002663049
+              ],
+              [
+                -7673.49711630282,
+                2200.796123573656,
+                675.4919000001024
+              ]
+            ]
+          },
+          "generated_collision_enabled": true,
+          "generated_face": 80166,
+          "source_facet": 6347
+        },
+        {
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.02276681559416955,
+              0.016232543077461904
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -7673.545557578115,
+                2200.8500162898395,
+                675.4919002663049
+              ],
+              [
+                -7673.522719379901,
+                2200.889494751347,
+                675.4919000001078
+              ]
+            ]
+          },
+          "generated_collision_enabled": true,
+          "generated_face": 80166,
+          "source_facet": 6365
+        }
+      ],
+      "actual_source_collar_top_z_m": 675.5205922995149,
+      "bottom_minus_soil_range_m": [
+        -4.567471145660647,
+        -4.542617600841027
+      ],
+      "combined_planted_contour": {
+        "connected_contours": 1,
+        "contacts": [
+          {
+            "node_facet": 46,
+            "segment_m": [
+              [
+                -7673.13044108539,
+                2200.389713033698,
+                675.5055255867018
+              ],
+              [
+                -7673.001624742701,
+                2200.4471710129706,
+                675.5081090264013
+              ]
+            ],
+            "soil_facet": 3
+          },
+          {
+            "node_facet": 51,
+            "segment_m": [
+              [
+                -7673.095528680175,
+                2201.3560514198325,
+                675.5135554791644
+              ],
+              [
+                -7672.629865187853,
+                2201.2561537740457,
+                675.5205922995149
+              ]
+            ],
+            "soil_facet": 4
+          },
+          {
+            "node_facet": 52,
+            "segment_m": [
+              [
+                -7672.61502834989,
+                2201.1144728119384,
+                675.5197438148224
+              ],
+              [
+                -7672.565519458763,
+                2200.641699094379,
+                675.5169125151785
+              ]
+            ],
+            "soil_facet": 4
+          },
+          {
+            "node_facet": 53,
+            "segment_m": [
+              [
+                -7673.497116317753,
+                2200.7961235902576,
+                675.4919
+              ],
+              [
+                -7673.4524560717955,
+                2200.746672902517,
+                675.4939983097586
+              ]
+            ],
+            "soil_facet": 2
+          },
+          {
+            "node_facet": 53,
+            "segment_m": [
+              [
+                -7673.545557578115,
+                2200.8500162898395,
+                675.4919002663049
+              ],
+              [
+                -7673.49711630282,
+                2200.796123573656,
+                675.4919000001024
+              ]
+            ],
+            "soil_facet": 11
+          },
+          {
+            "node_facet": 54,
+            "segment_m": [
+              [
+                -7673.304842550974,
+                2201.2638241619397,
+                675.509360556276
+              ],
+              [
+                -7673.234128269547,
+                2201.385783850529,
+                675.5114752475183
+              ]
+            ],
+            "soil_facet": 3
+          },
+          {
+            "node_facet": 62,
+            "segment_m": [
+              [
+                -7673.001624742701,
+                2200.4471710129706,
+                675.5081090264013
+              ],
+              [
+                -7672.8976395118225,
+                2200.4935531578535,
+                675.5101944725885
+              ]
+            ],
+            "soil_facet": 3
+          },
+          {
+            "node_facet": 62,
+            "segment_m": [
+              [
+                -7672.8976395118225,
+                2200.4935531578535,
+                675.5101944725885
+              ],
+              [
+                -7672.565519458763,
+                2200.641699094379,
+                675.5169125151785
+              ]
+            ],
+            "soil_facet": 4
+          },
+          {
+            "node_facet": 68,
+            "segment_m": [
+              [
+                -7673.234128269547,
+                2201.385783850529,
+                675.5114752475183
+              ],
+              [
+                -7673.135907484224,
+                2201.3647137878256,
+                675.5129452995251
+              ]
+            ],
+            "soil_facet": 3
+          },
+          {
+            "node_facet": 68,
+            "segment_m": [
+              [
+                -7673.135907484224,
+                2201.3647137878256,
+                675.5129452995251
+              ],
+              [
+                -7673.095528680175,
+                2201.3560514198325,
+                675.5135554791644
+              ]
+            ],
+            "soil_facet": 4
+          },
+          {
+            "node_facet": 69,
+            "segment_m": [
+              [
+                -7672.629865187853,
+                2201.2561537740457,
+                675.5205922995149
+              ],
+              [
+                -7672.61502834989,
+                2201.1144728119384,
+                675.5197438148224
+              ]
+            ],
+            "soil_facet": 4
+          },
+          {
+            "node_facet": 70,
+            "segment_m": [
+              [
+                -7673.4524560717955,
+                2200.746672902517,
+                675.4939983097586
+              ],
+              [
+                -7673.222977508651,
+                2200.4925795242566,
+                675.5047800933812
+              ]
+            ],
+            "soil_facet": 2
+          },
+          {
+            "node_facet": 70,
+            "segment_m": [
+              [
+                -7673.222977508651,
+                2200.4925795242566,
+                675.5047800933812
+              ],
+              [
+                -7673.13044108539,
+                2200.389713033698,
+                675.5055255867018
+              ]
+            ],
+            "soil_facet": 3
+          },
+          {
+            "node_facet": 71,
+            "segment_m": [
+              [
+                -7673.522719387196,
+                2200.8894947387503,
+                675.4919
+              ],
+              [
+                -7673.36478902579,
+                2201.160435533357,
+                675.5075678734346
+              ]
+            ],
+            "soil_facet": 2
+          },
+          {
+            "node_facet": 71,
+            "segment_m": [
+              [
+                -7673.545557578115,
+                2200.8500162898395,
+                675.4919002663049
+              ],
+              [
+                -7673.522719379901,
+                2200.889494751347,
+                675.4919000001078
+              ]
+            ],
+            "soil_facet": 11
+          },
+          {
+            "node_facet": 71,
+            "segment_m": [
+              [
+                -7673.36478902579,
+                2201.160435533357,
+                675.5075678734346
+              ],
+              [
+                -7673.304842550974,
+                2201.2638241619397,
+                675.509360556276
+              ]
+            ],
+            "soil_facet": 3
+          }
+        ],
+        "contour_vertex_count": 16,
+        "maximum_endpoint_weld_m": 1e-05,
+        "non_degree_two_vertices": {},
+        "qualified": true
+      },
+      "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_86f7ad5e57e34890881ddec3f386273b4a6dfdef948c1b9f148ece3d8bb74a9a.forest4.json:141",
+      "duplicate_soil_area_outside_numerical_shared_rim_m2": 0.0,
+      "generated_collar_top_z_m": 675.4919002663049,
+      "generated_side_contour": {
+        "connected_contours": 1,
+        "contacts": [
+          {
+            "node_facet": 53,
+            "segment_m": [
+              [
+                -7673.545557578115,
+                2200.8500162898395,
+                675.4919002663049
+              ],
+              [
+                -7673.49711630282,
+                2200.796123573656,
+                675.4919000001024
+              ]
+            ],
+            "soil_facet": 4
+          },
+          {
+            "node_facet": 71,
+            "segment_m": [
+              [
+                -7673.545557578115,
+                2200.8500162898395,
+                675.4919002663049
+              ],
+              [
+                -7673.522719379901,
+                2200.889494751347,
+                675.4919000001078
+              ]
+            ],
+            "soil_facet": 4
+          }
+        ],
+        "contour_vertex_count": 3,
+        "maximum_endpoint_weld_m": 1e-05,
+        "non_degree_two_vertices": {
+          "1": 1,
+          "3": 1
+        },
+        "qualified": false
+      },
+      "generated_soil_duplicate_pairs": [],
+      "generated_soil_facet_ids": [
+        80159,
+        80161,
+        80164,
+        80165,
+        80166,
+        80162
+      ],
+      "historical_contact_pairs": [
+        {
+          "attribution": "Unresolved new contact extent",
+          "classification": "transverse interior/interior crossing",
+          "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_86f7ad5e57e34890881ddec3f386273b4a6dfdef948c1b9f148ece3d8bb74a9a.forest4.json:141",
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.036195660689020276,
+              0.01623254307779321
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -7673.545557578115,
+                2200.8500162898395,
+                675.4919002663049
+              ],
+              [
+                -7673.49711630282,
+                2200.796123573656,
+                675.4919000001024
+              ]
+            ]
+          },
+          "generated_collision_enabled": true,
+          "generated_face": 80166,
+          "kind": "original_forest",
+          "maximum_contact_local_up_m": 0.15498626630494527,
+          "same_facet_source_segment_coverage": {
+            "covered": false,
+            "segment_length_m": 0.07246365992606367,
+            "tolerance_m": 1e-05,
+            "uncovered_length_m": 0.07246363759664946,
+            "uncovered_parameter_intervals_m": [
+              [
+                0.0,
+                0.07246363759664946
+              ]
+            ]
+          },
+          "source_collisionType": "omitted",
+          "source_facet": 6347,
+          "source_geometry_changed": false,
+          "source_near_horizontal": false,
+          "source_node_path": [
+            "base00",
+            "start01",
+            "colmesh-1"
+          ],
+          "source_normal": [
+            -0.7416366020655634,
+            -0.6666177781924868,
+            0.0748056700682363
+          ],
+          "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/dbcd839c9c0409bcc10909217e55481192c0ece65120e33432c471dc63a454c3.dae"
+        },
+        {
+          "attribution": "Unresolved new contact extent",
+          "classification": "transverse interior/interior crossing",
+          "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_86f7ad5e57e34890881ddec3f386273b4a6dfdef948c1b9f148ece3d8bb74a9a.forest4.json:141",
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.02276681559416955,
+              0.016232543077461904
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -7673.545557578115,
+                2200.8500162898395,
+                675.4919002663049
+              ],
+              [
+                -7673.522719379901,
+                2200.889494751347,
+                675.4919000001078
+              ]
+            ]
+          },
+          "generated_collision_enabled": true,
+          "generated_face": 80166,
+          "kind": "original_forest",
+          "maximum_contact_local_up_m": 0.15498626630494527,
+          "same_facet_source_segment_coverage": {
+            "covered": false,
+            "segment_length_m": 0.04560846654655152,
+            "tolerance_m": 1e-05,
+            "uncovered_length_m": 0.045608451990121895,
+            "uncovered_parameter_intervals_m": [
+              [
+                0.0,
+                0.045608451990121895
+              ]
+            ]
+          },
+          "source_collisionType": "omitted",
+          "source_facet": 6365,
+          "source_geometry_changed": false,
+          "source_near_horizontal": false,
+          "source_node_path": [
+            "base00",
+            "start01",
+            "colmesh-1"
+          ],
+          "source_normal": [
+            -0.8637252309261978,
+            0.49966348129649,
+            0.06568965611234574
+          ],
+          "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/dbcd839c9c0409bcc10909217e55481192c0ece65120e33432c471dc63a454c3.dae"
+        }
+      ],
+      "maximum_soil_overlap_height_delta_m": 2.5959252525353804e-09,
+      "native_collision_and_visual_acceptance": "Unknown; static geometry only",
+      "node_topology": {
+        "closed_two_manifold": true,
+        "connected_components": 1,
+        "consistent_edge_orientation": true,
+        "facet_count": 76,
+        "nonadjacent_self_contacts": [],
+        "qualified": true,
+        "signed_volume_m3": 289.42903491062833,
+        "vertex_count": 40
+      },
+      "node_vertex_minus_soil_range_m": [
+        -4.567471145660647,
+        11.309461378318588
+      ],
+      "origin_used_as_soil": false,
+      "original_source_contour": {
+        "connected_contours": 1,
+        "contacts": [
+          {
+            "node_facet": 46,
+            "segment_m": [
+              [
+                -7673.13044108539,
+                2200.389713033698,
+                675.5055255867018
+              ],
+              [
+                -7673.001624742701,
+                2200.4471710129706,
+                675.5081090264013
+              ]
+            ],
+            "soil_facet": 3
+          },
+          {
+            "node_facet": 51,
+            "segment_m": [
+              [
+                -7673.095528680175,
+                2201.3560514198325,
+                675.5135554791644
+              ],
+              [
+                -7672.629865187853,
+                2201.2561537740457,
+                675.5205922995149
+              ]
+            ],
+            "soil_facet": 4
+          },
+          {
+            "node_facet": 52,
+            "segment_m": [
+              [
+                -7672.61502834989,
+                2201.1144728119384,
+                675.5197438148224
+              ],
+              [
+                -7672.565519458763,
+                2200.641699094379,
+                675.5169125151785
+              ]
+            ],
+            "soil_facet": 4
+          },
+          {
+            "node_facet": 53,
+            "segment_m": [
+              [
+                -7673.497116317753,
+                2200.7961235902576,
+                675.4919
+              ],
+              [
+                -7673.4524560717955,
+                2200.746672902517,
+                675.4939983097586
+              ]
+            ],
+            "soil_facet": 2
+          },
+          {
+            "node_facet": 54,
+            "segment_m": [
+              [
+                -7673.304842550974,
+                2201.2638241619397,
+                675.509360556276
+              ],
+              [
+                -7673.234128269547,
+                2201.385783850529,
+                675.5114752475183
+              ]
+            ],
+            "soil_facet": 3
+          },
+          {
+            "node_facet": 62,
+            "segment_m": [
+              [
+                -7673.001624742701,
+                2200.4471710129706,
+                675.5081090264013
+              ],
+              [
+                -7672.8976395118225,
+                2200.4935531578535,
+                675.5101944725885
+              ]
+            ],
+            "soil_facet": 3
+          },
+          {
+            "node_facet": 62,
+            "segment_m": [
+              [
+                -7672.8976395118225,
+                2200.4935531578535,
+                675.5101944725885
+              ],
+              [
+                -7672.565519458763,
+                2200.641699094379,
+                675.5169125151785
+              ]
+            ],
+            "soil_facet": 4
+          },
+          {
+            "node_facet": 68,
+            "segment_m": [
+              [
+                -7673.234128269547,
+                2201.385783850529,
+                675.5114752475183
+              ],
+              [
+                -7673.135907484224,
+                2201.3647137878256,
+                675.5129452995251
+              ]
+            ],
+            "soil_facet": 3
+          },
+          {
+            "node_facet": 68,
+            "segment_m": [
+              [
+                -7673.135907484224,
+                2201.3647137878256,
+                675.5129452995251
+              ],
+              [
+                -7673.095528680175,
+                2201.3560514198325,
+                675.5135554791644
+              ]
+            ],
+            "soil_facet": 4
+          },
+          {
+            "node_facet": 69,
+            "segment_m": [
+              [
+                -7672.629865187853,
+                2201.2561537740457,
+                675.5205922995149
+              ],
+              [
+                -7672.61502834989,
+                2201.1144728119384,
+                675.5197438148224
+              ]
+            ],
+            "soil_facet": 4
+          },
+          {
+            "node_facet": 70,
+            "segment_m": [
+              [
+                -7673.4524560717955,
+                2200.746672902517,
+                675.4939983097586
+              ],
+              [
+                -7673.222977508651,
+                2200.4925795242566,
+                675.5047800933812
+              ]
+            ],
+            "soil_facet": 2
+          },
+          {
+            "node_facet": 70,
+            "segment_m": [
+              [
+                -7673.222977508651,
+                2200.4925795242566,
+                675.5047800933812
+              ],
+              [
+                -7673.13044108539,
+                2200.389713033698,
+                675.5055255867018
+              ]
+            ],
+            "soil_facet": 3
+          },
+          {
+            "node_facet": 71,
+            "segment_m": [
+              [
+                -7673.522719387196,
+                2200.8894947387503,
+                675.4919
+              ],
+              [
+                -7673.36478902579,
+                2201.160435533357,
+                675.5075678734346
+              ]
+            ],
+            "soil_facet": 2
+          },
+          {
+            "node_facet": 71,
+            "segment_m": [
+              [
+                -7673.36478902579,
+                2201.160435533357,
+                675.5075678734346
+              ],
+              [
+                -7673.304842550974,
+                2201.2638241619397,
+                675.509360556276
+              ]
+            ],
+            "soil_facet": 3
+          }
+        ],
+        "contour_vertex_count": 15,
+        "maximum_endpoint_weld_m": 1e-05,
+        "non_degree_two_vertices": {
+          "24": 1,
+          "6": 1
+        },
+        "qualified": false
+      },
+      "placements_changed": false,
+      "policy": "Finite generated-side soil extension; original finite soil/collision retained, one source-anchored planted interface, bottom buried/top exposed, no protected-access intrusion. No root-height or exact-old-curve exemption.",
+      "protected_access_distance_m": 50.46373881527493,
+      "protected_access_overlap_m2": 0.0,
+      "reasons": [],
+      "schema": "nsjt-p40r4-per-node-root-soil/1",
+      "soil_conflicts": [],
+      "source_and_forest_unchanged": true,
+      "source_branch": "p24_akina_98cf72ca0ade7ba5a880",
+      "source_collision_facet_ids": [
+        6294,
+        6295,
+        6296,
+        6297,
+        6298,
+        6299,
+        6300,
+        6301,
+        6302,
+        6303,
+        6304,
+        6305,
+        6306,
+        6307,
+        6308,
+        6309,
+        6310,
+        6311,
+        6312,
+        6313,
+        6314,
+        6315,
+        6316,
+        6317,
+        6318,
+        6319,
+        6320,
+        6321,
+        6322,
+        6323,
+        6324,
+        6325,
+        6326,
+        6327,
+        6328,
+        6329,
+        6330,
+        6331,
+        6332,
+        6333,
+        6334,
+        6335,
+        6336,
+        6337,
+        6338,
+        6339,
+        6340,
+        6341,
+        6342,
+        6343,
+        6344,
+        6345,
+        6346,
+        6347,
+        6348,
+        6349,
+        6350,
+        6351,
+        6352,
+        6353,
+        6354,
+        6355,
+        6356,
+        6357,
+        6358,
+        6359,
+        6360,
+        6361,
+        6362,
+        6363,
+        6364,
+        6365,
+        6366,
+        6367,
+        6368,
+        6369
+      ],
+      "source_generated_duplicate_soil_area_m2": 1.4207116283415644e-07,
+      "source_geometry_changed": false,
+      "source_node_path": [
+        "base00",
+        "start01",
+        "colmesh-1"
+      ],
+      "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/dbcd839c9c0409bcc10909217e55481192c0ece65120e33432c471dc63a454c3.dae",
+      "source_soil_facet_ids": [
+        20000,
+        19983,
+        20002,
+        20001,
+        19984,
+        19985,
+        19992
+      ],
+      "source_soil_ownership": [
+        {
+          "collisionType": "Visible Mesh Final",
+          "source_consumer": "p24_akina_98cf72ca0ade7ba5a880",
+          "source_names": [
+            "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_ground_55_62bf76b5_26ae76a9.dae"
+          ]
+        }
+      ],
+      "status": "Passed",
+      "top_minus_soil_range_m": [
+        11.173302489544312,
+        11.309461378318588
+      ],
+      "uncovered_soil_area_m2": 2.0641508029456377e-12
+    },
+    {
+      "actual_physical_generated_contact_pairs": 0,
+      "actual_requeried_contact_pairs": [
+        {
+          "contact": {
+            "classification": "edge/face T-contact",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.27773039884749645,
+              8.940485178182512e-06
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8768.96391006134,
+                1446.358457600025,
+                955.9266781084104
+              ],
+              [
+                -8768.963904490687,
+                1446.3584499228243,
+                955.9266939741992
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 8703,
+          "source_facet": 6344
+        },
+        {
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.3824510521605346,
+              1.1435104177564605e-05
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8769.892784456613,
+                1446.1295302422595,
+                955.8587294704213
+              ],
+              [
+                -8769.892778081065,
+                1446.129520238219,
+                955.8587497083377
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 8703,
+          "source_facet": 6367
+        }
+      ],
+      "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_86f7ad5e57e34890881ddec3f386273b4a6dfdef948c1b9f148ece3d8bb74a9a.forest4.json:85",
+      "historical_contact_pairs": [
+        {
+          "attribution": "Boundary contact; not a positive-area/interior penetration",
+          "classification": "edge/face T-contact",
+          "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_86f7ad5e57e34890881ddec3f386273b4a6dfdef948c1b9f148ece3d8bb74a9a.forest4.json:85",
+          "contact": {
+            "classification": "edge/face T-contact",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.27773039884749645,
+              8.940485178182512e-06
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8768.96391006134,
+                1446.358457600025,
+                955.9266781084104
+              ],
+              [
+                -8768.963904490687,
+                1446.3584499228243,
+                955.9266939741992
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 8703,
+          "kind": "original_forest",
+          "maximum_contact_local_up_m": 3.7393769741992173,
+          "same_facet_source_segment_coverage": null,
+          "source_collisionType": "omitted",
+          "source_facet": 6344,
+          "source_geometry_changed": false,
+          "source_near_horizontal": false,
+          "source_node_path": [
+            "base00",
+            "start01",
+            "colmesh-1"
+          ],
+          "source_normal": [
+            0.8496984797236398,
+            -0.29147620422019993,
+            -0.43937923930099365
+          ],
+          "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/dbcd839c9c0409bcc10909217e55481192c0ece65120e33432c471dc63a454c3.dae"
+        },
+        {
+          "attribution": "Unresolved new contact extent",
+          "classification": "transverse interior/interior crossing",
+          "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_86f7ad5e57e34890881ddec3f386273b4a6dfdef948c1b9f148ece3d8bb74a9a.forest4.json:85",
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.3824510521605346,
+              1.1435104177564605e-05
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8769.892784456613,
+                1446.1295302422595,
+                955.8587294704213
+              ],
+              [
+                -8769.892778081065,
+                1446.129520238219,
+                955.8587497083377
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 8703,
+          "kind": "original_forest",
+          "maximum_contact_local_up_m": 3.6714327083376475,
+          "same_facet_source_segment_coverage": {
+            "covered": false,
+            "segment_length_m": 2.345851039977759e-05,
+            "tolerance_m": 1e-05,
+            "uncovered_length_m": 2.345741043436247e-05,
+            "uncovered_parameter_intervals_m": [
+              [
+                1.099965415119316e-09,
+                2.345851039977759e-05
+              ]
+            ]
+          },
+          "source_collisionType": "omitted",
+          "source_facet": 6367,
+          "source_geometry_changed": false,
+          "source_near_horizontal": false,
+          "source_node_path": [
+            "base00",
+            "start01",
+            "colmesh-1"
+          ],
+          "source_normal": [
+            -0.014639031149233043,
+            -0.8981823592333573,
+            -0.4393792761715236
+          ],
+          "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/dbcd839c9c0409bcc10909217e55481192c0ece65120e33432c471dc63a454c3.dae"
+        }
+      ],
+      "new_collision_disable": false,
+      "physical_disposition": "Source node and native support remain immutable; these generated render-only contacts are not physical terrain/collider penetrations. Visual burial/appearance remains Unknown.",
+      "source_and_forest_unchanged": true,
+      "source_collision_facet_ids": [
+        6294,
+        6295,
+        6296,
+        6297,
+        6298,
+        6299,
+        6300,
+        6301,
+        6302,
+        6303,
+        6304,
+        6305,
+        6306,
+        6307,
+        6308,
+        6309,
+        6310,
+        6311,
+        6312,
+        6313,
+        6314,
+        6315,
+        6316,
+        6317,
+        6318,
+        6319,
+        6320,
+        6321,
+        6322,
+        6323,
+        6324,
+        6325,
+        6326,
+        6327,
+        6328,
+        6329,
+        6330,
+        6331,
+        6332,
+        6333,
+        6334,
+        6335,
+        6336,
+        6337,
+        6338,
+        6339,
+        6340,
+        6341,
+        6342,
+        6343,
+        6344,
+        6345,
+        6346,
+        6347,
+        6348,
+        6349,
+        6350,
+        6351,
+        6352,
+        6353,
+        6354,
+        6355,
+        6356,
+        6357,
+        6358,
+        6359,
+        6360,
+        6361,
+        6362,
+        6363,
+        6364,
+        6365,
+        6366,
+        6367,
+        6368,
+        6369
+      ],
+      "source_node_path": [
+        "base00",
+        "start01",
+        "colmesh-1"
+      ],
+      "source_node_topology": {
+        "closed_two_manifold": true,
+        "connected_components": 1,
+        "consistent_edge_orientation": true,
+        "facet_count": 76,
+        "nonadjacent_self_contacts": [],
+        "qualified": true,
+        "signed_volume_m3": 289.42906570913993,
+        "vertex_count": 40
+      },
+      "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/dbcd839c9c0409bcc10909217e55481192c0ece65120e33432c471dc63a454c3.dae",
+      "status": "No active generated collision contact under inherited whole-chunk policy"
+    },
+    {
+      "actual_physical_generated_contact_pairs": 0,
+      "actual_requeried_contact_pairs": [
+        {
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.05736780519055625,
+              0.043047369713912195
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8527.703297507276,
+                2059.6358133268845,
+                810.568898257517
+              ],
+              [
+                -8527.638487724758,
+                2059.5404626289696,
+                810.5574765788394
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 27437,
+          "source_facet": 6525
+        },
+        {
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.10425085149495932,
+              0.009310669716631111
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8527.721125338283,
+                2059.6618528704876,
+                810.5739425353555
+              ],
+              [
+                -8527.703297507276,
+                2059.6358133268845,
+                810.568898257517
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 27397,
+          "source_facet": 6525
+        },
+        {
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.04882100584078204,
+              0.006732751336125674
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8527.721982651106,
+                2059.4354988830187,
+                810.5739048094443
+              ],
+              [
+                -8527.70847772079,
+                2059.4526409672894,
+                810.5730778425273
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 27409,
+          "source_facet": 6535
+        },
+        {
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.05578826665939941,
+              0.04099990382772652
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8527.70847772079,
+                2059.4526409672894,
+                810.5730778425273
+              ],
+              [
+                -8527.638487724758,
+                2059.5404626289696,
+                810.5574765788394
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 27437,
+          "source_facet": 6535
+        }
+      ],
+      "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_f1d5d356614f1c383925a3499d7111d9877d2ed96da784f22e0f5cbb265cca0a.forest4.json:34",
+      "historical_contact_pairs": [
+        {
+          "attribution": "Unresolved new contact extent",
+          "classification": "transverse interior/interior crossing",
+          "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_f1d5d356614f1c383925a3499d7111d9877d2ed96da784f22e0f5cbb265cca0a.forest4.json:34",
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.05736780519055625,
+              0.043047369713912195
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8527.703297507276,
+                2059.6358133268845,
+                810.568898257517
+              ],
+              [
+                -8527.638487724758,
+                2059.5404626289696,
+                810.5574765788394
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 27437,
+          "kind": "original_forest",
+          "maximum_contact_local_up_m": 1.8676652575170465,
+          "same_facet_source_segment_coverage": {
+            "covered": false,
+            "segment_length_m": 0.11585559221153169,
+            "tolerance_m": 1e-05,
+            "uncovered_length_m": 0.11585559221153169,
+            "uncovered_parameter_intervals_m": [
+              [
+                0.0,
+                0.11585559221153169
+              ]
+            ]
+          },
+          "source_collisionType": "omitted",
+          "source_facet": 6525,
+          "source_geometry_changed": false,
+          "source_near_horizontal": false,
+          "source_node_path": [
+            "base00",
+            "start01",
+            "colmesh-1"
+          ],
+          "source_normal": [
+            0.8288452372491345,
+            0.5567238986705998,
+            0.055444326476509515
+          ],
+          "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/647724ccf262fc9746648940bd203ec815d5bc7b96469ea8a98af1421d524f15.dae"
+        },
+        {
+          "attribution": "Unresolved new contact extent",
+          "classification": "transverse interior/interior crossing",
+          "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_f1d5d356614f1c383925a3499d7111d9877d2ed96da784f22e0f5cbb265cca0a.forest4.json:34",
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.10425085149495932,
+              0.009310669716631111
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8527.721125338283,
+                2059.6618528704876,
+                810.5739425353555
+              ],
+              [
+                -8527.703297507276,
+                2059.6358133268845,
+                810.568898257517
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 27397,
+          "kind": "original_forest",
+          "maximum_contact_local_up_m": 1.8727095353555114,
+          "same_facet_source_segment_coverage": {
+            "covered": false,
+            "segment_length_m": 0.031958318609903884,
+            "tolerance_m": 1e-05,
+            "uncovered_length_m": 0.031958318609903884,
+            "uncovered_parameter_intervals_m": [
+              [
+                0.0,
+                0.031958318609903884
+              ]
+            ]
+          },
+          "source_collisionType": "omitted",
+          "source_facet": 6525,
+          "source_geometry_changed": false,
+          "source_near_horizontal": false,
+          "source_node_path": [
+            "base00",
+            "start01",
+            "colmesh-1"
+          ],
+          "source_normal": [
+            0.8288452372491345,
+            0.5567238986705998,
+            0.055444326476509515
+          ],
+          "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/647724ccf262fc9746648940bd203ec815d5bc7b96469ea8a98af1421d524f15.dae"
+        },
+        {
+          "attribution": "Unresolved new contact extent",
+          "classification": "transverse interior/interior crossing",
+          "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_f1d5d356614f1c383925a3499d7111d9877d2ed96da784f22e0f5cbb265cca0a.forest4.json:34",
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.04882100584078204,
+              0.006732751336125674
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8527.721982651106,
+                2059.4354988830187,
+                810.5739048094443
+              ],
+              [
+                -8527.70847772079,
+                2059.4526409672894,
+                810.5730778425273
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 27409,
+          "kind": "original_forest",
+          "maximum_contact_local_up_m": 1.8726718094443413,
+          "same_facet_source_segment_coverage": {
+            "covered": false,
+            "segment_length_m": 0.02183845393561737,
+            "tolerance_m": 1e-05,
+            "uncovered_length_m": 0.02183845393561737,
+            "uncovered_parameter_intervals_m": [
+              [
+                0.0,
+                0.02183845393561737
+              ]
+            ]
+          },
+          "source_collisionType": "omitted",
+          "source_facet": 6535,
+          "source_geometry_changed": false,
+          "source_near_horizontal": false,
+          "source_node_path": [
+            "base00",
+            "start01",
+            "colmesh-1"
+          ],
+          "source_normal": [
+            0.7856031215334875,
+            -0.616241562952904,
+            0.055444310133704475
+          ],
+          "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/647724ccf262fc9746648940bd203ec815d5bc7b96469ea8a98af1421d524f15.dae"
+        },
+        {
+          "attribution": "Unresolved new contact extent",
+          "classification": "transverse interior/interior crossing",
+          "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_f1d5d356614f1c383925a3499d7111d9877d2ed96da784f22e0f5cbb265cca0a.forest4.json:34",
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.05578826665939941,
+              0.04099990382772652
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8527.70847772079,
+                2059.4526409672894,
+                810.5730778425273
+              ],
+              [
+                -8527.638487724758,
+                2059.5404626289696,
+                810.5574765788394
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 27437,
+          "kind": "original_forest",
+          "maximum_contact_local_up_m": 1.8718448425272527,
+          "same_facet_source_segment_coverage": {
+            "covered": false,
+            "segment_length_m": 0.11337831906206293,
+            "tolerance_m": 1e-05,
+            "uncovered_length_m": 0.11337831906206293,
+            "uncovered_parameter_intervals_m": [
+              [
+                0.0,
+                0.11337831906206293
+              ]
+            ]
+          },
+          "source_collisionType": "omitted",
+          "source_facet": 6535,
+          "source_geometry_changed": false,
+          "source_near_horizontal": false,
+          "source_node_path": [
+            "base00",
+            "start01",
+            "colmesh-1"
+          ],
+          "source_normal": [
+            0.7856031215334875,
+            -0.616241562952904,
+            0.055444310133704475
+          ],
+          "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/647724ccf262fc9746648940bd203ec815d5bc7b96469ea8a98af1421d524f15.dae"
+        }
+      ],
+      "new_collision_disable": false,
+      "physical_disposition": "Source node and native support remain immutable; these generated render-only contacts are not physical terrain/collider penetrations. Visual burial/appearance remains Unknown.",
+      "source_and_forest_unchanged": true,
+      "source_collision_facet_ids": [
+        6483,
+        6484,
+        6485,
+        6486,
+        6487,
+        6488,
+        6489,
+        6490,
+        6491,
+        6492,
+        6493,
+        6494,
+        6495,
+        6496,
+        6497,
+        6498,
+        6499,
+        6500,
+        6501,
+        6502,
+        6503,
+        6504,
+        6505,
+        6506,
+        6507,
+        6508,
+        6509,
+        6510,
+        6511,
+        6512,
+        6513,
+        6514,
+        6515,
+        6516,
+        6517,
+        6518,
+        6519,
+        6520,
+        6521,
+        6522,
+        6523,
+        6524,
+        6525,
+        6526,
+        6527,
+        6528,
+        6529,
+        6530,
+        6531,
+        6532,
+        6533,
+        6534,
+        6535,
+        6536,
+        6537,
+        6538,
+        6539,
+        6540,
+        6541,
+        6542,
+        6543,
+        6544,
+        6545,
+        6546,
+        6547,
+        6548
+      ],
+      "source_node_path": [
+        "base00",
+        "start01",
+        "colmesh-1"
+      ],
+      "source_node_topology": {
+        "closed_two_manifold": true,
+        "connected_components": 1,
+        "consistent_edge_orientation": true,
+        "facet_count": 66,
+        "nonadjacent_self_contacts": [],
+        "qualified": true,
+        "signed_volume_m3": 102.42487781933977,
+        "vertex_count": 35
+      },
+      "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/647724ccf262fc9746648940bd203ec815d5bc7b96469ea8a98af1421d524f15.dae",
+      "status": "No active generated collision contact under inherited whole-chunk policy"
+    },
+    {
+      "actual_physical_generated_contact_pairs": 0,
+      "actual_requeried_contact_pairs": [
+        {
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.28523683201961225,
+              2.780310637728113e-05
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8757.213626453922,
+                1562.0965254270952,
+                917.7798082719708
+              ],
+              [
+                -8757.213516873693,
+                1562.0964810690596,
+                917.7798001051492
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 10363,
+          "source_facet": 6552
+        }
+      ],
+      "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_fac443883f8a3aabf19edc09ec4c5f401b765154a9bb0f280e73fbca1fd37627.forest4.json:44",
+      "historical_contact_pairs": [
+        {
+          "attribution": "Unresolved new contact extent",
+          "classification": "transverse interior/interior crossing",
+          "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_fac443883f8a3aabf19edc09ec4c5f401b765154a9bb0f280e73fbca1fd37627.forest4.json:44",
+          "contact": {
+            "classification": "transverse interior/interior crossing",
+            "midpoint_distance_from_triangle_edges_m": [
+              0.28523683201961225,
+              2.780310637728113e-05
+            ],
+            "point_count": 2,
+            "witnesses": [
+              [
+                -8757.213626453922,
+                1562.0965254270952,
+                917.7798082719708
+              ],
+              [
+                -8757.213516873693,
+                1562.0964810690596,
+                917.7798001051492
+              ]
+            ]
+          },
+          "generated_collision_enabled": false,
+          "generated_face": 10363,
+          "kind": "original_forest",
+          "maximum_contact_local_up_m": 5.064232271970695,
+          "same_facet_source_segment_coverage": {
+            "covered": false,
+            "segment_length_m": 0.00011849961560263391,
+            "tolerance_m": 1e-05,
+            "uncovered_length_m": 0.00011849961560263391,
+            "uncovered_parameter_intervals_m": [
+              [
+                0.0,
+                0.00011849961560263391
+              ]
+            ]
+          },
+          "source_collisionType": "omitted",
+          "source_facet": 6552,
+          "source_geometry_changed": false,
+          "source_near_horizontal": true,
+          "source_node_path": [
+            "base00",
+            "start01",
+            "colmesh-1"
+          ],
+          "source_normal": [
+            -0.2393608671645121,
+            -0.43113786085896466,
+            -0.8699577692073386
+          ],
+          "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/d7ed86102efc1edcf990c1454634e4e73a0c083d44b0b07113bfe22b2f4d8296.dae"
+        }
+      ],
+      "new_collision_disable": false,
+      "physical_disposition": "Source node and native support remain immutable; these generated render-only contacts are not physical terrain/collider penetrations. Visual burial/appearance remains Unknown.",
+      "source_and_forest_unchanged": true,
+      "source_collision_facet_ids": [
+        6552,
+        6553,
+        6554,
+        6555,
+        6556,
+        6557,
+        6558,
+        6559,
+        6560,
+        6561,
+        6562,
+        6563,
+        6564,
+        6565,
+        6566,
+        6567,
+        6568,
+        6569,
+        6570,
+        6571,
+        6572,
+        6573,
+        6574,
+        6575,
+        6576,
+        6577,
+        6578,
+        6579,
+        6580,
+        6581,
+        6582,
+        6583,
+        6584,
+        6585,
+        6586,
+        6587,
+        6588,
+        6589,
+        6590,
+        6591,
+        6592,
+        6593,
+        6594,
+        6595,
+        6596,
+        6597,
+        6598,
+        6599,
+        6600,
+        6601,
+        6602,
+        6603,
+        6604,
+        6605,
+        6606,
+        6607,
+        6608,
+        6609,
+        6610,
+        6611,
+        6612,
+        6613,
+        6614,
+        6615,
+        6616,
+        6617,
+        6618,
+        6619,
+        6620,
+        6621,
+        6622,
+        6623,
+        6624,
+        6625,
+        6626,
+        6627
+      ],
+      "source_node_path": [
+        "base00",
+        "start01",
+        "colmesh-1"
+      ],
+      "source_node_topology": {
+        "closed_two_manifold": true,
+        "connected_components": 1,
+        "consistent_edge_orientation": true,
+        "facet_count": 76,
+        "nonadjacent_self_contacts": [
+          [
+            67,
+            75
+          ]
+        ],
+        "qualified": false,
+        "signed_volume_m3": 374.5977184884593,
+        "vertex_count": 40
+      },
+      "source_shape": "/levels/not_so_japan_toge/art/canonical/mesh/d7ed86102efc1edcf990c1454634e4e73a0c083d44b0b07113bfe22b2f4d8296.dae",
+      "status": "No active generated collision contact under inherited whole-chunk policy"
+    }
+  ],
+  "schema": "nsjt-p40r4-root-disposition-catalog/1",
+  "source_geometry_changed": false
+}

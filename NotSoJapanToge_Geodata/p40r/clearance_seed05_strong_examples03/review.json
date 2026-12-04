@@ -1,0 +1,203 @@
+{
+  "examples": [
+    {
+      "classification": "transverse interior/interior crossing",
+      "collision_configuration": "<omitted>",
+      "distance_to_actual_original_road_projection_xy_m": 21.90639730105142,
+      "distance_to_frozen_connector_lane_xy_m": 287.0759348493803,
+      "generated_face": 86316,
+      "kind": "original_scene",
+      "midpoint_distance_from_triangle_edges_m": [
+        0.23282318580693712,
+        0.20886087970347386
+      ],
+      "part": {
+        "count": 16428,
+        "first_triangle": 0,
+        "geometry": "_home_carkiller__local_share_BeamNG_drive_0_33_akinaCol_daeMesh-mesh",
+        "material_binding": "NSJT_MATERIAL_6aac324cefe3b2a39b83e5a21be1f40201dad0b59c75dbb27529bb157208b7cf-material",
+        "material_symbol": "NSJT_MATERIAL_6aac324cefe3b2a39b83e5a21be1f40201dad0b59c75dbb27529bb157208b7cf-material",
+        "node": "colmesh-1",
+        "node_path": [
+          "base00",
+          "start01",
+          "colmesh-1"
+        ]
+      },
+      "point_count": 2,
+      "source": "p24_akina_2ad2b3a425b128266a0d",
+      "source_facet": 13279,
+      "source_names": [
+        ""
+      ],
+      "source_qualified_provenance": {
+        "bounds_m": [
+          [
+            -9335.154855151592,
+            325.43113053879574,
+            663.8893039999999
+          ],
+          [
+            -7420.99648709389,
+            2375.211787929433,
+            1131.269904
+          ]
+        ],
+        "id": "p24_akina_2ad2b3a425b128266a0d",
+        "kind": "TSStatic",
+        "shape": "/levels/not_so_japan_toge/art/canonical/mesh/3b2c2e2dbc8b6b3ca66a613fa8ab598956620892a38a631134dd286118c8845a.dae",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/items.level.json:8",
+        "source_collisionType": "<omitted>",
+        "stage": "akina"
+      },
+      "suggested_smallest_generated_only_action": "Locally trim/fit generatedterrain using actualsourcefacets whilepreservingsource object+collision; verify noopenlandscapegap. Thisisproposal, notperformedfix.",
+      "witness_center_xyz": [
+        -7623.599883123557,
+        2053.903678831601,
+        664.9717465461222
+      ],
+      "witnesses": [
+        [
+          -7623.917857358199,
+          2053.904159819715,
+          664.9717677666426
+        ],
+        [
+          -7623.281908888916,
+          2053.9031978434873,
+          664.9717253256016
+        ]
+      ]
+    },
+    {
+      "classification": "coplanar positive-area overlap",
+      "collision_configuration": "Visible Mesh Final",
+      "distance_to_actual_original_road_projection_xy_m": 71.04545617663697,
+      "distance_to_frozen_connector_lane_xy_m": 302.47219337492373,
+      "generated_face": 76981,
+      "kind": "original_scene",
+      "overlap_area_m2": 0.5444627247725055,
+      "part": {
+        "count": 511,
+        "first_triangle": 0,
+        "geometry": "SM_akina_dry_roadother_56_7aaf0598_6d6e27e2-mesh",
+        "material_binding": "NSJT_MATERIAL_b3d4bed671a8f98fe56bb06d6bef80a38ff7373e8d6b19731d8df9e7833afc0d-material",
+        "material_symbol": "NSJT_MATERIAL_b3d4bed671a8f98fe56bb06d6bef80a38ff7373e8d6b19731d8df9e7833afc0d-material",
+        "node": "node_a400",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a400"
+        ]
+      },
+      "point_count": 6,
+      "source": "p24_akina_e4e9712cbb408139ee92",
+      "source_facet": 507,
+      "source_names": [
+        ""
+      ],
+      "source_qualified_provenance": {
+        "bounds_m": [
+          [
+            -7662.530731952342,
+            1941.1213704113377,
+            664.9998
+          ],
+          [
+            -7562.462971966137,
+            2071.83762745292,
+            671.7937
+          ]
+        ],
+        "id": "p24_akina_e4e9712cbb408139ee92",
+        "kind": "TSStatic",
+        "shape": "/levels/not_so_japan_toge/art/canonical/mesh/13e7d1e0c84166a18a6453d5a76140fdd6c1b83afc6474e4c82e2c06d348b062.dae",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:808",
+        "source_collisionType": "Visible Mesh Final",
+        "stage": "akina"
+      },
+      "suggested_smallest_generated_only_action": "Locally trim/fit generatedterrain using actualsourcefacets whilepreservingsource object+collision; verify noopenlandscapegap. Thisisproposal, notperformedfix.",
+      "witness_center_xyz": [
+        -7577.811129833426,
+        1955.986844860738,
+        665.5437
+      ],
+      "witnesses": [
+        [
+          -7580.447281407819,
+          1964.1744291987636,
+          665.5437
+        ],
+        [
+          -7576.907649,
+          1953.2606616,
+          665.5437
+        ],
+        [
+          -7576.917067173551,
+          1953.2565778255473,
+          665.5437
+        ],
+        [
+          -7576.972521752332,
+          1953.2557108186406,
+          665.5437
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "collision_configuration": null,
+      "distance_to_actual_original_road_projection_xy_m": 16.32489378197904,
+      "distance_to_frozen_connector_lane_xy_m": 226.54103727216844,
+      "generated_face": 99578,
+      "kind": "original_forest",
+      "maximum_contact_height_along_original_local_up_m": 4.070723154373923,
+      "midpoint_distance_from_triangle_edges_m": [
+        0.16873869460090254,
+        0.032134229792572376
+      ],
+      "part": {
+        "count": 1452,
+        "first_triangle": 4842,
+        "geometry": "SM_akina_day_dry_tree_000_78581979_47bfcb37_001-mesh",
+        "material_binding": "NSJT_MATERIAL_c2352bec02aa5f4d32e0f821466a7fe2d1c8a4153dcd79990de7adbc1ad86554-material",
+        "material_symbol": "NSJT_MATERIAL_c2352bec02aa5f4d32e0f821466a7fe2d1c8a4153dcd79990de7adbc1ad86554-material",
+        "node": "node_a100",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a100"
+        ]
+      },
+      "point_count": 2,
+      "source": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_2a9d1bfc387db6fe73319629e677e92c8cdad2f2e08514e49f9e4771b6145c54.forest4.json:230",
+      "source_facet": 5278,
+      "source_names": [
+        "sm_akina_day_dry_tree_000_78581979_47bfcb37"
+      ],
+      "source_qualified_provenance": null,
+      "suggested_smallest_generated_only_action": "Locally trim/fit generatedterrain using actualsourcefacets whilepreservingsource object+collision; verify noopenlandscapegap. Thisisproposal, notperformedfix.",
+      "witness_center_xyz": [
+        -7580.836724228408,
+        2120.1580951231763,
+        672.5241060779308
+      ],
+      "witnesses": [
+        [
+          -7580.858477317188,
+          2120.1344523511725,
+          672.661299154374
+        ],
+        [
+          -7580.814971139628,
+          2120.1817378951796,
+          672.3869130014878
+        ]
+      ]
+    }
+  ],
+  "interpretation": "Three attributed actual source collision/scenery/Forest overlap candidates; not a blanket judgement on all2734 interior triangle-pairs. Original root/base embedding, effective alpha and native active LOD remain separate dispositions. No source modifications.",
+  "schema": "nsjt-p40r-source-clearance-strong-examples/1",
+  "terrain_sha256": "458339bebeab400f88e5c05698d5d3ffca166a00f1a4d725b3d1629d5159bda2"
+}

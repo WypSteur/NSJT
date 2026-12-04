@@ -1,0 +1,24 @@
+{
+  "schema": "nsjt-p40r4-independent-exterior-wedge-review/1",
+  "input_sha256": "4184315c692d0c1114268ac26b1ca1ba81770ed6fd0582bfca5c48f6a3842724",
+  "output_sha256": "f7222f2dc53fea713a0ee2631ead1e95ac8850ddaba412def9de1ce096888f07",
+  "payload_comparisons": {
+    "vertices": true,
+    "triangles": true,
+    "owners": true,
+    "roles": true,
+    "parent_triangle": true,
+    "input_triangle": true
+  },
+  "all_other_multi_sheet_edges_unchanged": true,
+  "actual_retained_collar_faces": [
+    535817,
+    535820
+  ],
+  "actual_retained_regional_face": [
+    141624
+  ],
+  "regional_above_collar_m": 0.12750021595429406,
+  "verified_finite_construction": true,
+  "limit": "No blanket T acceptance and no source/vehicle clearance is inferred."
+}

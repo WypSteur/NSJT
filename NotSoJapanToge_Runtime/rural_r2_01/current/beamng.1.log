@@ -1,0 +1,628 @@
+  0.00101|D|logging| -- Log started - v 0.40.6.0 - x64 - build 312033 - 2026-11-30 12:11:29 +0100 -----
+  0.00103|D|logging| -- buildbot 312033 on GitLab
+  0.00104|D|logging| -- Log Format: Time since startup | Message level: D(ebug), I(nfo), W(arning), E(rror), A(lways) | Message
+  0.01355|D|bng::Version::saveStoredVersion| Saving version '0.40.6.0' to ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'
+  0.01821|D|crashrpt| Installing crash reporter on path: D:\NotSoJapanToge_Runtime\rural_r2_01\current\temp\crashReports
+  1.03562|I|engine| Virtual Filesystem: user path: D:\NotSoJapanToge_Runtime\rural_r2_01\current\ (Command line argument (-userpath))
+  1.03575|I|engine| AMD Ryzen 7 7800X3D 8-Core Processor            ~4.20 GHz [HT,] 1 physical, 8 cores, 16 logical
+  1.03575|D|hookProtector| ALLOWED module 'shcore.dll' (fullPath: 'C:\Windows\System32\SHCore.dll')
+  1.03575|D|hookProtector| ALLOWED module 'kernel.appcore.dll' (fullPath: 'C:\Windows\System32\kernel.appcore.dll')
+  1.03575|D|hookProtector| ALLOWED module 'uxtheme.dll' (fullPath: 'C:\Windows\System32\uxtheme.dll')
+  1.03575|D|hookProtector| ALLOWED module 'windows.storage.dll' (fullPath: 'C:\Windows\System32\windows.storage.dll')
+  1.03575|D|hookProtector| ALLOWED module 'tzres.dll' (fullPath: 'C:\Windows\System32\tzres.dll')
+  1.03576|D|hookProtector| ALLOWED module 'nsi.dll' (fullPath: 'C:\Windows\System32\nsi.dll')
+  1.03576|D|hookProtector| ALLOWED module 'dhcpcsvc.dll' (fullPath: 'C:\Windows\System32\dhcpcsvc.dll')
+  1.03576|D|hookProtector| ALLOWED module 'crashrpt.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\crashrpt.dll')
+  1.03582|D|main| H2 6D081720EA623659E4097C7B12DD6A1E9E66
+  1.03917|D|ScePadInputDeviceSystem| init sce device system
+  1.04155|D|hookProtector| ALLOWED module 'xinput1_4.dll' (fullPath: 'C:\Windows\System32\XInput1_4.dll')
+  1.04321|D|hookProtector| ALLOWED module 'devobj.dll' (fullPath: 'C:\Windows\System32\devobj.dll')
+  1.04919|D|hookProtector| ALLOWED module 'inputhost.dll' (fullPath: 'C:\Windows\System32\InputHost.dll')
+  1.05297|D|hookProtector| ALLOWED module 'coremessaging.dll' (fullPath: 'C:\Windows\System32\CoreMessaging.dll')
+  1.05592|D|hookProtector| ALLOWED module 'clbcatq.dll' (fullPath: 'C:\Windows\System32\clbcatq.dll')
+  1.05841|D|hookProtector| ALLOWED module 'deviceaccess.dll' (fullPath: 'C:\Windows\System32\deviceaccess.dll')
+  1.05903|D|input| Initializing DirectInput...
+  1.06166|D|hookProtector| ALLOWED module 'dinput8.dll' (fullPath: 'C:\Windows\System32\dinput8.dll')
+  1.09032|D|input| *** DirectInput device enumeration about to begin
+  1.09751|D|engine::XInputFilter::Private::readXInputCacheFile| XInput cache file does not exist yet: /temp/xinputcache.json
+  1.09752|D|engine::XInputFilter::Private::readXInputConnected| Detecting WMI devices...
+  1.10531|D|hookProtector| ALLOWED module 'comctl32.dll' (fullPath: 'C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.22621.4830_none_270fe7d773858e80\comctl32.dll')
+  1.11104|D|hookProtector| ALLOWED module 'dui70.dll' (fullPath: 'C:\Windows\System32\dui70.dll')
+  1.12007|D|hookProtector| ALLOWED module 'duser.dll' (fullPath: 'C:\Windows\System32\duser.dll')
+  1.12794|D|hookProtector| ALLOWED module 'msctf.dll' (fullPath: 'C:\Windows\System32\msctf.dll')
+  1.13330|D|hookProtector| ALLOWED module 'oleacc.dll' (fullPath: 'C:\Windows\System32\oleacc.dll')
+  1.13591|D|hookProtector| ALLOWED module 'atlthunk.dll' (fullPath: 'C:\Windows\System32\atlthunk.dll')
+  1.14778|D|hookProtector| ALLOWED module 'textshaping.dll' (fullPath: 'C:\Windows\System32\TextShaping.dll')
+  1.15502|D|hookProtector| ALLOWED module 'wbemprox.dll' (fullPath: 'C:\Windows\System32\wbem\wbemprox.dll')
+  1.15854|D|hookProtector| ALLOWED module 'wbemcomn.dll' (fullPath: 'C:\Windows\System32\wbemcomn.dll')
+  1.16639|D|hookProtector| ALLOWED module 'explorerframe.dll' (fullPath: 'C:\Windows\System32\ExplorerFrame.dll')
+  1.16810|D|hookProtector| ALLOWED module 'wbemsvc.dll' (fullPath: 'C:\Windows\System32\wbem\wbemsvc.dll')
+  1.17285|D|hookProtector| ALLOWED module 'fastprox.dll' (fullPath: 'C:\Windows\System32\wbem\fastprox.dll')
+  1.17525|D|hookProtector| ALLOWED module 'amsi.dll' (fullPath: 'C:\Windows\System32\amsi.dll')
+  1.17711|D|hookProtector| ALLOWED module 'userenv.dll' (fullPath: 'C:\Windows\System32\userenv.dll')
+  1.17896|D|hookProtector| ALLOWED module 'profapi.dll' (fullPath: 'C:\Windows\System32\profapi.dll')
+  1.18179|D|hookProtector| ALLOWED module 'mpoav.dll' (fullPath: 'C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MpOAV.dll')
+  1.37821|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'USB\VID_0951&PID_16DF&MI_03\A&341A2931&0&0003', nameWMI: 'Périphérique d’entrée USB'
+  1.37823|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0db0422d, nameDInput: '', devId: 'HID\VID_0DB0&PID_422D&MI_07\A&F4BD500&0&0000', nameWMI: 'Périphérique fournisseur HID'
+  1.37823|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x28335010, nameDInput: '', devId: 'USB\VID_2833&PID_5010&MI_02\9&36EBAA4B&0&0002', nameWMI: 'Reality Labs Composite Highwind Interface'
+  1.37824|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x062a4101, nameDInput: '', devId: 'HID\VID_062A&PID_4101&MI_00\A&1CF566BC&0&0000', nameWMI: 'Périphérique clavier PIH'
+  1.37825|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'HID\VID_1038&PID_12CB&MI_03\B&1E09B9D9&0&0000', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.37827|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0db0422d, nameDInput: '', devId: 'USB\VID_0DB0&PID_422D&MI_00\9&1ED62A8E&0&0000', nameWMI: 'Realtek USB2.0 Audio'
+  1.37827|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL01\B&1421A4CA&0&0000', nameWMI: 'Périphérique clavier PIH'
+  1.37828|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_01\8&31EA96DC&0&0000', nameWMI: 'Périphérique clavier PIH'
+  1.37841|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'HID\VID_1038&PID_12CB&MI_04&COL02\B&20E1062A&0&0001', nameWMI: 'Périphérique fournisseur HID'
+  1.37843|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_02\7&1C4CCFBA&0&0002', nameWMI: 'Périphérique d’entrée USB'
+  1.37844|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_02\8&E13591A&0&0000', nameWMI: 'Périphérique conforme aux Périphériques d'interface utilisateur (HID)'
+  1.37844|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x14627d75, nameDInput: '', devId: 'USB\VID_1462&PID_7D75\7D7522120106', nameWMI: 'Périphérique d’entrée USB'
+  1.37845|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'USB\VID_046D&PID_C08B&MI_00\A&2D64823E&0&0000', nameWMI: 'Périphérique d’entrée USB'
+  1.37845|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x28335010, nameDInput: '', devId: 'USB\VID_2833&PID_5010\1WMHHA61ED2491', nameWMI: 'Périphérique USB composite'
+  1.37856|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x062a4101, nameDInput: '', devId: 'HID\VID_062A&PID_4101&MI_01&COL02\A&302582FA&0&0001', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.37860|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230\A02B2349W043H07861', nameWMI: 'Périphérique USB composite'
+  1.37860|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x044fb660, nameDInput: '', devId: 'USB\VID_044F&PID_B660\9&F2E5FBE&0&3', nameWMI: 'Périphérique d’entrée USB'
+  1.37862|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'HID\VID_0951&PID_16DF&MI_03&COL01\B&1E6CA396&0&0000', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.37862|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL02\B&1421A4CA&0&0001', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.37873|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_03\7&1C4CCFBA&0&0003', nameWMI: 'Périphérique d’entrée USB'
+  1.37874|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_03&COL01\8&25D6E55F&0&0000', nameWMI: 'Contrôleur système HID'
+  1.37874|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x174c2074, nameDInput: '', devId: 'USB\VID_174C&PID_2074\8&12075EED&0&10', nameWMI: 'Concentrateur USB générique'
+  1.37875|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'USB\VID_1038&PID_12CB&MI_03\A&4DEDD0&0&0003', nameWMI: 'Périphérique d’entrée USB'
+  1.37876|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'USB\VID_046D&PID_C08B&MI_01\A&2D64823E&0&0001', nameWMI: 'Périphérique d’entrée USB'
+  1.37876|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x062a4101, nameDInput: '', devId: 'HID\VID_062A&PID_4101&MI_01&COL03\A&302582FA&0&0002', nameWMI: 'Contrôleur système HID'
+  1.37877|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'USB\VID_1038&PID_12CB&MI_00\A&4DEDD0&0&0000', nameWMI: 'Arctis Nova Pro'
+  1.37878|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'USB\VID_0951&PID_16DF&MI_00\A&341A2931&0&0000', nameWMI: 'HyperX Quadcast'
+  1.37888|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'xinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&IG_00\9&90CCA1E&0&0000', nameWMI: 'Contrôleur de jeu HID'
+  1.37889|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x062a4101, nameDInput: '', devId: 'USB\VID_062A&PID_4101\8&12075EED&0&7', nameWMI: 'Périphérique USB composite'
+  1.37889|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x05e30608, nameDInput: '', devId: 'USB\VID_05E3&PID_0608\8&12075EED&0&17', nameWMI: 'Concentrateur USB générique'
+  1.37892|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x14627d75, nameDInput: '', devId: 'HID\VID_1462&PID_7D75\9&C9E9596&0&0000', nameWMI: 'Périphérique conforme aux Périphériques d'interface utilisateur (HID)'
+  1.37893|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'HID\VID_0951&PID_16DF&MI_03&COL02\B&1E6CA396&0&0001', nameWMI: 'HID-compliant headset'
+  1.37893|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL03\B&1421A4CA&0&0002', nameWMI: 'Contrôleur système HID'
+  1.37894|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0db0422d, nameDInput: '', devId: 'USB\VID_0DB0&PID_422D&MI_07\9&1ED62A8E&0&0007', nameWMI: 'Périphérique d’entrée USB'
+  1.37903|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_04\7&1C4CCFBA&0&0004', nameWMI: 'Périphérique d’entrée USB'
+  1.37904|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_03&COL02\8&25D6E55F&0&0001', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.37905|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x062a4101, nameDInput: '', devId: 'HID\VID_062A&PID_4101&MI_01&COL04\A&302582FA&0&0003', nameWMI: 'Périphérique conforme aux Périphériques d'interface utilisateur (HID)'
+  1.37906|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x28335010, nameDInput: '', devId: 'USB\VID_2833&PID_5010&MI_00\9&36EBAA4B&0&0000', nameWMI: 'Reality Labs Composite XRSP Interface'
+  1.37914|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'USB\VID_1038&PID_12CB&MI_04\A&4DEDD0&0&0004', nameWMI: 'Périphérique d’entrée USB'
+  1.37915|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL04\B&1421A4CA&0&0003', nameWMI: 'Périphérique fournisseur HID'
+  1.37916|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_00\7&1C4CCFBA&0&0000', nameWMI: 'Contrôleur XBOX 360 pour Windows'
+  1.37917|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x044fb660, nameDInput: '', devId: 'HID\VID_044F&PID_B660\A&2434790E&0&0000', nameWMI: 'Contrôleur de jeu HID'
+  1.37919|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'USB\VID_046D&PID_C08B\1279314E3634', nameWMI: 'Périphérique USB composite'
+  1.37920|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0e8d0616, nameDInput: '', devId: 'USB\VID_0E8D&PID_0616&MI_00\9&13C806E8&0&0000', nameWMI: 'RZ616 Bluetooth(R) Adapter'
+  1.37928|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_03&COL03\8&25D6E55F&0&0002', nameWMI: 'Souris HID'
+  1.37930|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0e8d0616, nameDInput: '', devId: 'USB\VID_0E8D&PID_0616\000000000', nameWMI: 'Périphérique USB composite'
+  1.37933|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0db0422d, nameDInput: '', devId: 'USB\VID_0DB0&PID_422D\8&12075EED&0&11', nameWMI: 'Périphérique USB composite'
+  1.37944|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x062a4101, nameDInput: '', devId: 'USB\VID_062A&PID_4101&MI_01\9&DC41AA2&0&0001', nameWMI: 'Périphérique d’entrée USB'
+  1.37953|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x062a4101, nameDInput: '', devId: 'USB\VID_062A&PID_4101&MI_00\9&DC41AA2&0&0000', nameWMI: 'Périphérique d’entrée USB'
+  1.37954|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_04\8&1FFA79D&0&0000', nameWMI: 'Périphérique fournisseur HID'
+  1.37955|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x28335010, nameDInput: '', devId: 'USB\VID_2833&PID_5010&MI_01\9&36EBAA4B&0&0001', nameWMI: 'Reality Labs Composite Commlib Interface'
+  1.37956|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'USB\VID_1038&PID_12CB\9&F2E5FBE&0&4', nameWMI: 'Périphérique USB composite'
+  1.37956|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'xinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&IG_00\8&33089754&0&00', nameWMI: 'Périphérique d’entrée USB'
+  1.37957|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL05\B&1421A4CA&0&0004', nameWMI: 'Périphérique fournisseur HID'
+  1.37965|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'HID\VID_1038&PID_12CB&MI_04&COL01\B&20E1062A&0&0000', nameWMI: 'Périphérique fournisseur HID'
+  1.37965|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_01\7&1C4CCFBA&0&0001', nameWMI: 'Périphérique d’entrée USB'
+  1.37969|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x062a4101, nameDInput: '', devId: 'HID\VID_062A&PID_4101&MI_01&COL01\A&302582FA&0&0000', nameWMI: 'Souris HID'
+  1.37976|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_00\B&37F8E28C&0&0000', nameWMI: 'Souris HID'
+  1.37977|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'USB\VID_0951&PID_16DF\4110', nameWMI: 'Périphérique USB composite'
+  1.37977|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x174c3074, nameDInput: '', devId: 'USB\VID_174C&PID_3074\8&12075EED&0&5', nameWMI: 'Concentrateur USB SuperSpeed générique'
+  1.38021|D|engine::XInputFilter::Private::readXInputConnected| Finished detecting WMI devices in 0.283s (dialogbegin: 56ms, cocreateinstance: 5ms, stringallocs: 0ms, connectserver: 24ms, coset: 0ms, instenum: 195ms, init: 0ms, nextdev: 1ms, devbegin: 0ms, devgetcaption: 0ms, devconv: 0ms, devgetid: 0ms, devstrcomps: 0ms, devfindfilter: 0ms, devend: 0ms, devcheckIG: 0ms, devtemp: 0ms, devset: 0ms, detected: 0ms, freed: 0ms, dialogend: 0ms)
+  1.38024|D|engine::XInputFilter::Private::getDevice| Couldn't identify device type, adding empty entry to xinput filter with pidvid: #002b606f1d, nameDInput: 'Souris'
+  1.38029|D|input| ** Souris [instance: Souris] detected, created as mouse0 (asynchronous)
+  1.38030|D|input|  - devtype 0x112
+  1.38030|D|input|  - A mouse or mouse-like device (such as a trackball)
+  1.38031|D|input|  + 3 axes
+  1.38032|D|input|  + 8 buttons
+  1.38039|D|engine::XInputFilter::Private::readXInputConnected| Detecting WMI devices...
+  1.52365|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'USB\VID_0951&PID_16DF&MI_03\A&341A2931&0&0003', nameWMI: 'Périphérique d’entrée USB'
+  1.52367|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0db0422d, nameDInput: '', devId: 'HID\VID_0DB0&PID_422D&MI_07\A&F4BD500&0&0000', nameWMI: 'Périphérique fournisseur HID'
+  1.52367|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x28335010, nameDInput: '', devId: 'USB\VID_2833&PID_5010&MI_02\9&36EBAA4B&0&0002', nameWMI: 'Reality Labs Composite Highwind Interface'
+  1.52368|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x062a4101, nameDInput: '', devId: 'HID\VID_062A&PID_4101&MI_00\A&1CF566BC&0&0000', nameWMI: 'Périphérique clavier PIH'
+  1.52369|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'HID\VID_1038&PID_12CB&MI_03\B&1E09B9D9&0&0000', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.52370|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0db0422d, nameDInput: '', devId: 'USB\VID_0DB0&PID_422D&MI_00\9&1ED62A8E&0&0000', nameWMI: 'Realtek USB2.0 Audio'
+  1.52371|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL01\B&1421A4CA&0&0000', nameWMI: 'Périphérique clavier PIH'
+  1.52372|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_01\8&31EA96DC&0&0000', nameWMI: 'Périphérique clavier PIH'
+  1.52384|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'HID\VID_1038&PID_12CB&MI_04&COL02\B&20E1062A&0&0001', nameWMI: 'Périphérique fournisseur HID'
+  1.52385|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_02\7&1C4CCFBA&0&0002', nameWMI: 'Périphérique d’entrée USB'
+  1.52386|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_02\8&E13591A&0&0000', nameWMI: 'Périphérique conforme aux Périphériques d'interface utilisateur (HID)'
+  1.52386|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x14627d75, nameDInput: '', devId: 'USB\VID_1462&PID_7D75\7D7522120106', nameWMI: 'Périphérique d’entrée USB'
+  1.52387|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'USB\VID_046D&PID_C08B&MI_00\A&2D64823E&0&0000', nameWMI: 'Périphérique d’entrée USB'
+  1.52388|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x28335010, nameDInput: '', devId: 'USB\VID_2833&PID_5010\1WMHHA61ED2491', nameWMI: 'Périphérique USB composite'
+  1.52400|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x062a4101, nameDInput: '', devId: 'HID\VID_062A&PID_4101&MI_01&COL02\A&302582FA&0&0001', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.52401|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230\A02B2349W043H07861', nameWMI: 'Périphérique USB composite'
+  1.52402|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x044fb660, nameDInput: '', devId: 'USB\VID_044F&PID_B660\9&F2E5FBE&0&3', nameWMI: 'Périphérique d’entrée USB'
+  1.52403|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'HID\VID_0951&PID_16DF&MI_03&COL01\B&1E6CA396&0&0000', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.52404|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL02\B&1421A4CA&0&0001', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.52414|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_03\7&1C4CCFBA&0&0003', nameWMI: 'Périphérique d’entrée USB'
+  1.52414|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_03&COL01\8&25D6E55F&0&0000', nameWMI: 'Contrôleur système HID'
+  1.52415|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x174c2074, nameDInput: '', devId: 'USB\VID_174C&PID_2074\8&12075EED&0&10', nameWMI: 'Concentrateur USB générique'
+  1.52416|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'USB\VID_1038&PID_12CB&MI_03\A&4DEDD0&0&0003', nameWMI: 'Périphérique d’entrée USB'
+  1.52417|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'USB\VID_046D&PID_C08B&MI_01\A&2D64823E&0&0001', nameWMI: 'Périphérique d’entrée USB'
+  1.52417|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x062a4101, nameDInput: '', devId: 'HID\VID_062A&PID_4101&MI_01&COL03\A&302582FA&0&0002', nameWMI: 'Contrôleur système HID'
+  1.52418|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'USB\VID_1038&PID_12CB&MI_00\A&4DEDD0&0&0000', nameWMI: 'Arctis Nova Pro'
+  1.52419|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'USB\VID_0951&PID_16DF&MI_00\A&341A2931&0&0000', nameWMI: 'HyperX Quadcast'
+  1.52428|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'xinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&IG_00\9&90CCA1E&0&0000', nameWMI: 'Contrôleur de jeu HID'
+  1.52429|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x062a4101, nameDInput: '', devId: 'USB\VID_062A&PID_4101\8&12075EED&0&7', nameWMI: 'Périphérique USB composite'
+  1.52431|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x05e30608, nameDInput: '', devId: 'USB\VID_05E3&PID_0608\8&12075EED&0&17', nameWMI: 'Concentrateur USB générique'
+  1.52432|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x14627d75, nameDInput: '', devId: 'HID\VID_1462&PID_7D75\9&C9E9596&0&0000', nameWMI: 'Périphérique conforme aux Périphériques d'interface utilisateur (HID)'
+  1.52433|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'HID\VID_0951&PID_16DF&MI_03&COL02\B&1E6CA396&0&0001', nameWMI: 'HID-compliant headset'
+  1.52434|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL03\B&1421A4CA&0&0002', nameWMI: 'Contrôleur système HID'
+  1.52434|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0db0422d, nameDInput: '', devId: 'USB\VID_0DB0&PID_422D&MI_07\9&1ED62A8E&0&0007', nameWMI: 'Périphérique d’entrée USB'
+  1.52451|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_04\7&1C4CCFBA&0&0004', nameWMI: 'Périphérique d’entrée USB'
+  1.52454|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_03&COL02\8&25D6E55F&0&0001', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.52455|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x062a4101, nameDInput: '', devId: 'HID\VID_062A&PID_4101&MI_01&COL04\A&302582FA&0&0003', nameWMI: 'Périphérique conforme aux Périphériques d'interface utilisateur (HID)'
+  1.52456|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x28335010, nameDInput: '', devId: 'USB\VID_2833&PID_5010&MI_00\9&36EBAA4B&0&0000', nameWMI: 'Reality Labs Composite XRSP Interface'
+  1.52470|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'USB\VID_1038&PID_12CB&MI_04\A&4DEDD0&0&0004', nameWMI: 'Périphérique d’entrée USB'
+  1.52472|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL04\B&1421A4CA&0&0003', nameWMI: 'Périphérique fournisseur HID'
+  1.52473|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_00\7&1C4CCFBA&0&0000', nameWMI: 'Contrôleur XBOX 360 pour Windows'
+  1.52474|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x044fb660, nameDInput: '', devId: 'HID\VID_044F&PID_B660\A&2434790E&0&0000', nameWMI: 'Contrôleur de jeu HID'
+  1.52475|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'USB\VID_046D&PID_C08B\1279314E3634', nameWMI: 'Périphérique USB composite'
+  1.52476|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0e8d0616, nameDInput: '', devId: 'USB\VID_0E8D&PID_0616&MI_00\9&13C806E8&0&0000', nameWMI: 'RZ616 Bluetooth(R) Adapter'
+  1.52489|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_03&COL03\8&25D6E55F&0&0002', nameWMI: 'Souris HID'
+  1.52493|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0e8d0616, nameDInput: '', devId: 'USB\VID_0E8D&PID_0616\000000000', nameWMI: 'Périphérique USB composite'
+  1.52494|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0db0422d, nameDInput: '', devId: 'USB\VID_0DB0&PID_422D\8&12075EED&0&11', nameWMI: 'Périphérique USB composite'
+  1.52507|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x062a4101, nameDInput: '', devId: 'USB\VID_062A&PID_4101&MI_01\9&DC41AA2&0&0001', nameWMI: 'Périphérique d’entrée USB'
+  1.52517|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x062a4101, nameDInput: '', devId: 'USB\VID_062A&PID_4101&MI_00\9&DC41AA2&0&0000', nameWMI: 'Périphérique d’entrée USB'
+  1.52518|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_04\8&1FFA79D&0&0000', nameWMI: 'Périphérique fournisseur HID'
+  1.52520|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x28335010, nameDInput: '', devId: 'USB\VID_2833&PID_5010&MI_01\9&36EBAA4B&0&0001', nameWMI: 'Reality Labs Composite Commlib Interface'
+  1.52520|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'USB\VID_1038&PID_12CB\9&F2E5FBE&0&4', nameWMI: 'Périphérique USB composite'
+  1.52521|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'xinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&IG_00\8&33089754&0&00', nameWMI: 'Périphérique d’entrée USB'
+  1.52522|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL05\B&1421A4CA&0&0004', nameWMI: 'Périphérique fournisseur HID'
+  1.52531|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'HID\VID_1038&PID_12CB&MI_04&COL01\B&20E1062A&0&0000', nameWMI: 'Périphérique fournisseur HID'
+  1.52532|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_01\7&1C4CCFBA&0&0001', nameWMI: 'Périphérique d’entrée USB'
+  1.52534|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x062a4101, nameDInput: '', devId: 'HID\VID_062A&PID_4101&MI_01&COL01\A&302582FA&0&0000', nameWMI: 'Souris HID'
+  1.52541|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_00\B&37F8E28C&0&0000', nameWMI: 'Souris HID'
+  1.52542|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'USB\VID_0951&PID_16DF\4110', nameWMI: 'Périphérique USB composite'
+  1.52543|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x174c3074, nameDInput: '', devId: 'USB\VID_174C&PID_3074\8&12075EED&0&5', nameWMI: 'Concentrateur USB SuperSpeed générique'
+  1.52583|D|engine::XInputFilter::Private::readXInputConnected| Finished detecting WMI devices in 0.145s (dialogbegin: 9ms, cocreateinstance: 0ms, stringallocs: 0ms, connectserver: 1ms, coset: 0ms, instenum: 133ms, init: 0ms, nextdev: 1ms, devbegin: 0ms, devgetcaption: 0ms, devconv: 0ms, devgetid: 0ms, devstrcomps: 0ms, devfindfilter: 0ms, devend: 0ms, devcheckIG: 0ms, devtemp: 0ms, devset: 0ms, detected: 0ms, freed: 0ms, dialogend: 0ms)
+  1.52588|D|engine::XInputFilter::Private::getDevice| Couldn't identify device type, adding empty entry to xinput filter with pidvid: #002b616f1d, nameDInput: 'Clavier'
+  1.52593|D|input| ** Clavier [instance: Clavier] detected, created as keyboard0 (asynchronous)
+  1.52594|D|input|  - devtype 0x413
+  1.52594|D|input|  - Keyboard or keyboard-like:
+  1.52595|D|input|   - IBM PC Enhanced 101/102-key or Microsoft Natural keyboard.
+  1.52595|D|input|  + 128 buttons
+  1.59394|D|input| ** T500 RS Gear Shift [instance: T500 RS Gear Shift] detected, created as joystick0 (asynchronous)
+  1.59395|D|input|  - devtype 0x10114
+  1.59396|D|input|  - Joystick:
+  1.59396|D|input|   - limited (Joystick that does not provide the minimum number of device objects for action mapping.)
+  1.59397|D|input|  + 2 axes
+  1.59397|D|input|  + 10 buttons
+  1.59403|D|input| devName: joystick0, index:   0: New control: inst: 256, type: 2, wUsagePage: 0x9, wUsage: 0x0001, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 0', input control name: 'button0'
+  1.59403|D|input| devName: joystick0, index:   1: New control: inst: 257, type: 2, wUsagePage: 0x9, wUsage: 0x0002, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 1', input control name: 'button1'
+  1.59404|D|input| devName: joystick0, index:   2: New control: inst: 258, type: 2, wUsagePage: 0x9, wUsage: 0x0003, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 2', input control name: 'button2'
+  1.59404|D|input| devName: joystick0, index:   3: New control: inst: 259, type: 2, wUsagePage: 0x9, wUsage: 0x0004, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 3', input control name: 'button3'
+  1.59405|D|input| devName: joystick0, index:   4: New control: inst: 260, type: 2, wUsagePage: 0x9, wUsage: 0x0005, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 4', input control name: 'button4'
+  1.59405|D|input| devName: joystick0, index:   5: New control: inst: 261, type: 2, wUsagePage: 0x9, wUsage: 0x0006, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 5', input control name: 'button5'
+  1.59406|D|input| devName: joystick0, index:   6: New control: inst: 262, type: 2, wUsagePage: 0x9, wUsage: 0x0007, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 6', input control name: 'button6'
+  1.59406|D|input| devName: joystick0, index:   7: New control: inst: 263, type: 2, wUsagePage: 0x9, wUsage: 0x0008, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 7', input control name: 'button7'
+  1.59407|D|input| devName: joystick0, index:   8: New control: inst: 264, type: 2, wUsagePage: 0x9, wUsage: 0x0009, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 8', input control name: 'button8'
+  1.59407|D|input| devName: joystick0, index:   9: New control: inst: 265, type: 2, wUsagePage: 0x9, wUsage: 0x000A, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 9', input control name: 'button9'
+  1.59408|D|input| devName: joystick0, index:  10: New control: inst: 513, type: 4, wUsagePage: 0x1, wUsage: 0x0031, guid data1: 0xA36D02E1, flags:  256, tszName: 'Axe Y', input control name: 'yaxis'
+  1.59408|D|input| devName: joystick0, index:  11: New control: inst: 512, type: 4, wUsagePage: 0x1, wUsage: 0x0030, guid data1: 0xA36D02E0, flags:  256, tszName: 'Axe X', input control name: 'xaxis'
+  1.59409|D|input| devName: joystick0, 12 controls present:
+  1.59409|D|input|  - 2 axes
+  1.59409|D|input|  - 10 buttons
+  1.70477|D|input| * DirectInput device enumeration log messages:
+  1.70479|D|input|   >                         Souris - EnumDevicesProc() took 0.283s: conv: 0ms, type: 0ms, xinp: 283ms, add/create: 0ms, create(): 0ms
+  1.70479|D|input|   > Controller (Wooting Two HE (ARM)) - Direct Input device not registering, since its an XInput compatible device: 'Controller (Wooting Two HE (ARM))'
+  1.70481|D|input|   >                        Clavier - EnumDevicesProc() took 0.146s: conv: 0ms, type: 0ms, xinp: 146ms, add/create: 0ms, create(): 0ms
+  1.70482|D|input|   >            2.4G Keyboard Mouse - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.70483|D|input|   >                Arctis Nova Pro - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.70483|D|input|   >         G502 HERO Gaming Mouse - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.70484|D|input|   >                      USB Audio - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.70485|D|input|   >           Wooting Two HE (ARM) - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.70485|D|input|   >                HyperX Quadcast - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.70521|D|input| *** DirectInput device enumeration finished after 0.615s: DirectInput code: 185ms, BeamNG code: 429ms
+  1.70522|D|ScePadInputDeviceSystem| reset sce device system
+  1.70528|D|platform| AMD Ryzen 7 7800X3D 8-Core Processor AuthenticAMD x64
+  1.70536|D|platform| Microsoft Windows 11 23H2 Pro (v10.0) (build 22631), 64-bit
+  1.70624|D|hookProtector| ALLOWED module 'psapi.dll' (fullPath: 'C:\Windows\System32\psapi.dll')
+  1.70633|D|platform| Physical memory: 31.10 GB
+  1.70634|D|platform| Battery: online
+  1.70635|D|platform| Process Priority: Normal (0x20)
+  1.70674|D|engine| initializing 136 modules (only displaying anything above 0.1 s)...
+  1.70678|D|gfx| GFX Init:
+  1.70679|D|gfx|    Null device found
+  1.71104|D|hookProtector| ALLOWED module 'mmdevapi.dll' (fullPath: 'C:\Windows\System32\MMDevAPI.dll')
+  1.71416|D|fmod| FMOD API version: 2.03.14
+  1.72219|D|hookProtector| ALLOWED module 'audioses.dll' (fullPath: 'C:\Windows\System32\AudioSes.dll')
+  1.72421|D|hookProtector| ALLOWED module 'resourcepolicyclient.dll' (fullPath: 'C:\Windows\System32\ResourcePolicyClient.dll')
+  1.77384|D|hookProtector| ALLOWED module 'libbeamng.x64.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\libbeamng.x64.dll')
+  1.77602|D|hookProtector| ALLOWED module 'msvcp140_atomic_wait.dll' (fullPath: 'C:\Windows\System32\msvcp140_atomic_wait.dll')
+  1.77654|I|HTTP| curl version: 8.22.0-DEV, SSL: LibreSSL/4.3.1 (Schannel)
+  1.77668|D|sfx| Using default audio device: Casque (Arctis Nova Pro)
+  1.78460|D|engine::SFXFMODDevice::_init| SFXFMODDevice FMOD Driver info:
+  1.78462|D|engine::SFXFMODDevice::_init|  - id: 0
+  1.78462|D|engine::SFXFMODDevice::_init|  - name: Casque (Arctis Nova Pro)
+  1.78462|D|engine::SFXFMODDevice::_init|  - systemrate: 96000
+  1.78463|D|engine::SFXFMODDevice::_init|  - speakermode: 'Stereo' (internal id=3)
+  1.78464|D|engine::SFXFMODDevice::_init|  - speakermodechannels: 2
+  1.78814|D|hookProtector| ALLOWED module 'powrprof.dll' (fullPath: 'C:\Windows\System32\powrprof.dll')
+  1.78933|D|hookProtector| ALLOWED module 'umpdc.dll' (fullPath: 'C:\Windows\System32\umpdc.dll')
+  1.84960|D|hookProtector| ALLOWED module 'beamngblendlayerdsp.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\BeamNGBlendLayerDSP.dll')
+  1.86139|D|hookProtector| ALLOWED module 'fmoddistancefilter.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\fmodDistanceFilter.dll')
+  1.87297|D|hookProtector| ALLOWED module 'fmodgain.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\fmodGain.dll')
+  1.88973|D|hookProtector| ALLOWED module 'logi_fmod.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\logi_fmod.dll')
+  1.89229|D|sfx| Created FMOD device 'Casque (Arctis Nova Pro)'
+  1.89230|D|sfx|   CAPS_VoiceManagement
+  1.89230|D|sfx|   CAPS_MultiListener
+  1.89248|D|sfx|    Provider: FMOD
+  1.89249|D|sfx|    Hardware: false
+  1.89249|D|sfx|    Buffers: 16
+  1.89250|D|engine|  - AFT_INIT:BeamEngine in 0.12 seconds
+  1.93831|I|GELua.| ============== GELUA VM loading ===============
+  2.05929|D|GELua.| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+  2.34710|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_manager: 155.08 ms
+  2.36122|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_camera: 193.77 ms
+  2.77440|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_traffic: 50.15 ms
+  2.77441|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal career_career: 70.60 ms
+  2.90628|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_markerInteraction: 71.73 ms
+  2.90630|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_missions_missionScreen: 78.16 ms
+  3.02626|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_vehicleSelector_general: 71.63 ms
+  3.10021|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_tiles: 60.27 ms
+  3.10023|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_general: 67.38 ms
+  3.14310|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gridSelector: 195.34 ms
+  3.26304|I|GELua.lua.utils| {
+  args = {},
+  defaultParseArgs = <function 1>
+}
+  3.29670|I|GELua.core_locales.core_locales| Locale files loaded from: /locales/translations/en-US/
+  3.29675|D|GELua.core_versionUpdate.| Current version: '"0.40.6.0.312033"' ('"0.40"'), last version: '' (''), newInstall: 'true'
+  3.29676|D|GELua.core_versionUpdate.| Folder cleanup skipped
+  3.29683|D|GELua.util_richPresence.Rich Presence| Rich Presence is enabled. internal=false settings=true
+  3.29691|D|GELua.gameplay_missions_progress.| Loaded 0 condition types from 0 files.
+  3.30916|D|GELua.gameplay_missions_missions.| Loaded 2 procedural Mission Generators from 2 files.
+  3.33289|D|GELua.gameplay_missions_unlocks.| Loaded 10 condition types from 4 files.
+  3.33291|I|GELua.gameplay_statistic.onExtensionLoaded| loading data
+  3.34871|I|GELua.ui_multiseat_assignmentCache.multiseatAssignmentCache| initialized with manual unload mode
+  3.39714|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_router: 190.51 ms
+  3.42568|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_uiStateManager: 226.00 ms
+  3.48954|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=false, setting=
+  3.48955|D|GELua.core_modmanager.getModsDisabledAfterUpdate| Checking if mods should be disabled after update. updatedFromVersion: ''
+  3.48956|D|GELua.core_modmanager.getModsDisabledAfterUpdate| No need to disable mods: no version update detected
+  3.49003|D|engine|  - GameEngineLua in 1.60 seconds
+  3.49006|D|engine| ... all modules loaded in 1.783 seconds
+  3.49012|D|CommandListener| Command listener disabled
+  3.49014|D|engine::Platform::SteamSaveData::initSteamSDK| Steam not in use, Steam SaveData backend unavailable
+  3.49015|D|engine::Platform::EosSaveData::initPlatform| EOS not in use, EOS SaveData backend unavailable
+  3.49016|D|engine::MainLoop::init| SaveData cloud sync status: inactive
+  3.49344|D|hookProtector| ALLOWED module 'directxdatabasehelper.dll' (fullPath: 'C:\Windows\System32\directxdatabasehelper.dll')
+  3.52625|D|hookProtector| ALLOWED module 'd3d12core.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\D3D12\D3D12Core.dll')
+  3.53058|D|hookProtector| ALLOWED module 'nvldumdx.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvldumdx.dll')
+  3.53282|D|hookProtector| ALLOWED module 'cryptnet.dll' (fullPath: 'C:\Windows\System32\cryptnet.dll')
+  3.53553|D|hookProtector| ALLOWED module 'wldp.dll' (fullPath: 'C:\Windows\System32\wldp.dll')
+  3.53969|D|hookProtector| ALLOWED module 'drvstore.dll' (fullPath: 'C:\Windows\System32\drvstore.dll')
+  3.54177|D|hookProtector| ALLOWED module 'imagehlp.dll' (fullPath: 'C:\Windows\System32\imagehlp.dll')
+  3.55753|D|hookProtector| ALLOWED module 'cryptsp.dll' (fullPath: 'C:\Windows\System32\cryptsp.dll')
+  3.56081|D|hookProtector| ALLOWED module 'rsaenh.dll' (fullPath: 'C:\Windows\System32\rsaenh.dll')
+  3.73168|D|hookProtector| ALLOWED module 'nvgpucomp64.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvgpucomp64.dll')
+  3.73943|D|hookProtector| ALLOWED module 'nvmessagebus.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\Display.NvContainer\NvMessageBus.dll')
+  3.75316|D|hookProtector| ALLOWED module 'nvmemmapstoragex.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\NvMemMapStoragex.dll')
+  3.94792|D|hookProtector| ALLOWED module 'nvwgf2umx.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvwgf2umx.dll')
+  3.95872|D|hookProtector| ALLOWED module 'nvspcap64.dll' (fullPath: 'C:\Windows\System32\nvspcap64.dll')
+  3.96117|D|hookProtector| ALLOWED module 'ntmarta.dll' (fullPath: 'C:\Windows\System32\ntmarta.dll')
+  4.83386|D|hookProtector| ALLOWED module 'nvppex.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvppex.dll')
+  4.84475|D|hookProtector| ALLOWED module 'dxilconv.dll' (fullPath: 'C:\Windows\System32\dxilconv.dll')
+  4.84744|D|hookProtector| ALLOWED module 'd3dscache.dll' (fullPath: 'C:\Windows\System32\D3DSCache.dll')
+  4.86344|D|hookProtector| ALLOWED module 'twinapi.appcore.dll' (fullPath: 'C:\Windows\System32\twinapi.appcore.dll')
+  5.06912|D|hookProtector| ALLOWED module 'amdxc64.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\u0401611.inf_amd64_fdc4605155615ab7\B399690\amdxc64.dll')
+  5.07814|D|hookProtector| ALLOWED module 'amdihk64.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\u0401611.inf_amd64_fdc4605155615ab7\B399690\amdihk64.dll')
+  5.13023|D|gfx| Available adapters: 2
+  5.13025|D|gfx|  - name:NVIDIA GeForce RTX 4080 SUPER (D3D12), outputName:\\.\DISPLAY1, gfx:D3D12, gpu:NVIDIA GeForce RTX 4080 SUPER
+  5.13025|D|gfx|  - name:GFX Null Device, outputName:, gfx:, gpu:
+  5.13026|D|gfx| Attempting to create GFX device 0: NVIDIA GeForce RTX 4080 SUPER (D3D12) [with output \\.\DISPLAY1]
+  5.13026|D|gfx| shader model: 6.6 , available video modes: 206
+  5.13032|D|gfx| Device created, setting adapter and enumerating modes
+  5.22964|I|d3d12| runtime D3D12SDKVersion 619 (requested 619) from D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\D3D12\D3D12Core.dll
+  5.22966|I|d3d12| bindless enabled (resourceBindingTier2=true sm60=true)
+  5.22966|I|d3d12| GPU-driven multi-draw enabled (-nogfxgpudriven=false)
+  5.22967|I|d3d12| bindless cbv array enabled (resourceBindingTier3=true)
+  5.22968|I|d3d12| bindless primitive cbv array enabled (materialCbvArray=true)
+  5.22968|I|d3d12| indirect draw constants: enabled=true commandStride=52 prefixBytes=20 requiredRootDwords=5
+  5.22969|I|d3d12| shaderFloat16 enabled (native16BitOps=true sm62=true)
+  5.22972|I|d3d12| memory segments: local budget 15277 MB, non local budget 15156 MB
+  5.22972|I|d3d12| GPU upload heap (ReBAR) not supported: volatile ring budget 128 MB
+  5.28017|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent
+  5.28020|D|d3d12| GFXd3d12WindowTarget::init begin: size=1264x681 vsync=false usesSwapChain=true
+  5.28924|D|hookProtector| ALLOWED module 'dcomp.dll' (fullPath: 'C:\Windows\System32\dcomp.dll')
+  5.29033|D|d3d12| GFXd3d12WindowTarget::init done
+  5.29036|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureWidth' to 8192.
+  5.29037|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureHeight' to 8192.
+  5.29037|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureSize' to 8192.
+  5.29038|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'autoMipMapLevel' to 1.
+  5.29038|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'lerpDetailBlend' to 1.
+  5.29039|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'fourStageDetailBlend' to 1.
+  5.29064|I|d3d12| D3D12 device: NVIDIA GeForce RTX 4080 SUPER
+  5.29065|I|d3d12| Vendor: NVIDIA (0x10de)
+  5.29066|I|d3d12| Device id: 0x2702, subsys id: 0x51101462, revision: 161
+  5.29066|I|d3d12| Driver version: 32.0.15.9636
+  5.29066|I|d3d12| Dedicated video memory: 16045 MB
+  5.29067|I|d3d12| Dedicated system memory: 0 MB
+  5.29067|I|d3d12| Shared system memory: 15924 MB
+  5.30340|I|DLSS| upscaler created
+  5.31699|D|hookProtector| ALLOWED module 'gpapi.dll' (fullPath: 'C:\Windows\System32\gpapi.dll')
+  5.37535|D|hookProtector| ALLOWED module '_nvngx.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\_nvngx.dll')
+  5.38835|D|hookProtector| ALLOWED module 'nvapi64.dll' (fullPath: 'C:\Windows\System32\nvapi64.dll')
+  5.87965|D|hookProtector| ALLOWED module 'nvngx_dlss.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\nvngx_dlss.dll')
+  6.20803|D|hookProtector| ALLOWED module 'nvcuda64.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvcuda64.dll')
+  6.21241|D|hookProtector| ALLOWED module 'nvdxgdmal64.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvdxgdmal64.dll')
+  6.34575|I|DLSS| upscaler destroyed
+  6.34577|I|FSR| upscaler created (FSR 3)
+  6.40681|D|hookProtector| ALLOWED module 'amd_fidelityfx_upscaler_dx12.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\amd_fidelityfx_upscaler_dx12.dll')
+  6.40754|I|FSR| provider 0: '3.1.5' (FSR 3)
+  6.40755|I|FSR| provider 1: '2.3.4' (FSR 2)
+  6.40756|I|FSR| upscaler destroyed (FSR 3)
+  6.40756|I|FSR| upscaler created (FSR 4)
+  6.40757|I|FSR| upscaler destroyed (FSR 4)
+  6.40757|I|XeSS| upscaler created
+  6.44418|I|XeSS| context destroyed
+  6.44420|I|XeSS| upscaler destroyed
+  6.44421|I|fsrCustom| upscaler created
+  6.44422|I|fsrCustom| upscaler destroyed
+  6.44437|D|engine::ShaderGen::initShaderGen| Failed to remove file /temp/shaders/procedural/autogenConditioners.h
+  6.45672|I|bindless| descriptor ring: 5 sets x 65808 srv descriptors plus 8192 material cbvs and 8192 primitive cbvs
+  6.46010|I|bindless| arenas resident 320 MiB of at most 5120 MiB, page sizes byte 256 MiB / index 64 MiB, 16 pages each, 65536 texture and 256 cubemap slots
+  6.66820|D|engine::GFXd3d12Device::init| d3d12 render initialized
+  6.66893|I|d3d12| Crash diagnostics v2 enabled=false: buffer lifetime history (32768 events), draw/dispatch bindings and indirect snapshots; capture gaps are reported explicitly
+  6.67295|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false
+  6.67973|D|hookProtector| ALLOWED module 'textinputframework.dll' (fullPath: 'C:\Windows\System32\TextInputFramework.dll')
+  6.68949|D|hookProtector| ALLOWED module 'coreuicomponents.dll' (fullPath: 'C:\Windows\System32\CoreUIComponents.dll')
+  6.69147|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+  6.69149|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+  6.69149|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1280 720: Passed.
+  6.69790|I|imgui| Created settings folder
+  6.70605|I|imgui| Copied imgui.ini to user folder
+  6.70620|D|imgui| Loading 12 imgui fonts...
+  6.70660|D|imgui| Adding fonts to imgui:
+  6.71101|D|imgui| 	'icons'->'ui/common/fa-solid-900.ttf' Scale: 3  RangeCount: 1
+  6.71497|D|imgui| 	'opensans_regular'->'ui/common/Open_Sans/static/OpenSans-Regular.ttf' Scale: 1  RangeCount: 4
+  6.71821|D|imgui| 	'cairo_bold'->'ui/common/Cairo-Bold.ttf' Scale: 1.3  RangeCount: 3
+  6.72171|D|imgui| 	'cairo_regular'->'ui/common/Cairo-Regular.ttf' Scale: 1.3  RangeCount: 3
+  6.72180|D|imgui| 	'cairo_regular_medium'->'ui/common/Cairo-Regular.ttf' Scale: 1.8  RangeCount: 3
+  6.72505|D|imgui| 	'cairo_semibold_large'->'ui/common/Cairo-SemiBold.ttf' Scale: 2  RangeCount: 3
+  6.73215|D|imgui| 	'notosans_jp_regular'->'ui/common/Noto_Sans_JP/static/NotoSansJP-Regular.ttf' Scale: 1  RangeCount: 3004
+  6.73901|D|imgui| 	'notosans_kr_regular'->'ui/common/Noto_Sans_KR/static/NotoSansKR-Regular.ttf' Scale: 1  RangeCount: 3
+  6.74911|D|imgui| 	'notosans_sc_regular'->'ui/common/Noto_Sans_SC/static/NotoSansSC-Regular.ttf' Scale: 1  RangeCount: 2506
+  6.75692|D|imgui| 	'notosans_tc_regular'->'ui/common/Noto_Sans_TC/static/NotoSansTC-Regular.ttf' Scale: 1  RangeCount: 7
+  6.76087|D|imgui| 	'prompt_regular'->'ui/common/Prompt-Regular.ttf' Scale: 1  RangeCount: 3
+  6.76445|D|imgui| 	'robotomono_regular'->'ui/common/Roboto_Mono/static/RobotoMono-Regular.ttf' Scale: 1  RangeCount: 4
+  6.76447|D|imgui| font atlas contains 12 fonts
+  6.76448|D|imgui|  - icons                [56.1 px]
+  6.76448|D|imgui|  - opensans_regular     [18.7 px]
+  6.76449|D|imgui|  - cairo_bold           [24.3 px]
+  6.76450|D|imgui|  - cairo_regular        [24.3 px]
+  6.76450|D|imgui|  - cairo_regular_medium [33.7 px]
+  6.76451|D|imgui|  - cairo_semibold_large [37.4 px]
+  6.76452|D|imgui|  - notosans_jp_regular  [18.7 px]
+  6.76452|D|imgui|  - notosans_kr_regular  [18.7 px]
+  6.76453|D|imgui|  - notosans_sc_regular  [18.7 px]
+  6.76453|D|imgui|  - notosans_tc_regular  [18.7 px]
+  6.76454|D|imgui|  - prompt_regular       [18.7 px]
+  6.76455|D|imgui|  - robotomono_regular   [18.7 px]
+  7.25368|D|engine::Material::_mapMaterial| [Material::mapMaterial] - Cannot map unnamed Material - 
+  7.77793|I|GELua.| ============== GELUA VM loaded ================
+  8.00524|D|hookProtector| ALLOWED module 'wkscli.dll' (fullPath: 'C:\Windows\System32\wkscli.dll')
+  8.00945|D|hookProtector| ALLOWED module 'netutils.dll' (fullPath: 'C:\Windows\System32\netutils.dll')
+  8.01746|D|hookProtector| ALLOWED module 'nlansp_c.dll' (fullPath: 'C:\Windows\System32\nlansp_c.dll')
+  8.02108|D|hookProtector| ALLOWED module 'dhcpcsvc6.dll' (fullPath: 'C:\Windows\System32\dhcpcsvc6.dll')
+  8.02538|D|hookProtector| ALLOWED module 'dnsapi.dll' (fullPath: 'C:\Windows\System32\dnsapi.dll')
+  8.04592|D|hookProtector| ALLOWED module 'wtsapi32.dll' (fullPath: 'C:\Windows\System32\wtsapi32.dll')
+  8.04835|D|hookProtector| ALLOWED module 'winsta.dll' (fullPath: 'C:\Windows\System32\winsta.dll')
+  8.06600|D|hookProtector| ALLOWED module 'windows.ui.dll' (fullPath: 'C:\Windows\System32\Windows.UI.dll')
+  8.07398|D|hookProtector| ALLOWED module 'netapi32.dll' (fullPath: 'C:\Windows\System32\netapi32.dll')
+  8.07725|D|hookProtector| ALLOWED module 'mdmregistration.dll' (fullPath: 'C:\Windows\System32\mdmregistration.dll')
+  8.08027|D|hookProtector| ALLOWED module 'msvcp110_win.dll' (fullPath: 'C:\Windows\System32\msvcp110_win.dll')
+  8.08363|D|hookProtector| ALLOWED module 'mscms.dll' (fullPath: 'C:\Windows\System32\mscms.dll')
+  8.08833|D|hookProtector| ALLOWED module 'dsreg.dll' (fullPath: 'C:\Windows\System32\dsreg.dll')
+  8.09028|D|hookProtector| ALLOWED module 'omadmapi.dll' (fullPath: 'C:\Windows\System32\omadmapi.dll')
+  8.16082|D|hookProtector| ALLOWED module 'windows.media.dll' (fullPath: 'C:\Windows\System32\Windows.Media.dll')
+  8.16709|D|hookProtector| ALLOWED module 'windows.ui.immersive.dll' (fullPath: 'C:\Windows\System32\Windows.UI.Immersive.dll')
+  8.17951|D|hookProtector| ALLOWED module 'wpnapps.dll' (fullPath: 'C:\Windows\System32\wpnapps.dll')
+  8.19639|D|hookProtector| ALLOWED module 'onecoreuapcommonproxystub.dll' (fullPath: 'C:\Windows\System32\OneCoreUAPCommonProxyStub.dll')
+  8.19855|D|hookProtector| ALLOWED module 'cryptowinrt.dll' (fullPath: 'C:\Windows\System32\CryptoWinRT.dll')
+  8.20294|D|hookProtector| ALLOWED module 'cryptngc.dll' (fullPath: 'C:\Windows\System32\cryptngc.dll')
+  8.20554|D|hookProtector| ALLOWED module 'ncrypt.dll' (fullPath: 'C:\Windows\System32\ncrypt.dll')
+  8.20882|D|hookProtector| ALLOWED module 'ntasn1.dll' (fullPath: 'C:\Windows\System32\ntasn1.dll')
+  8.21048|D|hookProtector| ALLOWED module 'ngcksp.dll' (fullPath: 'C:\Windows\System32\ngcksp.dll')
+  8.22867|D|engine::run| Started up in 8.27 seconds: cef1: 6ms, fs: 42ms, crashrpt: 74ms, fs: 946ms, platform: 670ms, modules: 1784ms, TScmdline: 4394ms, cef2: 344ms
+  8.22898|I|input| Trying to acquire device 'mouse0' (attempt 1)
+  8.22900|D|input| Successfully set device 'mouse0' cooperative level scope=background, access=non-exclusive
+  8.23074|D|input| Successfully acquired device 'mouse0' with requested cooperative level scope=background, access=non-exclusive
+  8.23079|I|input| Trying to acquire device 'keyboard0' (attempt 1)
+  8.23081|D|input| Successfully set device 'keyboard0' cooperative level scope=background, access=non-exclusive
+  8.23096|D|input| Successfully acquired device 'keyboard0' with requested cooperative level scope=background, access=non-exclusive
+  8.23098|I|input| Trying to acquire device 'joystick0' (attempt 1)
+  8.23108|D|input| Successfully set device 'joystick0' cooperative level scope=background, access=exclusive
+  8.23125|D|input| Successfully acquired device 'joystick0' with requested cooperative level scope=background, access=exclusive
+  8.39067|D|fmod| Opened project 'main_preload' in 0.041 seconds. [Preload sample data]
+  8.81536|D|fmod| Opened project 'vehicle_preload' in 0.041 seconds. [Preload sample data]
+  8.94275|D|fmod| Opened project 'vehicle' in 0.101 seconds. 
+  9.03206|D|fmod| Opened project 'music' in 0.040 seconds. 
+  9.12084|D|fmod| Opened project 'ambient_maps' in 0.040 seconds. 
+  9.22258|D|fmod| Opened project 'ui' in 0.061 seconds. 
+  9.29140|D|fmod| Opened project 'speech' in 0.040 seconds. 
+  9.78892|I|GELua.core_input_bindings.bindings| Device connected: XBox Controller 1 (xinput0/0xXIDevice)
+  9.78896|I|GELua.core_input_bindings.bindings| Device connected: T500 RS Gear Shift (joystick0/0xB660044F)
+  9.88667|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 36 in file /settings/inputmaps/keyboard.json: { action = "launch_optick", control = "ctrl alt o" }
+  9.88679|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 37 in file /settings/inputmaps/keyboard.json: { action = "optick_rolling_capture", control = "ctrl alt shift o" }
+  9.90885|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 36 in file /settings/inputmaps/keyboard.json: { action = "launch_optick", control = "ctrl alt o" }
+  9.90890|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 37 in file /settings/inputmaps/keyboard.json: { action = "optick_rolling_capture", control = "ctrl alt shift o" }
+  9.93154|D|GELua.core_input_actions.bindings| Ignoring deprecated action: cui_advanced
+  9.93158|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 14 in file /settings/inputmaps/xidevice.json: { action = "cui_advanced", control = "btn_start" }
+  9.93303|D|GELua.core_input_actions.bindings| Ignoring deprecated action: cui_advanced
+  9.93307|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 14 in file /settings/inputmaps/xidevice.json: { action = "cui_advanced", control = "btn_start" }
+  9.93445|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+  9.93662|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+  9.93675|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+  9.93721|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+  9.93944|D|sfx| Using default audio device: Casque (Arctis Nova Pro)
+  9.93952|I|GELua.core_settings_graphic.settings_graphic| GraphicUpscalingSharpness 0.25
+  9.93965|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 1
+  9.93966|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 2
+  9.93966|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 3
+  9.93967|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 4
+  9.93967|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 5
+  9.93968|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 6
+  9.93968|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 7
+  9.93969|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 8
+  9.93979|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 9
+  9.93980|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 10
+  9.94060|D|GELua.core_settings_settings.| refreshLanguages(): oldLanguage = ""  appliedLanguage = "" userLanguage = ""
+  9.94061|D|GELua.core_settings_settings.|        switching language.
+  9.98378|D|engine::tryLoadLanguage| Loaded language 'fr-FR' (short fallback 'fr_FR') from directory '/locales/translations/fr_FR'
+  9.98379|D|engine::reloadLanguages| Switched to OS language: '' -> 'fr-FR' ('fr_FR')
+  9.98757|D|GELua.core_settings_settings.| set font: opensans_regular
+  9.98910|D|GELua.core_settings_graphic.graphic| Applying graphic settings: \\.\DISPLAY1, Window, 1280 x 720 165 Hz
+  9.98912|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false
+  9.99461|D|GELua.core_settings_graphic.graphic| Resizing window to 1280 x 720 via placement: 0 1 -1 -1 -1 -1 312 137 896 1608
+  9.99708|D|GELua.core_settings_graphic.graphic| Available Video Modes : { "1920 1080", "1680 1050", "1600 1024", "1600 900", "1440 1080", "1440 900", "1366 768", "1360 768", "1280 1024", "1280 960", "1280 800", "1280 768", "1280 720", "1176 664", "1152 864", "1024 768", "800 600", "720 576", "720 480", "640 480" }
+  9.99713|D|sfx| Using default audio device: Casque (Arctis Nova Pro)
+ 10.02409|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+ 10.02410|I|GELua.telemetry_core.telemetry| Telemetry disabled via settings - operating in no-op mode
+ 10.02438|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 10.02457|D|GELua.core_modmanager.initDB| Notification : took 0.0084000000004636ms to reorganise 0 files
+ 10.02459|D|GELua.core_modmanager.initDB| Notification : took 0.028300000000314ms to callback
+ 10.04975|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 11
+ 11.30040|I|engine::ResourceManager::reloadResource| File changed [/temp/fonts/Arial 14 (ansi).uft]
+ 11.30057|D|GELua.core_versionUpdate.| Saving lastVersion to disk: "0.40.6.0.312033"
+ 11.47744|I|engine::ResourceManager::reloadResource| File changed [/temp/fonts/Arial Bold 15 (ansi).uft]
+ 11.47748|I|engine::ResourceManager::reloadResource| File changed [/temp/fonts/Lucida Console 14 (ansi).uft]
+ 11.50608|I|GELua.core_locales.core_locales| Locale files loaded from: /locales/translations/fr_FR/
+ 11.50923|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+ 11.51412|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+ 11.51573|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+ 11.51584|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+ 11.51624|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+ 11.68771|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+ 11.70589|I|GpuCull| registry: 64 instances, 1 groups, 1 cmds, 1 batches, 11 KiB scene + 0 KiB per view
+ 16.24203|D|hookProtector| ALLOWED module 'pdh.dll' (fullPath: 'C:\Windows\System32\pdh.dll')
+ 16.24423|D|hookProtector| ALLOWED module 'capabilityaccessmanagerclient.dll' (fullPath: 'C:\Windows\System32\CapabilityAccessManagerClient.dll')
+ 16.24582|D|hookProtector| ALLOWED module 'netprofm.dll' (fullPath: 'C:\Windows\System32\netprofm.dll')
+ 16.24792|D|hookProtector| ALLOWED module 'workflowservicehostperformancecounters.dll' (fullPath: 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\WorkflowServiceHostPerformanceCounters.dll')
+ 16.25001|D|hookProtector| ALLOWED module 'usermgrproxy.dll' (fullPath: 'C:\Windows\System32\UserMgrProxy.dll')
+ 16.25153|D|hookProtector| ALLOWED module 'usermgrcli.dll' (fullPath: 'C:\Windows\System32\usermgrcli.dll')
+ 16.26442|D|hookProtector| ALLOWED module 'windows.system.launcher.dll' (fullPath: 'C:\Windows\System32\Windows.System.Launcher.dll')
+ 16.26930|D|hookProtector| ALLOWED module 'lsasrv.dll' (fullPath: 'C:\Windows\System32\lsasrv.dll')
+ 16.28313|D|hookProtector| ALLOWED module 'afd.sys' (fullPath: 'C:\Windows\System32\drivers\afd.sys')
+ 16.29970|D|hookProtector| ALLOWED module 'fvevol.sys' (fullPath: 'C:\Windows\System32\drivers\fvevol.sys')
+ 16.31065|D|hookProtector| ALLOWED module 'windows.security.credentials.ui.userconsentverifier.dll' (fullPath: 'C:\Windows\System32\Windows.Security.Credentials.UI.UserConsentVerifier.dll')
+ 16.33014|D|hookProtector| ALLOWED module 'refs.sys' (fullPath: 'C:\Windows\System32\drivers\refs.sys')
+ 16.34003|D|hookProtector| ALLOWED module 'mispace.dll' (fullPath: 'C:\Windows\System32\mispace.dll')
+ 16.35155|D|hookProtector| ALLOWED module 'vmbkmcl.sys' (fullPath: 'C:\Windows\System32\drivers\vmbkmcl.sys')
+ 16.36303|D|hookProtector| ALLOWED module 'smbdirect.sys' (fullPath: 'C:\Windows\System32\drivers\smbdirect.sys')
+ 16.36623|D|hookProtector| ALLOWED module 'cscsvc.dll' (fullPath: 'C:\Windows\System32\cscsvc.dll')
+ 16.38902|D|hookProtector| ALLOWED module 'tcpip.sys' (fullPath: 'C:\Windows\System32\drivers\tcpip.sys')
+ 16.39250|D|hookProtector| ALLOWED module 'iphlpsvc.dll' (fullPath: 'C:\Windows\System32\iphlpsvc.dll')
+ 16.40321|D|hookProtector| ALLOWED module 'dmvsc.sys' (fullPath: 'C:\Windows\System32\drivers\dmvsc.sys')
+ 16.40518|D|hookProtector| ALLOWED module 'bthserv.dll' (fullPath: 'C:\Windows\System32\bthserv.dll')
+ 16.42026|D|hookProtector| ALLOWED module 'storport.sys' (fullPath: 'C:\Windows\System32\drivers\storport.sys')
+ 16.42407|D|hookProtector| ALLOWED module 'servicemodelperformancecounters.dll' (fullPath: 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ServiceModelPerformanceCounters.dll')
+ 16.42635|D|hookProtector| ALLOWED module 'umpoext.dll' (fullPath: 'C:\Windows\System32\umpoext.dll')
+ 16.43800|D|hookProtector| ALLOWED module 'winnat.sys' (fullPath: 'C:\Windows\System32\drivers\winnat.sys')
+ 16.45974|D|hookProtector| ALLOWED module 'http.sys' (fullPath: 'C:\Windows\System32\drivers\http.sys')
+ 16.46100|D|hookProtector| ALLOWED module 'psevents.dll' (fullPath: 'C:\Windows\System32\WindowsPowerShell\v1.0\PSEvents.dll')
+ 16.47551|D|hookProtector| ALLOWED module 'dxgmms2.sys' (fullPath: 'C:\Windows\System32\drivers\dxgmms2.sys')
+ 16.48422|D|hookProtector| ALLOWED module 'rdpcorets.dll' (fullPath: 'C:\Windows\System32\rdpcorets.dll')
+ 16.49845|D|hookProtector| ALLOWED module 'srv2.sys' (fullPath: 'C:\Windows\System32\drivers\srv2.sys')
+ 16.50213|D|hookProtector| ALLOWED module 'netlogon.dll' (fullPath: 'C:\Windows\System32\netlogon.dll')
+ 16.50561|D|hookProtector| ALLOWED module 'usbxhci.sys' (fullPath: 'C:\Windows\System32\drivers\USBXHCI.SYS')
+ 16.50794|D|hookProtector| ALLOWED module 'drt.dll' (fullPath: 'C:\Windows\System32\drt.dll')
+ 16.52783|D|hookProtector| ALLOWED module 'ndis.sys' (fullPath: 'C:\Windows\System32\drivers\ndis.sys')
+ 16.52970|D|hookProtector| ALLOWED module 'advapi32res.dll' (fullPath: 'C:\Windows\System32\advapi32res.dll')
+ 16.53326|D|hookProtector| ALLOWED module 'w32time.dll' (fullPath: 'C:\Windows\System32\w32time.dll')
+ 16.54942|D|hookProtector| ALLOWED module 'mrxsmb.sys' (fullPath: 'C:\Windows\System32\drivers\mrxsmb.sys')
+ 16.55119|D|hookProtector| ALLOWED module 'appvetwclientres.dll' (fullPath: 'C:\Windows\System32\appvetwclientres.dll')
+ 16.55644|D|hookProtector| ALLOWED module 'wevtsvc.dll' (fullPath: 'C:\Windows\System32\wevtsvc.dll')
+ 16.57020|D|hookProtector| ALLOWED module 'taskmgr.exe' (fullPath: 'C:\Windows\System32\Taskmgr.exe')
+ 16.57600|D|hookProtector| ALLOWED module 'peerdistsvc.dll' (fullPath: 'C:\Windows\System32\PeerDistSvc.dll')
+ 16.57760|D|hookProtector| ALLOWED module 'wsmres.dll' (fullPath: 'C:\Windows\System32\WsmRes.dll')
+ 16.57971|D|hookProtector| ALLOWED module 'vid.dll' (fullPath: 'C:\Windows\System32\vid.dll')
+ 16.60037|D|hookProtector| ALLOWED module 'ntfs.sys' (fullPath: 'C:\Windows\System32\drivers\ntfs.sys')
+ 16.60412|D|hookProtector| ALLOWED module 'mprddm.dll' (fullPath: 'C:\Windows\System32\mprddm.dll')
+ 16.60612|D|hookProtector| ALLOWED module 'logoncli.dll' (fullPath: 'C:\Windows\System32\logoncli.dll')
+ 16.60840|D|hookProtector| ALLOWED module 'wldap32.dll' (fullPath: 'C:\Windows\System32\Wldap32.dll')
+ 16.61214|D|hookProtector| ALLOWED module 'lsm.dll' (fullPath: 'C:\Windows\System32\lsm.dll')
+ 16.61350|D|hookProtector| ALLOWED module 'hvhostsvc.dll' (fullPath: 'C:\Windows\System32\hvhostsvc.dll')
+ 16.61501|D|hookProtector| ALLOWED module 'pacer.sys' (fullPath: 'C:\Windows\System32\drivers\pacer.sys')
+ 16.61757|D|hookProtector| ALLOWED module 'fwpuclnt.dll' (fullPath: 'C:\Windows\System32\FWPUCLNT.DLL')
+ 16.62138|D|hookProtector| ALLOWED module 'pnrpsvc.dll' (fullPath: 'C:\Windows\System32\pnrpsvc.dll')
+ 16.62430|D|hookProtector| ALLOWED module 'azroles.dll' (fullPath: 'C:\Windows\System32\azroles.dll')
+ 16.62784|D|hookProtector| ALLOWED module 'fxsresm.dll' (fullPath: 'C:\Windows\System32\FXSRESM.dll')
+ 16.63256|D|hookProtector| ALLOWED module 'spaceport.sys' (fullPath: 'C:\Windows\System32\drivers\spaceport.sys')
+ 16.78135|D|hookProtector| ALLOWED module 'perfos.dll' (fullPath: 'C:\Windows\System32\perfos.dll')
+ 16.78277|D|hookProtector| ALLOWED module 'pfclient.dll' (fullPath: 'C:\Windows\System32\pfclient.dll')
+ 19.22704|I|CEF.MainGEUI#local://local/ui/ui-vue/dist/runtime.js:798| [runtime-sfc] static cache: mode=base base=418 total=418
+ 21.04395|D|ScePadInputDeviceSystem| removing unused sce devices
+ 23.59404|D|GELua.util_richPresence.Rich Presence| Playing
+ 23.59407|I|GELua.util_richPresence.Rich Presence| Setting activity to main_menu
+ 24.05196|W|GELua.ui_apps.| getUIAppsData() took too long: 426 ms. This probably needs optimization.
+ 24.05398|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 24.53917|D|GELua.util_richPresence.Rich Presence| Playing
+ 27.45076|D|GELua.core_gamestate.gamestate| show main menu (true)
+ 27.45078|D|GELua.util_richPresence.Rich Presence| Playing
+ 27.45082|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 27.46108|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: legal.onlineFeatures (transition_1_a08b0cd4-1477-4a6d-97aa-02da87e08ea8)
+ 27.46257|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 27.46259|D|GELua.core_gamestate.gamestate| ui finished loading
+ 27.54569|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+ 27.60156|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: legal.onlineFeatures after 0.08s
+ 27.63494|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: legal.onlineFeatures after 0.02s
+ 27.75158|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_1_a08b0cd4-1477-4a6d-97aa-02da87e08ea8
+ 31.32000|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+ 31.35222|I|CEF.MainGEUI#/ui/ui-vue/src/modules/onlineConsent/views/OnlineConsentView.vue:88| Unloading telemetry...
+ 31.36837|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: onboarding (transition_2_ecf7ad72-3e3d-4f7d-a66c-f25c3470da79)
+ 31.60175|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: onboarding after 0.07s
+ 31.65179|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_2_ecf7ad72-3e3d-4f7d-a66c-f25c3470da79
+ 31.81988|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+ 36.05326|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+ 36.06890|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments.
+ 36.11985|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu (transition_3_e3da0781-687e-4726-bb28-932922f46ef2)
+ 36.30420|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: menu after 0.07s
+ 36.32089|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_3_e3da0781-687e-4726-bb28-932922f46ef2
+ 36.57212|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+ 48.23790|D|engine::MainLoop::shutdown| *** shutdown ***
+ 48.23796|I|GELua.|      136 bytes   0.0076 ms TOTAL onPreExit()
+ 48.23797|I|GELua.|      136 bytes   0.0076 ms[++++++++++] extensions.onPreExit
+ 48.23881|D|vfs| Empty path will be resolved to root but should not be used: '' -> ''
+ 48.23981|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+ 48.24006|I|GELua.|     9808 bytes   1.9494 ms TOTAL onExit()
+ 48.24007|I|GELua.|     1052 bytes   0.6016 ms[+++++     ] extensions.onExit
+ 48.24008|I|GELua.|        0 bytes   0.0012 ms[          ] disconnectWrapper.bool
+ 48.24009|I|GELua.|      160 bytes   0.0023 ms[          ] disconnectActual.physicsStopSimulation
+ 48.24009|I|GELua.|        0 bytes   0.0012 ms[          ] disconnectActual.findCanvas
+ 48.24010|I|GELua.|        0 bytes   0.0048 ms[          ] disconnectActual.hideMouse
+ 48.24011|I|GELua.|        0 bytes   0.0030 ms[          ] disconnectActual.setVars
+ 48.24011|I|GELua.|        0 bytes   0.0024 ms[          ] server.destroy.setvar (x2)
+ 48.24012|I|GELua.|        0 bytes   0.0032 ms[          ] endMission.clearLogs
+ 48.24012|I|GELua.|        0 bytes   0.0009 ms[          ] endMission.finalSet
+ 48.24013|I|GELua.|        0 bytes   0.0002 ms[          ] server.destroy.endMission
+ 48.24014|I|GELua.|        0 bytes   0.0036 ms[          ] server.destroy.physics
+ 48.24014|I|GELua.|        0 bytes   0.1887 ms[+         ] server.destroy.datablocks
+ 48.24015|I|GELua.|        0 bytes   0.0026 ms[          ] server.destroy.sessioncount
+ 48.24015|I|GELua.|        0 bytes   0.0007 ms[          ] server.destroy.rawsets
+ 48.24016|I|GELua.|        0 bytes   0.0002 ms[          ] disconnectActual.server
+ 48.24017|I|GELua.|        0 bytes   0.0132 ms[          ] disconnectActual.filename
+ 48.24017|I|GELua.|        0 bytes   0.0002 ms[          ] disconnectActual.requestExitLoadingScreen
+ 48.24020|I|GELua.|        0 bytes   0.0003 ms[          ] disconnectActual.callback
+ 48.24020|I|GELua.|        0 bytes   0.0002 ms[          ] disconnectWrapper.help
+ 48.24021|I|GELua.|        0 bytes   0.0003 ms[          ] noLoadingScreenDisconnect
+ 48.24021|I|GELua.|        0 bytes   0.0013 ms[          ] PhysicsPlugin
+ 48.24022|I|GELua.|        0 bytes   0.0002 ms[          ] ParentOnExit
+ 48.24022|I|GELua.|        0 bytes   0.0024 ms[          ] MainEventManager.find
+ 48.24023|I|GELua.|        0 bytes   0.0033 ms[          ] MainEventManager.onExit
+ 48.24024|I|GELua.|     8596 bytes   1.1114 ms[++++++++++] settings
+ 48.24024|I|PlayerActionLog| Last 6 player actions (oldest first, consecutive repeats merged):
+ 48.24025|I|PlayerActionLog|  -    10.038s (    1x) apply video mode \\.\DISPLAY1, Window, 1280 x 720 165 Hz
+ 48.24025|I|PlayerActionLog|  -    11.350s (    1x) change setting lastVersion
+ 48.24026|I|PlayerActionLog|  -    11.350s (    1x) change setting folderCleanupRequested
+ 48.24026|I|PlayerActionLog|  -    31.367s (    1x) change setting onlineFeatures
+ 48.24027|I|PlayerActionLog|  -    31.367s (    1x) change setting telemetry
+ 48.24027|I|PlayerActionLog|  -    36.101s (    1x) change setting onboardingPopupShown
+ 48.24032|D|input| Succesfully unacquired directinput device mouse0
+ 48.24035|D|input| Succesfully unacquired directinput device keyboard0
+ 48.24037|D|input| Succesfully unacquired directinput device joystick0
+ 48.25169|D|engine::DiscordIntegration::shutdown| Discord shutting down ...
+ 48.25204|D|fmod| main_preload: Closing project
+ 48.25649|D|fmod| vehicle_preload: Closing project
+ 48.25894|D|fmod| vehicle: Closing project
+ 48.30303|D|fmod| music: Closing project
+ 48.30311|D|fmod| ambient_maps: Closing project
+ 48.30378|D|fmod| ui: Closing project
+ 48.30422|D|fmod| speech: Closing project
+ 49.15763|I|engine::MainLoop::shutdown| This part of shutdown procedure took 0.92 seconds. These are the sub-stages that took more than 10ms to shutdown: ModuleManager.shutdown.GameEngineLua: 11ms, ModuleManager.shutdown.SFXModule: 210ms, ModuleManager.shutdown.ModuleCEF: 51ms, ModuleManager.shutdown.BBEF_SHUT:GFXModule: 62ms, ModuleManager.shutdown.BBEF_SHUT:MaterialManagerModule: 82ms, ModuleManager.shutdown.GFXModule: 52ms, Platform: 437ms

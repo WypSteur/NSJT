@@ -1,0 +1,29 @@
+{
+  "schema": "nsjt-p35ri-protocol-review/1",
+  "status": "Implemented; thirteen offline protocol tests Passed",
+  "code": [
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35ri_collect.py",
+      "sha256": "3821b8248effb13c315f5537f4130fa7d57b45d5274b2abb6b1eb5c6a8095b91"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP35RIntegrated.lua",
+      "sha256": "e1b9b8bfc9f33f827b8355a60f077f05fbc75838bc94d5fe61a484e73683cb80"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p35ri_collect.py",
+      "sha256": "3bdf4fd5edbf53c023b54b0c5d2bab5c70d293f5a7f2d97936590bcf00f7ffa3"
+    }
+  ],
+  "observations": "Synthetic records are explicit fixtures; retained failed P35I log and actual source/old matrix rejection checked read-only.",
+  "source_basis_validation": "Scalar yaw applied to original native column triplets; emitted arrays checked against this independent result.",
+  "forest_precheck": "Actual native count69337 plus six source-qualified effective bases, positions, scales, types and shapes; no editor mutation.",
+  "preserved_protocol": "Stock same vehicle, ordered checkpoints, position-jump guard, twelve hit/no-hit rays, four delayed views, local screenshots, no wheel-contact inference.",
+  "new_protocol": "nsjt-p35r-integrated-contract/2 / GELua.nsjtP35RIntegrated.P35RI",
+  "remaining": [
+    "Independent code review",
+    "Fresh explicitly authorized native execution; human driving/contact/visual evidence"
+  ],
+  "staging_or_game_start": false,
+  "native_acceptance": "Unknown"
+}

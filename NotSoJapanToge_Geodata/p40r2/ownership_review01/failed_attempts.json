@@ -1,0 +1,22 @@
+[
+  {
+    "disposition": "Rejected before materialization; no protected edits",
+    "failure": "Integration polygon invalid after shared-edge densification",
+    "requested_output": "ownership01"
+  },
+  {
+    "disposition": "Rejected before materialization; sub-coordinate generated clipping fragments subsequently measured/recorded",
+    "failure": "A linearring requires at least4coordinates",
+    "requested_output": "ownership02"
+  },
+  {
+    "disposition": "Rejected before materialization; subsequent bounded numerical repair measuredmax4.47e-10m2, all polygon parts retained",
+    "failure": "RingSelfIntersection in generated conformance polygon",
+    "requested_output": "layered_ownership01"
+  },
+  {
+    "disposition": "Actualgeometry+edgeincidence retained; successor03 explicitly records196three-facejunctions+1four-facejunction, doesnotdeclarePassed",
+    "failure": "Nonmanifold terrain edge in heightfield-only boundary helper",
+    "requested_output": "layered_ownership02"
+  }
+]

@@ -1,0 +1,91 @@
+{
+  "after": 4351,
+  "before": 4364,
+  "checks": [
+    "Non-Forest environment definitions, zones/parcels/config byte-identical",
+    "Independent actual triangle top-vertex/edge geometry test reproduces exact13 rejected identities",
+    "All4351 retained Forest serialized records are ordered byte-identical subset, no metadata/rotation/position/scale changes",
+    "Every retained placement ledger field preserved except explicit previous-index/current-index link",
+    "Unchanged exact terrain and original world source allow reuse of fullsource scope"
+  ],
+  "code_review": "Reads accepted original shape geometry, transforms native instance matrices/scales; new output only. Exact input files hash verified. Highest1% local-Z vertices and horizontal-top-edge midpoints,0.03m tolerance are explicit finite screen. Missing terrain at samples not clearance proof; lower body/card-interior/alpha/wind/LOD remain unqualified.",
+  "filter_code_sha256": "0e313acf482aaebc1d32614c8569d06cbfd820091225676e47060a814145687d",
+  "game_launched": false,
+  "native_readiness": "Blocked; this does not resolve34other upper-bin intersections or regional source-terrain gates",
+  "newplant_to_source_and_deck_clearance": "No new intersections can be introduced by removal-only exact row subset; reuse previous fullgeometry4734narrow-pair clear result. No terrain changed.",
+  "previous_upper_geometry_candidates": 47,
+  "qualified_manifest_sha256": "068964b86e1271c076767036f0396bac8e472f9a7a6c33d0ee7a44f592984557",
+  "reference_manifest_sha256": "162f5f65c6d03230877da13e6f295086e6858220ffc83597fb957db76df667f3",
+  "rejected": [
+    {
+      "max_independent_burial_m": 0.06390923719527564,
+      "previous_record_index": 157,
+      "type": "NSJT_P40_FOREST_b990a5e9ab34efa50e0bed75"
+    },
+    {
+      "max_independent_burial_m": 0.19003968684785377,
+      "previous_record_index": 199,
+      "type": "NSJT_P40_FOREST_b990a5e9ab34efa50e0bed75"
+    },
+    {
+      "max_independent_burial_m": 0.050002372342987655,
+      "previous_record_index": 236,
+      "type": "NSJT_P40_FOREST_b990a5e9ab34efa50e0bed75"
+    },
+    {
+      "max_independent_burial_m": 0.2991938362124529,
+      "previous_record_index": 330,
+      "type": "NSJT_P40_FOREST_b990a5e9ab34efa50e0bed75"
+    },
+    {
+      "max_independent_burial_m": 0.26002061725193926,
+      "previous_record_index": 332,
+      "type": "NSJT_P40_FOREST_b990a5e9ab34efa50e0bed75"
+    },
+    {
+      "max_independent_burial_m": 0.2895917892524267,
+      "previous_record_index": 333,
+      "type": "NSJT_P40_FOREST_b990a5e9ab34efa50e0bed75"
+    },
+    {
+      "max_independent_burial_m": 0.14198408396612194,
+      "previous_record_index": 335,
+      "type": "NSJT_P40_FOREST_b990a5e9ab34efa50e0bed75"
+    },
+    {
+      "max_independent_burial_m": 0.2702232990138782,
+      "previous_record_index": 340,
+      "type": "NSJT_P40_FOREST_b990a5e9ab34efa50e0bed75"
+    },
+    {
+      "max_independent_burial_m": 0.2616557515433442,
+      "previous_record_index": 371,
+      "type": "NSJT_P40_FOREST_b990a5e9ab34efa50e0bed75"
+    },
+    {
+      "max_independent_burial_m": 0.18988092361678355,
+      "previous_record_index": 378,
+      "type": "NSJT_P40_FOREST_b990a5e9ab34efa50e0bed75"
+    },
+    {
+      "max_independent_burial_m": 0.05082254056492275,
+      "previous_record_index": 380,
+      "type": "NSJT_P40_FOREST_b990a5e9ab34efa50e0bed75"
+    },
+    {
+      "max_independent_burial_m": 0.2715083548717985,
+      "previous_record_index": 633,
+      "type": "NSJT_P40_FOREST_b990a5e9ab34efa50e0bed75"
+    },
+    {
+      "max_independent_burial_m": 0.10675339800195616,
+      "previous_record_index": 653,
+      "type": "NSJT_P40_FOREST_b990a5e9ab34efa50e0bed75"
+    }
+  ],
+  "remaining_previous_upper_geometry_candidates": 34,
+  "schema": "nsjt-p40r-independent-generated-top-filter/1",
+  "source_modified": false,
+  "status": "Passed bounded top-geometry filter and exact subset preservation",
+  "terrain_sha256": "458339bebeab400f88e5c05698d5d3ffca166a00f1a4d725b3d1629d5159bda2"
+}

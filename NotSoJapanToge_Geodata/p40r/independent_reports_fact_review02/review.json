@@ -1,0 +1,37 @@
+{
+  "changed_since_prior": [
+    "P4_0R_INTEGRATED_IMPLEMENTATION.md",
+    "P4_0R_VERIFICATION.md"
+  ],
+  "delta_review": "Integrated previews now point to current4351 qualified environment and label old4364prefilter views; verification explicitly states105tests matching frozen actualtestlog. No numerical/build/acceptance policy change.",
+  "documents_sha256": {
+    "P4_0R_BOUNDARY_CONFLICT_RESOLUTION.md": "e0b4f446e0d05ddda89818094868b3a8b32cbab9bf6c729cddefa09a2ec6d4ab",
+    "P4_0R_ENVIRONMENT_REGENERATION.md": "bd37db4d3c90cb0cdc86a9b750a6fb0281fc3876688794ecb020af08c62bb8ea",
+    "P4_0R_GENERATED_FOUNDATION_RECONSTRUCTION.md": "0ed2b4065d60f9dd46d94e4af363be3dace7ddf3f65860404297a3ab52900e2f",
+    "P4_0R_INTEGRATED_IMPLEMENTATION.md": "3f67ec9efd36eb69e474234e54ed0790a4ec2fc3f9d8fd19b8fefedb8991253c",
+    "P4_0R_SOURCE_SCENERY_CLEARANCE.md": "cdb87b4bf1e904ec0a07a90c0364c9ecc39786fc4acca09c31101287991ed384",
+    "P4_0R_TERRAIN_REFINEMENT.md": "4bcb51f71b03a5c3d09bc4cfe33d6769d01a2582ea83c831ed5d2ee60b3fe088",
+    "P4_0R_VERIFICATION.md": "ef8c6b290d9ba204054a2a25bb86e72904118eb45a0fbeadbf247bdd23df9556",
+    "P4_0R_VISIBILITY_COVERAGE.md": "acebb9d47195ba1a350be95114556f4571641f7b9e4b1891ac33474c260903b5"
+  },
+  "game_launched": false,
+  "inherited_facts": {
+    "collar10_geometry_array_identical_to_independently_reviewed09": true,
+    "failed_samples": 52712,
+    "inherited_active_scene_rows_compared": 2440,
+    "logical_chunks": 273,
+    "maximum_error_m": 49.34462254593461,
+    "overlay_payload_bytes_actual": 100436289,
+    "qualified_generated_placements": 4351,
+    "source_disposition_scope": 2448,
+    "terrain_triangles": 532837,
+    "terrain_vertices": 281097,
+    "tests_final": "105 tests,22.151s,OK",
+    "total_final_queries": 2131348
+  },
+  "prior_fact_receipt_sha256": "59ec50b66335d7a307c3ae2426988493516d21afc2fc09281f27af199554b167",
+  "remaining_six_documents_unchanged": true,
+  "schema": "nsjt-p40r-independent-document-fact-review/2",
+  "status": "No critical factual correction identified",
+  "test_log_sha256": "96e5b7fd682c5ccc6efb5966c034af53b7551d79ee6e65761e1929a78c44adc1"
+}

@@ -1,0 +1,110 @@
+{
+  "cause": "Terrain mesh uses local vertices/8 after per-resource origin recentering; each material-split chunk has its own UV phase",
+  "classification": "Verified serialized UV phase discontinuity; native visible seam appearance Unknown",
+  "examples": [
+    {
+      "material": "#NSJT_MATERIAL_707f8197e08bf206f6b63a33295dd6e7d4015c710b83b64fcda58f789d4ff60a-material",
+      "objects": [
+        "p40_res_69dc22ab754f37d0e235c668e6d71ef4d500dbc3ce524e164cac932fffe858e0",
+        "p40_res_7b52931b6c689e9e71f3dff919acc4e50e4d989506a12d2996a70ae611ad32d1"
+      ],
+      "uv_delta": [
+        -9.975070129340338,
+        -44.35712263576383
+      ],
+      "uv_phase_error": [
+        0.0249298706596619,
+        0.3571226357638295
+      ],
+      "world_xyz": [
+        -9120.0,
+        2048.0,
+        742.4115526233877
+      ]
+    },
+    {
+      "material": "#NSJT_MATERIAL_707f8197e08bf206f6b63a33295dd6e7d4015c710b83b64fcda58f789d4ff60a-material",
+      "objects": [
+        "p40_res_69dc22ab754f37d0e235c668e6d71ef4d500dbc3ce524e164cac932fffe858e0",
+        "p40_res_7b52931b6c689e9e71f3dff919acc4e50e4d989506a12d2996a70ae611ad32d1"
+      ],
+      "uv_delta": [
+        -9.975070129340338,
+        -44.35712263576383
+      ],
+      "uv_phase_error": [
+        0.0249298706596619,
+        0.3571226357638295
+      ],
+      "world_xyz": [
+        -9056.0,
+        2048.0,
+        756.8170578465964
+      ]
+    },
+    {
+      "material": "#NSJT_MATERIAL_707f8197e08bf206f6b63a33295dd6e7d4015c710b83b64fcda58f789d4ff60a-material",
+      "objects": [
+        "p40_res_69dc22ab754f37d0e235c668e6d71ef4d500dbc3ce524e164cac932fffe858e0",
+        "p40_res_7b52931b6c689e9e71f3dff919acc4e50e4d989506a12d2996a70ae611ad32d1"
+      ],
+      "uv_delta": [
+        -9.975070129340338,
+        -44.35712263576383
+      ],
+      "uv_phase_error": [
+        0.0249298706596619,
+        0.3571226357638295
+      ],
+      "world_xyz": [
+        -8992.0,
+        2048.0,
+        820.7433960426076
+      ]
+    },
+    {
+      "material": "#NSJT_MATERIAL_707f8197e08bf206f6b63a33295dd6e7d4015c710b83b64fcda58f789d4ff60a-material",
+      "objects": [
+        "p40_res_69dc22ab754f37d0e235c668e6d71ef4d500dbc3ce524e164cac932fffe858e0",
+        "p40_res_7b52931b6c689e9e71f3dff919acc4e50e4d989506a12d2996a70ae611ad32d1"
+      ],
+      "uv_delta": [
+        -9.975070129340338,
+        -44.35712263576383
+      ],
+      "uv_phase_error": [
+        0.0249298706596619,
+        0.3571226357638295
+      ],
+      "world_xyz": [
+        -9136.0,
+        2048.0,
+        748.4557801925174
+      ]
+    },
+    {
+      "material": "#NSJT_MATERIAL_707f8197e08bf206f6b63a33295dd6e7d4015c710b83b64fcda58f789d4ff60a-material",
+      "objects": [
+        "p40_res_69dc22ab754f37d0e235c668e6d71ef4d500dbc3ce524e164cac932fffe858e0",
+        "p40_res_7b52931b6c689e9e71f3dff919acc4e50e4d989506a12d2996a70ae611ad32d1"
+      ],
+      "uv_delta": [
+        -9.975070129340338,
+        -44.35712263576383
+      ],
+      "uv_phase_error": [
+        0.0249298706596619,
+        0.3571226357638295
+      ],
+      "world_xyz": [
+        -9152.0,
+        2048.0,
+        750.4420634411646
+      ]
+    }
+  ],
+  "maximum_fractional_texture_phase_error": 0.5,
+  "recommended_correction": "Use same world XY/8 at every generated terrain/foundation vertex before local origin recentering; source and road UVs unchanged",
+  "schema": "nsjt-p40-independent-uv-sharededge-review/1",
+  "tested_same_material_shared_vertices": 5917
+}

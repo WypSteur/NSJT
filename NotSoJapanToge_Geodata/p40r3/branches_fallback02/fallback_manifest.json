@@ -1,0 +1,43 @@
+{
+  "affected_facets": 5454,
+  "after_facets_over_45_degrees": 1576,
+  "ambiguous_frozen_reference_vertices": [],
+  "before_facets_over_45_degrees": 3684,
+  "changed_vertices": 2802,
+  "construction": "Generated lower sheet blends to actual frozen P33 soil; unchanged original upper mountain remains separated",
+  "design_band_m": {
+    "full_longitudinal_half_length": 20.0,
+    "full_outward_inset": 6.0,
+    "outer_longitudinal_half_length": 50.0,
+    "outer_outward_recovery": 30.0
+  },
+  "geometry_sha256": "32b9a1cf54ae9c34172e9511e4105b919d406b82ea32150d8f241889360af040",
+  "input_hashes": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r3_branches.py": "bf1ff0fdd4b652363b90bd4b119eacb09cb32d5782d5735fb1c36ac266578609",
+    "D:\\NotSoJapanToge_Geodata\\p33\\landscape03\\terrain_geometry.npz": "445f68880215d11937b1c5bc055c2df901214318075f0636e2bf6f638542dcf6",
+    "D:\\NotSoJapanToge_Geodata\\p40\\context01\\boundaries.npz": "ec27b68dbf60285169164f6fc18775b3748931f6e88b3e67e880438f79d708a0",
+    "D:\\NotSoJapanToge_Geodata\\p40r2\\layered_ownership03\\unified_geometry.npz": "2e50a49ddc81be72edce51aaed6d7acbc014cb520ff45f6f425422cf6831dcd3"
+  },
+  "mandatory_remaining": [
+    "Finite original-source and vehicle clearance",
+    "Actual lower/upper boundary ownership",
+    "Whole composition topology and collision",
+    "Driver-view coverage",
+    "Generated environment resampling"
+  ],
+  "maximum_after_slope_degrees": 89.95534339024135,
+  "maximum_lowering_m": 11.646466706190495,
+  "missing_frozen_reference_vertices": [
+    60683,
+    60685,
+    77977
+  ],
+  "native_ready": false,
+  "new_or_increased_facets_over_45_degrees": 220,
+  "protected_collar_vertices_changed": false,
+  "schema": "nsjt-p40r3-single-source-informed-fallback/1",
+  "source_original_changed": false,
+  "status": "Rejected or incomplete bounded candidate; do not activate",
+  "topology_changed": false,
+  "xy_changed": false
+}

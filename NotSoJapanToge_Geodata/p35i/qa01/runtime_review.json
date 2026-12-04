@@ -1,0 +1,106 @@
+{
+  "code": [
+    {
+      "bytes": 3503,
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p35i_build.py",
+      "sha256": "9dae471994eaa4972d6d1ed3abf0c61242e7c0e6e7efc3aedf5a6f58e1a3dd83"
+    },
+    {
+      "bytes": 9298,
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p35i_collect.py",
+      "sha256": "886b1418cfc5aff4c0f688c3caa5706e6d0b479b43cf3feaaca23bb8a96c7c16"
+    },
+    {
+      "bytes": 9493,
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p35i_runtime.py",
+      "sha256": "94fcab1476587fc64b67cd0b3c0e43576d724c80045198c3d37b98cb2d09493a"
+    },
+    {
+      "bytes": 10186,
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP35Integrated.lua",
+      "sha256": "644cfdaa035ceb5a81e53589f760d5a3448035461d4d40b44d94c898445e66dd"
+    },
+    {
+      "bytes": 14282,
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35i_build.py",
+      "sha256": "17554a8abec4825733f046bb570c42de42aec30f51357ed1ce987045266e0c94"
+    },
+    {
+      "bytes": 4349,
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35i_clearance.py",
+      "sha256": "059c9eb8ecd34d16e3cd7910ee4336fa307068f7b30f167fcf87b30e0e8f26f8"
+    },
+    {
+      "bytes": 13869,
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35i_collect.py",
+      "sha256": "7dc4768a44b463a1a92003980d0764b7a26781baed2dc48abd764fd112aed097"
+    },
+    {
+      "bytes": 8854,
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35i_contract.py",
+      "sha256": "1eea11275d4570f680eedcfaaef8c1135081e09f84f52773507718bfcba042e9"
+    },
+    {
+      "bytes": 8877,
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35i_native.ps1",
+      "sha256": "5710074a17a249ea28343d8ede1eda32cbd21d3bdeb597f0d3aad78e1f4b91f2"
+    },
+    {
+      "bytes": 18111,
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35i_runtime.py",
+      "sha256": "d8299c679d5086710e2d1356212e31257c02a339277e6a2e09ad8696cf92fa71"
+    }
+  ],
+  "contract_sha256": "46ed9ce3f32a1ddf54e68e196cfcfc472677f4f504c65fab559e0c6d8d2dd65b",
+  "date": "2026-11-27",
+  "evidence": {
+    "actual_package_review": "D:\\NotSoJapanToge_Geodata\\p35i\\qa02\\package_review_v2.json",
+    "actual_package_review_sha256": "795b84fde3f2d5918339d6d6c814153c05d57559096038b4e0e3e42e70e87473",
+    "independent_protocol_review": "D:\\NotSoJapanToge_Geodata\\p35i\\qa02\\protocol_review02.json",
+    "independent_protocol_review_sha256": "122193c8276bdfe0ac4d250d647362021e188156c684e731ff06d08298a0a935",
+    "static_short_ray_clearance": "D:\\NotSoJapanToge_Geodata\\p35i\\evidence01\\clearance01.json",
+    "static_short_ray_clearance_sha256": "849245cd69fa2a76faf4c2c423be0f171084f4c2834565411470f2a0b9544da7"
+  },
+  "findings_closed": [
+    "Exact native log producer whitespace parsed using real P34 prefix",
+    "Accepted folder-based mission entry used without fabricated main.level.json member",
+    "Mandatory invalid rays and absent images fail",
+    "Delayed effective camera, normalized quaternion/forward consistency, FOV and 3 stable frames checked",
+    "Mathematical source/world yaw columns and stock car checked before traversal",
+    "Exact package/manifest/contract bound to QA record",
+    "Exit code saved before optional memory evidence; collector status cannot launder diagnostic failure"
+  ],
+  "independent_negative_checks": {
+    "actual_engine_prefix_positive": true,
+    "console_echo_cannot_satisfy_protocol": true,
+    "distance_only_physics_not_full_acceptance": true,
+    "inconsistent_quaternion_forward_rejected": true,
+    "invalid_mandatory_ray_rejected": true,
+    "missing_traversal_checkpoint_rejected": true,
+    "narrow_camera_fov_rejected": true,
+    "negative_collision_control_hit_rejected": true,
+    "same_frame_camera_rejected": true,
+    "unretained_yaw_rejected": true,
+    "unstable_camera_rejected": true,
+    "wrong_consumer_shape_rejected": true
+  },
+  "independent_tests": {
+    "command": "D:\\NotSoJapanToge_Tools\\p32_geo_env\\Scripts\\python.exe -B -m unittest discover -s tests -p test_p35i*.py -v",
+    "full_ZIP_repeat": "Actual in-memory byte-equivalent SHA-256 comparison passed; no redundant disk package",
+    "observed_seconds": 70.139,
+    "passed": 21,
+    "skipped": 0
+  },
+  "limitations": [
+    "Distance-only ray target/material attribution Unknown",
+    "Wheel support and physical road traversal require explicit human observations",
+    "Native matrix convention remains guarded future evidence",
+    "Planar wheel contact, texture projection, physical equivalence and TerrainBlock APIs not accepted",
+    "Forest69,337placements are fully statically preserved; native enumeration remains Unknown"
+  ],
+  "manifest_sha256": "dc47b4449d7cc28e00d8113bebe5dfb5aad62152865b34118eb9f25bc18b1302",
+  "package_sha256": "978115181dff3dc3ce8587fab612113d4641341f30e19b1028a6dc1c8e1b9660",
+  "schema": "nsjt-p35i-independent-final-runtime-review/1",
+  "scope": "Static actual-package/source comparison, independent actual-native-prefix protocol counterexamples and native wrapper/collector review. No staging, game launch, native visual/contact or terrain-API acceptance.",
+  "verdict": "Passed"
+}

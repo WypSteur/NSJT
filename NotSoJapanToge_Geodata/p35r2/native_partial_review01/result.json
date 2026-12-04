@@ -1,0 +1,454 @@
+{
+  "capture": {
+    "capture_complete_markers": 0,
+    "native_associated_view_images": 0,
+    "planned_cameras": 0,
+    "retained_screenshot_files": 10
+  },
+  "context": {
+    "forest_managers": 1,
+    "forest_readback_status": "Read-only native getItems",
+    "ground_planes": 0,
+    "id": "world",
+    "kind": "context",
+    "mission": "/levels/not_so_japan_toge/main.level.json",
+    "native_forest_placement_count": 69337,
+    "terrain_blocks": 0
+  },
+  "date": "2026-11-30",
+  "finite_geometry": {
+    "query_count": 40,
+    "status": "PassedAutomatedEvidence"
+  },
+  "inputs": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r2_collect.py": "555d7353f6d38ee6739e8bfa9bf211d61dfde7f986031b0de293b964bc7289fd",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r2_contract.py": "551d44deeb412cfcf79581b729df5bb56026bd46672778dbcdeeba5b003374f9",
+    "D:\\NotSoJapanToge_Geodata\\p35r2\\native_partial_review01\\review.py": "bccf1cadfced7999c01ee12e1deaad2f8be18b493e0e69f15ed6454136e689b5",
+    "D:\\NotSoJapanToge_Geodata\\p35r2\\protocol01\\contract.json": "6431060389ce8ba49dbda87fb8d88070c3c8df8b408711e934319a6e1a5fc14f",
+    "D:\\NotSoJapanToge_Geodata\\p35r2\\protocol01\\evidence_receipt.json": "a00805c49a0f3285ef28bc7b98dcdc65d43815226a4500f4eef9b6a4f6ab5d41",
+    "D:\\NotSoJapanToge_RuntimeEvidence\\p35r2_runtime01\\session_integrated01\\collection.local.json": "f492f4f05c4021a5135e3262abf228e80758572333a70046ecf1dea478431f1c",
+    "D:\\NotSoJapanToge_RuntimeEvidence\\p35r2_runtime01\\session_integrated01\\diagnostic_collection\\result.json": "a2fe6742e562dfc7bf26ab7eb6dade8683064009bcb49639b7fc5443641f7f23",
+    "D:\\NotSoJapanToge_RuntimeEvidence\\p35r2_runtime01\\session_integrated01\\exit.local.json": "841b1414d0fdd54d41496836f6f34a4dc7f08ac6d02c955f2840aa0aeb38bc26",
+    "D:\\NotSoJapanToge_RuntimeEvidence\\p35r2_runtime01\\session_integrated01\\runtime\\beamng.log": "02c755f487b8ad592b2c73fe5c7643942a930be686acfefe7d3a46b28e98d925",
+    "D:\\NotSoJapanToge_RuntimeEvidence\\p35r2_runtime01\\session_integrated01\\screenshots.local.json": "92762b670aa0f70ced1e9efbe09b46dce6824adbacf1972ad8bba1cd6d10ec36"
+  },
+  "limits": [
+    "Neither finite rays nor physics-query behavior identify wheel-contact material or exact friction.",
+    "Native Forest count and six witnesses do not enumerate/render-accept every placement.",
+    "Motion is sampled and heuristic, not exhaustive continuous wheel support; a crash and reset were reported.",
+    "No planned views/final summary, so planar visual acceptance remains Unknown; planar wheel contact not tested.",
+    "Shutdown allocation logs alone do not demonstrate a memory leak; scene octree self-repair is retained without causal attribution.",
+    "Integrity/protected/source checks delegated to coordinator; this review does not write approval or modify consumed budgets."
+  ],
+  "native_exit": {
+    "EndUtc": "2026-11-30T11:25:12.7221283Z",
+    "ExitCode": 0,
+    "Pid": 7416
+  },
+  "native_scene_health": {
+    "D3D12MA_unfreed_allocation_records": 264,
+    "error_lines": 270,
+    "other_error_lines": [
+      "217.73130|E|engine::SceneContainer::checkBins| Failed to find Sceneobject in SceneOctree:",
+      "217.73132|E|engine::SceneContainer::checkBins|     Octree search worldBox, [BeamNGSpecialSpotlight - (-5767.168, 2800.988, 587.5692)  (-5727.004, 2842.3867, 630.46265)]",
+      "217.73133|E|engine::SceneContainer::checkBins|     Octree fixed",
+      "217.73133|E|engine::SceneContainer::checkBins| Failed to find Sceneobject in render SceneOctree:",
+      "217.73134|E|engine::SceneContainer::checkBins|     Render octree search worldBox, [BeamNGSpecialSpotlight - (-5767.168, 2800.988, 587.5692)  (-5727.004, 2842.3867, 630.46265)]",
+      "217.73134|E|engine::SceneContainer::checkBins|     Render octree fixed"
+    ],
+    "recognized_import_scene_failures": [],
+    "unique_warning_messages": [
+      "CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.",
+      "GELua.core_licensePlateDesign.licensePlateDesign| could not find vehicles/common/licenseplates/not_so_japan_toge/licensePlate-default.sktemplate.json",
+      "GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive",
+      "GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_partmgmt: 94.10 ms",
+      "GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_thumbnail: 69.31 ms",
+      "GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_photomode: 73.07 ms",
+      "GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_providers_routeData_photomode: 79.30 ms",
+      "GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_routeLifecycleCallbacks: 177.37 ms",
+      "GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_photomode_session: 61.39 ms",
+      "GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal util_screenshotCreator_currentConfigThumbnail: 63.94 ms",
+      "GELua.| [This extension is quite slow and should be optimized] onExtensionLoaded ui_console: 54.80 ms",
+      "clouds| VRT compressed noise requested but files are missing. Expected '/temp/art/clouds/volCloudNoise_BC5_mips.dds' and '/temp/art/clouds/volCloudDetail_BC4_mips.dds'. Falling back to procedural generation.",
+      "d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent",
+      "libbeamng.:22195| [This extension is quite slow and should be optimized] onExtensionLoaded gameplayInterface: 73.09 ms",
+      "transientPool| 'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope"
+    ],
+    "warning_lines": 77
+  },
+  "physics_pattern": {
+    "classifications": [
+      {
+        "classification": "ordinary_finite_match",
+        "id": "akina_inside",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 5,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "ordinary_finite_match",
+        "id": "akina_edge_inside",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 5,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "observed_z0_query_behavior",
+        "id": "akina_outside",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 5,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "ordinary_finite_match",
+        "id": "akina_rotated_only",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 5,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "observed_z0_query_behavior",
+        "id": "akina_unrotated_only",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 5,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "ordinary_finite_match",
+        "id": "akagi_inside",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 5,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "ordinary_finite_match",
+        "id": "akagi_edge_inside",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 5,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "ordinary_finite_match",
+        "id": "akagi_outside",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 10,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "ordinary_finite_match",
+        "id": "akagi_rotated_only",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 5,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "ordinary_finite_match",
+        "id": "akagi_unrotated_only",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 10,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "ordinary_finite_match",
+        "id": "independent_positive_control",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 5,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "ordinary_finite_match",
+        "id": "independent_negative_control",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 10,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "observed_z0_query_behavior",
+        "id": "zero_far_a",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 5,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "observed_z0_query_behavior",
+        "id": "zero_far_b",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 5,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "ordinary_finite_match",
+        "id": "elevated_far",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 10,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "ordinary_finite_match",
+        "id": "zero_above_only",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 10,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "ordinary_finite_match",
+        "id": "zero_below_only",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 10,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "ordinary_finite_match",
+        "id": "akina_outside_reverse",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 10,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "ordinary_finite_match",
+        "id": "akina_unrotated_only_reverse",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 10,
+        "wheel_support": "Unknown; distance-derived query result only"
+      },
+      {
+        "classification": "ordinary_finite_match",
+        "id": "zero_far_a_reverse",
+        "matched_frozen_behavior": true,
+        "observed_distance_m": 10,
+        "wheel_support": "Unknown; distance-derived query result only"
+      }
+    ],
+    "query_count": 20,
+    "ray_failures": [],
+    "status": "PassedAutomatedEvidence"
+  },
+  "precheck_records": [
+    {
+      "checked": 2410,
+      "detail": "2384 source-derived bases; materials134, forest69337/types35/witnesses6; one Forest, no TerrainBlock/GroundPlane",
+      "id": "source_world",
+      "kind": "precheck",
+      "passed": true,
+      "status": "Passed"
+    },
+    {
+      "checked": 40,
+      "detail": "Two gameengine modes; actual points/normals and finite hit/miss, not wheel contact",
+      "id": "finite_geometry",
+      "kind": "precheck",
+      "passed": true,
+      "status": "Passed"
+    },
+    {
+      "checked": 20,
+      "detail": "Exact evidence-bound controls; four separately classified downward z0 returns, not a universal exception",
+      "id": "physics_pattern",
+      "kind": "precheck",
+      "passed": true,
+      "status": "Passed"
+    }
+  ],
+  "prefix_motion": {
+    "acceptance": "Not a completed traversal protocol or human driving/contact acceptance; no final vehicle/summary/camera evidence; crash location/cause not inferred",
+    "checkpoint_records": [
+      {
+        "elapsed_s": 1.0012042372051,
+        "id": "akina_original_parking",
+        "offset_from_target_m": 0.04616766433172502,
+        "position_m": [
+          -7634.166015625,
+          2028.5471191406,
+          665.22674560547
+        ],
+        "radius_m": 40
+      },
+      {
+        "elapsed_s": 36.042743193475,
+        "id": "route_0",
+        "offset_from_target_m": 28.68365259596964,
+        "position_m": [
+          -7386.8979492188,
+          2169.396484375,
+          668.21502685547
+        ],
+        "radius_m": 30
+      },
+      {
+        "elapsed_s": 74.086378454725,
+        "id": "route_468",
+        "offset_from_target_m": 18.729427615730827,
+        "position_m": [
+          -6676.0717773438,
+          2648.4174804688,
+          633.55529785156
+        ],
+        "radius_m": 30
+      },
+      {
+        "elapsed_s": 98.112263233692,
+        "id": "route_937",
+        "offset_from_target_m": 0.5010947384881319,
+        "position_m": [
+          -5956.8120117188,
+          2962.5146484375,
+          610.82281494141
+        ],
+        "radius_m": 30
+      },
+      {
+        "elapsed_s": 120.13391467766,
+        "id": "route_1406",
+        "offset_from_target_m": 17.838589697906023,
+        "position_m": [
+          -5134.9340820312,
+          2773.2348632812,
+          611.2060546875
+        ],
+        "radius_m": 30
+      },
+      {
+        "elapsed_s": 140.15313524091,
+        "id": "route_1875",
+        "offset_from_target_m": 20.35274148611522,
+        "position_m": [
+          -4318.1162109375,
+          3151.3698730469,
+          613.28033447266
+        ],
+        "radius_m": 30
+      },
+      {
+        "elapsed_s": 160.17198770472,
+        "id": "route_2344",
+        "offset_from_target_m": 25.89126186711547,
+        "position_m": [
+          -3703.98828125,
+          2503.38671875,
+          618.04992675781
+        ],
+        "radius_m": 30
+      },
+      {
+        "elapsed_s": 178.18812712366,
+        "id": "route_2813",
+        "offset_from_target_m": 24.912376291015466,
+        "position_m": [
+          -3243.1342773438,
+          1693.41796875,
+          630.39672851562
+        ],
+        "radius_m": 30
+      },
+      {
+        "elapsed_s": 204.21429503928,
+        "id": "route_3282",
+        "offset_from_target_m": 12.811411805119668,
+        "position_m": [
+          -2454.7177734375,
+          1887.6357421875,
+          654.36706542969
+        ],
+        "radius_m": 30
+      },
+      {
+        "elapsed_s": 223.23527363839,
+        "id": "route_3751",
+        "offset_from_target_m": 3.787344309196078,
+        "position_m": [
+          -1940.1733398438,
+          2679.1008300781,
+          688.080078125
+        ],
+        "radius_m": 30
+      },
+      {
+        "elapsed_s": 259.32367466436,
+        "id": "akagi_himeyuri_parking",
+        "offset_from_target_m": 49.33047671301595,
+        "position_m": [
+          -1472.7718505859,
+          2653.8706054688,
+          726.20635986328
+        ],
+        "radius_m": 60
+      }
+    ],
+    "errors": [],
+    "first_STOP": {
+      "frame": 123393,
+      "reason": "Test vehicle reset; no continuous-driving acceptance"
+    },
+    "initial_records": 1,
+    "last_sample_elapsed_s": 263.32694921985,
+    "maximum_sample_displacement_m": 65.1379301560022,
+    "maximum_sample_gap_s": 1.0246280089299944,
+    "minimum_jump_guard_margin_m": 74.9956296471961,
+    "sampled_distance_sum_m": 8368.976549663515,
+    "samples_before_first_STOP": 263,
+    "status": "Retained prefix evidence matches bounded sampled-motion heuristic",
+    "stop_records": [
+      {
+        "frame": 123393,
+        "reason": "Test vehicle reset; no continuous-driving acceptance"
+      },
+      {
+        "frame": 133115,
+        "reason": "View outside active gate or camera operation pending"
+      },
+      {
+        "frame": 141494,
+        "reason": "View outside active gate or camera operation pending"
+      }
+    ],
+    "vehicle_id": 22195
+  },
+  "replayed_complete_evaluation": {
+    "diagnostic_verdict": "Failed",
+    "failures": [
+      "Incomplete or duplicated start/finish protocol",
+      "Native logger refused/stopped",
+      "Missing/unexpected/duplicate camera evidence",
+      "Delayed effective camera mismatch: akagi_whole",
+      "Delayed effective camera mismatch: akagi_edge",
+      "Delayed effective camera mismatch: akina_whole",
+      "Delayed effective camera mismatch: akina_edge",
+      "Missing/unexpected/duplicate camera_return evidence",
+      "Camera return after all four views not established",
+      "Initial/final vehicle records missing/duplicated/unexpected",
+      "Initial/final vehicle identity not retained",
+      "Stock vehicle configuration not established",
+      "Missing/unexpected/duplicate traversal evidence",
+      "Traversal continuity guard failed/unavailable",
+      "Vehicle reset guard failed/unavailable",
+      "Traversal checkpoint/time summary unavailable",
+      "Initial/final and meaningful retained vehicle samples required",
+      "Four unique camera-image associations required",
+      "Missing/duplicate/out-of-order P35R2_VIEW_READY",
+      "Missing/duplicate/out-of-order P35R2_IMAGE_RECORDED",
+      "Delayed camera/ready/image/save ordering mismatch: akagi_whole",
+      "Delayed camera/ready/image/save ordering mismatch: akagi_edge",
+      "Delayed camera/ready/image/save ordering mismatch: akina_whole",
+      "Delayed camera/ready/image/save ordering mismatch: akina_edge",
+      "Camera restored before all image saves or return missing"
+    ],
+    "same_failures_as_frozen": true
+  },
+  "review_scope": "Independent read-only replay and prefix calculation; no frozen module execution, log/profile modification, staging or game start",
+  "schema": "nsjt-p35r2-independent-native-partial-review/1",
+  "source_observation_counts": {
+    "checkpoint": 11,
+    "context": 1,
+    "forest_type": 35,
+    "forest_witness": 6,
+    "material": 134,
+    "object": 2410,
+    "precheck": 3,
+    "ray": 60,
+    "vehicle": 264
+  },
+  "source_world": {
+    "status": "PassedAutomatedEvidence"
+  },
+  "verdict": "Partial prechecks independently verified; full protocol Failed as designed after reset. Do not override or launder frozen failure."
+}

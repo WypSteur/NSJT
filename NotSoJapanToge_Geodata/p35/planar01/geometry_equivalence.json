@@ -1,0 +1,118 @@
+{
+  "akagi": {
+    "boundary_edges": 4,
+    "bounds_world_m": [
+      [
+        -2649.743032055994,
+        5848.3644989225195,
+        533.008350025001
+      ],
+      [
+        979.0677816533876,
+        9477.17510031462,
+        533.008350025001
+      ]
+    ],
+    "collision_contact_equivalence": "Unknown",
+    "collision_mode": "Visible Mesh Final",
+    "corners_world_m": [
+      [
+        -2649.743032055994,
+        5893.4594521488925,
+        533.008350025001
+      ],
+      [
+        933.9728311327117,
+        5848.3644989225195,
+        533.008350025001
+      ],
+      [
+        979.0677816533876,
+        9432.080147088247,
+        533.008350025001
+      ],
+      [
+        -2604.648081535318,
+        9477.17510031462,
+        533.008350025001
+      ]
+    ],
+    "finite_footprint_status": "Exact four corners, two-triangle complete convex quadrilateral, no extension",
+    "float32_simulation_max_corner_error_m": 0.00032410199880328984,
+    "geometry_status": "Verified by offline serialized-DAE comparison",
+    "material_equivalence": "Unknown",
+    "plane_normal_world": [
+      -0.0,
+      0.0,
+      1.0
+    ],
+    "plane_offset_m": -533.008350025001,
+    "plane_residual_m": 0.0,
+    "serialized_max_corner_deviation_m": 9.094947017729282e-13,
+    "source_area_m2": 12845052.172173586,
+    "surface_area_m2": 12845052.172173588,
+    "surface_closed_volume": false,
+    "terrain_query_API_equivalence": "Not provided by TSStatic; adoption blocked if essential source query required",
+    "triangles": 2,
+    "vertices": 4,
+    "visual_equivalence": "Unknown"
+  },
+  "akina": {
+    "boundary_edges": 4,
+    "bounds_world_m": [
+      [
+        -10180.646782888256,
+        3240.5064101450675,
+        0.0
+      ],
+      [
+        -6583.241473247482,
+        6837.911505553206,
+        0.0
+      ]
+    ],
+    "collision_contact_equivalence": "Unknown",
+    "collision_mode": "Visible Mesh Final",
+    "corners_world_m": [
+      [
+        -10180.646782888256,
+        3253.9373130765844,
+        0.0
+      ],
+      [
+        -6596.672375373144,
+        3240.5064101450675,
+        0.0
+      ],
+      [
+        -6583.241473247482,
+        6824.480602621689,
+        0.0
+      ],
+      [
+        -10167.215880762593,
+        6837.911505553206,
+        0.0
+      ]
+    ],
+    "finite_footprint_status": "Exact four corners, two-triangle complete convex quadrilateral, no extension",
+    "float32_simulation_max_corner_error_m": 0.000504259988063614,
+    "geometry_status": "Verified by offline serialized-DAE comparison",
+    "material_equivalence": "Unknown",
+    "plane_normal_world": [
+      -0.0,
+      0.0,
+      1.0
+    ],
+    "plane_offset_m": -0.0,
+    "plane_residual_m": 0.0,
+    "serialized_max_corner_deviation_m": 2.033691978340166e-12,
+    "source_area_m2": 12845052.172173588,
+    "surface_area_m2": 12845052.172173582,
+    "surface_closed_volume": false,
+    "terrain_query_API_equivalence": "Not provided by TSStatic; adoption blocked if essential source query required",
+    "triangles": 2,
+    "vertices": 4,
+    "visual_equivalence": "Unknown"
+  }
+}

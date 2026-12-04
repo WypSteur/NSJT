@@ -1,0 +1,1398 @@
+{
+  "_language":"fr_FR",
+  "levelName":"not_so_japan_toge",
+  "options":{
+    "environment_date":1781949600,
+    "environment_timeOfDay":"default",
+    "environment_timePlay":"disabled",
+    "traffic_trafficMode":"disabled"
+  },
+  "spawnPointName":"p34_spawn",
+  "spawnPointTile":{
+    "buttonInfo":{},
+    "description":"Isolated technical fixture, no roads or world acceptance.",
+    "headerTitle":"Terrain inspection only (P3.4 Terrain + defaults diagnostic)",
+    "key":"spawnPoint_not_so_japan_toge_p34_spawn",
+    "levelName":"not_so_japan_toge",
+    "levelTitle":"P3.4 Terrain + defaults diagnostic",
+    "preview":"/levels/not_so_japan_toge/_preview.png",
+    "spawnPointObjectName":"p34_spawn",
+    "specifications":[
+      {}
+    ],
+    "tags":{},
+    "validationFiles":[
+      "/levels/not_so_japan_toge/_preview.png",
+      "/levels/not_so_japan_toge/main/"
+    ]
+  },
+  "vehicle":{
+    "additionalData":{
+      "paint":"Sea Blue",
+      "paint2":"Sea Blue",
+      "paint3":"Sea Blue"
+    },
+    "config":"d15_4wd_A",
+    "model":"pickup"
+  },
+  "vehicleTile":{
+    "additionalData":{
+      "paint":"Sea Blue",
+      "paint2":"Sea Blue",
+      "paint3":"Sea Blue"
+    },
+    "brand":"Gavril",
+    "buttonInfo":[
+      {
+        "buttonId":1,
+        "icon":"carPlus",
+        "label":"Créer nouveau",
+        "tutorialHighlightId":"gridSelector.action.spawnVehicleNew",
+        "uiEvent":"action_2"
+      },
+      {
+        "buttonId":2,
+        "canClearFilters":true,
+        "disabled":true,
+        "icon":"carsChange",
+        "isDoubleClickAction":true,
+        "label":"Remplacer",
+        "primary":true,
+        "tutorialHighlightId":"gridSelector.action.replaceVehicle",
+        "uiEvent":"ok"
+      }
+    ],
+    "configDetails":{
+      "0-100 km/h":10.7,
+      "0-100 mph":37,
+      "0-60 mph":10,
+      "100-0 km/h":43.7,
+      "60-0 mph":132.7,
+      "60-100 mph":26.9,
+      "Body Style":"Pickup",
+      "BoundingBox":[
+        [
+          -0.6,
+          -1.42,
+          -0.3099
+        ],
+        [
+          1.7,
+          3.54,
+          1.41
+        ]
+      ],
+      "Braking G":0.9,
+      "Config Type":"Factory",
+      "Configuration":"D15 V8 4WD (A)",
+      "Description":"Doté d'une transmission intégrale et d'un puissant moteur V8",
+      "Drag Times":{
+        "time_0_60":9.6330001428723,
+        "time_1000":14.516500215977,
+        "time_1_4":17.400500260293,
+        "time_1_8":11.09950016439,
+        "time_330":7.1835001073778,
+        "time_60":2.5340000391006,
+        "velAt_1_4":34.928147139911,
+        "velAt_1_8":28.281301278988
+      },
+      "Drivetrain":"4WD",
+      "Fuel Type":"Gasoline",
+      "Induction Type":"NA",
+      "Name":"D-Series D15 V8 4WD (A)",
+      "Off-Road Score":46,
+      "Performance Data":{
+        "fuelType":{
+          "fuelTank:gasoline":true
+        },
+        "inductionType":{
+          "naturalAspiration":true
+        },
+        "lateralAcceleration":{
+          "maxAcceleration":8.3039522437199
+        },
+        "performanceIndex":34.159669804653,
+        "power":{
+          "propulsionPowerCombined":145336.1699848
+        },
+        "powertrainLayout":{
+          "poweredWheelsFront":2,
+          "poweredWheelsRear":2
+        },
+        "time_0_60":9.6330001428723,
+        "time_1000":14.516500215977,
+        "time_1_4":17.400500260293,
+        "time_1_8":11.09950016439,
+        "time_330":7.1835001073778,
+        "time_60":2.5340000391006,
+        "transmissionStyle":{
+          "automaticGearbox":true,
+          "rangeBox":true
+        },
+        "vehicleClass":{
+          "description":"Standard",
+          "minPI":21,
+          "name":"C"
+        },
+        "velAt_1_4":34.928147139911,
+        "velAt_1_8":28.281301278988,
+        "weight":2273.4440917969
+      },
+      "Population":10000,
+      "Power":197,
+      "PowerPeakRPM":"3950 - 4600",
+      "Propulsion":"ICE",
+      "Source":"BeamNG - Official",
+      "Top Speed":49.581413997241,
+      "Torque":375,
+      "TorquePeakRPM":"2950 - 3650",
+      "Transmission":"Automatic",
+      "Value":44500,
+      "Weight":2181,
+      "Weight/Power":11.071065989848,
+      "Years":{
+        "max":1997,
+        "min":1992
+      },
+      "aggregates":{
+        "0-100 km/h":{
+          "max":10.7,
+          "min":10.7
+        },
+        "0-60 mph":{
+          "max":10,
+          "min":10
+        },
+        "Body Style":{
+          "Pickup":true
+        },
+        "Brand":{
+          "Gavril":true
+        },
+        "Config Type":{
+          "Factory":true
+        },
+        "Country":{
+          "United States":true
+        },
+        "Derby Class":{
+          "Medium Truck":true
+        },
+        "Drivetrain":{
+          "4WD":true
+        },
+        "Fuel Type":{
+          "Gasoline":true
+        },
+        "Induction Type":{
+          "NA":true
+        },
+        "InsuranceClass":{
+          "dailyDriver":true
+        },
+        "Off-Road Score":{
+          "max":46,
+          "min":46
+        },
+        "Propulsion":{
+          "ICE":true
+        },
+        "Region":{
+          "northAmerica":true
+        },
+        "Source":{
+          "BeamNG - Official":true
+        },
+        "Top Speed":{
+          "max":49.581413997241,
+          "min":49.581413997241
+        },
+        "Transmission":{
+          "Automatic":true
+        },
+        "Type":{
+          "Truck":true
+        },
+        "Value":{
+          "max":44500,
+          "min":44500
+        },
+        "Weight":{
+          "max":2181,
+          "min":2181
+        },
+        "Weight/Power":{
+          "max":11.071065989848,
+          "min":11.071065989848
+        },
+        "Years":{
+          "max":1997,
+          "min":1992
+        }
+      },
+      "allowPaintSelectionInSelector":true,
+      "defaultPaint":{
+        "_official":true,
+        "baseColor":[
+          0.16,
+          0.28,
+          0.56,
+          1
+        ],
+        "class":"factory",
+        "clearcoat":0,
+        "clearcoatRoughness":0,
+        "id":"sea_blue",
+        "metallic":0,
+        "name":"Sea Blue",
+        "roughness":0.07
+      },
+      "defaultPaintName1":"Sea Blue",
+      "defaultPaintName2":"Sea Blue",
+      "defaultPaintName3":"Sea Blue",
+      "infoFilename":"/vehicles/pickup/info_d15_4wd_A.json",
+      "is_default_config":true,
+      "key":"d15_4wd_A",
+      "model_key":"pickup",
+      "multiPaintSetups":[
+        {
+          "_official":false,
+          "generated":true,
+          "id":"D-Series D15 V8 4WD (A) default paints",
+          "isDefaultForConfigByKey":{
+            "d15_4wd_A":true
+          },
+          "name":"D-Series D15 V8 4WD (A) default paints",
+          "paintName1":"Sea Blue",
+          "paintName2":"Sea Blue",
+          "paintName3":"Sea Blue",
+          "usedByConfigByKey":{
+            "d15_4wd_A":true
+          }
+        }
+      ],
+      "paints":{},
+      "pcFilename":"/vehicles/pickup/d15_4wd_A.pc",
+      "preview":"/vehicles/pickup/d15_4wd_A.jpg",
+      "thumbnailConfig":{
+        "configCamEnabled":false,
+        "modelCamEnabled":false
+      },
+      "vehicleSelectorSubGroup":"D15"
+    },
+    "configKey":"d15_4wd_A",
+    "generalSpecs":[
+      {
+        "isFromConfig":true,
+        "key":"Années",
+        "value":"1992 - 1997"
+      },
+      {
+        "isFromConfig":false,
+        "key":"Pays",
+        "value":"États-Unis"
+      },
+      {
+        "isFromConfig":true,
+        "key":"Puissance",
+        "value":[
+          {
+            "text":"194 hp"
+          },
+          {
+            "italic":true,
+            "text":"@ 3950 - 4600 rpm"
+          }
+        ]
+      },
+      {
+        "isFromConfig":true,
+        "key":"Poids",
+        "value":"2181 kg"
+      },
+      {
+        "isFromConfig":true,
+        "key":"Valeur",
+        "value":"$44,500.00"
+      }
+    ],
+    "headerTitle":"Gavril D-Series D15 V8 4WD (A)",
+    "iconTags":[
+      {
+        "icon":"4WD",
+        "label":"Transmission : 4 roues motrices"
+      },
+      {
+        "icon":"transmissionA",
+        "label":"Transmission automatique"
+      },
+      {
+        "icon":"intakeTrumpets",
+        "label":"Atmosphérique"
+      },
+      {
+        "icon":"fuelPump",
+        "label":"Type de carburant: Essence"
+      }
+    ],
+    "isStandalonePC":false,
+    "modelKey":"pickup",
+    "paints":{
+      "allowPaintSelection":true,
+      "factoryPaints":[
+        {
+          "_official":true,
+          "baseColor":[
+            0.05,
+            0.5,
+            0.7,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"aquamarine",
+          "metallic":0,
+          "name":"Aquamarine",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.85,
+            0.42,
+            0.05,
+            2
+          ],
+          "class":"custom",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"arancio_metallizzato",
+          "metallic":0.8,
+          "name":"Arancio Metallizzato",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.275,
+            0.302,
+            0.25,
+            2
+          ],
+          "class":"custom",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"army_green",
+          "metallic":0,
+          "name":"Army Green",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.4,
+            0.62,
+            0.04,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":1,
+          "clearcoatRoughness":0.05,
+          "id":"arsenic_green",
+          "metallic":0.8,
+          "name":"Arsenic Green",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.521,
+            0.396,
+            0.189,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"autumn_yellow",
+          "metallic":0,
+          "name":"Autumn Yellow",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.08,
+            0.2,
+            0.28,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"bermuda_blue",
+          "metallic":0.8,
+          "name":"Bermuda Blue",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.02,
+            0.02,
+            0.02,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"black",
+          "metallic":0,
+          "name":"Black",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.07,
+            0.37,
+            0.72,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"brilliant_blue",
+          "metallic":0,
+          "name":"Brilliant Blue",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.28,
+            0.08,
+            0.08,
+            1.1
+          ],
+          "class":"custom",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"burgundy",
+          "metallic":0,
+          "name":"Burgundy",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.81,
+            0.638,
+            0.476,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"butterscotch",
+          "metallic":0,
+          "name":"Butterscotch",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.663,
+            0.594,
+            0.533,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"champagne",
+          "metallic":0.8,
+          "name":"Champagne",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.23,
+            0.23,
+            0.23,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"charcoal",
+          "metallic":0,
+          "name":"Charcoal",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.3,
+            0.2,
+            0.12,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"chestnut",
+          "metallic":0.8,
+          "name":"Chestnut",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.488,
+            0.316,
+            0.192,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"chocolate_brown",
+          "metallic":0.8,
+          "name":"Chocolate Brown",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.45,
+            0.28,
+            0.233,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"clay_red",
+          "metallic":0.8,
+          "name":"Clay Red",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.79,
+            0.75,
+            0.69,
+            1
+          ],
+          "class":"custom",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"cream",
+          "metallic":0.1,
+          "name":"Cream",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.28,
+            0.05,
+            0.09,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"deep_plum",
+          "metallic":0.8,
+          "name":"Deep Plum",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.5,
+            0.42,
+            0.39,
+            1.3
+          ],
+          "class":"factory",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"dusted_mica",
+          "metallic":0.8,
+          "name":"Dusted Mica",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.689,
+            0.118,
+            0.118,
+            0.85
+          ],
+          "class":"custom",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"fire_red",
+          "metallic":0,
+          "name":"Fire Red",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.08,
+            0.18,
+            0.105,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"forest_green",
+          "metallic":0,
+          "name":"Forest Green",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.525,
+            0.41,
+            0.3,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"light_brown",
+          "metallic":0,
+          "name":"Light Brown",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.87,
+            0.8,
+            0.6,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"limoncello",
+          "metallic":0.8,
+          "name":"Limoncello",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.01,
+            0.01,
+            0.01,
+            2
+          ],
+          "class":"custom",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"matte_black",
+          "metallic":0,
+          "name":"Matte Black",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.58,
+            0.5,
+            0.41,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"matte_dune",
+          "metallic":0,
+          "name":"Matte Dune",
+          "roughness":0.6
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.025,
+            0.065,
+            0.2,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"navy_blue",
+          "metallic":0,
+          "name":"Navy Blue",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.27,
+            0.35,
+            0.23,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"olive_green",
+          "metallic":0,
+          "name":"Olive Green",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.22,
+            0.37,
+            0.33,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"opal_green",
+          "metallic":0,
+          "name":"Opal Green",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.8,
+            0.42,
+            0.1,
+            1
+          ],
+          "class":"custom",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"orange",
+          "metallic":0,
+          "name":"Orange",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.4,
+            0.05,
+            0.05,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"oxide_red",
+          "metallic":0,
+          "name":"Oxide Red",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.35,
+            0.5,
+            0.65,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"pleasant_blue",
+          "metallic":0,
+          "name":"Pleasant Blue",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.52,
+            0.485,
+            0.46,
+            1.3
+          ],
+          "class":"custom",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"quicksilver",
+          "metallic":0.8,
+          "name":"Quicksilver",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.636,
+            0.228,
+            0.332,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"rose_pink",
+          "metallic":0.8,
+          "name":"Rose Pink",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.044,
+            0.19,
+            0.396,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"royal_blue",
+          "metallic":0.1,
+          "name":"Royal Blue",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.05,
+            0.15,
+            0.08,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"royal_green",
+          "metallic":0.8,
+          "name":"Royal Green",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.07,
+            0.07,
+            0.07,
+            2
+          ],
+          "class":"custom",
+          "clearcoat":0.7,
+          "clearcoatRoughness":0.3,
+          "id":"satin_black",
+          "metallic":0.6,
+          "name":"Satin Black",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.58,
+            0.12,
+            0.12,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"scarlet_red",
+          "metallic":0.8,
+          "name":"Scarlet Red",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.16,
+            0.28,
+            0.56,
+            1
+          ],
+          "class":"factory",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"sea_blue",
+          "metallic":0,
+          "name":"Sea Blue",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.24,
+            0.48,
+            0.48,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"seafoam_green",
+          "metallic":0.8,
+          "name":"Seafoam Green",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.623,
+            0.623,
+            0.623,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"silver",
+          "metallic":0.8,
+          "name":"Silver",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.81,
+            0.6,
+            0.1,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"solar_yellow",
+          "metallic":0.1,
+          "name":"Solar Yellow",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.25,
+            0.3,
+            0.35,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"steel_blue",
+          "metallic":0.8,
+          "name":"Steel Blue",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.24,
+            0.25,
+            0.75,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0.8,
+          "clearcoatRoughness":0.07,
+          "id":"sunset_purple",
+          "metallic":0.8,
+          "name":"Sunset Purple",
+          "roughness":0.65
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.72,
+            0.13,
+            0.13,
+            1.2
+          ],
+          "class":"custom",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"vibrant_red",
+          "metallic":0,
+          "name":"Vibrant Red",
+          "roughness":0.07
+        },
+        {
+          "_official":true,
+          "baseColor":[
+            0.83,
+            0.83,
+            0.83,
+            1.2
+          ],
+          "class":"factory",
+          "clearcoat":0,
+          "clearcoatRoughness":0,
+          "id":"white",
+          "metallic":0,
+          "name":"White",
+          "roughness":0.07
+        }
+      ],
+      "multiPaintSetups":[
+        {
+          "_official":true,
+          "forAllConfigs":true,
+          "id":"pickup_423_red",
+          "isDefaultForConfigByKey":{
+            "d15_423sport_A":true
+          },
+          "name":"423 Red",
+          "paintName1":"Vibrant Red",
+          "paintName2":"Black",
+          "paintName3":"Black",
+          "usedByConfigByKey":{
+            "d15_423sport_A":true
+          }
+        },
+        {
+          "_official":true,
+          "forAllConfigs":true,
+          "id":"pickup_423_black",
+          "isDefaultForConfigByKey":{
+            "d10_423sport_A":true
+          },
+          "name":"423 Black",
+          "paintName1":"Black",
+          "paintName2":"Vibrant Red",
+          "paintName3":"Black",
+          "usedByConfigByKey":{
+            "d10_423sport_A":true
+          }
+        },
+        {
+          "_official":true,
+          "forAllConfigs":true,
+          "id":"pickup_beast_red",
+          "isDefaultForConfigByKey":{
+            "d35_crew_4wd_beast_A":true
+          },
+          "name":"Beast Red",
+          "paintName1":"Scarlet Red",
+          "paintName2":"Black",
+          "paintName3":"Scarlet Red",
+          "usedByConfigByKey":{
+            "d35_crew_4wd_beast_A":true
+          }
+        },
+        {
+          "_official":true,
+          "forAllConfigs":true,
+          "id":"pickup_kentarch",
+          "isDefaultForConfigByKey":{
+            "d30_ext_4wd_kentarch_A":true
+          },
+          "name":"Kentarch",
+          "paintName1":"Black",
+          "paintName2":"Scarlet Red",
+          "paintName3":"Black",
+          "usedByConfigByKey":{
+            "d30_ext_4wd_kentarch_A":true
+          }
+        },
+        {
+          "_official":true,
+          "forAllConfigs":true,
+          "id":"gavril_chestnut",
+          "isDefaultForConfigByKey":{
+            "d25_crew_dually_A":true
+          },
+          "name":"Chestnut Two-Tone",
+          "paintName1":"Chestnut",
+          "paintName2":"Champagne",
+          "paintName3":"Chestnut",
+          "usedByConfigByKey":{
+            "d25_crew_dually_A":true
+          }
+        },
+        {
+          "_official":true,
+          "forAllConfigs":true,
+          "id":"gavril_olive_green",
+          "isDefaultForConfigByKey":{
+            "d25_crew_4wd_M":true
+          },
+          "name":"Olive Green Two-Tone",
+          "paintName1":"Olive Green",
+          "paintName2":"Forest Green",
+          "paintName3":"Olive Green",
+          "usedByConfigByKey":{
+            "d25_crew_4wd_M":true
+          }
+        },
+        {
+          "_official":true,
+          "forAllConfigs":true,
+          "id":"gavril_forest_green",
+          "isDefaultForConfigByKey":{
+            "d25_crew_4wd_A":true
+          },
+          "name":"Forest Green Two-Tone",
+          "paintName1":"Forest Green",
+          "paintName2":"Opal Green",
+          "paintName3":"Forest Green",
+          "usedByConfigByKey":{
+            "d25_crew_4wd_A":true
+          }
+        },
+        {
+          "_official":true,
+          "forAllConfigs":true,
+          "id":"gavril_cream_twotone",
+          "isDefaultForConfigByKey":{},
+          "name":"Cream Two-Tone",
+          "paintName1":"Cream",
+          "paintName2":"Light Brown",
+          "paintName3":"Cream",
+          "usedByConfigByKey":{}
+        },
+        {
+          "_official":true,
+          "forAllConfigs":true,
+          "id":"gavril_silver_twotone",
+          "isDefaultForConfigByKey":{},
+          "name":"Silver Two-Tone",
+          "paintName1":"Silver",
+          "paintName2":"Charcoal",
+          "paintName3":"Silver",
+          "usedByConfigByKey":{}
+        },
+        {
+          "_official":true,
+          "forAllConfigs":true,
+          "id":"gavril_blue_twotone",
+          "isDefaultForConfigByKey":{},
+          "name":"Navy Blue Two-Tone",
+          "paintName1":"Navy Blue",
+          "paintName2":"Silver",
+          "paintName3":"Navy Blue",
+          "usedByConfigByKey":{}
+        },
+        {
+          "_official":true,
+          "forAllConfigs":true,
+          "id":"gavril_black_twotone",
+          "isDefaultForConfigByKey":{},
+          "name":"Black Two-Tone",
+          "paintName1":"Black",
+          "paintName2":"Silver",
+          "paintName3":"Black",
+          "usedByConfigByKey":{}
+        },
+        {
+          "_official":true,
+          "forAllConfigs":true,
+          "id":"gavril_plum_twotone",
+          "isDefaultForConfigByKey":{},
+          "name":"Deep Plum Two-Tone",
+          "paintName1":"Deep Plum",
+          "paintName2":"Clay Red",
+          "paintName3":"Deep Plum",
+          "usedByConfigByKey":{}
+        },
+        {
+          "_official":true,
+          "forAllConfigs":true,
+          "id":"gavril_green_twotone",
+          "isDefaultForConfigByKey":{},
+          "name":"Opal Green Two-Tone",
+          "paintName1":"Opal Green",
+          "paintName2":"Royal Green",
+          "paintName3":"Opal Green",
+          "usedByConfigByKey":{}
+        },
+        {
+          "_official":true,
+          "forAllConfigs":true,
+          "id":"gavril_quicksilver_twotone",
+          "isDefaultForConfigByKey":{},
+          "name":"Quicksilver Two-Tone",
+          "paintName1":"Quicksilver",
+          "paintName2":"Dusted Mica",
+          "paintName3":"Quicksilver",
+          "usedByConfigByKey":{}
+        },
+        {
+          "_official":true,
+          "forAllConfigs":true,
+          "id":"gavril_champagne_twotone",
+          "isDefaultForConfigByKey":{},
+          "name":"Champagne Two-Tone",
+          "paintName1":"Champagne",
+          "paintName2":"Quicksilver",
+          "paintName3":"Champagne",
+          "usedByConfigByKey":{}
+        },
+        {
+          "_official":true,
+          "forAllConfigs":true,
+          "id":"gavril_bermuda_twotone",
+          "isDefaultForConfigByKey":{},
+          "name":"Bermuda Blue Two-Tone",
+          "paintName1":"Bermuda Blue",
+          "paintName2":"Dusted Mica",
+          "paintName3":"Bermuda Blue",
+          "usedByConfigByKey":{}
+        },
+        {
+          "_official":false,
+          "generated":true,
+          "id":"D-Series D15 V8 4WD (A) default paints",
+          "isDefault":true,
+          "isDefaultForConfigByKey":{
+            "d15_4wd_A":true
+          },
+          "name":"D-Series D15 V8 4WD (A) default paints",
+          "paintName1":"Sea Blue",
+          "paintName2":"Sea Blue",
+          "paintName3":"Sea Blue",
+          "usedByConfigByKey":{
+            "d15_4wd_A":true
+          }
+        }
+      ]
+    },
+    "preview":"/vehicles/pickup/d15_4wd_A.jpg",
+    "specificationsList":[
+      {
+        "label":"Performance",
+        "specifications":[
+          {
+            "isFromConfig":true,
+            "key":"Puissance",
+            "value":[
+              {
+                "text":"194 hp"
+              },
+              {
+                "italic":true,
+                "text":"@ 3950 - 4600 rpm"
+              }
+            ]
+          },
+          {
+            "isFromConfig":true,
+            "key":"Couple",
+            "value":[
+              {
+                "text":"375 Nm"
+              },
+              {
+                "italic":true,
+                "text":"@ 2950 - 3650 rpm"
+              }
+            ]
+          },
+          {
+            "isFromConfig":true,
+            "key":"Poids",
+            "value":"2181 kg"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Vitesse maximum",
+            "value":"178.49 km/h"
+          },
+          {
+            "isFromConfig":true,
+            "key":"0-100 km/h",
+            "value":"10.70 s"
+          },
+          {
+            "isFromConfig":true,
+            "key":"100-0 km/h",
+            "value":"43.70 m"
+          },
+          {
+            "isFromConfig":true,
+            "key":"G de freinage",
+            "value":"0.900"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Poids/puissance",
+            "value":"11.22kg/hp"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Score tout-terrain",
+            "value":"46"
+          }
+        ]
+      },
+      {
+        "label":"Other",
+        "specifications":[
+          {
+            "isFromConfig":false,
+            "key":"Type",
+            "value":"Camion"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Type de configuration",
+            "value":"D'usine"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Transmission",
+            "value":"Automatique"
+          },
+          {
+            "isFromConfig":false,
+            "key":"Classe Derby",
+            "value":"Camion moyen"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Train roulant",
+            "value":"4WD"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Propulsion",
+            "value":"Moteur thermique"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Type de carburant",
+            "value":"Essence"
+          },
+          {
+            "isFromConfig":true,
+            "key":"Type d'admission",
+            "value":"Atmosphérique"
+          }
+        ]
+      }
+    ],
+    "tags":[
+      {
+        "icon":"beamNG",
+        "label":"BeamNG - Officiel"
+      }
+    ],
+    "validationFiles":[
+      "/vehicles/pickup/info_d15_4wd_A.json",
+      "/vehicles/pickup/d15_4wd_A.pc",
+      "/vehicles/pickup/d15_4wd_A.jpg"
+    ]
+  },
+  "version":1
+}

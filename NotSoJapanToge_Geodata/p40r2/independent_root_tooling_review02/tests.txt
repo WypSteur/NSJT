@@ -1,0 +1,25 @@
+test_changed_payload_is_versioned_without_changing_old_resource (test_p40r2_build.IncrementalRegistry.test_changed_payload_is_versioned_without_changing_old_resource) ... ok
+test_collision_semantics_are_not_deduplicated_by_bytes_alone (test_p40r2_build.IncrementalRegistry.test_collision_semantics_are_not_deduplicated_by_bytes_alone) ... ok
+test_exact_payload_and_semantics_reuse_preserves_source_aliases (test_p40r2_build.IncrementalRegistry.test_exact_payload_and_semantics_reuse_preserves_source_aliases) ... ok
+test_inherited_far_visual_only_mask_is_not_a_source_collision_override (test_p40r2_build.IncrementalRegistry.test_inherited_far_visual_only_mask_is_not_a_source_collision_override) ... ok
+test_source_owned_collision_patch_keeps_render_faces (test_p40r2_build.IncrementalRegistry.test_source_owned_collision_patch_keeps_render_faces) ... ok
+test_degenerate_geometry_rejects (test_p40r2_surface.HybridSoilTests.test_degenerate_geometry_rejects) ... ok
+test_explicit_multilayer_soil_ownership_and_hole_rejection (test_p40r2_surface.HybridSoilTests.test_explicit_multilayer_soil_ownership_and_hole_rejection) ... ok
+test_only_submicrometre_quantization_moves (test_p40r2_surface.HybridSoilTests.test_only_submicrometre_quantization_moves) ... ok
+test_vertical_faces_are_retained_but_not_vegetation_surfaces (test_p40r2_surface.HybridSoilTests.test_vertical_faces_are_retained_but_not_vegetation_surfaces) ... ok
+test_budget_is_not_raised_to_force_acceptance (test_p40r2_refine.DomainRefinement.test_budget_is_not_raised_to_force_acceptance) ... ok
+test_no_scalar_claim_for_3d_only_domain (test_p40r2_refine.DomainRefinement.test_no_scalar_claim_for_3d_only_domain) ... ok
+test_role_zero_errors_cannot_be_relabelled (test_p40r2_refine.DomainRefinement.test_role_zero_errors_cannot_be_relabelled) ... ok
+test_explicit_unknown_is_not_native_ready (test_p40r2_verify.Readiness.test_explicit_unknown_is_not_native_ready) ... ok
+test_passed_offline_still_does_not_authorize_native_actions (test_p40r2_verify.Readiness.test_passed_offline_still_does_not_authorize_native_actions) ... ok
+test_test_success_cannot_replace_missing_geometry_gate (test_p40r2_verify.Readiness.test_test_success_cannot_replace_missing_geometry_gate) ... ok
+test_environment_requires_closed_physical_geometry (test_p40r2_pipeline.PipelineGates.test_environment_requires_closed_physical_geometry) ... ok
+test_review_is_bound_to_actual_geometry_and_evidence (test_p40r2_pipeline.PipelineGates.test_review_is_bound_to_actual_geometry_and_evidence) ... ok
+test_actual_interior_fairing_preserves_outer_controls_and_topology (test_p40r2_harmonic.HarmonicBand.test_actual_interior_fairing_preserves_outer_controls_and_topology) ... ok
+test_incompatible_source_road_control_is_rejected_without_average (test_p40r2_harmonic.HarmonicBand.test_incompatible_source_road_control_is_rejected_without_average) ... ok
+test_other_sheet_vertices_are_fixed (test_p40r2_harmonic.HarmonicBand.test_other_sheet_vertices_are_fixed) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.019s
+
+OK

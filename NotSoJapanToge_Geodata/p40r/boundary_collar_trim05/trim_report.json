@@ -1,0 +1,283 @@
+{
+  "actual_penetrations_before": [
+    {
+      "classification": "transverse interior/interior crossing",
+      "generated_facet": 9,
+      "midpoint_distance_from_triangle_edges_m": [
+        0.014156099226001225,
+        0.057337145056650135
+      ],
+      "point_count": 2,
+      "source_facet": 78,
+      "witnesses": [
+        [
+          -7358.127117889459,
+          2170.265580712094,
+          668.0399538340381
+        ],
+        [
+          -7357.893410164672,
+          2170.233962175483,
+          668.0397995184352
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "generated_facet": 1,
+      "midpoint_distance_from_triangle_edges_m": [
+        0.01593762634977,
+        0.00026901653858210574
+      ],
+      "point_count": 2,
+      "source_facet": 78,
+      "witnesses": [
+        [
+          -7358.368604135161,
+          2170.2947555455685,
+          668.040089295164
+        ],
+        [
+          -7358.366550306847,
+          2170.2944776845998,
+          668.0400879390585
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "generated_facet": 8,
+      "midpoint_distance_from_triangle_edges_m": [
+        0.014773722589277092,
+        0.03296894466783135
+      ],
+      "point_count": 2,
+      "source_facet": 78,
+      "witnesses": [
+        [
+          -7358.366550306847,
+          2170.2944776845998,
+          668.0400879390585
+        ],
+        [
+          -7358.127117889459,
+          2170.265580712094,
+          668.0399538340381
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "generated_facet": 0,
+      "midpoint_distance_from_triangle_edges_m": [
+        0.01593413200575952,
+        3.800612750309379e-05
+      ],
+      "point_count": 2,
+      "source_facet": 78,
+      "witnesses": [
+        [
+          -7358.368880149788,
+          2170.2947888577605,
+          668.0400894497594
+        ],
+        [
+          -7358.368604135161,
+          2170.2947555455685,
+          668.040089295164
+        ]
+      ]
+    }
+  ],
+  "closed_seam_proven": false,
+  "contacts_after": [
+    {
+      "classification": "shared boundary contact",
+      "generated_facet": 13,
+      "midpoint_distance_from_triangle_edges_m": [
+        1.9878293953855205e-13,
+        2.114449560136268e-13
+      ],
+      "point_count": 1,
+      "source_facet": 78,
+      "witnesses": [
+        [
+          -7357.893410164672,
+          2170.233962175483,
+          668.0397995184352
+        ]
+      ]
+    }
+  ],
+  "cut_generated_triangles": 4,
+  "native_ready": false,
+  "original_generated_triangles": 48,
+  "parent_triangle": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    8,
+    8,
+    9,
+    9,
+    9,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "prepared_geometry_sha256": "1913bb23fd95a128006ca30a50ca58d9df98dc5298e24b5965b6db72a637e330",
+  "remaining_gates": [
+    "Trimmed boundary source-height closure",
+    "Complete regional/endcap integration",
+    "Full original scenery/Forest clearance",
+    "Native observation"
+  ],
+  "removed_projected_area_m2": 0.039363984454513876,
+  "result_triangles": 55,
+  "schema": "nsjt-generated-projection-trim/1",
+  "source_changed": false,
+  "source_consumer": {
+    "bounds_m": [
+      [
+        -7454.364508352646,
+        2161.2185877755633,
+        667.7879
+      ],
+      [
+        -7357.879878713275,
+        2173.6699081371735,
+        668.0528
+      ]
+    ],
+    "id": "p24_akina_e94aa32d6ef5a5683b8b",
+    "kind": "original_scene",
+    "provenance": {
+      "bounds_m": [
+        [
+          -7454.364508352646,
+          2161.2185877755633,
+          667.7879
+        ],
+        [
+          -7357.879878713275,
+          2173.6699081371735,
+          668.0528
+        ]
+      ],
+      "id": "p24_akina_e94aa32d6ef5a5683b8b",
+      "kind": "TSStatic",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/c93768aff81ccd6676ffe388afd844f660da0bac90d10eda9219d2851aacc014.dae",
+      "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:792",
+      "source_collisionType": "None",
+      "stage": "akina"
+    },
+    "record": {
+      "__parent": "p24_akina_36271996676704437fa5",
+      "class": "TSStatic",
+      "collisionType": "None",
+      "decalType": "None",
+      "isRenderEnabled": false,
+      "name": "p24_akina_e94aa32d6ef5a5683b8b",
+      "persistentId": "bcf59c25-0722-5241-9316-7210dcb8fad3",
+      "playAmbient": false,
+      "position": [
+        -9440.535050117756,
+        49.0582584380536,
+        0.0
+      ],
+      "rotationMatrix": [
+        0.999992978238872,
+        -0.0037474622013934956,
+        0.0,
+        0.0037474622013934956,
+        0.999992978238872,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "shapeName": "/levels/not_so_japan_toge/art/canonical/mesh/c93768aff81ccd6676ffe388afd844f660da0bac90d10eda9219d2851aacc014.dae",
+      "useInstanceRenderData": true
+    }
+  },
+  "source_dae_sha256": "c6847973455b1db7819b341ccc5f3089020ec8ac49e9ee911f2d2f682b861939",
+  "source_footprint_area_m2": 86.60659999998774,
+  "source_footprint_policy": "Actual all-instantiated source surface triangles, conservative XY exclusion only after proven 3D penetration; not a claim source is a solid",
+  "source_geometry_metadata": {
+    "declared_detail_policy": "All instantiated source details retained; native active detail unknown",
+    "geometry_parts": [
+      {
+        "count": 192,
+        "first_triangle": 0,
+        "geometry": "SM_akina_dry_roadline_59_579f594b_588c65e2-mesh",
+        "material_binding": "NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f-material",
+        "material_symbol": "NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f-material",
+        "node": "node_a400",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a400"
+        ]
+      },
+      {
+        "count": 48,
+        "first_triangle": 192,
+        "geometry": "SM_akina_dry_roadline_59_579f594b_588c65e2-mesh",
+        "material_binding": "NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558-material",
+        "material_symbol": "NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558-material",
+        "node": "node_a400",
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a400"
+        ]
+      }
+    ],
+    "line_segments_not_surface": 0
+  },
+  "z_policy": "Exact barycentric evaluation on pre-trim generated triangle; no source or generated height adjustment"
+}

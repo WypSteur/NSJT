@@ -1,0 +1,679 @@
+{
+  "schema": "nsjt-p40r7-independent-domain-boundary-review/1",
+  "review_script_sha256": "fd120569cab14f356b04c779ea4e5fb47face5760c4311ec2aaa26b13ed70d2e",
+  "nomination_sha256": "8182bf2596d50d1d4d057e3dc4d82584b94af51d0cde072ae27c36a2d986b274",
+  "boundary_sha256": "ee0a78fc22efffecb49404f0a13ba843f1908e652cfc2bb891bddf1b928da992",
+  "exact_xyz_components": [
+    {
+      "references": [
+        43757,
+        44439,
+        44440,
+        44741,
+        44742
+      ],
+      "exact_xyz_component_facets": 29920,
+      "source_facets_exact": true,
+      "all_reference_membership": true
+    }
+  ],
+  "whole_authored_scope_selection_symmetric_difference_m2": 0.0,
+  "authored_nomination_area_m2": 994927.5758859328,
+  "authored_nomination_components": 4,
+  "finite_boundary_rows": 14830,
+  "listed_finite_supports_checked": 36379,
+  "maximum_listed_height_reconstruction_error_m": 0.0,
+  "listed_finite_support_errors": [
+    {
+      "row": 74,
+      "support": {
+        "hard": true,
+        "height_endpoints_m": [
+          674.5876413587011,
+          674.5877999522576
+        ],
+        "identity": 20407,
+        "kind": "active_original_ground_or_road"
+      },
+      "coverage": [
+        2.0928708981831844e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 80,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          674.5881001013271,
+          674.5881000180833
+        ],
+        "identity": 97725,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        2.20068390577043e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 82,
+      "support": {
+        "hard": true,
+        "height_endpoints_m": [
+          674.5878473281418,
+          674.5878473435985
+        ],
+        "identity": 20404,
+        "kind": "active_original_ground_or_road"
+      },
+      "coverage": [
+        0.0,
+        0.999998010162519
+      ]
+    },
+    {
+      "row": 9943,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          648.790999999996,
+          648.7909999767681
+        ],
+        "identity": 120902,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        0.0,
+        0.9999972808668034
+      ]
+    },
+    {
+      "row": 9945,
+      "support": {
+        "hard": true,
+        "height_endpoints_m": [
+          673.7901487041566,
+          673.7909999288105
+        ],
+        "identity": 21150,
+        "kind": "active_original_ground_or_road"
+      },
+      "coverage": [
+        1.923023610952451e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 10553,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          669.9491365011914,
+          669.9490803472493
+        ],
+        "identity": 93993,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        6.695352808910772e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 10562,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          669.5863087635124,
+          669.5860823463179
+        ],
+        "identity": 93996,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        0.0,
+        0.9999973163198909
+      ]
+    },
+    {
+      "row": 10564,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          669.4051835354162,
+          669.4049632408712
+        ],
+        "identity": 93982,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        2.721287856760989e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 10575,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          669.2234893320882,
+          669.2232900766799
+        ],
+        "identity": 93968,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        0.0,
+        0.9999983357419399
+      ]
+    },
+    {
+      "row": 10577,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          669.0516950654805,
+          669.0514406563201
+        ],
+        "identity": 93954,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        4.7635109802620295e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 11182,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          670.7540884551395,
+          670.7542360234279
+        ],
+        "identity": 80054,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        1.777185810508717e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 11185,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          671.1305599200748,
+          671.1306190620465
+        ],
+        "identity": 80056,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        4.989203724536988e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 11205,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          673.5321875498395,
+          673.5322297659567
+        ],
+        "identity": 80172,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        3.980133001801209e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 11226,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          675.0725854570948,
+          675.0726773649277
+        ],
+        "identity": 80164,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        0.0,
+        0.9999986289113275
+      ]
+    },
+    {
+      "row": 11232,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          678.887496135146,
+          678.8875231079267
+        ],
+        "identity": 80163,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        5.368194563332968e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 14083,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          765.7519999968856,
+          765.7530714350336
+        ],
+        "identity": 42415,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        0.0,
+        0.9999957110252503
+      ]
+    },
+    {
+      "row": 14244,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          792.4971325299555,
+          793.450682257367
+        ],
+        "identity": 48176,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        7.379828298429155e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 14254,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          793.450421162445,
+          793.4504024236213
+        ],
+        "identity": 48167,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        1.3904720056215048e-05,
+        1.0
+      ]
+    },
+    {
+      "row": 14255,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          793.4504024236306,
+          793.4503836849613
+        ],
+        "identity": 48186,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        3.3123914360059285e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 14259,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          793.4503648803894,
+          793.4503461415483
+        ],
+        "identity": 48168,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        0.0,
+        0.9999946097098957
+      ]
+    },
+    {
+      "row": 14265,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          793.4477672720373,
+          793.4477485334205
+        ],
+        "identity": 48151,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        0.0,
+        0.9999950220101117
+      ]
+    },
+    {
+      "row": 14266,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          793.4477485333672,
+          793.4477297945344
+        ],
+        "identity": 48152,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        0.0,
+        0.999993879015121
+      ]
+    },
+    {
+      "row": 14277,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          793.4320879789929,
+          793.4320692557576
+        ],
+        "identity": 48234,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        2.835779059213352e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 14281,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          793.4320504512161,
+          793.4320317123825
+        ],
+        "identity": 48020,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        0.0,
+        0.9999827428816253
+      ]
+    },
+    {
+      "row": 14283,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          793.4111945495355,
+          793.4111809778396
+        ],
+        "identity": 47976,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        1.1371089040218747e-05,
+        1.0
+      ]
+    },
+    {
+      "row": 14284,
+      "support": {
+        "hard": true,
+        "height_endpoints_m": [
+          793.4111810678361,
+          793.4111622338235
+        ],
+        "identity": 15335,
+        "kind": "active_original_ground_or_road"
+      },
+      "coverage": [
+        5.514217488155838e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 14287,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          793.411143458504,
+          793.4111298346284
+        ],
+        "identity": 47976,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        0.0,
+        0.9999861888423761
+      ]
+    },
+    {
+      "row": 14295,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          792.8430000476664,
+          792.8430000082894
+        ],
+        "identity": 50308,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        6.157860575743722e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 14297,
+      "support": {
+        "hard": true,
+        "height_endpoints_m": [
+          792.8428,
+          792.8427999999939
+        ],
+        "identity": 15914,
+        "kind": "active_original_ground_or_road"
+      },
+      "coverage": [
+        0.0,
+        0.999995256114169
+      ]
+    },
+    {
+      "row": 14311,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          792.8427999774434,
+          792.8427999773841
+        ],
+        "identity": 50263,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        1.7014548479703585e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 14312,
+      "support": {
+        "hard": true,
+        "height_endpoints_m": [
+          792.8428,
+          792.8427999999939
+        ],
+        "identity": 15656,
+        "kind": "active_original_ground_or_road"
+      },
+      "coverage": [
+        0.0,
+        0.9999983668173982
+      ]
+    },
+    {
+      "row": 14328,
+      "support": {
+        "hard": true,
+        "height_endpoints_m": [
+          792.8428000375214,
+          792.8428522206951
+        ],
+        "identity": 14931,
+        "kind": "active_original_ground_or_road"
+      },
+      "coverage": [
+        0.0,
+        0.9999960181673253
+      ]
+    },
+    {
+      "row": 14371,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          806.1761762045047,
+          806.1765036807635
+        ],
+        "identity": 50312,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        2.7888489083359695e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 14404,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          814.4668582062903,
+          814.4669863731816
+        ],
+        "identity": 31041,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        6.1032958561201794e-06,
+        1.0
+      ]
+    },
+    {
+      "row": 14548,
+      "support": {
+        "hard": false,
+        "height_endpoints_m": [
+          836.5912756263191,
+          836.5921629547047
+        ],
+        "identity": 22475,
+        "kind": "generated_neighbor"
+      },
+      "coverage": [
+        0.0,
+        0.9999924700888114
+      ]
+    },
+    {
+      "row": 14574,
+      "support": {
+        "hard": true,
+        "height_endpoints_m": [
+          848.1857000076086,
+          848.1862119559815
+        ],
+        "identity": 13613,
+        "kind": "active_original_ground_or_road"
+      },
+      "coverage": [
+        0.0,
+        0.9999939980623486
+      ]
+    }
+  ],
+  "five_unsupported_rows_independent_requery": [
+    {
+      "length_m": 5.127374958076593,
+      "independent_positive_support_intervals": [
+        {
+          "kind": "physical",
+          "facet": 21053,
+          "interval": [
+            0.9999999986325478,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "length_m": 4.039789041811515,
+      "independent_positive_support_intervals": []
+    },
+    {
+      "length_m": 0.021822047027099355,
+      "independent_positive_support_intervals": [
+        {
+          "kind": "physical",
+          "facet": 19869,
+          "interval": [
+            0.0,
+            6.537455223064473e-10
+          ]
+        }
+      ]
+    },
+    {
+      "length_m": 8.94115904980573,
+      "independent_positive_support_intervals": [
+        {
+          "kind": "physical",
+          "facet": 15462,
+          "interval": [
+            0.0,
+            4.270308322994397e-10
+          ]
+        },
+        {
+          "kind": "generated",
+          "facet": 48175,
+          "interval": [
+            0.999999999999642,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "length_m": 6.488473149639912,
+      "independent_positive_support_intervals": [
+        {
+          "kind": "generated",
+          "facet": 21207,
+          "interval": [
+            0.9999999987294587,
+            1.0
+          ]
+        }
+      ]
+    }
+  ],
+  "boundary_ownership_counts": {
+    "Unique finite physical height branch": 7155,
+    "Generated neighbor; releasable shared interface": 7586,
+    "Unsupported finite boundary": 5,
+    "Multiple finite physical sheets; branch selection required": 66,
+    "Authored landscape perimeter": 18
+  },
+  "qualified": false,
+  "scope": "Finite projection nomination and typed boundary heights only. Missing upper branches can overlap lower projections; no final reconstruction domain, elevations, clearance or native candidate is qualified."
+}

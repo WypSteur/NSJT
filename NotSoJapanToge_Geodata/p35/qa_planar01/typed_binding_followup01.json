@@ -1,0 +1,39 @@
+{
+  "schema": "nsjt-p35-planar-qa-followup/1",
+  "finding": "Typed material target bypass",
+  "status": "Resolved by independent negative reproduction",
+  "actual_negative_cases": [
+    {
+      "case": "material_to_geometry",
+      "rejected": true,
+      "message": "Consumer material target/type mismatch"
+    },
+    {
+      "case": "material_to_effect",
+      "rejected": true,
+      "message": "Consumer material target/type mismatch"
+    },
+    {
+      "case": "effect_to_geometry",
+      "rejected": true,
+      "message": "Material effect target/type mismatch"
+    },
+    {
+      "case": "effect_to_material",
+      "rejected": true,
+      "message": "Material effect target/type mismatch"
+    },
+    {
+      "case": "geometry_to_material",
+      "rejected": true,
+      "message": "Scene geometry target/type mismatch"
+    }
+  ],
+  "tests_passed": 9,
+  "tests_exit_code": 0,
+  "actual_artifact_review_exit_code": 0,
+  "production_payloads_changed": false,
+  "original_finding_retained": "D:\\NotSoJapanToge_Geodata\\p35\\qa_planar01\\adversarial_material_target.txt",
+  "code_sha256": "911a30539c5c915956014bef9b315468b957b57b064dcafbf589e30f53a49bd8",
+  "scope": "Offline planar geometry and typed dependencies; native behavior/adoption still Unknown/unapproved"
+}

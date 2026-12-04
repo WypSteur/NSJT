@@ -1,0 +1,2 @@
+import json,pathlib
+r=json.loads(pathlib.Path(r'D:\NotSoJapanToge_Geodata\p40r6\independent01\joint05_finite_replay01.json').read_text());print('caps max');print(json.dumps(sorted(r['actual_source_caps'],key=lambda x:-x['maximum_soil_minus_cap_m'])[:5],indent=2)); print('freeedge count',len(r['new_free_rim_edges']));print(json.dumps([e for e in r['new_free_rim_edges']if not e['fully_finite_supported']],indent=2));print({k:r['joined_actual_contour'][k]for k in r['joined_actual_contour']if k!='segments'})

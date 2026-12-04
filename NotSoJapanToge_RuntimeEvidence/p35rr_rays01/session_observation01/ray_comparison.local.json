@@ -1,0 +1,1379 @@
+{
+  "cause_verdict": "Unknown pending comparison review",
+  "collection_status": "Complete",
+  "driving_acceptance": "Not tested",
+  "failures": [],
+  "observations": [
+    {
+      "forest_managers": 1,
+      "ground_planes": 0,
+      "kind": "context",
+      "mission": "/levels/not_so_japan_toge/main.level.json",
+      "terrain_blocks": 0
+    },
+    {
+      "bounds": {
+        "max": [
+          979.06787109375,
+          9477.1748046875,
+          533.00836181641
+        ],
+        "min": [
+          -2649.7429199219,
+          5848.3647460938,
+          533.00836181641
+        ]
+      },
+      "class": "TSStatic",
+      "collisionType": "Visible Mesh Final",
+      "columns": [
+        [
+          0.99992084503174,
+          -0.012582298368216,
+          0
+        ],
+        [
+          0.012582298368216,
+          0.99992084503174,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "found": true,
+      "id": "p35_akagi_terrain_planar_v1",
+      "kind": "object",
+      "position_m": [
+        -2649.7429199219,
+        5893.4594726562,
+        533.00836181641
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "shapeName": "/levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/091b5e5eb70172d3c68544ac78bfce55e72aa51235577bd7b4561767929f5185.dae"
+    },
+    {
+      "bounds": {
+        "max": [
+          -6583.2412109375,
+          6837.9111328125,
+          0
+        ],
+        "min": [
+          -10180.646484375,
+          3240.5063476562,
+          0
+        ]
+      },
+      "class": "TSStatic",
+      "collisionType": "Visible Mesh Final",
+      "columns": [
+        [
+          0.99999296665192,
+          -0.0037474622949958,
+          0
+        ],
+        [
+          0.0037474622949958,
+          0.99999296665192,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "found": true,
+      "id": "p35_akina_terrain_planar_v1",
+      "kind": "object",
+      "position_m": [
+        -10180.646484375,
+        3253.9372558594,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "shapeName": "/levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/20b6808ba7777d44cd191db7f5a28c9ab5895609afed45d4237f59c3691db427.dae"
+    },
+    {
+      "bounds": {
+        "max": [
+          10001,
+          -9999,
+          100
+        ],
+        "min": [
+          9999,
+          -10001,
+          99
+        ]
+      },
+      "class": "TSStatic",
+      "collisionType": "Visible Mesh Final",
+      "columns": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "found": true,
+      "id": "p35i_positive_control",
+      "kind": "object",
+      "position_m": [
+        10000,
+        -10000,
+        100
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "shapeName": "/levels/not_so_japan_toge/art/canonical/generated_diagnostic_mesh/9f6c768eca8a813aaaaefddd5498b97357af95719c34fcb35ff1509f9a85f72b.dae"
+    },
+    {
+      "distance_m": 5,
+      "end_m": [
+        -8381.9441280679,
+        5039.2089578491,
+        -5
+      ],
+      "hit": true,
+      "id": "akina_inside",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        -8381.9441280679,
+        5039.2089578491,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -8381.9441280679,
+        5039.2089578491,
+        -5
+      ],
+      "hit": true,
+      "id": "akina_inside",
+      "kind": "ray",
+      "method": "game_collision",
+      "native_scalar_fields": {
+        "dist": 5
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "point_m": [
+        -8381.9443359375,
+        5039.208984375,
+        0
+      ],
+      "start_m": [
+        -8381.9441280679,
+        5039.2089578491,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -8381.9441280679,
+        5039.2089578491,
+        -5
+      ],
+      "hit": true,
+      "id": "akina_inside",
+      "kind": "ray",
+      "method": "game_render",
+      "native_scalar_fields": {
+        "dist": 5
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "point_m": [
+        -8381.9443359375,
+        5039.208984375,
+        0
+      ],
+      "start_m": [
+        -8381.9441280679,
+        5039.2089578491,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 5,
+      "end_m": [
+        -8388.6520842063,
+        3249.2218475673,
+        -5
+      ],
+      "hit": true,
+      "id": "akina_edge_inside",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        -8388.6520842063,
+        3249.2218475673,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -8388.6520842063,
+        3249.2218475673,
+        -5
+      ],
+      "hit": true,
+      "id": "akina_edge_inside",
+      "kind": "ray",
+      "method": "game_collision",
+      "native_scalar_fields": {
+        "dist": 5
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "point_m": [
+        -8388.65234375,
+        3249.2219238281,
+        0
+      ],
+      "start_m": [
+        -8388.6520842063,
+        3249.2218475673,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -8388.6520842063,
+        3249.2218475673,
+        -5
+      ],
+      "hit": true,
+      "id": "akina_edge_inside",
+      "kind": "ray",
+      "method": "game_render",
+      "native_scalar_fields": {
+        "dist": 5
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "point_m": [
+        -8388.65234375,
+        3249.2219238281,
+        0
+      ],
+      "start_m": [
+        -8388.6520842063,
+        3249.2218475673,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 5,
+      "end_m": [
+        -8388.6670740551,
+        3245.2218756543,
+        -5
+      ],
+      "hit": true,
+      "id": "akina_outside",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        -8388.6670740551,
+        3245.2218756543,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -8388.6670740551,
+        3245.2218756543,
+        -5
+      ],
+      "hit": false,
+      "id": "akina_outside",
+      "kind": "ray",
+      "method": "game_collision",
+      "start_m": [
+        -8388.6670740551,
+        3245.2218756543,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -8388.6670740551,
+        3245.2218756543,
+        -5
+      ],
+      "hit": false,
+      "id": "akina_outside",
+      "kind": "ray",
+      "method": "game_render",
+      "start_m": [
+        -8388.6670740551,
+        3245.2218756543,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 5,
+      "end_m": [
+        -9982.3694345035,
+        6836.5260662276,
+        -5
+      ],
+      "hit": true,
+      "id": "akina_rotated_only",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        -9982.3694345035,
+        6836.5260662276,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -9982.3694345035,
+        6836.5260662276,
+        -5
+      ],
+      "hit": true,
+      "id": "akina_rotated_only",
+      "kind": "ray",
+      "method": "game_collision",
+      "native_scalar_fields": {
+        "dist": 5
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "point_m": [
+        -9982.369140625,
+        6836.5258789062,
+        0
+      ],
+      "start_m": [
+        -9982.3694345035,
+        6836.5260662276,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -9982.3694345035,
+        6836.5260662276,
+        -5
+      ],
+      "hit": true,
+      "id": "akina_rotated_only",
+      "kind": "ray",
+      "method": "game_render",
+      "native_scalar_fields": {
+        "dist": 5
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "point_m": [
+        -9982.369140625,
+        6836.5258789062,
+        0
+      ],
+      "start_m": [
+        -9982.3694345035,
+        6836.5260662276,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 5,
+      "end_m": [
+        -7313.4440596829,
+        6829.8582279195,
+        -5
+      ],
+      "hit": true,
+      "id": "akina_unrotated_only",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        -7313.4440596829,
+        6829.8582279195,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -7313.4440596829,
+        6829.8582279195,
+        -5
+      ],
+      "hit": false,
+      "id": "akina_unrotated_only",
+      "kind": "ray",
+      "method": "game_collision",
+      "start_m": [
+        -7313.4440596829,
+        6829.8582279195,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -7313.4440596829,
+        6829.8582279195,
+        -5
+      ],
+      "hit": false,
+      "id": "akina_unrotated_only",
+      "kind": "ray",
+      "method": "game_render",
+      "start_m": [
+        -7313.4440596829,
+        6829.8582279195,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 5,
+      "end_m": [
+        -835.3376252013,
+        7662.7697996186,
+        528.008350025
+      ],
+      "hit": true,
+      "id": "akagi_inside",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        -835.3376252013,
+        7662.7697996186,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -835.3376252013,
+        7662.7697996186,
+        528.008350025
+      ],
+      "hit": true,
+      "id": "akagi_inside",
+      "kind": "ray",
+      "method": "game_collision",
+      "native_scalar_fields": {
+        "dist": 5
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "point_m": [
+        -835.33764648438,
+        7662.7700195312,
+        533.00836181641
+      ],
+      "start_m": [
+        -835.3376252013,
+        7662.7697996186,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -835.3376252013,
+        7662.7697996186,
+        528.008350025
+      ],
+      "hit": true,
+      "id": "akagi_inside",
+      "kind": "ray",
+      "method": "game_render",
+      "native_scalar_fields": {
+        "dist": 5
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "point_m": [
+        -835.33764648438,
+        7662.7700195312,
+        533.00836181641
+      ],
+      "start_m": [
+        -835.3376252013,
+        7662.7697996186,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 5,
+      "end_m": [
+        -857.85993586421,
+        5872.9118172152,
+        528.008350025
+      ],
+      "hit": true,
+      "id": "akagi_edge_inside",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        -857.85993586421,
+        5872.9118172152,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -857.85993586421,
+        5872.9118172152,
+        528.008350025
+      ],
+      "hit": true,
+      "id": "akagi_edge_inside",
+      "kind": "ray",
+      "method": "game_collision",
+      "native_scalar_fields": {
+        "dist": 5
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "point_m": [
+        -857.85992431641,
+        5872.9116210938,
+        533.00836181641
+      ],
+      "start_m": [
+        -857.85993586421,
+        5872.9118172152,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -857.85993586421,
+        5872.9118172152,
+        528.008350025
+      ],
+      "hit": true,
+      "id": "akagi_edge_inside",
+      "kind": "ray",
+      "method": "game_render",
+      "native_scalar_fields": {
+        "dist": 5
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "point_m": [
+        -857.85992431641,
+        5872.9116210938,
+        533.00836181641
+      ],
+      "start_m": [
+        -857.85993586421,
+        5872.9118172152,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 10,
+      "end_m": [
+        -857.91026505907,
+        5868.9121338562,
+        528.008350025
+      ],
+      "hit": false,
+      "id": "akagi_outside",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        -857.91026505907,
+        5868.9121338562,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -857.91026505907,
+        5868.9121338562,
+        528.008350025
+      ],
+      "hit": false,
+      "id": "akagi_outside",
+      "kind": "ray",
+      "method": "game_collision",
+      "start_m": [
+        -857.91026505907,
+        5868.9121338562,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -857.91026505907,
+        5868.9121338562,
+        528.008350025
+      ],
+      "hit": false,
+      "id": "akagi_outside",
+      "kind": "ray",
+      "method": "game_render",
+      "start_m": [
+        -857.91026505907,
+        5868.9121338562,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 5,
+      "end_m": [
+        -2427.334513351,
+        9472.7120158279,
+        528.008350025
+      ],
+      "hit": true,
+      "id": "akagi_rotated_only",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        -2427.334513351,
+        9472.7120158279,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -2427.334513351,
+        9472.7120158279,
+        528.008350025
+      ],
+      "hit": true,
+      "id": "akagi_rotated_only",
+      "kind": "ray",
+      "method": "game_collision",
+      "native_scalar_fields": {
+        "dist": 5
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "point_m": [
+        -2427.3344726562,
+        9472.7119140625,
+        533.00836181641
+      ],
+      "start_m": [
+        -2427.334513351,
+        9472.7120158279,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -2427.334513351,
+        9472.7120158279,
+        528.008350025
+      ],
+      "hit": true,
+      "id": "akagi_rotated_only",
+      "kind": "ray",
+      "method": "game_render",
+      "native_scalar_fields": {
+        "dist": 5
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "point_m": [
+        -2427.3344726562,
+        9472.7119140625,
+        533.00836181641
+      ],
+      "start_m": [
+        -2427.334513351,
+        9472.7120158279,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 10,
+      "end_m": [
+        196.61020702362,
+        9450.7003380652,
+        528.008350025
+      ],
+      "hit": false,
+      "id": "akagi_unrotated_only",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        196.61020702362,
+        9450.7003380652,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        196.61020702362,
+        9450.7003380652,
+        528.008350025
+      ],
+      "hit": false,
+      "id": "akagi_unrotated_only",
+      "kind": "ray",
+      "method": "game_collision",
+      "start_m": [
+        196.61020702362,
+        9450.7003380652,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        196.61020702362,
+        9450.7003380652,
+        528.008350025
+      ],
+      "hit": false,
+      "id": "akagi_unrotated_only",
+      "kind": "ray",
+      "method": "game_render",
+      "start_m": [
+        196.61020702362,
+        9450.7003380652,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 5,
+      "end_m": [
+        10000,
+        -10000,
+        95
+      ],
+      "hit": true,
+      "id": "independent_positive_control",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        10000,
+        -10000,
+        105
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        95
+      ],
+      "hit": true,
+      "id": "independent_positive_control",
+      "kind": "ray",
+      "method": "game_collision",
+      "native_scalar_fields": {
+        "dist": 5
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "point_m": [
+        10000,
+        -10000,
+        100
+      ],
+      "start_m": [
+        10000,
+        -10000,
+        105
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        95
+      ],
+      "hit": true,
+      "id": "independent_positive_control",
+      "kind": "ray",
+      "method": "game_render",
+      "native_scalar_fields": {
+        "dist": 5
+      },
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "point_m": [
+        10000,
+        -10000,
+        100
+      ],
+      "start_m": [
+        10000,
+        -10000,
+        105
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 10,
+      "end_m": [
+        10010,
+        -10000,
+        95
+      ],
+      "hit": false,
+      "id": "independent_negative_control",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        10010,
+        -10000,
+        105
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        10010,
+        -10000,
+        95
+      ],
+      "hit": false,
+      "id": "independent_negative_control",
+      "kind": "ray",
+      "method": "game_collision",
+      "start_m": [
+        10010,
+        -10000,
+        105
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        10010,
+        -10000,
+        95
+      ],
+      "hit": false,
+      "id": "independent_negative_control",
+      "kind": "ray",
+      "method": "game_render",
+      "start_m": [
+        10010,
+        -10000,
+        105
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 5,
+      "end_m": [
+        10000,
+        -10000,
+        -5
+      ],
+      "hit": true,
+      "id": "zero_far_a",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        10000,
+        -10000,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        -5
+      ],
+      "hit": false,
+      "id": "zero_far_a",
+      "kind": "ray",
+      "method": "game_collision",
+      "start_m": [
+        10000,
+        -10000,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        -5
+      ],
+      "hit": false,
+      "id": "zero_far_a",
+      "kind": "ray",
+      "method": "game_render",
+      "start_m": [
+        10000,
+        -10000,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 5,
+      "end_m": [
+        -20000,
+        -20000,
+        -5
+      ],
+      "hit": true,
+      "id": "zero_far_b",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        -20000,
+        -20000,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -20000,
+        -20000,
+        -5
+      ],
+      "hit": false,
+      "id": "zero_far_b",
+      "kind": "ray",
+      "method": "game_collision",
+      "start_m": [
+        -20000,
+        -20000,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -20000,
+        -20000,
+        -5
+      ],
+      "hit": false,
+      "id": "zero_far_b",
+      "kind": "ray",
+      "method": "game_render",
+      "start_m": [
+        -20000,
+        -20000,
+        5
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 10,
+      "end_m": [
+        10000,
+        -10000,
+        528.008350025
+      ],
+      "hit": false,
+      "id": "elevated_far",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        10000,
+        -10000,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        528.008350025
+      ],
+      "hit": false,
+      "id": "elevated_far",
+      "kind": "ray",
+      "method": "game_collision",
+      "start_m": [
+        10000,
+        -10000,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        528.008350025
+      ],
+      "hit": false,
+      "id": "elevated_far",
+      "kind": "ray",
+      "method": "game_render",
+      "start_m": [
+        10000,
+        -10000,
+        538.008350025
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 10,
+      "end_m": [
+        10000,
+        -10000,
+        5
+      ],
+      "hit": false,
+      "id": "zero_above_only",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        10000,
+        -10000,
+        15
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        5
+      ],
+      "hit": false,
+      "id": "zero_above_only",
+      "kind": "ray",
+      "method": "game_collision",
+      "start_m": [
+        10000,
+        -10000,
+        15
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        5
+      ],
+      "hit": false,
+      "id": "zero_above_only",
+      "kind": "ray",
+      "method": "game_render",
+      "start_m": [
+        10000,
+        -10000,
+        15
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 10,
+      "end_m": [
+        10000,
+        -10000,
+        -15
+      ],
+      "hit": false,
+      "id": "zero_below_only",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        10000,
+        -10000,
+        -5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        -15
+      ],
+      "hit": false,
+      "id": "zero_below_only",
+      "kind": "ray",
+      "method": "game_collision",
+      "start_m": [
+        10000,
+        -10000,
+        -5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        -15
+      ],
+      "hit": false,
+      "id": "zero_below_only",
+      "kind": "ray",
+      "method": "game_render",
+      "start_m": [
+        10000,
+        -10000,
+        -5
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 10,
+      "end_m": [
+        -8388.6670740551,
+        3245.2218756543,
+        5
+      ],
+      "hit": false,
+      "id": "akina_outside_reverse",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        -8388.6670740551,
+        3245.2218756543,
+        -5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -8388.6670740551,
+        3245.2218756543,
+        5
+      ],
+      "hit": false,
+      "id": "akina_outside_reverse",
+      "kind": "ray",
+      "method": "game_collision",
+      "start_m": [
+        -8388.6670740551,
+        3245.2218756543,
+        -5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -8388.6670740551,
+        3245.2218756543,
+        5
+      ],
+      "hit": false,
+      "id": "akina_outside_reverse",
+      "kind": "ray",
+      "method": "game_render",
+      "start_m": [
+        -8388.6670740551,
+        3245.2218756543,
+        -5
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 10,
+      "end_m": [
+        -7313.4440596829,
+        6829.8582279195,
+        5
+      ],
+      "hit": false,
+      "id": "akina_unrotated_only_reverse",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        -7313.4440596829,
+        6829.8582279195,
+        -5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -7313.4440596829,
+        6829.8582279195,
+        5
+      ],
+      "hit": false,
+      "id": "akina_unrotated_only_reverse",
+      "kind": "ray",
+      "method": "game_collision",
+      "start_m": [
+        -7313.4440596829,
+        6829.8582279195,
+        -5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        -7313.4440596829,
+        6829.8582279195,
+        5
+      ],
+      "hit": false,
+      "id": "akina_unrotated_only_reverse",
+      "kind": "ray",
+      "method": "game_render",
+      "start_m": [
+        -7313.4440596829,
+        6829.8582279195,
+        -5
+      ],
+      "status": "Observed"
+    },
+    {
+      "distance_m": 10,
+      "end_m": [
+        10000,
+        -10000,
+        5
+      ],
+      "hit": false,
+      "id": "zero_far_a_reverse",
+      "kind": "ray",
+      "method": "physics",
+      "start_m": [
+        10000,
+        -10000,
+        -5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        5
+      ],
+      "hit": false,
+      "id": "zero_far_a_reverse",
+      "kind": "ray",
+      "method": "game_collision",
+      "start_m": [
+        10000,
+        -10000,
+        -5
+      ],
+      "status": "Observed"
+    },
+    {
+      "end_m": [
+        10000,
+        -10000,
+        5
+      ],
+      "hit": false,
+      "id": "zero_far_a_reverse",
+      "kind": "ray",
+      "method": "game_render",
+      "start_m": [
+        10000,
+        -10000,
+        -5
+      ],
+      "status": "Observed"
+    }
+  ],
+  "protocol_verdict": "PassedReadOnlyCapture"
+}

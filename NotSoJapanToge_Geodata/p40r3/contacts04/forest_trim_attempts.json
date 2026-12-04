@@ -1,0 +1,186 @@
+[
+  {
+    "applied": false,
+    "boundary_segments": 3,
+    "collision_disabled": false,
+    "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_86f7ad5e57e34890881ddec3f386273b4a6dfdef948c1b9f148ece3d8bb74a9a.forest4.json:141",
+    "failed_boundaries": [
+      {
+        "covered": false,
+        "segment_length_m": 7.013728745871004,
+        "tolerance_m": 1e-05,
+        "uncovered_length_m": 7.013728745871004,
+        "uncovered_parameter_intervals_m": [
+          [
+            0.0,
+            7.013728745871004
+          ]
+        ],
+        "vertex_ids": [
+          37172,
+          47621
+        ],
+        "world_segment_m": [
+          [
+            -7680.0,
+            2199.4893177,
+            675.4919542562199
+          ],
+          [
+            -7673.0036146,
+            2198.9963854,
+            675.4918999999999
+          ]
+        ]
+      },
+      {
+        "covered": false,
+        "segment_length_m": 8.068953029271825,
+        "tolerance_m": 1e-05,
+        "uncovered_length_m": 8.068953029271825,
+        "uncovered_parameter_intervals_m": [
+          [
+            0.0,
+            8.068953029271825
+          ]
+        ],
+        "vertex_ids": [
+          37172,
+          47622
+        ],
+        "world_segment_m": [
+          [
+            -7680.0,
+            2199.4893177,
+            675.4919542562199
+          ],
+          [
+            -7674.8397464,
+            2205.6925254,
+            675.4919000003814
+          ]
+        ]
+      }
+    ],
+    "generated_faces_removed": 0,
+    "native_contact": "Unknown; static source-owned composition only",
+    "production_branch_qualified": false,
+    "projected_patch_area_m2": 22.971843730538698,
+    "qualified_boundary_segments": 1,
+    "requested_faces": [
+      80160
+    ],
+    "source_branch": "all-original-ground-conservative-coverage-bound-NOT-a-selected-production-branch",
+    "source_changed": false,
+    "source_collision_verified": true,
+    "status": "Rejected source-ownership removal: finite coverage or 3D rim not established",
+    "unsupported_projected_area_m2": 22.971843620065034
+  },
+  {
+    "applied": false,
+    "boundary_segments": 5,
+    "collision_disabled": false,
+    "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_f1d5d356614f1c383925a3499d7111d9877d2ed96da784f22e0f5cbb265cca0a.forest4.json:34",
+    "failed_boundaries": [
+      {
+        "covered": false,
+        "segment_length_m": 1.2038384416229544,
+        "tolerance_m": 1e-05,
+        "uncovered_length_m": 1.2038384416229544,
+        "uncovered_parameter_intervals_m": [
+          [
+            0.0,
+            1.2038384416229544
+          ]
+        ],
+        "vertex_ids": [
+          20071,
+          20074
+        ],
+        "world_segment_m": [
+          [
+            -8527.7144223375,
+            2061.43162805,
+            810.5742375000009
+          ],
+          [
+            -8527.5646821125,
+            2060.2379335250002,
+            810.530668709209
+          ]
+        ]
+      },
+      {
+        "covered": false,
+        "segment_length_m": 1.8752998275250043,
+        "tolerance_m": 1e-05,
+        "uncovered_length_m": 1.8752998275250043,
+        "uncovered_parameter_intervals_m": [
+          [
+            0.0,
+            1.8752998275250043
+          ]
+        ],
+        "vertex_ids": [
+          20074,
+          20083
+        ],
+        "world_segment_m": [
+          [
+            -8527.5646821125,
+            2060.2379335250002,
+            810.530668709209
+          ],
+          [
+            -8527.5717836,
+            2058.3629469750003,
+            810.5642015186654
+          ]
+        ]
+      },
+      {
+        "covered": false,
+        "segment_length_m": 2.5615464680945625,
+        "tolerance_m": 1e-05,
+        "uncovered_length_m": 2.5615464680945625,
+        "uncovered_parameter_intervals_m": [
+          [
+            0.0,
+            2.5615464680945625
+          ]
+        ],
+        "vertex_ids": [
+          20083,
+          20084
+        ],
+        "world_segment_m": [
+          [
+            -8527.5717836,
+            2058.3629469750003,
+            810.5642015186654
+          ],
+          [
+            -8527.7357268,
+            2055.8066684,
+            810.573300000744
+          ]
+        ]
+      }
+    ],
+    "generated_faces_removed": 0,
+    "native_contact": "Unknown; static source-owned composition only",
+    "production_branch_qualified": false,
+    "projected_patch_area_m2": 0.578475829231984,
+    "qualified_boundary_segments": 2,
+    "requested_faces": [
+      27397,
+      27409,
+      27437
+    ],
+    "source_branch": "all-original-ground-conservative-coverage-bound-NOT-a-selected-production-branch",
+    "source_changed": false,
+    "source_collision_verified": true,
+    "status": "Rejected source-ownership removal: finite coverage or 3D rim not established",
+    "unsupported_projected_area_m2": 0.578475829231984
+  }
+]

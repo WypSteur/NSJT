@@ -1,0 +1,18 @@
+{
+  "generated3Dcollars": 2,
+  "input": "D:\\NotSoJapanToge_Geodata\\p40r\\terrain_seed03",
+  "input_sha256": "aa7b06176801c148d79c8f258e4765a51a91ad9a9da9648638cca651b0664855",
+  "input_triangles": 440308,
+  "native_ready": false,
+  "original_source_changed": false,
+  "output_triangles": 440310,
+  "physical_road_changed": false,
+  "refusal_reasons": {
+    "Adjacent first-hit source edges have no proven different-height ownership": 1,
+    "Fan is incomplete or too small for generated3Dcollar": 28,
+    "No actual original vertical facet spans both source branches": 12,
+    "No exact generated source-boundary corner": 4
+  },
+  "refused": 45,
+  "schema": "nsjt-p40r-actual-source-cliff-fan-repair/1"
+}

@@ -1,0 +1,887 @@
+{
+  "schema": "nsjt-p35-collection/1",
+  "protocol": "p34",
+  "native_exit_code": 0,
+  "native_process": "Exited normally",
+  "collection_errors": [],
+  "diagnostic": {
+    "verdict": "Failed",
+    "failures": [
+      "Native transform not retained: p34_akina_yaw",
+      "Native transform not retained: p34_akagi_yaw"
+    ],
+    "unknowns": [
+      "Historical collision controls nondiscriminating",
+      "Historical camera requests are not readbacks"
+    ],
+    "observations": [
+      {
+        "materialOrientation": "Unknown: uniform source layers",
+        "variant": "reference",
+        "probes": [
+          {
+            "expected_plane_z_m": 0,
+            "directHeight": 0,
+            "staticRay": {
+              "distance_m": 50,
+              "classification": "nearer_hit",
+              "hitObject": "Unknown: distance-only API",
+              "groundMaterial": "Unknown: not a ground query"
+            },
+            "directNormal": [
+              0,
+              0,
+              1
+            ],
+            "world_xyz_m": [
+              -8687.0412679623,
+              16745.509274665,
+              0
+            ],
+            "expected_hit": true,
+            "label": "interior"
+          },
+          {
+            "expected_plane_z_m": 0,
+            "directHeight": 0,
+            "staticRay": {
+              "distance_m": 50,
+              "classification": "nearer_hit",
+              "hitObject": "Unknown: distance-only API",
+              "groundMaterial": "Unknown: not a ground query"
+            },
+            "directNormal": [
+              0,
+              0,
+              1
+            ],
+            "world_xyz_m": [
+              -6992.652129998,
+              15245.145287168,
+              0
+            ],
+            "expected_hit": false,
+            "label": "rotated_only"
+          },
+          {
+            "expected_plane_z_m": 0,
+            "directHeight": 0,
+            "staticRay": {
+              "distance_m": 50,
+              "classification": "nearer_hit",
+              "hitObject": "Unknown: distance-only API",
+              "groundMaterial": "Unknown: not a ground query"
+            },
+            "directNormal": [
+              0,
+              0,
+              1
+            ],
+            "world_xyz_m": [
+              -10186.655810309,
+              18451.140695638,
+              0
+            ],
+            "expected_hit": true,
+            "label": "unrotated_only"
+          },
+          {
+            "expected_plane_z_m": 0,
+            "directHeight": 0,
+            "staticRay": {
+              "distance_m": 50,
+              "classification": "nearer_hit",
+              "hitObject": "Unknown: distance-only API",
+              "groundMaterial": "Unknown: not a ground query"
+            },
+            "directNormal": [
+              0,
+              0,
+              0
+            ],
+            "world_xyz_m": [
+              -10292.651749118,
+              15151.141268438,
+              0
+            ],
+            "expected_hit": false,
+            "label": "outside_both"
+          }
+        ],
+        "name": "p34_akina_reference",
+        "materials": [
+          {
+            "internalName": "ASPHALT",
+            "groundmodelName": "ASPHALT",
+            "name": "NSJT_TERRAIN_MATERIAL_474b228d5874adc9c7c44a67423f6606427bdb9801586303a254c87a7816f7bb",
+            "normalMap": "",
+            "diffuseMap": "/levels/not_so_japan_toge/art/canonical/texture/c823a725a1c7a90bd1904de84b0c1e04fc5c0c5f7bd9d914a6ceef2f277ceec0.dds",
+            "id": 18222,
+            "definition": "/levels/not_so_japan_toge/art/terrain/main.materials.json"
+          }
+        ],
+        "terrainFile": "/levels/not_so_japan_toge/art/canonical/terrain/804147c175a8afa568b0596481f9ac8aad0c3e7030676c0f7705ab109b3dfd0e.ter",
+        "stage": "akina",
+        "bounds": {
+          "center": [
+            -8400.6513671875,
+            17043.140625,
+            0
+          ],
+          "extents": [
+            3583.9995117188,
+            3583.9990234375,
+            0
+          ]
+        },
+        "kind": "terrain",
+        "transform": {
+          "columns": [
+            [
+              0.99999988079071,
+              0,
+              0
+            ],
+            [
+              0,
+              0.99999982118607,
+              0
+            ],
+            [
+              0,
+              0,
+              0.99999988079071
+            ],
+            [
+              -10192.651367188,
+              15251.141601562,
+              0
+            ]
+          ],
+          "position": [
+            -10192.651367188,
+            15251.141601562,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "materialOrientation": "Unknown: uniform source layers",
+        "variant": "yaw",
+        "probes": [
+          {
+            "expected_plane_z_m": 0,
+            "directHeight": 0,
+            "staticRay": {
+              "distance_m": 50,
+              "classification": "nearer_hit",
+              "hitObject": "Unknown: distance-only API",
+              "groundMaterial": "Unknown: not a ground query"
+            },
+            "directNormal": [
+              0,
+              0,
+              1
+            ],
+            "world_xyz_m": [
+              -8675.0363017328,
+              4748.3053193036,
+              0
+            ],
+            "expected_hit": true,
+            "label": "interior"
+          },
+          {
+            "expected_plane_z_m": 0,
+            "directHeight": 0,
+            "staticRay": {
+              "distance_m": 50,
+              "classification": "nearer_hit",
+              "hitObject": "Unknown: distance-only API",
+              "groundMaterial": "Unknown: not a ground query"
+            },
+            "directNormal": [
+              0,
+              0,
+              1
+            ],
+            "world_xyz_m": [
+              -6980.6471637685,
+              3247.9413318061,
+              0
+            ],
+            "expected_hit": true,
+            "label": "rotated_only"
+          },
+          {
+            "expected_plane_z_m": 0,
+            "directHeight": 0,
+            "staticRay": {
+              "distance_m": 50,
+              "classification": "nearer_hit",
+              "hitObject": "Unknown: distance-only API",
+              "groundMaterial": "Unknown: not a ground query"
+            },
+            "directNormal": [
+              0,
+              0,
+              1
+            ],
+            "world_xyz_m": [
+              -10174.65084408,
+              6453.9367402766,
+              0
+            ],
+            "expected_hit": false,
+            "label": "unrotated_only"
+          },
+          {
+            "expected_plane_z_m": 0,
+            "directHeight": 0,
+            "staticRay": {
+              "distance_m": 50,
+              "classification": "nearer_hit",
+              "hitObject": "Unknown: distance-only API",
+              "groundMaterial": "Unknown: not a ground query"
+            },
+            "directNormal": [
+              0,
+              0,
+              0
+            ],
+            "world_xyz_m": [
+              -10280.646782888,
+              3153.9373130766,
+              0
+            ],
+            "expected_hit": false,
+            "label": "outside_both"
+          }
+        ],
+        "name": "p34_akina_yaw",
+        "materials": [
+          {
+            "internalName": "ASPHALT",
+            "groundmodelName": "ASPHALT",
+            "name": "NSJT_TERRAIN_MATERIAL_474b228d5874adc9c7c44a67423f6606427bdb9801586303a254c87a7816f7bb",
+            "normalMap": "",
+            "diffuseMap": "/levels/not_so_japan_toge/art/canonical/texture/c823a725a1c7a90bd1904de84b0c1e04fc5c0c5f7bd9d914a6ceef2f277ceec0.dds",
+            "id": 18222,
+            "definition": "/levels/not_so_japan_toge/art/terrain/main.materials.json"
+          }
+        ],
+        "terrainFile": "/levels/not_so_japan_toge/art/canonical/terrain/804147c175a8afa568b0596481f9ac8aad0c3e7030676c0f7705ab109b3dfd0e.ter",
+        "stage": "akina",
+        "bounds": {
+          "center": [
+            -8388.646484375,
+            5045.9370117188,
+            0
+          ],
+          "extents": [
+            3583.9995117188,
+            3583.9992675781,
+            0
+          ]
+        },
+        "kind": "terrain",
+        "transform": {
+          "columns": [
+            [
+              0.99999988079071,
+              0,
+              0
+            ],
+            [
+              0,
+              0.99999982118607,
+              0
+            ],
+            [
+              0,
+              0,
+              0.99999988079071
+            ],
+            [
+              -10180.646484375,
+              3253.9372558594,
+              0
+            ]
+          ],
+          "position": [
+            -10180.646484375,
+            3253.9372558594,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "materialOrientation": "Unknown: uniform source layers",
+        "variant": "reference",
+        "probes": [
+          {
+            "expected_plane_z_m": 533.008350025,
+            "directHeight": 533.00836181641,
+            "staticRay": {
+              "distance_m": 100,
+              "classification": "no_nearer_hit",
+              "hitObject": "Unknown: distance-only API",
+              "groundMaterial": "Unknown: not a ground query"
+            },
+            "directNormal": [
+              0,
+              0,
+              1
+            ],
+            "world_xyz_m": [
+              -1171.337608918,
+              19365.257118192,
+              533.008350025
+            ],
+            "expected_hit": true,
+            "label": "interior"
+          },
+          {
+            "expected_plane_z_m": 533.008350025,
+            "directHeight": 533.00836181641,
+            "staticRay": {
+              "distance_m": 100,
+              "classification": "no_nearer_hit",
+              "hitObject": "Unknown: distance-only API",
+              "groundMaterial": "Unknown: not a ground query"
+            },
+            "directNormal": [
+              0,
+              0,
+              0
+            ],
+            "world_xyz_m": [
+              509.90747441363,
+              17864.116302493,
+              533.008350025
+            ],
+            "expected_hit": false,
+            "label": "rotated_only"
+          },
+          {
+            "expected_plane_z_m": 533.008350025,
+            "directHeight": 533.00836181641,
+            "staticRay": {
+              "distance_m": 100,
+              "classification": "no_nearer_hit",
+              "hitObject": "Unknown: distance-only API",
+              "groundMaterial": "Unknown: not a ground query"
+            },
+            "directNormal": [
+              0,
+              0,
+              1
+            ],
+            "world_xyz_m": [
+              -2669.9604591975,
+              21084.249000077,
+              533.008350025
+            ],
+            "expected_hit": true,
+            "label": "unrotated_only"
+          },
+          {
+            "expected_plane_z_m": 533.008350025,
+            "directHeight": 533.00836181641,
+            "staticRay": {
+              "distance_m": 100,
+              "classification": "no_nearer_hit",
+              "hitObject": "Unknown: distance-only API",
+              "groundMaterial": "Unknown: not a ground query"
+            },
+            "directNormal": [
+              0,
+              0,
+              0
+            ],
+            "world_xyz_m": [
+              -2790.092134745,
+              17784.249572877,
+              533.008350025
+            ],
+            "expected_hit": false,
+            "label": "outside_both"
+          }
+        ],
+        "name": "p34_akagi_reference",
+        "materials": [
+          {
+            "internalName": "NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b",
+            "groundmodelName": "ASPHALT",
+            "name": "NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b",
+            "normalMap": "",
+            "diffuseMap": "/levels/not_so_japan_toge/art/canonical/texture/87c4ed3345f7f8babaec882f2ae987796e9419b84c2ac5f63366b5fbe4b36e55.dds",
+            "id": 18221,
+            "definition": "/levels/not_so_japan_toge/art/terrain/akagi.materials.json"
+          }
+        ],
+        "terrainFile": "/levels/not_so_japan_toge/art/canonical/terrain_derivative/a62bd2a40cb447653c2e61bb1a9a669fe3405668f4261f15dfaae08ec1c505a1.ter",
+        "stage": "akagi",
+        "bounds": {
+          "center": [
+            -898.09228515625,
+            19676.25,
+            533.00836181641
+          ],
+          "extents": [
+            3583.9995117188,
+            3584,
+            0
+          ]
+        },
+        "kind": "terrain",
+        "transform": {
+          "columns": [
+            [
+              0.99999988079071,
+              0,
+              0
+            ],
+            [
+              0,
+              0.99999982118607,
+              0
+            ],
+            [
+              0,
+              0,
+              0.99999988079071
+            ],
+            [
+              -2690.0920410156,
+              17884.25,
+              533.00836181641
+            ]
+          ],
+          "position": [
+            -2690.0920410156,
+            17884.25,
+            533.00836181641
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "materialOrientation": "Unknown: uniform source layers",
+        "variant": "yaw",
+        "probes": [
+          {
+            "expected_plane_z_m": 533.008350025,
+            "directHeight": 533.00836181641,
+            "staticRay": {
+              "distance_m": 100,
+              "classification": "no_nearer_hit",
+              "hitObject": "Unknown: distance-only API",
+              "groundMaterial": "Unknown: not a ground query"
+            },
+            "directNormal": [
+              0,
+              0,
+              1
+            ],
+            "world_xyz_m": [
+              -1130.988506229,
+              7374.4669974639,
+              533.008350025
+            ],
+            "expected_hit": true,
+            "label": "interior"
+          },
+          {
+            "expected_plane_z_m": 533.008350025,
+            "directHeight": 533.00836181641,
+            "staticRay": {
+              "distance_m": 100,
+              "classification": "no_nearer_hit",
+              "hitObject": "Unknown: distance-only API",
+              "groundMaterial": "Unknown: not a ground query"
+            },
+            "directNormal": [
+              0,
+              0,
+              0
+            ],
+            "world_xyz_m": [
+              550.25657710266,
+              5873.3261817651,
+              533.008350025
+            ],
+            "expected_hit": true,
+            "label": "rotated_only"
+          },
+          {
+            "expected_plane_z_m": 533.008350025,
+            "directHeight": 533.00836181641,
+            "staticRay": {
+              "distance_m": 100,
+              "classification": "no_nearer_hit",
+              "hitObject": "Unknown: distance-only API",
+              "groundMaterial": "Unknown: not a ground query"
+            },
+            "directNormal": [
+              0,
+              0,
+              1
+            ],
+            "world_xyz_m": [
+              -2629.6113565085,
+              9093.4588793489,
+              533.008350025
+            ],
+            "expected_hit": false,
+            "label": "unrotated_only"
+          },
+          {
+            "expected_plane_z_m": 533.008350025,
+            "directHeight": 533.00836181641,
+            "staticRay": {
+              "distance_m": 100,
+              "classification": "no_nearer_hit",
+              "hitObject": "Unknown: distance-only API",
+              "groundMaterial": "Unknown: not a ground query"
+            },
+            "directNormal": [
+              0,
+              0,
+              0
+            ],
+            "world_xyz_m": [
+              -2749.743032056,
+              5793.4594521489,
+              533.008350025
+            ],
+            "expected_hit": false,
+            "label": "outside_both"
+          }
+        ],
+        "name": "p34_akagi_yaw",
+        "materials": [
+          {
+            "internalName": "NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b",
+            "groundmodelName": "ASPHALT",
+            "name": "NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b",
+            "normalMap": "",
+            "diffuseMap": "/levels/not_so_japan_toge/art/canonical/texture/87c4ed3345f7f8babaec882f2ae987796e9419b84c2ac5f63366b5fbe4b36e55.dds",
+            "id": 18221,
+            "definition": "/levels/not_so_japan_toge/art/terrain/akagi.materials.json"
+          }
+        ],
+        "terrainFile": "/levels/not_so_japan_toge/art/canonical/terrain_derivative/a62bd2a40cb447653c2e61bb1a9a669fe3405668f4261f15dfaae08ec1c505a1.ter",
+        "stage": "akagi",
+        "bounds": {
+          "center": [
+            -857.7431640625,
+            7685.458984375,
+            533.00836181641
+          ],
+          "extents": [
+            3583.9995117188,
+            3583.9995117188,
+            0
+          ]
+        },
+        "kind": "terrain",
+        "transform": {
+          "columns": [
+            [
+              0.99999988079071,
+              0,
+              0
+            ],
+            [
+              0,
+              0.99999982118607,
+              0
+            ],
+            [
+              0,
+              0,
+              0.99999988079071
+            ],
+            [
+              -2649.7429199219,
+              5893.4594726562,
+              533.00836181641
+            ]
+          ],
+          "position": [
+            -2649.7429199219,
+            5893.4594726562,
+            533.00836181641
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "name": "p34_akina_TSStatic_omitted",
+        "sourceOmitted": [
+          "position",
+          "rotationMatrix"
+        ],
+        "class": "TSStatic",
+        "found": true,
+        "kind": "default_witness",
+        "transform": {
+          "columns": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "name": "p34_akina_SFXEmitter_omitted",
+        "sourceOmitted": [
+          "position",
+          "rotationMatrix"
+        ],
+        "class": "SFXEmitter",
+        "found": true,
+        "kind": "default_witness",
+        "transform": {
+          "columns": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      },
+      {
+        "name": "p34_akagi_TSStatic_omitted",
+        "sourceOmitted": [
+          "position",
+          "rotationMatrix"
+        ],
+        "class": "TSStatic",
+        "found": true,
+        "kind": "default_witness",
+        "transform": {
+          "columns": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "name": "p34_akagi_SFXEmitter_omitted",
+        "sourceOmitted": [
+          "position",
+          "rotationMatrix"
+        ],
+        "class": "SFXEmitter",
+        "found": true,
+        "kind": "default_witness",
+        "transform": {
+          "columns": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ]
+        }
+      },
+      {
+        "name": "p34_akagi_SFXSpace_omitted",
+        "sourceOmitted": [
+          "rotationMatrix"
+        ],
+        "class": "SFXSpace",
+        "found": true,
+        "kind": "default_witness",
+        "transform": {
+          "columns": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1971.3796386719,
+              1048.8172607422,
+              194.59634399414
+            ]
+          ],
+          "position": [
+            1971.3796386719,
+            1048.8172607422,
+            194.59634399414
+          ],
+          "scale": [
+            4000,
+            5000,
+            1000
+          ]
+        }
+      }
+    ],
+    "transforms": [
+      {
+        "id": "p34_akina_reference",
+        "transform_retained": true
+      },
+      {
+        "id": "p34_akina_yaw",
+        "transform_retained": false
+      },
+      {
+        "id": "p34_akagi_reference",
+        "transform_retained": true
+      },
+      {
+        "id": "p34_akagi_yaw",
+        "transform_retained": false
+      }
+    ],
+    "historical_only": true,
+    "visual_interpretation": "Unknown: horizon-level images do not show footprint",
+    "wheel_contact": "Unknown: no validated contact evidence"
+  },
+  "staged_or_launched": false,
+  "further_launch_authorized": false,
+  "scene_failures": [],
+  "image_count": 4,
+  "input_bytes_unchanged": true,
+  "collection_status": "Complete",
+  "accepted": false
+}

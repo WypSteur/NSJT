@@ -1,0 +1,34 @@
+{
+  "composition_sha256": "003d69074e21180c0b5b094c05287d8d48dbc2c9a20591837cfd67649c184da3",
+  "branches": [
+    {
+      "branch": "infrastructure",
+      "actual_added_faces": 12,
+      "mapped_topology_exact": true,
+      "field_collision_exact": true,
+      "maximum_composed_vs_branch_vertex_delta_m": 0.0,
+      "retained_collision_field_differences_against_base": null
+    },
+    {
+      "branch": "adaptive",
+      "actual_added_faces": 2421,
+      "mapped_topology_exact": true,
+      "field_collision_exact": true,
+      "maximum_composed_vs_branch_vertex_delta_m": 0.0,
+      "retained_collision_field_differences_against_base": null
+    },
+    {
+      "branch": "lower_interfaces",
+      "actual_added_faces": 33,
+      "mapped_topology_exact": true,
+      "field_collision_exact": true,
+      "maximum_composed_vs_branch_vertex_delta_m": 0.0,
+      "retained_collision_field_differences_against_base": null
+    }
+  ],
+  "actual_adaptive_ordinary_facets": 2299,
+  "actual_composed_adaptive_gradient_max": 1.0000000000012381,
+  "actual_composed_adaptive_gradient_failures": 0,
+  "all_old_XY_exact": true,
+  "whole_world_qualified": false
+}

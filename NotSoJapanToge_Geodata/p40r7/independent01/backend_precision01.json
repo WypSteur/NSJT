@@ -1,0 +1,118 @@
+{
+  "schema": "nsjt-p40r7-independent-backend-precision-review/1",
+  "reviewed_local_code": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40_build.py": "913b4a55981cb735af0c0b18135cd438062ab97c53b25c46eac128765799de89",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40_road_visual.py": "4e5eae597418d181087e4f1759551a765bfbf889cd639fc1369d1fe2a5a48d50",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p30_backend.py": "3fd00c59aac425a1b79e4188281b3b7ad1e6a0d1d1c6fded2a15a0405f2ada48",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_build.py": "aa9d442fd8bbc200092e9161d2d2fd647644b4c9e154ccc04ca376018b37c579",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p33_verify.py": "5009869312936609634028ef1c7f7449ee90a20f0cc9721b67e91e68eab64d58"
+  },
+  "actual_pipeline": "Compiler.triangles compacts used vertices separately per owner/material/collision partition; terrain_dae subtracts used-vertex mean; textured_dae calls dae_mesh; positions are .17g XML float_array with accessor param type=float; scene origin is JSON float64 text.",
+  "actual_backend_minimum_twice_area_m2": 1e-10,
+  "rows": [
+    {
+      "scope": "joint05",
+      "geometry_sha256": "7cfc5d1d5e1fc5ca41ff50db52caa932e4603de761b1e9ecd31c56f5e8027eca",
+      "face_count": 36,
+      "used_vertices": 30,
+      "owner_ids": [
+        280
+      ],
+      "origin_world": [
+        -7676.1536099953955,
+        2197.4161627461967,
+        675.4918244198141
+      ],
+      "local_axis_bounds": [
+        [
+          -3.846487730484114,
+          -5.416162746196733,
+          -7.441981426836719e-05
+        ],
+        [
+          4.214372313519561,
+          8.276362653803062,
+          0.00017558018589625135
+        ]
+      ],
+      "float32_ULP_at_maximum_axis_magnitude_m": [
+        4.76837158203125e-07,
+        9.5367431640625e-07,
+        1.4551915228366852e-11
+      ],
+      "float64_minimum_twice_area_m2": 7.857529264533342e-11,
+      "float64_faces_below_actual_backend_1e_10_threshold": 1,
+      "float32_local_collapsed_faces": 0,
+      "float32_local_minimum_twice_area_m2": 7.539456999873007e-11,
+      "maximum_local_position_quantization_error_m": 2.723306784343212e-07,
+      "maximum_origin_quantization_error_m": 0.00022105175291311545,
+      "maximum_local_plus_origin_quantization_error_m": 0.0002212095953162315,
+      "backend_serializer": {
+        "accepted": false,
+        "reason": "Degenerate output mesh"
+      },
+      "collapsed_original_face_ids": []
+    },
+    {
+      "scope": "joint12_raw",
+      "geometry_sha256": "097a7ba8eeb663d6b44cecd522012b5474eaf956d3ca44274adda2f03748b34c",
+      "face_count": 239,
+      "used_vertices": 243,
+      "owner_ids": [
+        280
+      ],
+      "origin_world": [
+        -7680.71189920351,
+        2176.2421499563325,
+        675.4879173130045
+      ],
+      "local_axis_bounds": [
+        [
+          -9.463067296489498,
+          -21.647099914438513,
+          -0.012705485512583437
+        ],
+        [
+          9.136151029922075,
+          48.93716694366731,
+          0.004082686995502627
+        ]
+      ],
+      "float32_ULP_at_maximum_axis_magnitude_m": [
+        9.5367431640625e-07,
+        3.814697265625e-06,
+        9.313225746154785e-10
+      ],
+      "float64_minimum_twice_area_m2": 1.9133702706197936e-11,
+      "float64_faces_below_actual_backend_1e_10_threshold": 2,
+      "float32_local_collapsed_faces": 0,
+      "float32_local_minimum_twice_area_m2": 4.78537209858132e-11,
+      "maximum_local_position_quantization_error_m": 1.904507727138054e-06,
+      "maximum_origin_quantization_error_m": 4.04411592308008e-05,
+      "maximum_local_plus_origin_quantization_error_m": 4.2163771508162636e-05,
+      "backend_serializer": {
+        "accepted": false,
+        "reason": "Degenerate output mesh"
+      },
+      "collapsed_original_face_ids": []
+    }
+  ],
+  "native_precision": "Unknown: no native launch/probe authorized. Float32 is explicit conditional importer/world-transform stress, not measured BeamNG storage equivalence. COLLADA DOM can store floats as doubles; float_array name alone does not establish32bit import.",
+  "primary_sources": [
+    {
+      "url": "https://wikis.khronos.org/collada/DOM_guide%3A_Creating_documents",
+      "finding": "Official DOM guide says Collada float list implementation uses C++ doubles."
+    },
+    {
+      "url": "https://4-0.reference.torque3d.org/coding/file/colladaappmesh_8h/",
+      "finding": "Public Torque ColladaAppMesh stores Point3F dataVertex and Vector<Point3F> points; analogous importer evidence, not proof of installed closed BeamNG fork."
+    }
+  ],
+  "required_checks": [
+    "Run actual serializer after exact compact/material/collision partitioning",
+    "Stress parsed local XML positions as float32 and reject zero/reversed/duplicate facets",
+    "Check shared seams across independently recentered partitions plus quantized scene origins; never infer shared precision from wholemesh cast",
+    "Keep finite protected-source/road, root function and physical-clearance checks separate from geometric serialization",
+    "Use local strip reconstruction at representable scale rather than repeatedly exporting micrometre cells"
+  ]
+}

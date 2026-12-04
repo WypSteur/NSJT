@@ -1,0 +1,110 @@
+{
+  "schema": "nsjt-p40r3-independent-layer-qualification/1",
+  "reviewed_input": "p40r2/layered_ownership03",
+  "input_and_evidence_sha256": {
+    "D:\\NotSoJapanToge_Geodata\\p40r2\\layered_ownership03\\unified_geometry.npz": "2e50a49ddc81be72edce51aaed6d7acbc014cb520ff45f6f425422cf6831dcd3",
+    "D:\\NotSoJapanToge_Geodata\\p40r2\\layered_ownership03\\layer_junctions.json": "c1cabd3ab57abb88d2e4f9b7df4ec82e025cd3cc2c27e405cb8f430bf60c61f4",
+    "D:\\NotSoJapanToge_Geodata\\p40\\context01\\boundaries.npz": "ec27b68dbf60285169164f6fc18775b3748931f6e88b3e67e880438f79d708a0",
+    "D:\\NotSoJapanToge_Geodata\\p40\\context01\\source_boundary_ledger.json": "4e6904a70822c199beeec4ac516e7d5ee944599a8314eb8480f394e8249aac2b",
+    "D:\\NotSoJapanToge_Geodata\\p40r2\\historical_samples01\\before_after.json": "1ac05068a67a8a125b6767b89325eeb73200eae2e842507b99146214bc7cd530",
+    "D:\\NotSoJapanToge_Geodata\\p40r3\\independent_layers01\\code_review01.json": "b396ce0c9cbe25fca60efd26121b3004cc035cdd6c5814096b09091615ac3ba8",
+    "D:\\NotSoJapanToge_Geodata\\p40r3\\independent_layers01\\review.json": "93f4f9b3d13dadcf263718dbe1362a4df42d18414ffff9253eb4f64c398ba70f",
+    "D:\\NotSoJapanToge_Geodata\\p40r3\\independent_layers01\\review_distances.json": "e4bd46dfdbc9662a9f80dbaf25798d18f63a6819a1c873617926b3c363542516",
+    "D:\\NotSoJapanToge_Geodata\\p40r3\\independent_layers01\\source_wall_edges.json": "a828ce236554e9079c356104a09a6df4dd0ca621dcd7dcfe218a3abc08a77b9c",
+    "D:\\NotSoJapanToge_Geodata\\p40r3\\independent_layers01\\source_wall_review.json": "3fa24cfbe2dd485cf247863bc7653addec70386e8c4cad4d3c5ca70ca3770b42",
+    "D:\\NotSoJapanToge_Geodata\\p40r3\\independent_layers01\\review_distances.py": "662b25eefb10e2ca4aa3a7a30b3597ec56a2f5c8d70257e1242ce0ba8d37d2af",
+    "D:\\NotSoJapanToge_Geodata\\p40r3\\independent_layers01\\review_layers.py": "ba63fe8715487b2f7e790083f6650a2c8c7b4fc325dd831097466dc30800d664",
+    "D:\\NotSoJapanToge_Geodata\\p40r3\\independent_layers01\\review_walls.py": "9da16387a3e2e3be1c54097e4e98a6d276ba48b4e904e51a9d9af36b95dd4d09",
+    "D:\\NotSoJapanToge_Geodata\\p40r3\\independent_layers01\\review_wall_edges.py": "c37f03bf4b236dcf6fb62ee33e2fec1ab5348de6ea3b87e6e3ba3e73c6467600"
+  },
+  "gates": {
+    "indexed_junction_edge_gap": {
+      "status": "Verified by independent finite geometry",
+      "count": 197,
+      "three_face_junctions": 196,
+      "four_face_junctions": 1,
+      "facts": [
+        "All 197 indexed junctions share exact generated vertex IDs and 3D edges.",
+        "196 are one-sided regional terminations into two opposite coplanar collar halves.",
+        "One four-face junction is a true X intersection of two continuous sheets and requires ownership correction.",
+        "No gap at these edges; this does not certify the other 30,516 free edges."
+      ],
+      "source_ownership": "Unknown pending actual source-region contracts",
+      "vehicle_clearance": "Unknown pending final geometry",
+      "unrestricted_nonmanifold_waiver": false
+    },
+    "four_face_ownership": {
+      "status": "Blocked: mandatory generated-only local correction",
+      "index": 73,
+      "edge": [
+        80105,
+        80110
+      ],
+      "edge_length_m": 4.6804428606556857e-05,
+      "regional_side_cosine": -0.9999999999999998,
+      "angle_degrees": 56.746000249402705,
+      "below_collar_generated_face": 141624,
+      "below_collar_face_area_m2": 1.431149366668226e-09,
+      "maximum_below_collar_plane_m": 5.11402727e-05,
+      "above_collar_generated_face": 141625,
+      "recommended_correction": "Trim only the finite generated below-collar face and requalify actual edge closure, area and source clearance. Preserve collar/source geometry; no blanket nonmanifold waiver."
+    },
+    "unstable_contact_pairs": {
+      "status": "Verified numerically disjoint within measured 10.42 nm contact band",
+      "count": 41,
+      "zero_tolerance_sat_contacts": 0,
+      "finite_minimum_distance_range_m": [
+        8.931651552697544e-10,
+        1.0419090642704643e-08
+      ],
+      "independent_methods": [
+        "Dominant-axis finite barycentric edge-plane query",
+        "Vertex-face and edge-segment minimum distance",
+        "Recentered triangle SAT at tolerance zero"
+      ],
+      "limits": [
+        "Two tolerance-qualified boundary witnesses are not exact intersections.",
+        "No automatic vertex weld or geometry edit.",
+        "Requalify actual serialized output and full road/source clearance after composition."
+      ]
+    },
+    "historical_source_walls": {
+      "status": "Observed finite original vertical sheets account for historical 25 m and 3.329753 m scalar branch differences",
+      "sample_ids": [
+        "p40r_boundary_sample_15",
+        "p40r_boundary_sample_3",
+        "p40r_boundary_sample_1822"
+      ],
+      "source_facet_ids": [
+        44439,
+        44440,
+        45851,
+        45852,
+        45853,
+        45854
+      ],
+      "exact_adjacency": [
+        "43757 upper mountain05 edge -> 44440 wall -> 44439 wall -> 44741 lower floor",
+        "45851-45854 walls -> 45667/45669 lower floors"
+      ],
+      "limits": [
+        "45851/45853 upper edges lack exact two-vertex neighbors; partial-edge coverage or source-authored boundary disposition still needed.",
+        "80-108 mm offset-sampling distance is not a seam-gap measurement.",
+        "Generated actual boundary ownership remains mandatory."
+      ]
+    }
+  },
+  "proposed_regressions": [
+    "Reject scalar-height comparison between separate branches as a required seam without actual 3D connected ownership.",
+    "Classify finite zero-XY-area original walls with dominant-axis 3D triangle tests.",
+    "Qualify each T junction only with its exact shared edge and two opposite continuous collar halves; reject same-side overlap.",
+    "Four-face junction requires finite surface-interior and ownership checks, not an incidence waiver.",
+    "Numerical contacts require quantified metric separation and no interior witness; reject a test pair moved 1 mm into a facet interior.",
+    "Attachment ledger: source consumer/facet/edge, generated facet, role, collision policy, road clearance and finite edge-length coverage.",
+    "Ordinary terrain 45 degree slope and accuracy screens unchanged; cliff role supported by actual source walls before construction.",
+    "Actual four-face junction 73 must not pass unchanged merely because its contact is indexed."
+  ],
+  "native_acceptance": "Unknown",
+  "source_modified": false,
+  "project_code_modified": false
+}

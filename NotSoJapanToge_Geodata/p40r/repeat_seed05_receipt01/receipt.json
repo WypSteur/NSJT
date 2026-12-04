@@ -1,0 +1,74 @@
+{
+  "checks": [
+    {
+      "bytes": 16206994,
+      "expected_sha256": "458339bebeab400f88e5c05698d5d3ffca166a00f1a4d725b3d1629d5159bda2",
+      "file": "regional_geometry.npz",
+      "identical": true,
+      "repeat_sha256": "458339bebeab400f88e5c05698d5d3ffca166a00f1a4d725b3d1629d5159bda2"
+    },
+    {
+      "bytes": 2056,
+      "expected_sha256": "b9852c2f7e2609d661d4ee95cbe1e386260db83082497ed97306c13b0aa9fee9",
+      "file": "mapping.npz",
+      "identical": true,
+      "repeat_sha256": "b9852c2f7e2609d661d4ee95cbe1e386260db83082497ed97306c13b0aa9fee9"
+    },
+    {
+      "bytes": 158473,
+      "expected_sha256": "454afebf2e9cdecd4e05ceb5e64bd7559607ad09643ee7c13759fd67224f3e7f",
+      "file": "manifest.json",
+      "identical": true,
+      "repeat_sha256": "454afebf2e9cdecd4e05ceb5e64bd7559607ad09643ee7c13759fd67224f3e7f"
+    },
+    {
+      "bytes": 709600,
+      "expected_sha256": "509f4364cfcf69077b1a47aac4f447babc999e65206be5a34e269d276b2d8b63",
+      "file": "domain.geojson",
+      "identical": true,
+      "repeat_sha256": "509f4364cfcf69077b1a47aac4f447babc999e65206be5a34e269d276b2d8b63"
+    },
+    {
+      "bytes": 657437,
+      "expected_sha256": "d7e75ae99b5f61c44103dab3efb04b78f4059e382af38da2182e52b6752884e8",
+      "file": "exclusions.geojson",
+      "identical": true,
+      "repeat_sha256": "d7e75ae99b5f61c44103dab3efb04b78f4059e382af38da2182e52b6752884e8"
+    },
+    {
+      "bytes": 188175,
+      "expected_sha256": "9a999d552ffbf918c1e14dccb34a8c86ec83946f8f93e96f2bdf18d6e846f591",
+      "file": "active_constraints.npz",
+      "identical": true,
+      "repeat_sha256": "9a999d552ffbf918c1e14dccb34a8c86ec83946f8f93e96f2bdf18d6e846f591"
+    },
+    {
+      "bytes": 3159,
+      "expected_sha256": "4ea009529ee5c02ae565400596af82c2050cd45013e7ce92293a9fb7c81be045",
+      "file": "multisurface_seed_conflicts.json",
+      "identical": true,
+      "repeat_sha256": "4ea009529ee5c02ae565400596af82c2050cd45013e7ce92293a9fb7c81be045"
+    },
+    {
+      "bytes": 1719675,
+      "expected_sha256": "da98b3547f1998c553b3898a8e83f11abd9933bf9b95f6361861559d44e0afa1",
+      "file": "source_boundary_query_ambiguities.json",
+      "identical": true,
+      "repeat_sha256": "da98b3547f1998c553b3898a8e83f11abd9933bf9b95f6361861559d44e0afa1"
+    }
+  ],
+  "duplicate_geometry_tree_written": false,
+  "failure": null,
+  "full_numerical_reconstruction": true,
+  "generator_sha256": "114ea8edca0ee98a6e076379e333c258243895797ed57eb362943320c6cd4130",
+  "measured_repeat_duration": [
+    {
+      "elapsed_seconds": 540.0288818,
+      "meaning": "Observed offline build time, excluded from deterministic geometry manifest"
+    }
+  ],
+  "reference": "D:\\NotSoJapanToge_Geodata\\p40r\\terrain_seed05",
+  "reference_manifest_sha256": "454afebf2e9cdecd4e05ceb5e64bd7559607ad09643ee7c13759fd67224f3e7f",
+  "schema": "nsjt-p40r-full-repeat-hash-sink/1",
+  "status": "Failed"
+}

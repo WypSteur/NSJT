@@ -1,0 +1,61 @@
+{
+  "code_sha256": "80ceb1b51e3986e9a6e16453d9d4210446b37ea3cc8510e1a9a41d45a5b552f0",
+  "rows": [
+    {
+      "labels": [
+        "uniqueA",
+        "uniqueB"
+      ],
+      "reason": "Another branch edit moves independently constructed geometry: uniqueA",
+      "rejected": true
+    },
+    {
+      "labels": [
+        "duplicate",
+        "duplicate"
+      ],
+      "original_independent_face_xyz": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rejected": false,
+      "result_new_face_xyz": [
+        [
+          0.0,
+          0.0,
+          0.1
+        ],
+        [
+          1.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "output_parent_triangle": [
+        0
+      ],
+      "rejected": false,
+      "retained_parent_triangle_edit": 999
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "schema": "nsjt-p31s-crossing-coordinator-review-1",
+  "verdict": "Passed bounded native loading/registration and human-observed continuous crossing",
+  "reviewed_at_utc": "2026-11-20T09:44:44.703793+00:00",
+  "checks": {
+    "exit0": true,
+    "clean_collection": true,
+    "single_mission": true,
+    "protocol_start_final": true,
+    "no_scene_import_failures": true,
+    "no_cache_write_failure": true,
+    "exact_active_package_only": true,
+    "package_and_helper_hashes_verified": true,
+    "source13_retention25511_reported_verified": true,
+    "protected_contents_verified": true,
+    "both_starts_consumed": true,
+    "stock_config_matches": true
+  },
+  "human": {
+    "status": "Human observed",
+    "question": "Continuous Akina-to-Akagi traversal using specified stock car, no F7/teleport; visible road, supported joints, steering/braking normal?",
+    "answer": "Traversée complète, route visible et conduite normale",
+    "scope": "Bounded user confirmation; no telemetry-derived tire/friction equivalence or full-stage visual acceptance"
+  },
+  "session": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_crossing01",
+  "frozen_evidence_pins": [
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_crossing01\\closure.local.json",
+      "sha256": "098d9531dd7c89a0064a8746c13b85f7439c0b61ba5fccf56c5bfd369cc7980d"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_crossing01\\integrity_closure.local.json",
+      "sha256": "2fda4152a8069960249aaae76e7038307d779919792dee76a5a85699b7076c99"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_crossing01\\observations.local.json",
+      "sha256": "540b84586eb5500ae9fe89fd320ad58e1e3b8da60953bab930e60250e67f8449"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_crossing01\\protected_after.local.json",
+      "sha256": "3b025635e5f9b6ecc1978f5b047b944137a4961c1e08636595fa81f5c867c16b"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_crossing01\\protected_before.local.json",
+      "sha256": "39230120f0ebb5b898a7acca1ae9246a22526ed3225d17d6af170543ce919005"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_crossing01\\runtime\\beamng.log",
+      "sha256": "cc96972117e26e809f0fe44072103b162730f702eba0b1c6d9d8b90e4dd89317"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_crossing01\\screenshots.local.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_crossing01\\staging.local.json",
+      "sha256": "76df933fc7971a0274c100eb9c7b14b3798fa9fa63393d69ec99a1576ad85d78"
+    }
+  ],
+  "level_load_seconds_reported": 33.094,
+  "process_memory": {
+    "Status": "Observed process samples",
+    "Scope": "Whole process sampled about once per second; no stage boundary, VRAM or frame-time measurement",
+    "SampleCount": 281,
+    "MaxWorkingSetBytes": 4149694464,
+    "MaxPrivateMemoryBytes": 6478249984,
+    "ReadErrors": []
+  },
+  "screenshots": [],
+  "native_error_lines": 263,
+  "shutdown_allocator_lines": 263,
+  "other_error_lines": [],
+  "render_state_discrepancy": {
+    "status": "Unresolved diagnostic inconsistency; human reports visible road",
+    "observations": [
+      {
+        "label": "start",
+        "objects": {
+          "p30_conn_5e0e1e56d7608c906504_deck": {
+            "bounds": {
+              "max": [
+                6752.7680664062,
+                2552.8564453125,
+                668.02917480469
+              ],
+              "min": [
+                2073.919921875,
+                1970.3900146484,
+                469.60260009766
+              ]
+            },
+            "collisionType": "Visible Mesh Final",
+            "found": true,
+            "hidden": "0",
+            "isRenderEnabled": "false",
+            "position": [
+              2074.2900390625,
+              2126.0200195312,
+              668.01684570312
+            ],
+            "renderEnabledMethod": false,
+            "shapeName": "/levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/deck.dae"
+          },
+          "p30_conn_5e0e1e56d7608c906504_viaduct_support": {
+            "bounds": {
+              "max": [
+                6747.0190429688,
+                2551.7065429688,
+                667.63342285156
+              ],
+              "min": [
+                2093.8813476562,
+                1991.1307373047,
+                0
+              ]
+            },
+            "collisionType": "None",
+            "found": true,
+            "hidden": "0",
+            "isRenderEnabled": "false",
+            "position": [
+              2074.2900390625,
+              2126.0200195312,
+              668.01684570312
+            ],
+            "renderEnabledMethod": false,
+            "shapeName": "/levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/viaduct_support.dae"
+          }
+        }
+      },
+      {
+        "label": "final",
+        "objects": {
+          "p30_conn_5e0e1e56d7608c906504_deck": {
+            "bounds": {
+              "max": [
+                6752.7680664062,
+                2552.8564453125,
+                668.02917480469
+              ],
+              "min": [
+                2073.919921875,
+                1970.3900146484,
+                469.60260009766
+              ]
+            },
+            "collisionType": "Visible Mesh Final",
+            "found": true,
+            "hidden": "0",
+            "isRenderEnabled": "false",
+            "position": [
+              2074.2900390625,
+              2126.0200195312,
+              668.01684570312
+            ],
+            "renderEnabledMethod": false,
+            "shapeName": "/levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/deck.dae"
+          },
+          "p30_conn_5e0e1e56d7608c906504_viaduct_support": {
+            "bounds": {
+              "max": [
+                6747.0190429688,
+                2551.7065429688,
+                667.63342285156
+              ],
+              "min": [
+                2093.8813476562,
+                1991.1307373047,
+                0
+              ]
+            },
+            "collisionType": "None",
+            "found": true,
+            "hidden": "0",
+            "isRenderEnabled": "false",
+            "position": [
+              2074.2900390625,
+              2126.0200195312,
+              668.01684570312
+            ],
+            "renderEnabledMethod": false,
+            "shapeName": "/levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/viaduct_support.dae"
+          }
+        }
+      }
+    ]
+  },
+  "unknowns": [
+    "Exact numerical physics and friction",
+    "Effective renderer material draw binding beyond registered definitions",
+    "Cause/semantics of false renderEnabled readback despite human-visible road",
+    "Support-structure visual acceptance",
+    "Native shell-exclusion visual result without screenshots",
+    "VRAM/FPS/frame-time and controlled performance comparison",
+    "All barriers, unvisited routes, complete forest/material and optional source-gameplay acceptance"
+  ],
+  "further_start_authorized": false,
+  "raw_evidence_modified": false
+}

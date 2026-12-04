@@ -1,0 +1,15 @@
+test_environment_requires_closed_physical_geometry (test_p40r2_pipeline.PipelineGates.test_environment_requires_closed_physical_geometry) ... ok
+test_review_is_bound_to_actual_geometry_and_evidence (test_p40r2_pipeline.PipelineGates.test_review_is_bound_to_actual_geometry_and_evidence) ... ok
+test_changed_payload_is_versioned_without_changing_old_resource (test_p40r2_build.IncrementalRegistry.test_changed_payload_is_versioned_without_changing_old_resource) ... ok
+test_collision_semantics_are_not_deduplicated_by_bytes_alone (test_p40r2_build.IncrementalRegistry.test_collision_semantics_are_not_deduplicated_by_bytes_alone) ... ok
+test_exact_payload_and_semantics_reuse_preserves_source_aliases (test_p40r2_build.IncrementalRegistry.test_exact_payload_and_semantics_reuse_preserves_source_aliases) ... ok
+test_inherited_far_visual_only_mask_is_not_a_source_collision_override (test_p40r2_build.IncrementalRegistry.test_inherited_far_visual_only_mask_is_not_a_source_collision_override) ... ok
+test_source_owned_collision_patch_keeps_render_faces (test_p40r2_build.IncrementalRegistry.test_source_owned_collision_patch_keeps_render_faces) ... ok
+test_explicit_unknown_is_not_native_ready (test_p40r2_verify.Readiness.test_explicit_unknown_is_not_native_ready) ... ok
+test_passed_offline_still_does_not_authorize_native_actions (test_p40r2_verify.Readiness.test_passed_offline_still_does_not_authorize_native_actions) ... ok
+test_test_success_cannot_replace_missing_geometry_gate (test_p40r2_verify.Readiness.test_test_success_cannot_replace_missing_geometry_gate) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.013s
+
+OK

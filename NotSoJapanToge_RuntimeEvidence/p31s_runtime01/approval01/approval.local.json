@@ -1,0 +1,29 @@
+{
+  "schema": "nsjt-p31s-approval-1",
+  "approved": true,
+  "phases": [
+    "Bootstrap",
+    "Crossing"
+  ],
+  "profile": "D:\\NotSoJapanToge_Runtime\\connector01",
+  "package_sha256": "77fd6c91836803652e8bdb70140bb14896c12e0c1f79af3785c39beeac1d5de3",
+  "diagnostic_sha256": "dccd7c5ab705f09f8236b489ba1d71926e7a594820c81f5526cb6cec08042958",
+  "diagnostic_placement_scope": [],
+  "continuous_crossing_without_teleport": true,
+  "protected_snapshot_sha256": "84e0b2627007a3ca816485d5c17023fde6b9d04d4fcbcbc5ef9677954b57a511",
+  "version": "0.40.6.0.312033",
+  "executable_sha256": "e3d05c05332676aa0b90c869b61002e9ab0aaee020a93611715ae7871a4c929a",
+  "archive_resolution_sha256": "fbe743ba8d996d1a3c618d033132176a7fd8b7b6a4119d2fa3b8d2bd1f6171f5",
+  "storage_policy": {
+    "system_reserve_bytes": 2147483648,
+    "cache_budget_bytes": 1073741824,
+    "evidence_budget_bytes": 268435456
+  },
+  "user_reply": "Approuver bootstrap + travers\u00e9e conditionnelle",
+  "approval_source": "Explicit user reply to P3_1S_RUNTIME_PROPOSAL.md approval question",
+  "recorded_at_utc": "2026-11-20T08:56:58.419576+00:00",
+  "reviewed_unapproved_plan_sha256": "c755691a99a469b5755ba3dd127b03d4c1264b0dfecf5d161aca6be2012b1398",
+  "proposal_sha256": "0647ba2cceeaeec3104a783a8b7d4253740afe188289a1ff84bd270fbeb471c3",
+  "conditional_crossing": "Approved in principle; remains disarmed until reviewed successful Bootstrap evidence",
+  "native_launch_operator": "Human outside Codex, non-elevated native PowerShell"
+}

@@ -1,0 +1,81 @@
+{
+  "verdict": "Passed",
+  "scope": "Bounded read-only Forest basis witness preparation only; no integrated driving acceptance or launch authorization",
+  "code": [
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r_runtime.py",
+      "sha256": "b01cd5b74c5ebcf157b120fdd70eb0af066aa85bd9a0d842279b59807fc5a56b"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r_native.ps1",
+      "sha256": "b0daacd64ecee0f40154868b347708cd8ad4b3ae207641d9639eaebb4fb89f8f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r_forest.py",
+      "sha256": "2508323d29d048371d552b8ac87e6818ac976b27bfc53346355bce908c9a7dff"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r_forest_logger.lua",
+      "sha256": "b9f430bcecce7a0134378f77e179c3fb343695f1f7beadae38a824a0a469926b"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p35r_runtime.py",
+      "sha256": "f9fdcb73b97cae8a74894d08da10dcc0340f053f055aa14d3dc080335ab7e0cf"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p35r_forest.py",
+      "sha256": "675bda22d5d3b2e224049ecfe6ffba3fb4c857f89661266f922fc922f217b5b5"
+    }
+  ],
+  "package_sha256": "8a175a97c226eedc30cd1a301ddac22334ab83556458c2fab51c2f15a2ec6e9c",
+  "manifest_sha256": "6368ce1c2bb446cd002a176ef74d26e42b4d9b9fd9fcb52c5ad41233587047ac",
+  "witnesses": 6,
+  "forest_items": 18,
+  "complete_package_members": 65,
+  "source_payloads_unchanged": true,
+  "diagnostic_pad_bounds_m": [
+    [
+      9994.0,
+      -10006.0,
+      99.0
+    ],
+    [
+      10006.0,
+      -9994.0,
+      100.0
+    ]
+  ],
+  "spawn_position_m": [
+    10000,
+    -10000,
+    100.2
+  ],
+  "diagnostic_pad_dimension_m": [
+    12,
+    12,
+    1
+  ],
+  "pad_is_source_stage_geometry": false,
+  "forest_native_convention": "Unknown pending approved native readback",
+  "reviewed_safeguards": [
+    "explicit one-start budget",
+    "consumed session rejection",
+    "reviewed bootstrap gate",
+    "fresh isolated D profile",
+    "C/D capacity reserves",
+    "source/accepted/frozen evidence integrity",
+    "exact executable/working-directory/argv",
+    "protected-state comparison",
+    "single generated witness ZIP",
+    "native exit retained independently of collector",
+    "STOP/incomplete/extra/mismatched/NaN observations reject",
+    "no retries or automatic phase transition"
+  ],
+  "automated_results": {
+    "test_p35r_native.py": 11,
+    "test_p35r_forest.py": 10,
+    "test_p35r_runtime.py": 7
+  },
+  "files_or_profiles_staged": false,
+  "game_started": false
+}

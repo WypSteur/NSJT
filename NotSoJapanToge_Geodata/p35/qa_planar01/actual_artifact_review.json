@@ -1,0 +1,87 @@
+{
+  "schema": "nsjt-p35-independent-planar-qa/1",
+  "geometry_verdict": "Passed within bounds-derived offline finite-plane scope",
+  "active_adoption": "Blocked pending approval and native behavior evidence",
+  "checks": [
+    {
+      "stage": "akagi",
+      "independent_corner_deviation_m": 9.094947017729282e-13,
+      "area_m2": 12845052.172173588,
+      "source_altitude_m": -155.0,
+      "world_altitude_m": 533.008350025001,
+      "source_grid_samples": 256,
+      "bounds_derived_intervals": 256,
+      "source_basis_exact": [
+        [
+          0.999999881,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.999999821,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.999999881
+        ]
+      ],
+      "serialized_triangle_count": 2,
+      "boundary_edges": 4,
+      "upward_normals": true,
+      "unverified": [
+        "Native rendered/collision domain",
+        "Terrain shader/projection/tiling",
+        "Contact/groundmodel equivalence",
+        "Terrain query API equivalence"
+      ]
+    },
+    {
+      "stage": "akina",
+      "independent_corner_deviation_m": 2.033691978340166e-12,
+      "area_m2": 12845052.172173582,
+      "source_altitude_m": 0.0,
+      "world_altitude_m": 0.0,
+      "source_grid_samples": 256,
+      "bounds_derived_intervals": 256,
+      "source_basis_exact": [
+        [
+          0.999999881,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.999999821,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.999999881
+        ]
+      ],
+      "serialized_triangle_count": 2,
+      "boundary_edges": 4,
+      "upward_normals": true,
+      "unverified": [
+        "Native rendered/collision domain",
+        "Terrain shader/projection/tiling",
+        "Contact/groundmodel equivalence",
+        "Terrain query API equivalence"
+      ]
+    }
+  ],
+  "input_pins_verified": 6,
+  "candidate_files_unchanged": 8,
+  "registry_prior_resources_unchanged": 1975,
+  "native_run": false,
+  "new_source_or_profile_changes": false,
+  "limits": [
+    "Native getWorldBox establishes extent bounds, not the actual rendered or collision finite-domain footprint",
+    "Two open surface triangles are not proven native TerrainBlock collision behavior",
+    "Role audit findings do not authorize omission or substitution"
+  ]
+}

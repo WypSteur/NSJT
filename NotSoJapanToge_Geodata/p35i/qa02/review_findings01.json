@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-27",
+  "status": "Pending final code freeze",
+  "package_qa": "package_review_v2.json",
+  "package_sha256": "978115181dff3dc3ce8587fab612113d4641341f30e19b1028a6dc1c8e1b9660",
+  "findings": [
+    {
+      "id": "QA-01",
+      "disposition": "Implementation corrected; final tests pending",
+      "issue": "Literal main.level.json requirement rejected accepted folder-based convention"
+    },
+    {
+      "id": "QA-02",
+      "disposition": "Per-view FOV and stable-frame constraints added; final tests pending",
+      "issue": "Whole-plane image could be cropped by inherited FOV"
+    },
+    {
+      "id": "QA-03",
+      "disposition": "Native start guard added; final tests pending",
+      "issue": "Stock vehicle configuration checked only after traversal"
+    },
+    {
+      "id": "QA-04",
+      "disposition": "Mandatory-ray failure added; final tests pending",
+      "issue": "Invalid mandatory ray only reported Unknown"
+    },
+    {
+      "id": "QA-05",
+      "disposition": "Root notified; final artifact guard review pending",
+      "issue": "QA record not machine-bound to final package and contract"
+    }
+  ],
+  "native_scope": "No staging, launch or profile creation performed"
+}

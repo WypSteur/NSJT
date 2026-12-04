@@ -1,0 +1,204 @@
+{
+  "files_unchanged_during_tests": true,
+  "input_artifacts": {
+    "D:\\NotSoJapanToge_Geodata\\p40r2\\composition02\\geometry.npz": "bc35f611f646aa083d793aa73e128e1414b83b50954056007b7b8756fc059148",
+    "D:\\NotSoJapanToge_Geodata\\p40r2\\numerical_lane_snap01\\geometry.npz": "615da27db1037886088bd8454d88ae0b13c3ef97d51d4d098caaad4cf832ca7d",
+    "D:\\NotSoJapanToge_Geodata\\p40r2\\numerical_lane_snap01\\report.json": "8af415167190018ef45e94c449ff1361827cf9ca6a8752802c7aa995311a0ab9",
+    "D:\\NotSoJapanToge_Geodata\\p40r2\\source_band01\\geometry.npz": "e449f2afb8bdb1012e9547a90f73da5e7b8d9eaf345753e0ebbf87b91afaacc4",
+    "D:\\NotSoJapanToge_Geodata\\p40r2\\source_band01\\report.json": "32ebc54f825cfeb36efd537431ad38089da095b2be27cb88faaddd63baef34d5"
+  },
+  "new_behavioral_checks": {
+    "allowed_mask_moves_only_selected_vertex": true,
+    "bad_allowed_mask_length_rejected": true,
+    "farNone_mask_not_source_override": [
+      false,
+      false,
+      false,
+      true
+    ]
+  },
+  "numerical_snap_actual_review": {
+    "actual_maximum_XY_displacement_m": 6.980278881278501e-08,
+    "actual_moved_vertices": 11952,
+    "actual_ordinary_lane_overlap_m2": 1.3804578466507847e-07,
+    "all_Z_unchanged": true,
+    "all_other_role_vertices_exact": true,
+    "input_hash_matches_composition02": true,
+    "interpretation": "Residual is explicitly nonzero. Minor span is a bounded double-precision polygon-strip measurement, not a native contact assertion or blanket tolerance for physical intrusions; complete road/source ownership gate remains separate.",
+    "maximum_minimum_rotated_rectangle_minor_span_m": 3.0169790973457344e-08,
+    "only_ordinary_only_vertices_move": true,
+    "positive_area_facet_pieces": 3833,
+    "residual_witnesses": [
+      {
+        "area_m2": 1.9329581431182483e-14,
+        "bounds_xy": [
+          -2682.936524232143,
+          1644.0036454712322,
+          -2682.766499435794,
+          1644.1261790698222
+        ],
+        "minimum_rotated_rectangle_minor_span_m": 2.820721426583734e-10
+      },
+      {
+        "area_m2": 2.311407438927476e-14,
+        "bounds_xy": [
+          -2680.5282573216205,
+          1645.7449101798084,
+          -2680.32494377317,
+          1645.892379856944
+        ],
+        "minimum_rotated_rectangle_minor_span_m": 2.0706789670743103e-10
+      },
+      {
+        "area_m2": 1.584435624277464e-14,
+        "bounds_xy": [
+          -2680.058132478007,
+          1646.0862011044926,
+          -2679.9187640466184,
+          1646.187936142115
+        ],
+        "minimum_rotated_rectangle_minor_span_m": 3.079082861874919e-10
+      },
+      {
+        "area_m2": 1.0394778105838077e-14,
+        "bounds_xy": [
+          -2679.9187640466184,
+          1646.1879361421147,
+          -2679.8273306114543,
+          1646.2546799798238
+        ],
+        "minimum_rotated_rectangle_minor_span_m": 4.3352403231275887e-10
+      },
+      {
+        "area_m2": 1.7247634470064288e-11,
+        "bounds_xy": [
+          -2678.7015669771854,
+          1647.076455790494,
+          -2678.4987007990303,
+          1647.224542398666
+        ],
+        "minimum_rotated_rectangle_minor_span_m": 6.206453835902348e-10
+      },
+      {
+        "area_m2": 4.008272107356075e-11,
+        "bounds_xy": [
+          -2669.6389942976693,
+          1653.825372296923,
+          -2668.838409505019,
+          1654.4318782065536
+        ],
+        "minimum_rotated_rectangle_minor_span_m": 5.206261394677968e-11
+      },
+      {
+        "area_m2": 1.0339757656912846e-25,
+        "bounds_xy": [
+          -2683.651870990704,
+          1650.8913853872637,
+          -2683.651870990703,
+          1650.8913853872643
+        ],
+        "minimum_rotated_rectangle_minor_span_m": 2.2737367544323206e-13
+      },
+      {
+        "area_m2": 1.4475660719677984e-24,
+        "bounds_xy": [
+          -2682.0435956921638,
+          1652.0653811893064,
+          -2682.043595692151,
+          1652.0653811893158
+        ],
+        "minimum_rotated_rectangle_minor_span_m": 4.2253664438409777e-10
+      },
+      {
+        "area_m2": 2.5380839493759042e-17,
+        "bounds_xy": [
+          -2682.847733341386,
+          1651.4783832882001,
+          -2682.8473199543373,
+          1651.4786850491364
+        ],
+        "minimum_rotated_rectangle_minor_span_m": 4.3519535310352026e-10
+      },
+      {
+        "area_m2": 9.118423376605708e-14,
+        "bounds_xy": [
+          -2682.043595692151,
+          1652.0653811893155,
+          -2681.241530689786,
+          1652.6545785860958
+        ],
+        "minimum_rotated_rectangle_minor_span_m": 3.1389798519539225e-10
+      },
+      {
+        "area_m2": 9.460878256075254e-24,
+        "bounds_xy": [
+          -2680.43946568751,
+          1653.2437759829904,
+          -2680.439465687455,
+          1653.2437759830314
+        ],
+        "minimum_rotated_rectangle_minor_span_m": 6.85764433134083e-11
+      },
+      {
+        "area_m2": 1.0693638682890416e-11,
+        "bounds_xy": [
+          -2667.2405463135865,
+          1655.6496759178265,
+          -2667.0414856920233,
+          1655.802294170191
+        ],
+        "minimum_rotated_rectangle_minor_span_m": 1.6210658772496657e-10
+      }
+    ],
+    "triangles_roles_owners_parents_exact": true
+  },
+  "packaging_review": "Code checks all10Passedgates, exactpatchmanifest, actualgeometry/environment/registry/scene/toolchain pins and generatedpayloadhashes; no qualified package execution performed.",
+  "rejected_output_negatives": [
+    {
+      "operation": "environment_geometry_review",
+      "output_created": false,
+      "reason": "Required independently reviewed gates not Passed",
+      "rejected": true
+    },
+    {
+      "operation": "standalone_package",
+      "output_created": false,
+      "reason": "Required independently reviewed gates not Passed",
+      "rejected": true
+    }
+  ],
+  "reviewed_files": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_build.py": "08e8c9697d80e9f00f7ad7c066bf4579f43b1e09ca05544815e74778c5fa69df",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_harmonic.py": "5d645e53b04da37d940f2105dfeffef3374ef93b13c4571a55ed0756217f15f9",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_pipeline.py": "d2bd56d73934ab276c7d6779423de303cbc3ec93ff47fc4a4668e1cf9a51cc90",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_refine.py": "a32652dc9d7cb4d3adfc6d2cd81ca5a7dc342d6df9c6a7e29dda9d72e563bad5",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_surface.py": "b94f7acd9115f4106a252399ab3a7199879d6abd8ef4210e058827b40da82f02",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p40r2_verify.py": "90c387dd584df392abcc2c8c37db71ef69af8e4546f76ac5ec0c9ac602906e9c",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_build.py": "68f27a932e879f7d589cbba3674e4a1555148f00bdd3f3c61b2a734294a2e5ae",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_harmonic.py": "25ed3c349bdf8013c6195cf3b901160dcd02b58c0c1f60a7944efce33a64fd25",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_pipeline.py": "a98a02da4b376165e848d567e1be03273a6a2e5499aada131d85da40e1688857",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_refine.py": "e5dae7e8b013efbf28b74accad2a770cc12e3d2e5267f993b5cf2a49130378a9",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_surface.py": "533a990eade5d7ce0a7f8af1f17971e60bfba8b857d2f75bb09a0dfb41b3f59e",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r2_verify.py": "e386a4f136c919319a6897a7e0ee00c03dd0ae67c50e4dbeb109a267c86ea865"
+  },
+  "schema": "nsjt-p40r2-independent-root-code-review/2",
+  "source_band_actual_review": {
+    "XY_unchanged": true,
+    "actual_band_facets": 249861,
+    "actual_geometry_sha256": "e449f2afb8bdb1012e9547a90f73da5e7b8d9eaf345753e0ebbf87b91afaacc4",
+    "actual_maximum_generated_z_change_m": 39.03129732184857,
+    "actual_new_slope_violations_over45_degrees": 54742,
+    "all_vertices_on_other_roles_fixed": true,
+    "construction_gate": "Blocked",
+    "discrete_solver_residual_m": 1.8189894035458565e-12,
+    "fixed_control_conflicts": 1,
+    "only_ordinary_band_roles_changed": true,
+    "reported_slope_count_matches": true,
+    "triangles_unchanged": true,
+    "verdict": "Rejected diagnostic remainsBlocked; small algebraic residual does not override slope/control/source-clearance failures"
+  },
+  "source_mask_contract_review": "Builder now qualifies only disabled eligible collision chunks; inherited far-None masks need no invented sourceclaim. Pipeline carries hash-bound typed collision ledger only when an actual override exists. Final builder validates precise eligible-face coverage and verification tags; independent actualfacet proofs still required.",
+  "tests_run": 20,
+  "tests_successful": true,
+  "verdict": "Bounded code/tests/protected-snap review Passed; rejected source_band01 and unresolvedphysical/worldgeometry gatesremainBlocked. No runtimecandidate, stagingorlaunch authorization."
+}

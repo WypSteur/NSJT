@@ -1,0 +1,47 @@
+{
+  "diagnosis": "Finite authored/native-transformed geometry and physical castRayStatic disagree for two Akina outside probes. Native basis/positions are correct within captured precision. Distance-only hits cannot identify the source.",
+  "frozen_session_files_verified_unchanged": 22,
+  "input_hashes": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP35RIntegrated.lua": "e1b9b8bfc9f33f827b8355a60f077f05fbc75838bc94d5fe61a484e73683cb80",
+    "D:\\NotSoJapanToge_Geodata\\p35r\\integrated01\\diagnostic_contract.json": "6defe13efcdd07bbc6451a94530b13fd770c62b10c4ca618b086ac8caf0f1b69",
+    "D:\\NotSoJapanToge_Geodata\\p35r\\integrated01\\not_so_japan_toge.zip": "73e756d2a44d77745a150cc94b70bf42230dce06f4d5555413a33e6cdb7f3b0d",
+    "D:\\NotSoJapanToge_Geodata\\p35r\\integrated_stop_geometry01\\analyze.py": "ae442d3d6f0e3040a180b848fb6311e914c08e3fa9423f2556f16548d4486713",
+    "D:\\NotSoJapanToge_RuntimeEvidence\\p35ri_runtime01\\session_integrated01\\diagnostic_collection\\result.json": "113c6337986a6528c64910f4137420aa7fb184f4332476ac9aa8a28303548da7",
+    "D:\\NotSoJapanToge_RuntimeEvidence\\p35ri_runtime01\\session_integrated01\\exit.local.json": "d6c622288dedabe9df948a542c242e9f1a92c743db0157182cd1a8ed049738ef",
+    "D:\\NotSoJapanToge_RuntimeEvidence\\p35ri_runtime01\\session_integrated01\\runtime\\beamng.log": "37f96bd281666a5e62bfb325ce248e902d22ecd70923a82fc1e202dbe335062a",
+    "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\terrain.lua": "39361d636d7414a3181e881766ea65868447cccdbfe692740dae21b3dc9f7f90",
+    "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\rayCastTest.lua": "5ead1f9a42196ce1ef443bd3e7348c2562ae1563bc13a30aa7fe8414efc855fc",
+    "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\flowgraph\\nodes\\scene\\raycast.lua": "5eb89718b145b2c800ca36646c8c366428c970d79523db34288032120ad91786",
+    "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\mcp\\tools\\scene.lua": "c064aba56deb0b855a5e00d13e368ec3650df168d8a193ff0f8677c7935261ae",
+    "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\ge_utils.lua": "7f3612dd783c4c5e043ff9b9caa4c3125acda49cdc54ced4783370c1bcc014f3"
+  },
+  "model_matches_of_12": {
+    "identity_basis": 8,
+    "native_finite": 10,
+    "native_finite_plus_infinite_z0": 12,
+    "opposite_basis": 8,
+    "planes_bounds_only": 10
+  },
+  "native_exit": 0,
+  "no_staging_launch_or_frozen_mutation": true,
+  "observed_probes": 12,
+  "root_cause_status": "Unknown; infinite-zero-plane and Akina-specific expanded physics footprint are not distinguished by existing samples",
+  "scene_class_counts": {
+    "CloudLayer": 3,
+    "DecalRoad": 11,
+    "Forest": 1,
+    "ForestWindEmitter": 1,
+    "LevelInfo": 1,
+    "PointLight": 2,
+    "Precipitation": 1,
+    "SFXEmitter": 4,
+    "SFXSpace": 6,
+    "ScatterSky": 1,
+    "SimGroup": 22,
+    "SpawnSphere": 4,
+    "SpotLight": 16,
+    "TSStatic": 2367,
+    "TimeOfDay": 1
+  },
+  "schema": "nsjt-p35ri-stop-geometric-investigation/1"
+}

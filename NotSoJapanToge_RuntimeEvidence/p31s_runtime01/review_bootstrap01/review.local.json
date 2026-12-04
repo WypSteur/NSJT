@@ -1,0 +1,44 @@
+{
+  "verdict": "Passed Bootstrap only",
+  "bootstrap_review": {
+    "verified": true,
+    "log_sha256": "e2dd75958859e8bb4ed4496f4acd86d7d64186de76dbb5bc9987eacfadc7822f",
+    "protected_snapshot": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_bootstrap01\\protected_after.local.json",
+    "closure_sha256": "a1d50cbbd0190f8bfcbaf01b358c025fb8f12280b6592ebd46417b424f14c66a",
+    "integrity_sha256": "2fda4152a8069960249aaae76e7038307d779919792dee76a5a85699b7076c99",
+    "independent_qa": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p31s_qa01\\bootstrap_review.local.json",
+    "independent_qa_sha256": "80b8d4ba38d300492137eb589b85f79f078791221e7016301371b2971cf22782",
+    "reviewed_at_utc": "2026-11-20T09:03:31.100098+00:00"
+  },
+  "capacity": {
+    "passed": true,
+    "observed_free_bytes": {
+      "C:": 5888212992,
+      "D:": 69089292288
+    },
+    "required_free_bytes": {
+      "C:": 2147483648,
+      "D:": 1920263909
+    },
+    "deficits_bytes": {},
+    "package_already_staged": false,
+    "policy": {
+      "system_reserve_bytes": 2147483648,
+      "cache_budget_bytes": 1073741824,
+      "evidence_budget_bytes": 268435456
+    },
+    "policy_status": "Declared engineering headroom, not measured official minimum",
+    "staged_or_launched": false
+  },
+  "authorization": {
+    "Bootstrap": false,
+    "Crossing": true
+  },
+  "launch_budget": {
+    "Bootstrap": 0,
+    "Crossing": 1
+  },
+  "active_mods": [],
+  "crossing_staged_or_launched": false,
+  "connector_native_result": "Unknown"
+}

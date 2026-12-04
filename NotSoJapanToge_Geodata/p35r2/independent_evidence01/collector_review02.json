@@ -1,0 +1,619 @@
+{
+  "code_at_review": [
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r2_contract.py",
+      "sha256": "551d44deeb412cfcf79581b729df5bb56026bd46672778dbcdeeba5b003374f9"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r2_collect.py",
+      "sha256": "13a544e98b2677c66a2f466b9dfa5f2bd2aa11779f8f2a5d9aa4ef75d9be3883"
+    }
+  ],
+  "contract_sha256": "6431060389ce8ba49dbda87fb8d88070c3c8df8b408711e934319a6e1a5fc14f",
+  "independent_receipt_sha256": "f574940bd2f172af2fd0c89af7b87ad59ae026daf085f508efee3c6daad4a826",
+  "receipt_sha256": "a00805c49a0f3285ef28bc7b98dcdc65d43815226a4500f4eef9b6a4f6ab5d41",
+  "scope": "Independent offline mutation/CLI QA; synthetic traversal and images are NOT engine evidence",
+  "test_count": 102,
+  "tests": [
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_akina_inside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_akina_inside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_akina_inside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_akina_edge_inside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_akina_edge_inside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_akina_edge_inside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_akina_outside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_akina_outside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_akina_outside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_akina_rotated_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_akina_rotated_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_akina_rotated_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_akina_unrotated_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_akina_unrotated_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_akina_unrotated_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_akagi_inside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_akagi_inside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_akagi_inside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_akagi_edge_inside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_akagi_edge_inside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_akagi_edge_inside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_akagi_outside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_akagi_outside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_akagi_outside"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_akagi_rotated_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_akagi_rotated_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_akagi_rotated_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_akagi_unrotated_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_akagi_unrotated_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_akagi_unrotated_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_independent_positive_control"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_independent_positive_control"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_independent_positive_control"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_independent_negative_control"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_independent_negative_control"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_independent_negative_control"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_zero_far_a"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_zero_far_a"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_zero_far_a"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_zero_far_b"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_zero_far_b"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_zero_far_b"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_elevated_far"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_elevated_far"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_elevated_far"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_zero_above_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_zero_above_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_zero_above_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_zero_below_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_zero_below_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_zero_below_only"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_akina_outside_reverse"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_akina_outside_reverse"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_akina_outside_reverse"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_akina_unrotated_only_reverse"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_akina_unrotated_only_reverse"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_akina_unrotated_only_reverse"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_exact_query_zero_far_a_reverse"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_finite_zero_far_a_reverse"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "independent_physics_zero_far_a_reverse"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "synthetic_complete_protocol_passes_only_automated_scope"
+    },
+    {
+      "detail": [
+        "Material missing/mapTo mismatch: NSJT_MATERIAL_008b73812db5f4bd97caba6c4a3b3153dbd492e2d15c889bf5b2df30d8391dd6"
+      ],
+      "passed": true,
+      "test": "reject_wrong_material_binding"
+    },
+    {
+      "detail": [
+        "Native Forest identity/position/scale mismatch: akina_1"
+      ],
+      "passed": true,
+      "test": "reject_missing_forest_witness"
+    },
+    {
+      "detail": [
+        "Native Forest orientation mismatch: akina_1"
+      ],
+      "passed": true,
+      "test": "reject_wrong_forest_basis"
+    },
+    {
+      "detail": [
+        "Native basis does not implement mathematical world yaw: p35_akagi_terrain_planar_v1"
+      ],
+      "passed": true,
+      "test": "reject_misoriented_plane"
+    },
+    {
+      "detail": [
+        "Missing/wrong scene consumer: p35_akagi_terrain_planar_v1"
+      ],
+      "passed": true,
+      "test": "reject_missing_plane"
+    },
+    {
+      "detail": [
+        "akina_outside/game_collision: Unexpected hit/no-hit"
+      ],
+      "passed": true,
+      "test": "reject_finite_footprint_false_positive"
+    },
+    {
+      "detail": [
+        "akina_inside/game_render: Unexpected hit/no-hit"
+      ],
+      "passed": true,
+      "test": "reject_finite_positive_miss"
+    },
+    {
+      "detail": [
+        "akagi_inside/game_collision: Native finite hit at wrong coordinates/elevation"
+      ],
+      "passed": true,
+      "test": "reject_positive_height_wrong"
+    },
+    {
+      "detail": [
+        "akina_inside/game_render: Invalid/wrong native hit point/normal"
+      ],
+      "passed": true,
+      "test": "reject_positive_normal_wrong"
+    },
+    {
+      "detail": [
+        "zero_above_only/physics: Unexpected hit/no-hit"
+      ],
+      "passed": true,
+      "test": "reject_unknown_physics_fifth_z0"
+    },
+    {
+      "detail": [
+        "zero_far_a/physics: Unexpected hit/no-hit"
+      ],
+      "passed": true,
+      "test": "reject_known_physics_disappeared"
+    },
+    {
+      "detail": [
+        "zero_far_a_reverse/physics: Unexpected hit/no-hit"
+      ],
+      "passed": true,
+      "test": "reject_reverse_physics_positive"
+    },
+    {
+      "detail": [
+        "akina_inside/physics: Native ray unavailable/malformed"
+      ],
+      "passed": true,
+      "test": "reject_physics_nan"
+    },
+    {
+      "detail": [
+        "akina_inside/game_render: Changed query API/arguments"
+      ],
+      "passed": true,
+      "test": "reject_wrong_query_flags"
+    },
+    {
+      "detail": [
+        "akina_inside/physics: Changed/unmatched evidence-derived physics disposition label"
+      ],
+      "passed": true,
+      "test": "reject_fake_physics_disposition"
+    },
+    {
+      "detail": [
+        "zero_far_a/physics: Changed/unmatched evidence-derived physics disposition label"
+      ],
+      "passed": true,
+      "test": "reject_fake_physics_match"
+    },
+    {
+      "detail": [
+        "Native precheck group not Passed: source_world"
+      ],
+      "passed": true,
+      "test": "reject_bad_native_precheck"
+    },
+    {
+      "detail": [
+        "Missing/unexpected/duplicate object evidence",
+        "Missing/wrong scene consumer: p24_akina_002b5a553105d73e4af2"
+      ],
+      "passed": true,
+      "test": "reject_missing_object"
+    },
+    {
+      "detail": [
+        "Missing/unexpected/duplicate material evidence",
+        "Material missing/mapTo mismatch: NSJT_MATERIAL_008b73812db5f4bd97caba6c4a3b3153dbd492e2d15c889bf5b2df30d8391dd6"
+      ],
+      "passed": true,
+      "test": "reject_missing_material"
+    },
+    {
+      "detail": [
+        "Missing/unexpected/duplicate forest_type evidence",
+        "Forest type missing/mismatch: NSJT_FOREST_TYPE_0594f2486297cd698a1bfeac5bae51b826b7458b88de90da21f3190e11fccf31"
+      ],
+      "passed": true,
+      "test": "reject_missing_forest_type"
+    },
+    {
+      "detail": [
+        "Missing/unexpected/duplicate forest_witness evidence",
+        "Native Forest identity/position/scale mismatch: akina_1"
+      ],
+      "passed": true,
+      "test": "reject_missing_forest_witness"
+    },
+    {
+      "detail": [
+        "Missing/duplicate/out-of-order exact twenty-query three-method controls"
+      ],
+      "passed": true,
+      "test": "reject_missing_ray"
+    },
+    {
+      "detail": [
+        "Missing/unexpected/duplicate precheck evidence",
+        "Native precheck group not Passed: source_world"
+      ],
+      "passed": true,
+      "test": "reject_missing_precheck"
+    },
+    {
+      "detail": [
+        "Ordered traversal checkpoints incomplete",
+        "Invalid checkpoint position/vehicle/time: akina_original_parking",
+        "Invalid checkpoint position/vehicle/time: route_0"
+      ],
+      "passed": true,
+      "test": "reject_missing_checkpoint"
+    },
+    {
+      "detail": [
+        "Missing/unexpected/duplicate camera evidence",
+        "Delayed effective camera mismatch: akagi_whole",
+        "Camera image path/job/frame/effective-pose/file mismatch: akagi_whole"
+      ],
+      "passed": true,
+      "test": "reject_missing_camera"
+    },
+    {
+      "detail": [
+        "Four unique camera-image associations required",
+        "Delayed camera/ready/image/save ordering mismatch: akagi_whole"
+      ],
+      "passed": true,
+      "test": "reject_missing_camera_image"
+    },
+    {
+      "detail": [
+        "Missing/unexpected/duplicate traversal evidence",
+        "Traversal continuity guard failed/unavailable",
+        "Vehicle reset guard failed/unavailable"
+      ],
+      "passed": true,
+      "test": "reject_missing_traversal"
+    },
+    {
+      "detail": [
+        "Incomplete or duplicated start/finish protocol",
+        "Native logger refused/stopped"
+      ],
+      "passed": true,
+      "test": "reject_stop_retained"
+    },
+    {
+      "detail": [
+        "Incomplete or duplicated start/finish protocol"
+      ],
+      "passed": true,
+      "test": "reject_incomplete_capture"
+    },
+    {
+      "detail": [
+        "Missing/duplicate/out-of-order P35R2_VIEW_READY",
+        "Delayed camera/ready/image/save ordering mismatch: akagi_whole"
+      ],
+      "passed": true,
+      "test": "reject_missing_P35R2_VIEW_READY"
+    },
+    {
+      "detail": [
+        "Missing/duplicate/out-of-order P35R2_IMAGE_RECORDED",
+        "Delayed camera/ready/image/save ordering mismatch: akagi_whole"
+      ],
+      "passed": true,
+      "test": "reject_missing_P35R2_IMAGE_RECORDED"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "reject_abnormal_native_exit"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "reject_missing_screenshots"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "reject_image_file_mismatch"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "reject_stale_contract_binding"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "reject_missing_or_unreviewed_receipt"
+    },
+    {
+      "detail": null,
+      "passed": true,
+      "test": "historical_stop_not_laundered_into_completed_protocol"
+    },
+    {
+      "detail": {
+        "exit": 0,
+        "verdict": "PassedAutomatedEvidence"
+      },
+      "passed": true,
+      "test": "actual_cli_synthetic_complete"
+    },
+    {
+      "detail": {
+        "exit": 1,
+        "verdict": "Failed"
+      },
+      "passed": true,
+      "test": "actual_cli_historical_stop"
+    },
+    {
+      "detail": {
+        "exit": 1,
+        "verdict": "Failed"
+      },
+      "passed": true,
+      "test": "actual_cli_abnormal_exit"
+    },
+    {
+      "detail": {
+        "exit": 2,
+        "verdict": "Unknown"
+      },
+      "passed": true,
+      "test": "actual_cli_stale_contract"
+    }
+  ],
+  "verdict": "Passed"
+}

@@ -1,0 +1,829 @@
+{
+  "expectations": "Mathematical predictions only, not native results",
+  "level": "not_so_japan_toge",
+  "native_material_layer_orientation": "Unknown: flat uniform source data cannot discriminate orientation",
+  "no_original_zip_dependency": true,
+  "no_source_controllers": true,
+  "schema": "nsjt-p34-terrain-contract/1",
+  "support_floor": false,
+  "terrains": [
+    {
+      "grid_samples": 256,
+      "kind": "reference",
+      "lab_offset_m": [
+        0.0,
+        12000.0,
+        0.0
+      ],
+      "material_internal_name": "ASPHALT",
+      "name": "p34_akina_reference",
+      "position_m": [
+        -10192.651749117756,
+        15251.141268438054,
+        0.0
+      ],
+      "probes": [
+        {
+          "expected_hit": true,
+          "expected_hit_distance_m": 50.0,
+          "expected_plane_z_m": 0.0,
+          "inside_reference_255_and_256": true,
+          "inside_yaw_255_and_256": true,
+          "label": "interior",
+          "local_rotated_xy_m": [
+            1499.9999999999998,
+            1499.9999999999982
+          ],
+          "ray_direction_unit": [
+            0,
+            0,
+            -1
+          ],
+          "ray_length_m": 100.0,
+          "ray_start_m": [
+            -8687.041267962299,
+            16745.509274665077,
+            50.0
+          ],
+          "world_xyz_m": [
+            -8687.041267962299,
+            16745.509274665077,
+            0.0
+          ]
+        },
+        {
+          "expected_hit": false,
+          "expected_hit_distance_m": 50.0,
+          "expected_plane_z_m": 0.0,
+          "inside_reference_255_and_256": false,
+          "inside_yaw_255_and_256": true,
+          "label": "rotated_only",
+          "local_rotated_xy_m": [
+            3200.0000000000005,
+            5.995939522229787
+          ],
+          "ray_direction_unit": [
+            0,
+            0,
+            -1
+          ],
+          "ray_length_m": 100.0,
+          "ray_start_m": [
+            -6992.652129997992,
+            15245.145287167537,
+            50.0
+          ],
+          "world_xyz_m": [
+            -6992.652129997992,
+            15245.145287167537,
+            0.0
+          ]
+        },
+        {
+          "expected_hit": true,
+          "expected_hit_distance_m": 50.0,
+          "expected_plane_z_m": 0.0,
+          "inside_reference_255_and_256": true,
+          "inside_yaw_255_and_256": false,
+          "label": "unrotated_only",
+          "local_rotated_xy_m": [
+            -5.995938802425737,
+            3199.9775302868516
+          ],
+          "ray_direction_unit": [
+            0,
+            0,
+            -1
+          ],
+          "ray_length_m": 100.0,
+          "ray_start_m": [
+            -10186.655852411093,
+            18451.118226006467,
+            50.0
+          ],
+          "world_xyz_m": [
+            -10186.655852411093,
+            18451.118226006467,
+            0.0
+          ]
+        },
+        {
+          "expected_hit": false,
+          "expected_hit_distance_m": 50.0,
+          "expected_plane_z_m": 0.0,
+          "inside_reference_255_and_256": false,
+          "inside_yaw_255_and_256": false,
+          "label": "outside_both",
+          "local_rotated_xy_m": [
+            -99.6245634590709,
+            -100.37406201098365
+          ],
+          "ray_direction_unit": [
+            0,
+            0,
+            -1
+          ],
+          "ray_length_m": 100.0,
+          "ray_start_m": [
+            -10292.651749117756,
+            15151.141268438054,
+            50.0
+          ],
+          "world_xyz_m": [
+            -10292.651749117756,
+            15151.141268438054,
+            0.0
+          ]
+        }
+      ],
+      "rotation_matrix": [
+        [
+          0.999999881,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.999999821,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.999999881
+        ]
+      ],
+      "source_record": {
+        "class": "TerrainBlock",
+        "locked": true,
+        "maxHeight": 0,
+        "name": "theTerrain",
+        "numDrops": "0",
+        "position": [
+          -752.116699,
+          3202.08301,
+          0
+        ],
+        "rotationMatrix": [
+          0.999999881,
+          0,
+          0,
+          0,
+          0.999999821,
+          0,
+          0,
+          0,
+          0.999999881
+        ],
+        "squareSize": 14,
+        "terrainFile": "/levels/gameproject_akina_day_dry/terrain.ter",
+        "volume": "0"
+      },
+      "squareSize_m": 14,
+      "stage": "akina",
+      "stage_transform": {
+        "scale": 1,
+        "schema": "nsjt-geographic-stage-placement/2",
+        "source_anchor_xy_m": [
+          0,
+          0
+        ],
+        "translation_xyz_m": [
+          -9440.535050117756,
+          49.0582584380536,
+          0
+        ],
+        "yaw_degrees": 0.0
+      },
+      "terrainFile": "/levels/not_so_japan_toge/art/canonical/terrain/804147c175a8afa568b0596481f9ac8aad0c3e7030676c0f7705ab109b3dfd0e.ter",
+      "terrain_payload_sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104"
+    },
+    {
+      "grid_samples": 256,
+      "kind": "yaw",
+      "lab_offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material_internal_name": "ASPHALT",
+      "name": "p34_akina_yaw",
+      "position_m": [
+        -10180.646782888256,
+        3253.9373130765844,
+        0.0
+      ],
+      "probes": [
+        {
+          "expected_hit": true,
+          "expected_hit_distance_m": 50.0,
+          "expected_plane_z_m": 0.0,
+          "inside_reference_255_and_256": true,
+          "inside_yaw_255_and_256": true,
+          "label": "interior",
+          "local_rotated_xy_m": [
+            1499.9999999999998,
+            1500.0
+          ],
+          "ray_direction_unit": [
+            0,
+            0,
+            -1
+          ],
+          "ray_length_m": 100.0,
+          "ray_start_m": [
+            -8675.036301732798,
+            4748.305319303609,
+            50.0
+          ],
+          "world_xyz_m": [
+            -8675.036301732798,
+            4748.305319303609,
+            0.0
+          ]
+        },
+        {
+          "expected_hit": true,
+          "expected_hit_distance_m": 50.0,
+          "expected_plane_z_m": 0.0,
+          "inside_reference_255_and_256": false,
+          "inside_yaw_255_and_256": true,
+          "label": "rotated_only",
+          "local_rotated_xy_m": [
+            3200.0000000000005,
+            5.995939522229787
+          ],
+          "ray_direction_unit": [
+            0,
+            0,
+            -1
+          ],
+          "ray_length_m": 100.0,
+          "ray_start_m": [
+            -6980.647163768492,
+            3247.941331806068,
+            50.0
+          ],
+          "world_xyz_m": [
+            -6980.647163768492,
+            3247.941331806068,
+            0.0
+          ]
+        },
+        {
+          "expected_hit": false,
+          "expected_hit_distance_m": 50.0,
+          "expected_plane_z_m": 0.0,
+          "inside_reference_255_and_256": true,
+          "inside_yaw_255_and_256": false,
+          "label": "unrotated_only",
+          "local_rotated_xy_m": [
+            -5.995938802425734,
+            3199.9775302868507
+          ],
+          "ray_direction_unit": [
+            0,
+            0,
+            -1
+          ],
+          "ray_length_m": 100.0,
+          "ray_start_m": [
+            -10174.650886181593,
+            6453.914270644997,
+            50.0
+          ],
+          "world_xyz_m": [
+            -10174.650886181593,
+            6453.914270644997,
+            0.0
+          ]
+        },
+        {
+          "expected_hit": false,
+          "expected_hit_distance_m": 50.0,
+          "expected_plane_z_m": 0.0,
+          "inside_reference_255_and_256": false,
+          "inside_yaw_255_and_256": false,
+          "label": "outside_both",
+          "local_rotated_xy_m": [
+            -99.6245634590709,
+            -100.37406201098365
+          ],
+          "ray_direction_unit": [
+            0,
+            0,
+            -1
+          ],
+          "ray_length_m": 100.0,
+          "ray_start_m": [
+            -10280.646782888256,
+            3153.9373130765844,
+            50.0
+          ],
+          "world_xyz_m": [
+            -10280.646782888256,
+            3153.9373130765844,
+            0.0
+          ]
+        }
+      ],
+      "rotation_matrix": [
+        [
+          0.9999928592397076,
+          0.0037474615305977616,
+          0.0
+        ],
+        [
+          -0.0037474617554454936,
+          0.9999927992401288,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.999999881
+        ]
+      ],
+      "source_record": {
+        "class": "TerrainBlock",
+        "locked": true,
+        "maxHeight": 0,
+        "name": "theTerrain",
+        "numDrops": "0",
+        "position": [
+          -752.116699,
+          3202.08301,
+          0
+        ],
+        "rotationMatrix": [
+          0.999999881,
+          0,
+          0,
+          0,
+          0.999999821,
+          0,
+          0,
+          0,
+          0.999999881
+        ],
+        "squareSize": 14,
+        "terrainFile": "/levels/gameproject_akina_day_dry/terrain.ter",
+        "volume": "0"
+      },
+      "squareSize_m": 14,
+      "stage": "akina",
+      "stage_transform": {
+        "scale": 1,
+        "schema": "nsjt-geographic-stage-placement/2",
+        "source_anchor_xy_m": [
+          0,
+          0
+        ],
+        "translation_xyz_m": [
+          -9440.535050117756,
+          49.0582584380536,
+          0
+        ],
+        "yaw_degrees": -0.2147142705823267
+      },
+      "terrainFile": "/levels/not_so_japan_toge/art/canonical/terrain/804147c175a8afa568b0596481f9ac8aad0c3e7030676c0f7705ab109b3dfd0e.ter",
+      "terrain_payload_sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104"
+    },
+    {
+      "grid_samples": 256,
+      "kind": "reference",
+      "lab_offset_m": [
+        0.0,
+        12000.0,
+        0.0
+      ],
+      "material_internal_name": "NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b",
+      "name": "p34_akagi_reference",
+      "position_m": [
+        -2690.0921347450167,
+        17884.24957287719,
+        533.008350025001
+      ],
+      "probes": [
+        {
+          "expected_hit": true,
+          "expected_hit_distance_m": 50.0,
+          "expected_plane_z_m": 533.008350025001,
+          "inside_reference_255_and_256": true,
+          "inside_yaw_255_and_256": true,
+          "label": "interior",
+          "local_rotated_xy_m": [
+            1500.0,
+            1500.0000000000002
+          ],
+          "ray_direction_unit": [
+            0,
+            0,
+            -1
+          ],
+          "ray_length_m": 100.0,
+          "ray_start_m": [
+            -1171.3376089179878,
+            19365.25711819221,
+            583.008350025001
+          ],
+          "world_xyz_m": [
+            -1171.3376089179878,
+            19365.25711819221,
+            533.008350025001
+          ]
+        },
+        {
+          "expected_hit": false,
+          "expected_hit_distance_m": 50.0,
+          "expected_plane_z_m": 533.008350025001,
+          "inside_reference_255_and_256": false,
+          "inside_yaw_255_and_256": true,
+          "label": "rotated_only",
+          "local_rotated_xy_m": [
+            3200.0,
+            20.131677943159072
+          ],
+          "ray_direction_unit": [
+            0,
+            0,
+            -1
+          ],
+          "ray_length_m": 100.0,
+          "ray_start_m": [
+            509.9074744136333,
+            17864.116302493356,
+            583.008350025001
+          ],
+          "world_xyz_m": [
+            509.9074744136333,
+            17864.116302493356,
+            533.008350025001
+          ]
+        },
+        {
+          "expected_hit": true,
+          "expected_hit_distance_m": 50.0,
+          "expected_plane_z_m": 533.008350025001,
+          "inside_reference_255_and_256": true,
+          "inside_yaw_255_and_256": false,
+          "label": "unrotated_only",
+          "local_rotated_xy_m": [
+            -20.131675401395146,
+            3199.746677178179
+          ],
+          "ray_direction_unit": [
+            0,
+            0,
+            -1
+          ],
+          "ray_length_m": 100.0,
+          "ray_start_m": [
+            -2669.962052826071,
+            21083.995687310875,
+            583.008350025001
+          ],
+          "world_xyz_m": [
+            -2669.962052826071,
+            21083.995687310875,
+            533.008350025001
+          ]
+        },
+        {
+          "expected_hit": false,
+          "expected_hit_distance_m": 50.0,
+          "expected_plane_z_m": 533.008350025001,
+          "inside_reference_255_and_256": false,
+          "inside_yaw_255_and_256": false,
+          "label": "outside_both",
+          "local_rotated_xy_m": [
+            -98.73386585251838,
+            -101.25033196989247
+          ],
+          "ray_direction_unit": [
+            0,
+            0,
+            -1
+          ],
+          "ray_length_m": 100.0,
+          "ray_start_m": [
+            -2790.0921347450167,
+            17784.24957287719,
+            583.008350025001
+          ],
+          "world_xyz_m": [
+            -2790.0921347450167,
+            17784.24957287719,
+            533.008350025001
+          ]
+        }
+      ],
+      "rotation_matrix": [
+        [
+          0.999999881,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.999999821,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.999999881
+        ]
+      ],
+      "source_record": {
+        "class": "TerrainBlock",
+        "maxHeight": 0,
+        "name": "theTerrain",
+        "numDrops": "0",
+        "position": [
+          -752.116699,
+          3202.08301,
+          -155
+        ],
+        "rotationMatrix": [
+          0.999999881,
+          0,
+          0,
+          0,
+          0.999999821,
+          0,
+          0,
+          0,
+          0.999999881
+        ],
+        "squareSize": 14,
+        "terrainFile": "/levels/gameproject_akagi/terrain.ter",
+        "volume": "0"
+      },
+      "squareSize_m": 14,
+      "stage": "akagi",
+      "stage_transform": {
+        "scale": 1,
+        "schema": "nsjt-geographic-stage-placement/2",
+        "source_anchor_xy_m": [
+          0,
+          0
+        ],
+        "translation_xyz_m": [
+          -1937.9754357450165,
+          2682.166562877188,
+          688.008350025001
+        ],
+        "yaw_degrees": 0.0
+      },
+      "terrainFile": "/levels/not_so_japan_toge/art/canonical/terrain_derivative/a62bd2a40cb447653c2e61bb1a9a669fe3405668f4261f15dfaae08ec1c505a1.ter",
+      "terrain_payload_sha256": "963256394db0bb4244aa61fc317d871a1d8750cccd9733230925929ec9d6ead7"
+    },
+    {
+      "grid_samples": 256,
+      "kind": "yaw",
+      "lab_offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material_internal_name": "NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b",
+      "name": "p34_akagi_yaw",
+      "position_m": [
+        -2649.743032055994,
+        5893.4594521488925,
+        533.008350025001
+      ],
+      "probes": [
+        {
+          "expected_hit": true,
+          "expected_hit_distance_m": 50.0,
+          "expected_plane_z_m": 533.008350025001,
+          "inside_reference_255_and_256": true,
+          "inside_yaw_255_and_256": true,
+          "label": "interior",
+          "local_rotated_xy_m": [
+            1500.0,
+            1500.0000000000002
+          ],
+          "ray_direction_unit": [
+            0,
+            0,
+            -1
+          ],
+          "ray_length_m": 100.0,
+          "ray_start_m": [
+            -1130.988506228965,
+            7374.466997463913,
+            583.008350025001
+          ],
+          "world_xyz_m": [
+            -1130.988506228965,
+            7374.466997463913,
+            533.008350025001
+          ]
+        },
+        {
+          "expected_hit": true,
+          "expected_hit_distance_m": 50.0,
+          "expected_plane_z_m": 533.008350025001,
+          "inside_reference_255_and_256": false,
+          "inside_yaw_255_and_256": true,
+          "label": "rotated_only",
+          "local_rotated_xy_m": [
+            3200.0,
+            20.131677943157253
+          ],
+          "ray_direction_unit": [
+            0,
+            0,
+            -1
+          ],
+          "ray_length_m": 100.0,
+          "ray_start_m": [
+            550.2565771026561,
+            5873.326181765056,
+            583.008350025001
+          ],
+          "world_xyz_m": [
+            550.2565771026561,
+            5873.326181765056,
+            533.008350025001
+          ]
+        },
+        {
+          "expected_hit": false,
+          "expected_hit_distance_m": 50.0,
+          "expected_plane_z_m": 533.008350025001,
+          "inside_reference_255_and_256": true,
+          "inside_yaw_255_and_256": false,
+          "label": "unrotated_only",
+          "local_rotated_xy_m": [
+            -20.131675401395146,
+            3199.746677178179
+          ],
+          "ray_direction_unit": [
+            0,
+            0,
+            -1
+          ],
+          "ray_length_m": 100.0,
+          "ray_start_m": [
+            -2629.6129501370483,
+            9093.205566582577,
+            583.008350025001
+          ],
+          "world_xyz_m": [
+            -2629.6129501370483,
+            9093.205566582577,
+            533.008350025001
+          ]
+        },
+        {
+          "expected_hit": false,
+          "expected_hit_distance_m": 50.0,
+          "expected_plane_z_m": 533.008350025001,
+          "inside_reference_255_and_256": false,
+          "inside_yaw_255_and_256": false,
+          "label": "outside_both",
+          "local_rotated_xy_m": [
+            -98.73386585251838,
+            -101.25033196989247
+          ],
+          "ray_direction_unit": [
+            0,
+            0,
+            -1
+          ],
+          "ray_length_m": 100.0,
+          "ray_start_m": [
+            -2749.743032055994,
+            5793.4594521488925,
+            583.008350025001
+          ],
+          "world_xyz_m": [
+            -2749.743032055994,
+            5793.4594521488925,
+            533.008350025001
+          ]
+        }
+      ],
+      "rotation_matrix": [
+        [
+          0.9999207207557771,
+          0.012582296462242092,
+          0.0
+        ],
+        [
+          -0.012582297217180016,
+          0.9999206607605267,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.999999881
+        ]
+      ],
+      "source_record": {
+        "class": "TerrainBlock",
+        "maxHeight": 0,
+        "name": "theTerrain",
+        "numDrops": "0",
+        "position": [
+          -752.116699,
+          3202.08301,
+          -155
+        ],
+        "rotationMatrix": [
+          0.999999881,
+          0,
+          0,
+          0,
+          0.999999821,
+          0,
+          0,
+          0,
+          0.999999881
+        ],
+        "squareSize": 14,
+        "terrainFile": "/levels/gameproject_akagi/terrain.ter",
+        "volume": "0"
+      },
+      "squareSize_m": 14,
+      "stage": "akagi",
+      "stage_transform": {
+        "scale": 1,
+        "schema": "nsjt-geographic-stage-placement/2",
+        "source_anchor_xy_m": [
+          0,
+          0
+        ],
+        "translation_xyz_m": [
+          -1937.9754357450165,
+          2682.166562877188,
+          688.008350025001
+        ],
+        "yaw_degrees": -0.7209316360563326
+      },
+      "terrainFile": "/levels/not_so_japan_toge/art/canonical/terrain_derivative/a62bd2a40cb447653c2e61bb1a9a669fe3405668f4261f15dfaae08ec1c505a1.ter",
+      "terrain_payload_sha256": "963256394db0bb4244aa61fc317d871a1d8750cccd9733230925929ec9d6ead7"
+    }
+  ],
+  "witnesses": [
+    {
+      "class": "TSStatic",
+      "name": "p34_akina_TSStatic_omitted",
+      "omitted": [
+        "position",
+        "rotationMatrix"
+      ],
+      "source_line": 672,
+      "source_member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+      "source_stage": "akina"
+    },
+    {
+      "audio_suppression": "Test-only: no file/track/ambience; playOnAddfalse/volume0; no behavior equivalence claim",
+      "class": "SFXEmitter",
+      "name": "p34_akina_SFXEmitter_omitted",
+      "omitted": [
+        "position",
+        "rotationMatrix"
+      ],
+      "source_line": 9,
+      "source_member": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/items.level.json"
+    },
+    {
+      "class": "TSStatic",
+      "name": "p34_akagi_TSStatic_omitted",
+      "omitted": [
+        "position",
+        "rotationMatrix"
+      ],
+      "source_line": 1080,
+      "source_member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+      "source_stage": "akagi"
+    },
+    {
+      "audio_suppression": "Test-only: no file/track/ambience; playOnAddfalse/volume0; no behavior equivalence claim",
+      "class": "SFXEmitter",
+      "name": "p34_akagi_SFXEmitter_omitted",
+      "omitted": [
+        "position",
+        "rotationMatrix"
+      ],
+      "source_line": 9,
+      "source_member": "levels/gameproject_akagi/main/missiongroup/level_objects/items.level.json"
+    },
+    {
+      "audio_suppression": "Test-only: source ambience removed",
+      "class": "SFXSpace",
+      "name": "p34_akagi_SFXSpace_omitted",
+      "omitted": [
+        "rotationMatrix"
+      ],
+      "source_line": 1,
+      "source_member": "levels/gameproject_akagi/main/missiongroup/sound/items.level.json"
+    }
+  ]
+}

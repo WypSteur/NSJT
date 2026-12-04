@@ -1,0 +1,41 @@
+﻿{
+    "TestFailures":  [
+                         "Diagnostic collector process failed",
+                         "Automated native evidence did not pass",
+                         "Diagnostic: Incomplete or duplicated start/finish protocol",
+                         "Diagnostic: Native logger refused/stopped",
+                         "Diagnostic: Missing/unexpected/duplicate camera evidence",
+                         "Diagnostic: Delayed effective camera mismatch: akagi_whole",
+                         "Diagnostic: Delayed effective camera mismatch: akagi_edge",
+                         "Diagnostic: Delayed effective camera mismatch: akina_whole",
+                         "Diagnostic: Delayed effective camera mismatch: akina_edge",
+                         "Diagnostic: Missing/unexpected/duplicate camera_return evidence",
+                         "Diagnostic: Camera return after all four views not established",
+                         "Diagnostic: Initial/final vehicle records missing/duplicated/unexpected",
+                         "Diagnostic: Initial/final vehicle identity not retained",
+                         "Diagnostic: Stock vehicle configuration not established",
+                         "Diagnostic: Missing/unexpected/duplicate traversal evidence",
+                         "Diagnostic: Traversal continuity guard failed/unavailable",
+                         "Diagnostic: Vehicle reset guard failed/unavailable",
+                         "Diagnostic: Traversal checkpoint/time summary unavailable",
+                         "Diagnostic: Initial/final and meaningful retained vehicle samples required",
+                         "Diagnostic: Four unique camera-image associations required",
+                         "Diagnostic: Missing/duplicate/out-of-order P35R2_VIEW_READY",
+                         "Diagnostic: Missing/duplicate/out-of-order P35R2_IMAGE_RECORDED",
+                         "Diagnostic: Delayed camera/ready/image/save ordering mismatch: akagi_whole",
+                         "Diagnostic: Delayed camera/ready/image/save ordering mismatch: akagi_edge",
+                         "Diagnostic: Delayed camera/ready/image/save ordering mismatch: akina_whole",
+                         "Diagnostic: Delayed camera/ready/image/save ordering mismatch: akina_edge",
+                         "Diagnostic: Camera restored before all image saves or return missing"
+                     ],
+    "CollectionErrors":  [
+
+                         ],
+    "Launched":  true,
+    "Failure":  null,
+    "Staged":  true,
+    "Phase":  "Integrated",
+    "ExitCode":  0,
+    "Acceptance":  "Automated evidence and human observations reviewed separately; planar wheel contact not tested",
+    "FurtherStartAuthorized":  false
+}

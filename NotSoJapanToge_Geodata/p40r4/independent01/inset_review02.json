@@ -1,0 +1,42 @@
+{
+  "schema": "nsjt-p40r4-independent-inset-construction/1",
+  "actual_inset_facets": 520,
+  "maximum_inset_vertex_distance_to_finite_P33_parent_m": 3.922521050867521e-09,
+  "ring_faces": 1064,
+  "ring_faces_above45": 107,
+  "inset_faces_above45": 0,
+  "numerical_degenerate_faces": 1,
+  "fixed_edges_with_grade_above1": 51,
+  "maximum_fixed_edge_grade": 3.617415089759697,
+  "maximum_fixed_edge_angle_degrees": 74.54704584422662,
+  "worst_fixed_edge_indices": [
+    818,
+    819
+  ],
+  "worst_fixed_edge_world": [
+    [
+      -7087.940170043688,
+      2168.489033141199,
+      668.9741175291509
+    ],
+    [
+      -7087.949281620556,
+      2168.639601301737,
+      668.4284536126387
+    ]
+  ],
+  "all_original_vertices_preserved": true,
+  "inherited_reversed_faces": [],
+  "conclusion": "Actual finite lower inset is constructed, but51 retained outer fixededges force slope above45degrees independently of the ring solver. Release/reconstruct adjacent generated outerrim required; no physicalcandidateacceptance.",
+  "reviewed_output": "inset02",
+  "geometry_sha256": "b3a80ee1c8a8e90f279778496a03e3591fb8cfe42649b6b3516671d61dc78140",
+  "prior_inset01_geometry_sha256": "b3a80ee1c8a8e90f279778496a03e3591fb8cfe42649b6b3516671d61dc78140",
+  "exact_geometry_repeat": true,
+  "all_array_payloads_repeat": true,
+  "local_construction_payload_repeat": true,
+  "code_sha256": "4e86a37cddf473fcc2b88972950e21729631128a4fdf6e0026d31680f4e2e96c",
+  "necessary_fixed_edge_obstructions_recomputed": 51,
+  "all51obstructions_have_both_endpoints_retained_generated_outer": false,
+  "global_geometric_feasibility": "Notproved; fixedboundaryobstructiononly applies currentconstruction",
+  "new_package_readiness": "Blocked; no native/staging/package authorization follows"
+}

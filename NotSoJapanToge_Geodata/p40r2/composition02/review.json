@@ -1,0 +1,38 @@
+{
+  "actual_facets": 504674,
+  "actual_free_edges": 28726,
+  "exact_shared_existing_to_coverage_edges": 270,
+  "interior_free_edge_witnesses": [],
+  "maximum_actual_PL_parent_centroid_residual_m": 4.9050809479922464e-05,
+  "maximum_actual_distance_to_parent_triangle_m": 2.5141988768684342e-09,
+  "nonmanifold_edges": 0,
+  "role_3_facets": 11288,
+  "role_parent_regression": {
+    "0": {
+      "facets": 477579,
+      "maximum_actual_PL_parent_centroid_residual_m": 4.9050809479922464e-05,
+      "maximum_actual_distance_to_parent_triangle_m": 2.7081833997577576e-10
+    },
+    "1": {
+      "facets": 12510,
+      "maximum_actual_PL_parent_centroid_residual_m": 5.684341886080801e-13,
+      "maximum_actual_distance_to_parent_triangle_m": 1.6799894808627869e-12
+    },
+    "2": {
+      "facets": 3297,
+      "maximum_actual_PL_parent_centroid_residual_m": 1.50307641888503e-08,
+      "maximum_actual_distance_to_parent_triangle_m": 1.2095489540508986e-12
+    },
+    "3": {
+      "facets": 11288,
+      "maximum_actual_PL_parent_centroid_residual_m": 4.768855887959944e-08,
+      "maximum_actual_distance_to_parent_triangle_m": 2.5141988768684342e-09
+    }
+  },
+  "schema": "nsjt-p40r2-actual-composition-screen/1",
+  "scope_limit": "Actual facet centroid/reference-plane and indexed-topology preservation only; existing transition design/interpolation/source clearance/native appearance remain separate mandatory gates",
+  "serialization_policy": "Actual finite-parent 3D distance; same-XY vertical residual separately retained because ill-conditioned near-vertical projections amplify coordinate arithmetic. This does not waive design interpolation limits.",
+  "serialization_tolerance_m": 1e-06,
+  "serialized_composition_gate": "Passed bounded composition",
+  "unintended_interior_free_edges": 0
+}

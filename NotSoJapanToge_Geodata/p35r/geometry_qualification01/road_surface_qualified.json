@@ -1,0 +1,159 @@
+{
+  "anticipated_junction_contacts": [
+    {
+      "contact_points_m": [
+        [
+          -7358.672982205286,
+          2164.4764129910036,
+          668.0044999999997
+        ],
+        [
+          -7358.672982205286,
+          2164.4764129910036,
+          668.0045
+        ],
+        [
+          -7358.616661781951,
+          2164.8928214545954,
+          668.0063351850157
+        ],
+        [
+          -7358.352722378033,
+          2166.8442734352216,
+          668.0149355756103
+        ],
+        [
+          -7358.306524937205,
+          2167.1858370140803,
+          668.016440906113
+        ],
+        [
+          -7358.29243569724,
+          2167.2900066637317,
+          668.0169
+        ],
+        [
+          -7357.993619622259,
+          2169.49932142579,
+          668.026558314147
+        ],
+        [
+          -7357.9900641945615,
+          2169.5256086959703,
+          668.0266732324546
+        ],
+        [
+          -7357.911889189194,
+          2170.1036003364597,
+          668.0291999999997
+        ],
+        [
+          -7357.911889189194,
+          2170.1036003364597,
+          668.0292
+        ]
+      ],
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:732",
+      "qualifications": [
+        {
+          "end": "start",
+          "maximum_distance_m": 3.410605131648481e-13,
+          "qualification": "Exact named source road/roadside boundary contact"
+        }
+      ],
+      "triangle_pair_count": 39
+    },
+    {
+      "contact_points_m": [
+        [
+          -7358.672982205286,
+          2164.4764129910036,
+          668.0045
+        ],
+        [
+          -7357.911889189194,
+          2170.1036003364597,
+          668.0292
+        ]
+      ],
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:871",
+      "qualifications": [
+        {
+          "end": "start",
+          "maximum_distance_m": 0.0,
+          "qualification": "Exact named source road/roadside boundary contact"
+        }
+      ],
+      "triangle_pair_count": 8
+    },
+    {
+      "contact_points_m": [
+        [
+          -1940.6013890362578,
+          2684.4818456842827,
+          688.0253499750008
+        ],
+        [
+          -1940.6013890362578,
+          2684.4818456842827,
+          688.0253499750011
+        ],
+        [
+          -1940.0575933344835,
+          2684.002522199744,
+          688.0238502905604
+        ],
+        [
+          -1940.0574970408418,
+          2684.0024373226406,
+          688.023850025001
+        ],
+        [
+          -1938.069237171391,
+          2682.2493580152764,
+          688.0172163100843
+        ],
+        [
+          -1937.9755294277072,
+          2682.1667344563966,
+          688.016903659577
+        ],
+        [
+          -1937.9754902914515,
+          2682.166699949358,
+          688.0169035290011
+        ],
+        [
+          -1935.9119527767014,
+          2680.3471514930216,
+          688.0093853570011
+        ],
+        [
+          -1935.5371740455853,
+          2680.0167717621316,
+          688.008350025001
+        ]
+      ],
+      "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:1143",
+      "qualifications": [
+        {
+          "end": "end",
+          "maximum_distance_m": 2.2737367544323206e-13,
+          "qualification": "Exact named source road/roadside boundary contact"
+        }
+      ],
+      "triangle_pair_count": 65
+    }
+  ],
+  "geometry_sha256": "eb967921872381d12de7649b41ee7f84d1e960ad1851454863737b03305eebed",
+  "native_tire_contact": "Unknown",
+  "raw_report_sha256": "0ebd377ee3035a40fccdf14275e889000bbc1313311badf564eda6fc871a6aa2",
+  "raw_status": "Blocked",
+  "source_endpoints": {
+    "end": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:1143",
+    "start": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:732"
+  },
+  "source_transform_evidence": "Recomputed from original column triplets, not earlier instance cache",
+  "status": "Verified generated deck surface with bounded retained-source junction contacts",
+  "unqualified_intersections": []
+}

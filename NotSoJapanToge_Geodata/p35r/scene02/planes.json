@@ -1,0 +1,142 @@
+{
+  "akagi": {
+    "collision_contact": "Unknown",
+    "corners_world_m": [
+      [
+        -2649.7430320559943,
+        5893.4594521488925,
+        533.008350025001
+      ],
+      [
+        933.9728311327112,
+        5848.3644989225195,
+        533.008350025001
+      ],
+      [
+        979.0677816533866,
+        9432.080147088247,
+        533.008350025001
+      ],
+      [
+        -2604.6480815353184,
+        9477.17510031462,
+        533.008350025001
+      ]
+    ],
+    "corrected_scene": {
+      "__parent": "P33GeneratedCorridors",
+      "class": "TSStatic",
+      "collisionType": "Visible Mesh Final",
+      "decalType": "None",
+      "isRenderEnabled": true,
+      "name": "p35_akagi_terrain_planar_v1",
+      "persistentId": "38fd1636-d544-5592-9be0-37be9e71122f",
+      "position": [
+        -2649.743032055994,
+        5893.4594521488925,
+        533.008350025001
+      ],
+      "rotationMatrix": [
+        0.999920839746357,
+        -0.012582298714473562,
+        0.0,
+        0.012582298714473562,
+        0.999920839746357,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "shapeName": "/levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/091b5e5eb70172d3c68544ac78bfce55e72aa51235577bd7b4561767929f5185.dae"
+    },
+    "material_definition_unchanged": true,
+    "max_corrected_corner_error_m": 9.094947017729282e-13,
+    "max_failed_corner_displacement_m": 127.5477850682,
+    "nominal_span_m": 3584.0,
+    "normal_world": [
+      -0.0,
+      0.0,
+      1.0
+    ],
+    "open_surface": true,
+    "plane_z_m": 533.008350025001,
+    "shape_sha256": "df770dd3ba875aeb5a051e3d1379d185971051f1a3f97f8c098d46c3b6acd806",
+    "status": "Verified offline; native contact Unknown",
+    "two_triangle_geometry_unchanged": true
+  },
+  "akina": {
+    "collision_contact": "Unknown",
+    "corners_world_m": [
+      [
+        -10180.646782888256,
+        3253.9373130765844,
+        0.0
+      ],
+      [
+        -6596.672375373144,
+        3240.506410145068,
+        0.0
+      ],
+      [
+        -6583.241473247482,
+        6824.480602621689,
+        0.0
+      ],
+      [
+        -10167.215880762595,
+        6837.911505553207,
+        0.0
+      ]
+    ],
+    "corrected_scene": {
+      "__parent": "P33GeneratedCorridors",
+      "class": "TSStatic",
+      "collisionType": "Visible Mesh Final",
+      "decalType": "None",
+      "isRenderEnabled": true,
+      "name": "p35_akina_terrain_planar_v1",
+      "persistentId": "8aefbb6c-3442-5daa-8c30-05355fff47f7",
+      "position": [
+        -10180.646782888256,
+        3253.9373130765844,
+        0.0
+      ],
+      "rotationMatrix": [
+        0.999992978238872,
+        -0.0037474622013934956,
+        0.0,
+        0.0037474622013934956,
+        0.999992978238872,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "shapeName": "/levels/not_so_japan_toge/art/canonical/generated_source_terrain_plane/20b6808ba7777d44cd191db7f5a28c9ab5895609afed45d4237f59c3691db427.dae"
+    },
+    "material_definition_unchanged": true,
+    "max_corrected_corner_error_m": 2.033691978340166e-12,
+    "max_failed_corner_displacement_m": 37.98832902168479,
+    "nominal_span_m": 3584.0,
+    "normal_world": [
+      -0.0,
+      0.0,
+      1.0
+    ],
+    "open_surface": true,
+    "plane_z_m": 0.0,
+    "shape_sha256": "1378848f26512d66e91322dc3a27a6c468e6917e46c4b8705827416b5f120132",
+    "status": "Verified offline; native contact Unknown",
+    "two_triangle_geometry_unchanged": true
+  }
+}

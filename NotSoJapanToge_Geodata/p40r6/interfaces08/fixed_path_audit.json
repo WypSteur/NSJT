@@ -1,0 +1,469 @@
+{
+  "generated_controls_to_release": [
+    768,
+    769,
+    771,
+    772,
+    773,
+    774,
+    775,
+    776,
+    777,
+    778,
+    779,
+    780,
+    781,
+    782,
+    783,
+    784,
+    788,
+    789,
+    790,
+    791,
+    792,
+    793,
+    794,
+    795,
+    796,
+    797,
+    798,
+    799,
+    800,
+    801,
+    802,
+    803,
+    804,
+    805,
+    806,
+    807,
+    808,
+    809,
+    810,
+    811,
+    812,
+    813,
+    814,
+    815,
+    816,
+    817,
+    819,
+    820,
+    835,
+    837,
+    839,
+    840,
+    841,
+    842,
+    843,
+    844,
+    845,
+    846,
+    847,
+    848,
+    849,
+    850,
+    851,
+    852,
+    853,
+    854,
+    855,
+    856,
+    857,
+    858,
+    859,
+    860,
+    861,
+    862,
+    863,
+    864,
+    865,
+    866,
+    867,
+    868,
+    869,
+    870,
+    871,
+    872,
+    873,
+    874,
+    875,
+    876,
+    877,
+    878,
+    890,
+    891,
+    892,
+    894,
+    895,
+    896,
+    898,
+    899,
+    900,
+    901,
+    902,
+    903,
+    904,
+    905,
+    906,
+    907,
+    908,
+    909,
+    910,
+    911,
+    912,
+    913,
+    914,
+    915,
+    916,
+    917,
+    918,
+    919,
+    920,
+    921,
+    922,
+    923,
+    924,
+    925,
+    926,
+    927,
+    928,
+    929,
+    930,
+    931,
+    932,
+    933,
+    934,
+    935,
+    936,
+    937,
+    938,
+    941,
+    942,
+    943,
+    947,
+    950,
+    951,
+    955,
+    956,
+    957,
+    958,
+    959,
+    960,
+    961,
+    962,
+    967,
+    968,
+    969,
+    974,
+    975,
+    976,
+    979,
+    980,
+    981,
+    982,
+    983,
+    984,
+    985,
+    986,
+    987,
+    989,
+    992,
+    993,
+    994,
+    995,
+    996,
+    997,
+    1000,
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1009,
+    1010,
+    1011,
+    1012,
+    1014,
+    1017,
+    1018,
+    1019,
+    1025,
+    1026,
+    1027,
+    1031,
+    1033,
+    1034,
+    1036,
+    1038,
+    1045,
+    1046,
+    1047,
+    1048,
+    1049,
+    1050,
+    1052,
+    1053,
+    1054,
+    1055,
+    1056,
+    1057,
+    1058,
+    1059,
+    1060,
+    1061,
+    1063,
+    1064,
+    1065,
+    1066,
+    1067,
+    1068,
+    1069,
+    1071,
+    1072,
+    1073,
+    1076,
+    1077,
+    1078,
+    1079,
+    1080,
+    1081,
+    1082,
+    1084,
+    1085,
+    1087,
+    1089,
+    1092,
+    1093,
+    1095,
+    1096,
+    1097,
+    1098,
+    1099,
+    1100,
+    1102
+  ],
+  "immutable_conflicts": [],
+  "scope": "Necessary actual connected-sheet path bound; not a global feasibility proof",
+  "violating_pairs": 4574,
+  "witnesses": [
+    {
+      "control_types": [
+        "retained_generated_boundary",
+        "retained_generated_boundary"
+      ],
+      "endpoints": [
+        1005,
+        1036
+      ],
+      "height_change_m": 10.183872248243006,
+      "necessary_path_grade": 2.8794358605176327,
+      "path_indices": [
+        1005,
+        1006,
+        1036
+      ],
+      "plan_path_length_m": 3.536759539562122
+    },
+    {
+      "control_types": [
+        "retained_generated_boundary",
+        "retained_generated_boundary"
+      ],
+      "endpoints": [
+        1010,
+        1014
+      ],
+      "height_change_m": 10.188696437222916,
+      "necessary_path_grade": 2.850411908850693,
+      "path_indices": [
+        1010,
+        973,
+        1014
+      ],
+      "plan_path_length_m": 3.5744645907443857
+    },
+    {
+      "control_types": [
+        "retained_generated_boundary",
+        "retained_generated_boundary"
+      ],
+      "endpoints": [
+        975,
+        1014
+      ],
+      "height_change_m": 10.191966935886285,
+      "necessary_path_grade": 2.845614528843578,
+      "path_indices": [
+        975,
+        973,
+        1014
+      ],
+      "plan_path_length_m": 3.5816400403424185
+    },
+    {
+      "control_types": [
+        "retained_generated_boundary",
+        "retained_generated_boundary"
+      ],
+      "endpoints": [
+        1005,
+        1046
+      ],
+      "height_change_m": 10.18276380865052,
+      "necessary_path_grade": 2.845543996174701,
+      "path_indices": [
+        1005,
+        1006,
+        1046
+      ],
+      "plan_path_length_m": 3.5784945944744946
+    },
+    {
+      "control_types": [
+        "retained_generated_boundary",
+        "retained_generated_boundary"
+      ],
+      "endpoints": [
+        1005,
+        1045
+      ],
+      "height_change_m": 10.182558545465781,
+      "necessary_path_grade": 2.838596644026082,
+      "path_indices": [
+        1005,
+        1006,
+        1045
+      ],
+      "plan_path_length_m": 3.587180505865567
+    },
+    {
+      "control_types": [
+        "retained_generated_boundary",
+        "retained_generated_boundary"
+      ],
+      "endpoints": [
+        1005,
+        1048
+      ],
+      "height_change_m": 10.183034022254674,
+      "necessary_path_grade": 2.8379718895494648,
+      "path_indices": [
+        1005,
+        1006,
+        1045,
+        1048
+      ],
+      "plan_path_length_m": 3.588137733059525
+    },
+    {
+      "control_types": [
+        "retained_generated_boundary",
+        "retained_generated_boundary"
+      ],
+      "endpoints": [
+        974,
+        1014
+      ],
+      "height_change_m": 10.194249920849757,
+      "necessary_path_grade": 2.8292972351674575,
+      "path_indices": [
+        974,
+        973,
+        1014
+      ],
+      "plan_path_length_m": 3.6031031996701435
+    },
+    {
+      "control_types": [
+        "retained_generated_boundary",
+        "retained_generated_boundary"
+      ],
+      "endpoints": [
+        1011,
+        1014
+      ],
+      "height_change_m": 10.182483567090912,
+      "necessary_path_grade": 2.808267082443358,
+      "path_indices": [
+        1011,
+        973,
+        1014
+      ],
+      "plan_path_length_m": 3.6258957101158447
+    },
+    {
+      "control_types": [
+        "retained_generated_boundary",
+        "retained_generated_boundary"
+      ],
+      "endpoints": [
+        1005,
+        1049
+      ],
+      "height_change_m": 10.186538259210351,
+      "necessary_path_grade": 2.7525217724102684,
+      "path_indices": [
+        1005,
+        1006,
+        1045,
+        1048,
+        1049
+      ],
+      "plan_path_length_m": 3.7008020649698348
+    },
+    {
+      "control_types": [
+        "retained_generated_boundary",
+        "retained_generated_boundary"
+      ],
+      "endpoints": [
+        1005,
+        1047
+      ],
+      "height_change_m": 10.179887883664037,
+      "necessary_path_grade": 2.7522404933027658,
+      "path_indices": [
+        1005,
+        1006,
+        1047
+      ],
+      "plan_path_length_m": 3.698763937394107
+    },
+    {
+      "control_types": [
+        "retained_generated_boundary",
+        "retained_generated_boundary"
+      ],
+      "endpoints": [
+        996,
+        1010
+      ],
+      "height_change_m": 10.136388433541015,
+      "necessary_path_grade": 2.7435664960226784,
+      "path_indices": [
+        996,
+        973,
+        1010
+      ],
+      "plan_path_length_m": 3.6946027910151398
+    },
+    {
+      "control_types": [
+        "retained_generated_boundary",
+        "retained_generated_boundary"
+      ],
+      "endpoints": [
+        975,
+        996
+      ],
+      "height_change_m": 10.139658932204384,
+      "necessary_path_grade": 2.7391319179953966,
+      "path_indices": [
+        975,
+        973,
+        996
+      ],
+      "plan_path_length_m": 3.7017782406131725
+    }
+  ]
+}

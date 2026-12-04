@@ -1,0 +1,56 @@
+{
+  "all_collector_failures": [
+    "Incomplete or duplicated start/finish protocol",
+    "Native logger refused/stopped",
+    "Finite-footprint/control mismatch: akina_outside",
+    "Finite-footprint/control mismatch: akina_unrotated_only",
+    "Missing/unexpected/duplicate camera evidence",
+    "Delayed effective camera mismatch: akagi_whole",
+    "Delayed effective camera mismatch: akagi_edge",
+    "Delayed effective camera mismatch: akina_whole",
+    "Delayed effective camera mismatch: akina_edge",
+    "Missing/unexpected/duplicate camera_return evidence",
+    "Camera return after all four views not established",
+    "Ordered traversal checkpoints incomplete",
+    "Initial/final vehicle records missing/duplicated/unexpected",
+    "Initial/final vehicle identity not retained",
+    "Stock vehicle configuration not established",
+    "Stock vehicle configuration not established",
+    "Missing/unexpected/duplicate traversal evidence",
+    "Traversal continuity guard failed/unavailable",
+    "Traversal checkpoint/time summary unavailable",
+    "Fewer than four required local images: requested camera evidence incomplete"
+  ],
+  "coordinator_staging_launch": false,
+  "diagnostic_stop": [
+    {
+      "frame": 0,
+      "reason": "Read-only world/transform/material/collision precheck failed; do not drive"
+    }
+  ],
+  "frozen_session_files": 22,
+  "limits": [
+    "Missing finish/camera/driving evidence follows intentional precheck stop, not independent proof of more defects",
+    "Distance-only ray hits cannot identify the responsible consumer or prove wheel contact",
+    "Object/material/Forest registration and basis checks do not establish full rendering or collision equivalence"
+  ],
+  "log_sha256": "37f96bd281666a5e62bfb325ce248e902d22ecd70923a82fc1e202dbe335062a",
+  "native_exit": 0,
+  "observation_counts": {
+    "context": 1,
+    "forest_type": 35,
+    "forest_witness": 6,
+    "material": 134,
+    "object": 2410,
+    "probe": 12
+  },
+  "precheck_failures": [
+    "Finite-footprint/control mismatch: akina_outside",
+    "Finite-footprint/control mismatch: akina_unrotated_only"
+  ],
+  "protected_files": 67,
+  "retry_authorized": false,
+  "source_accepted_frozen_code_integrity": "Passed",
+  "staged_input_hashes": "Passed",
+  "verdict": "Stopped at mandatory precheck; continuous crossing not attempted/accepted"
+}

@@ -1,0 +1,21 @@
+test_actual_forest141_has_finite_source_anchored_planted_loop (test_p40r4_roots.RootSoilPolicy.test_actual_forest141_has_finite_source_anchored_planted_loop) ... ok
+test_actual_road_or_other_required_access_conflict_blocks (test_p40r4_roots.RootSoilPolicy.test_actual_road_or_other_required_access_conflict_blocks) ... ok
+test_buried_tree_top_and_missing_root_support_block (test_p40r4_roots.RootSoilPolicy.test_buried_tree_top_and_missing_root_support_block) ... ok
+test_disconnected_collision_volumes_are_not_one_root_node (test_p40r4_roots.RootSoilPolicy.test_disconnected_collision_volumes_are_not_one_root_node) ... ok
+test_duplicate_generated_support_is_rejected (test_p40r4_roots.RootSoilPolicy.test_duplicate_generated_support_is_rejected) ... ok
+test_inputs_require_branch_and_access_and_finite_values (test_p40r4_roots.RootSoilPolicy.test_inputs_require_branch_and_access_and_finite_values) ... ok
+test_intersecting_disconnected_volumes_do_not_pass_closed_surface_test (test_p40r4_roots.RootSoilPolicy.test_intersecting_disconnected_volumes_do_not_pass_closed_surface_test) ... ok
+test_missing_finite_soil_rejects_extrapolation (test_p40r4_roots.RootSoilPolicy.test_missing_finite_soil_rejects_extrapolation) ... ok
+test_multivalued_soil_rejects_without_first_or_highest_hit (test_p40r4_roots.RootSoilPolicy.test_multivalued_soil_rejects_without_first_or_highest_hit) ... ok
+test_new_generated_side_contacts_need_not_repeat_old_contact_segments (test_p40r4_roots.RootSoilPolicy.test_new_generated_side_contacts_need_not_repeat_old_contact_segments) ... ok
+test_numeric_shared_rim_is_finite_not_an_area_only_waiver (test_p40r4_roots.RootSoilPolicy.test_numeric_shared_rim_is_finite_not_an_area_only_waiver) ... ok
+test_open_collision_node_is_blocked (test_p40r4_roots.RootSoilPolicy.test_open_collision_node_is_blocked) ... ok
+test_positive_area_duplicate_soil_cannot_hide_behind_registered_branch (test_p40r4_roots.RootSoilPolicy.test_positive_area_duplicate_soil_cannot_hide_behind_registered_branch) ... ok
+test_positive_soil_extension_is_not_a_placement_origin_waiver (test_p40r4_roots.RootSoilPolicy.test_positive_soil_extension_is_not_a_placement_origin_waiver) ... ok
+test_reversed_face_breaks_actual_orientation (test_p40r4_roots.RootSoilPolicy.test_reversed_face_breaks_actual_orientation) ... ok
+test_single_closed_contour_cannot_bury_above_actual_native_collar (test_p40r4_roots.RootSoilPolicy.test_single_closed_contour_cannot_bury_above_actual_native_collar) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 2.000s
+
+OK

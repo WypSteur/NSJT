@@ -1,0 +1,1398 @@
+[
+  {
+    "above_root_burial_samples": null,
+    "above_root_contact_pairs": 13,
+    "above_root_contact_witnesses": [],
+    "above_root_examples": [
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2630
+      },
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2637
+      },
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2622
+      },
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2629
+      },
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2614
+      },
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2621
+      },
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2613
+      },
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2601
+      },
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2600
+      },
+      {
+        "source_triangle": 121,
+        "terrain_triangle": 2646
+      },
+      {
+        "source_triangle": 121,
+        "terrain_triangle": 2645
+      },
+      {
+        "source_triangle": 121,
+        "terrain_triangle": 2638
+      }
+    ],
+    "bounds_m": [
+      [
+        -7457.924495636175,
+        2145.189279415087,
+        667.7594
+      ],
+      [
+        -7353.70449102221,
+        2189.8049110500456,
+        678.0728
+      ]
+    ],
+    "burial_examples": [
+      {
+        "depth_m": 0.15156198917929942,
+        "point": [
+          -7361.712775999305,
+          2172.008857394372,
+          668.036
+        ],
+        "terrain_triangle": 2610
+      },
+      {
+        "depth_m": 0.11782854322245839,
+        "point": [
+          -7359.077663250174,
+          2171.5003121713985,
+          668.0335666666666
+        ],
+        "terrain_triangle": 2618
+      },
+      {
+        "depth_m": 0.1497587813125847,
+        "point": [
+          -7357.721677768299,
+          2171.493897288683,
+          668.0328
+        ],
+        "terrain_triangle": 2626
+      },
+      {
+        "depth_m": 0.11637195301091197,
+        "point": [
+          -7356.431289311939,
+          2171.1503925280426,
+          668.0312
+        ],
+        "terrain_triangle": 2626
+      },
+      {
+        "depth_m": 0.703071450680909,
+        "point": [
+          -7355.186094078315,
+          2160.437317647985,
+          667.9927
+        ],
+        "terrain_triangle": 2514
+      }
+    ],
+    "burial_sample_count": 5,
+    "collision_type": "Visible Mesh Final",
+    "contact_examples": [
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2630
+      },
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2637
+      },
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2622
+      },
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2629
+      },
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2614
+      },
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2621
+      },
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2613
+      },
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2601
+      },
+      {
+        "source_triangle": 94,
+        "terrain_triangle": 2600
+      },
+      {
+        "source_triangle": 121,
+        "terrain_triangle": 2646
+      },
+      {
+        "source_triangle": 121,
+        "terrain_triangle": 2645
+      },
+      {
+        "source_triangle": 121,
+        "terrain_triangle": 2638
+      }
+    ],
+    "degenerate_candidate_pairs": 0,
+    "geometry": {
+      "declared_detail_policy": "All instantiated source details retained; native active detail unknown",
+      "geometry_parts": [
+        {
+          "count": 190,
+          "first_triangle": 0,
+          "geometry": "SM_akina_dry_ground_59_62bf76b1_26ae76a9-mesh",
+          "material_binding": "NSJT_MATERIAL_cafb3fe740b3c160954eaac3b1911623eed1798d711794f49d5ae48e6676e4fe-material",
+          "material_symbol": "NSJT_MATERIAL_cafb3fe740b3c160954eaac3b1911623eed1798d711794f49d5ae48e6676e4fe-material",
+          "node": "node_a400",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ]
+        }
+      ],
+      "line_segments_not_surface": 0
+    },
+    "id": "p24_akina_592a4ef864f355e82a58",
+    "interpretation": "Actual all-detail surface contact or vertical burial screen; distinguish intended source-boundary contact and native detail before acceptance",
+    "kind": "original_scene",
+    "max_burial_sample_depth_m": 0.703071450680909,
+    "maximum_contact_height_above_root_m": null,
+    "provenance": {
+      "bounds_m": [
+        [
+          -7457.924495636175,
+          2145.189279415087,
+          667.7594
+        ],
+        [
+          -7353.70449102221,
+          2189.8049110500456,
+          678.0728
+        ]
+      ],
+      "id": "p24_akina_592a4ef864f355e82a58",
+      "kind": "TSStatic",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/8b8a8057f1614200f70a18e2274b074fb379ebc0188c5d8e9539d9df98dce987.dae",
+      "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:487",
+      "source_collisionType": "Visible Mesh Final",
+      "stage": "akina"
+    },
+    "root_band_m": null,
+    "surface_contact_pairs": 13,
+    "xy_triangle_aabb_pairs": 225,
+    "z_qualified_pairs": 139
+  },
+  {
+    "above_root_burial_samples": null,
+    "above_root_contact_pairs": 63,
+    "above_root_contact_witnesses": [],
+    "above_root_examples": [
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2591
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2590
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2575
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2574
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2559
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2558
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2543
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2542
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2526
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2527
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2511
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2510
+      }
+    ],
+    "bounds_m": [
+      [
+        -8229.16883977044,
+        1205.1254457833309,
+        635.9705
+      ],
+      [
+        -6489.0613304598155,
+        2180.46906968985,
+        942.7783
+      ]
+    ],
+    "burial_examples": [],
+    "burial_sample_count": 0,
+    "collision_type": "None",
+    "contact_examples": [
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2591
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2590
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2575
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2574
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2559
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2558
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2543
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2542
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2526
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2527
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2511
+      },
+      {
+        "source_triangle": 1594,
+        "terrain_triangle": 2510
+      }
+    ],
+    "degenerate_candidate_pairs": 0,
+    "geometry": {
+      "declared_detail_policy": "All instantiated source details retained; native active detail unknown",
+      "geometry_parts": [
+        {
+          "count": 2534,
+          "first_triangle": 0,
+          "geometry": "SM_akina_dry_Mountain_04_4a7d2283_4f31a85d-mesh",
+          "material_binding": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+          "material_symbol": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+          "node": "node_a200",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a200"
+          ]
+        }
+      ],
+      "line_segments_not_surface": 0
+    },
+    "id": "p24_akina_fadba82c27312994c3e3",
+    "interpretation": "Actual all-detail surface contact or vertical burial screen; distinguish intended source-boundary contact and native detail before acceptance",
+    "kind": "original_scene",
+    "max_burial_sample_depth_m": 0.0,
+    "maximum_contact_height_above_root_m": null,
+    "provenance": {
+      "bounds_m": [
+        [
+          -8229.16883977044,
+          1205.1254457833309,
+          635.9705
+        ],
+        [
+          -6489.0613304598155,
+          2180.46906968985,
+          942.7783
+        ]
+      ],
+      "id": "p24_akina_fadba82c27312994c3e3",
+      "kind": "TSStatic",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/526ebf2a96e1e07046c8d85daf25991189d7c0dd629b86e46cf8e5abfaec97d7.dae",
+      "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:669",
+      "source_collisionType": "None",
+      "stage": "akina"
+    },
+    "root_band_m": null,
+    "surface_contact_pairs": 63,
+    "xy_triangle_aabb_pairs": 1492,
+    "z_qualified_pairs": 233
+  },
+  {
+    "above_root_burial_samples": null,
+    "above_root_contact_pairs": 24,
+    "above_root_contact_witnesses": [],
+    "above_root_examples": [
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 2399
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 2207
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 2398
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 2206
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 2015
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 1823
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 2014
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 1822
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 1631
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 1439
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 1630
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 1438
+      }
+    ],
+    "bounds_m": [
+      [
+        -9333.125887993321,
+        1208.3733712732785,
+        595.1389
+      ],
+      [
+        -7353.797960181506,
+        2706.8984686117687,
+        1044.377
+      ]
+    ],
+    "burial_examples": [
+      {
+        "depth_m": 3.5764732703113395,
+        "point": [
+          -7380.771802329106,
+          2430.7904308108646,
+          609.6351000000001
+        ],
+        "terrain_triangle": 827
+      },
+      {
+        "depth_m": 6.755890103482784,
+        "point": [
+          -7367.852228511113,
+          2402.722484776578,
+          613.5795
+        ],
+        "terrain_triangle": 235
+      }
+    ],
+    "burial_sample_count": 2,
+    "collision_type": "None",
+    "contact_examples": [
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 2399
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 2207
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 2398
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 2206
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 2015
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 1823
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 2014
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 1822
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 1631
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 1439
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 1630
+      },
+      {
+        "source_triangle": 10433,
+        "terrain_triangle": 1438
+      }
+    ],
+    "degenerate_candidate_pairs": 0,
+    "geometry": {
+      "declared_detail_policy": "All instantiated source details retained; native active detail unknown",
+      "geometry_parts": [
+        {
+          "count": 11141,
+          "first_triangle": 0,
+          "geometry": "SM_akina_dry_Mountain_05_4a7d2284_4f31a85d-mesh",
+          "material_binding": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+          "material_symbol": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+          "node": "node_a200",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a200"
+          ]
+        }
+      ],
+      "line_segments_not_surface": 0
+    },
+    "id": "p24_akina_4456273f90279ab7030c",
+    "interpretation": "Actual all-detail surface contact or vertical burial screen; distinguish intended source-boundary contact and native detail before acceptance",
+    "kind": "original_scene",
+    "max_burial_sample_depth_m": 6.755890103482784,
+    "maximum_contact_height_above_root_m": null,
+    "provenance": {
+      "bounds_m": [
+        [
+          -9333.125887993321,
+          1208.3733712732785,
+          595.1389
+        ],
+        [
+          -7353.797960181506,
+          2706.8984686117687,
+          1044.377
+        ]
+      ],
+      "id": "p24_akina_4456273f90279ab7030c",
+      "kind": "TSStatic",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/7c176f2b8718a2faeebb34453fad85639d4c1637c08024dccba0d06b3003f422.dae",
+      "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:670",
+      "source_collisionType": "None",
+      "stage": "akina"
+    },
+    "root_band_m": null,
+    "surface_contact_pairs": 24,
+    "xy_triangle_aabb_pairs": 1339,
+    "z_qualified_pairs": 1092
+  },
+  {
+    "above_root_burial_samples": null,
+    "above_root_contact_pairs": 0,
+    "above_root_contact_witnesses": [],
+    "above_root_examples": [],
+    "bounds_m": [
+      [
+        -9453.16024354589,
+        26.804088028799505,
+        636.853
+      ],
+      [
+        -7354.987910591626,
+        2389.7989320662705,
+        1137.002
+      ]
+    ],
+    "burial_examples": [
+      {
+        "depth_m": 19.941954413087274,
+        "point": [
+          -7368.027369660536,
+          2174.8865413018443,
+          648.7983333333333
+        ],
+        "terrain_triangle": 2614
+      }
+    ],
+    "burial_sample_count": 1,
+    "collision_type": "None",
+    "contact_examples": [],
+    "degenerate_candidate_pairs": 0,
+    "geometry": {
+      "declared_detail_policy": "All instantiated source details retained; native active detail unknown",
+      "geometry_parts": [
+        {
+          "count": 3020,
+          "first_triangle": 0,
+          "geometry": "SM_akina_dry_Mountain_soko_60221281_4f31a85d-mesh",
+          "material_binding": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+          "material_symbol": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+          "node": "node_a200",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a200"
+          ]
+        }
+      ],
+      "line_segments_not_surface": 0
+    },
+    "id": "p24_akina_b9a70580f505e0723fb9",
+    "interpretation": "Actual all-detail surface contact or vertical burial screen; distinguish intended source-boundary contact and native detail before acceptance",
+    "kind": "original_scene",
+    "max_burial_sample_depth_m": 19.941954413087274,
+    "maximum_contact_height_above_root_m": null,
+    "provenance": {
+      "bounds_m": [
+        [
+          -9453.16024354589,
+          26.804088028799505,
+          636.853
+        ],
+        [
+          -7354.987910591626,
+          2389.7989320662705,
+          1137.002
+        ]
+      ],
+      "id": "p24_akina_b9a70580f505e0723fb9",
+      "kind": "TSStatic",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/04bb0fd7f32e574fbe99a991dab7fe2e02055ba202fabf745c2b2dc6934cd4de.dae",
+      "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:671",
+      "source_collisionType": "None",
+      "stage": "akina"
+    },
+    "root_band_m": null,
+    "surface_contact_pairs": 0,
+    "xy_triangle_aabb_pairs": 126,
+    "z_qualified_pairs": 0
+  },
+  {
+    "above_root_burial_samples": null,
+    "above_root_contact_pairs": 5,
+    "above_root_contact_witnesses": [],
+    "above_root_examples": [
+      {
+        "source_triangle": 88,
+        "terrain_triangle": 2594
+      },
+      {
+        "source_triangle": 90,
+        "terrain_triangle": 2496
+      },
+      {
+        "source_triangle": 90,
+        "terrain_triangle": 2497
+      },
+      {
+        "source_triangle": 91,
+        "terrain_triangle": 2496
+      },
+      {
+        "source_triangle": 91,
+        "terrain_triangle": 2497
+      }
+    ],
+    "bounds_m": [
+      [
+        -7454.3289652163885,
+        2161.363661706652,
+        667.7788
+      ],
+      [
+        -7357.900451934556,
+        2173.516778050326,
+        668.0419
+      ]
+    ],
+    "burial_examples": [],
+    "burial_sample_count": 0,
+    "collision_type": "Visible Mesh Final",
+    "contact_examples": [
+      {
+        "source_triangle": 88,
+        "terrain_triangle": 2594
+      },
+      {
+        "source_triangle": 90,
+        "terrain_triangle": 2496
+      },
+      {
+        "source_triangle": 90,
+        "terrain_triangle": 2497
+      },
+      {
+        "source_triangle": 91,
+        "terrain_triangle": 2496
+      },
+      {
+        "source_triangle": 91,
+        "terrain_triangle": 2497
+      }
+    ],
+    "degenerate_candidate_pairs": 0,
+    "geometry": {
+      "declared_detail_policy": "All instantiated source details retained; native active detail unknown",
+      "geometry_parts": [
+        {
+          "count": 96,
+          "first_triangle": 0,
+          "geometry": "SM_akina_dry_road_59_0a4b6e1d_01ad46b0-mesh",
+          "material_binding": "NSJT_MATERIAL_f350fadb6d0a4a80119909f5d06976a8af8ae5ad4f3d0999a51efed72d2c8b8e-material",
+          "material_symbol": "NSJT_MATERIAL_f350fadb6d0a4a80119909f5d06976a8af8ae5ad4f3d0999a51efed72d2c8b8e-material",
+          "node": "node_a400",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ]
+        }
+      ],
+      "line_segments_not_surface": 0
+    },
+    "id": "p24_akina_7addbe3d38b4a39c1114",
+    "interpretation": "Actual all-detail surface contact or vertical burial screen; distinguish intended source-boundary contact and native detail before acceptance",
+    "kind": "original_scene",
+    "max_burial_sample_depth_m": 0.0,
+    "maximum_contact_height_above_root_m": null,
+    "provenance": {
+      "bounds_m": [
+        [
+          -7454.3289652163885,
+          2161.363661706652,
+          667.7788
+        ],
+        [
+          -7357.900451934556,
+          2173.516778050326,
+          668.0419
+        ]
+      ],
+      "id": "p24_akina_7addbe3d38b4a39c1114",
+      "kind": "TSStatic",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/85f5ee03f6aaf5d2768c378c8484591cce2830ba86f391cc3834fc565a23d863.dae",
+      "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:732",
+      "source_collisionType": "Visible Mesh Final",
+      "stage": "akina"
+    },
+    "root_band_m": null,
+    "surface_contact_pairs": 5,
+    "xy_triangle_aabb_pairs": 21,
+    "z_qualified_pairs": 9
+  },
+  {
+    "above_root_burial_samples": null,
+    "above_root_contact_pairs": 1,
+    "above_root_contact_witnesses": [],
+    "above_root_examples": [
+      {
+        "source_triangle": 78,
+        "terrain_triangle": 2605
+      }
+    ],
+    "bounds_m": [
+      [
+        -7454.364508352646,
+        2161.2185877755633,
+        667.7879
+      ],
+      [
+        -7357.879878713275,
+        2173.6699081371735,
+        668.0528
+      ]
+    ],
+    "burial_examples": [],
+    "burial_sample_count": 0,
+    "collision_type": "None",
+    "contact_examples": [
+      {
+        "source_triangle": 78,
+        "terrain_triangle": 2605
+      }
+    ],
+    "degenerate_candidate_pairs": 0,
+    "geometry": {
+      "declared_detail_policy": "All instantiated source details retained; native active detail unknown",
+      "geometry_parts": [
+        {
+          "count": 192,
+          "first_triangle": 0,
+          "geometry": "SM_akina_dry_roadline_59_579f594b_588c65e2-mesh",
+          "material_binding": "NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f-material",
+          "material_symbol": "NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f-material",
+          "node": "node_a400",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ]
+        },
+        {
+          "count": 48,
+          "first_triangle": 192,
+          "geometry": "SM_akina_dry_roadline_59_579f594b_588c65e2-mesh",
+          "material_binding": "NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558-material",
+          "material_symbol": "NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558-material",
+          "node": "node_a400",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ]
+        }
+      ],
+      "line_segments_not_surface": 0
+    },
+    "id": "p24_akina_e94aa32d6ef5a5683b8b",
+    "interpretation": "Actual all-detail surface contact or vertical burial screen; distinguish intended source-boundary contact and native detail before acceptance",
+    "kind": "original_scene",
+    "max_burial_sample_depth_m": 0.0,
+    "maximum_contact_height_above_root_m": null,
+    "provenance": {
+      "bounds_m": [
+        [
+          -7454.364508352646,
+          2161.2185877755633,
+          667.7879
+        ],
+        [
+          -7357.879878713275,
+          2173.6699081371735,
+          668.0528
+        ]
+      ],
+      "id": "p24_akina_e94aa32d6ef5a5683b8b",
+      "kind": "TSStatic",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/c93768aff81ccd6676ffe388afd844f660da0bac90d10eda9219d2851aacc014.dae",
+      "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:792",
+      "source_collisionType": "None",
+      "stage": "akina"
+    },
+    "root_band_m": null,
+    "surface_contact_pairs": 1,
+    "xy_triangle_aabb_pairs": 44,
+    "z_qualified_pairs": 40
+  },
+  {
+    "above_root_burial_samples": null,
+    "above_root_contact_pairs": 3,
+    "above_root_contact_witnesses": [],
+    "above_root_examples": [
+      {
+        "source_triangle": 144,
+        "terrain_triangle": 2594
+      },
+      {
+        "source_triangle": 184,
+        "terrain_triangle": 2496
+      },
+      {
+        "source_triangle": 184,
+        "terrain_triangle": 2497
+      }
+    ],
+    "bounds_m": [
+      [
+        -7454.5278049959015,
+        2160.338256683115,
+        667.7749
+      ],
+      [
+        -7357.787068748581,
+        2174.420502464805,
+        668.0458
+      ]
+    ],
+    "burial_examples": [],
+    "burial_sample_count": 0,
+    "collision_type": "Visible Mesh Final",
+    "contact_examples": [
+      {
+        "source_triangle": 144,
+        "terrain_triangle": 2594
+      },
+      {
+        "source_triangle": 184,
+        "terrain_triangle": 2496
+      },
+      {
+        "source_triangle": 184,
+        "terrain_triangle": 2497
+      }
+    ],
+    "degenerate_candidate_pairs": 0,
+    "geometry": {
+      "declared_detail_policy": "All instantiated source details retained; native active detail unknown",
+      "geometry_parts": [
+        {
+          "count": 48,
+          "first_triangle": 0,
+          "geometry": "SM_akina_dry_roadside_59_01dc0d91_6a2d3526-mesh",
+          "material_binding": "NSJT_MATERIAL_eb1cd5aa9a67175ab549121a827572f05816cfcfe8ebae99dfd1e38e5da1fe5f-material",
+          "material_symbol": "NSJT_MATERIAL_eb1cd5aa9a67175ab549121a827572f05816cfcfe8ebae99dfd1e38e5da1fe5f-material",
+          "node": "node_a400",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ]
+        },
+        {
+          "count": 144,
+          "first_triangle": 48,
+          "geometry": "SM_akina_dry_roadside_59_01dc0d91_6a2d3526-mesh",
+          "material_binding": "NSJT_MATERIAL_e3692ef0ba0466deae28e44223841b472dafeffde5a6d901eb0c95c3ce2d1b40-material",
+          "material_symbol": "NSJT_MATERIAL_e3692ef0ba0466deae28e44223841b472dafeffde5a6d901eb0c95c3ce2d1b40-material",
+          "node": "node_a400",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ]
+        }
+      ],
+      "line_segments_not_surface": 0
+    },
+    "id": "p24_akina_c8d2f238ef8527474d13",
+    "interpretation": "Actual all-detail surface contact or vertical burial screen; distinguish intended source-boundary contact and native detail before acceptance",
+    "kind": "original_scene",
+    "max_burial_sample_depth_m": 0.0,
+    "maximum_contact_height_above_root_m": null,
+    "provenance": {
+      "bounds_m": [
+        [
+          -7454.5278049959015,
+          2160.338256683115,
+          667.7749
+        ],
+        [
+          -7357.787068748581,
+          2174.420502464805,
+          668.0458
+        ]
+      ],
+      "id": "p24_akina_c8d2f238ef8527474d13",
+      "kind": "TSStatic",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/b49625626d407b851726edb4a19ef9f9c941fe6ecb3235c4ff0e6c8b1250b0c9.dae",
+      "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:871",
+      "source_collisionType": "Visible Mesh Final",
+      "stage": "akina"
+    },
+    "root_band_m": null,
+    "surface_contact_pairs": 3,
+    "xy_triangle_aabb_pairs": 67,
+    "z_qualified_pairs": 14
+  },
+  {
+    "above_root_burial_samples": null,
+    "above_root_contact_pairs": 145,
+    "above_root_contact_witnesses": [],
+    "above_root_examples": [
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2693
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2694
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2741
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2789
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2742
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2790
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2837
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2885
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2838
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2933
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2886
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2981
+      }
+    ],
+    "bounds_m": [
+      [
+        -2745.9595170987095,
+        1461.096787215934,
+        588.008350025001
+      ],
+      [
+        888.086010896056,
+        5884.632134093222,
+        1339.943050025001
+      ]
+    ],
+    "burial_examples": [
+      {
+        "depth_m": 58.34961529546251,
+        "point": [
+          -2624.3971631128775,
+          1719.1000895087284,
+          588.008350025001
+        ],
+        "terrain_triangle": 4576
+      },
+      {
+        "depth_m": 60.50370085726661,
+        "point": [
+          -2574.6897342384,
+          1747.758924430943,
+          588.008350025001
+        ],
+        "terrain_triangle": 6488
+      },
+      {
+        "depth_m": 75.7310024652993,
+        "point": [
+          -2296.7552227716455,
+          2133.8974362071403,
+          588.008350025001
+        ],
+        "terrain_triangle": 8727
+      }
+    ],
+    "burial_sample_count": 3,
+    "collision_type": "Visible Mesh Final",
+    "contact_examples": [
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2693
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2694
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2741
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2789
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2742
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2790
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2837
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2885
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2838
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2933
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2886
+      },
+      {
+        "source_triangle": 4459,
+        "terrain_triangle": 2981
+      }
+    ],
+    "degenerate_candidate_pairs": 0,
+    "geometry": {
+      "declared_detail_policy": "All instantiated source details retained; native active detail unknown",
+      "geometry_parts": [
+        {
+          "count": 4652,
+          "first_triangle": 0,
+          "geometry": "SM_akagi_dry_mountain_00_4476debf_2b661dcf-mesh",
+          "material_binding": "NSJT_MATERIAL_2b921fcce08536a9b33e6abefc77cc711ea181cf3b84988c5ac38fa86304dc45-material",
+          "material_symbol": "NSJT_MATERIAL_2b921fcce08536a9b33e6abefc77cc711ea181cf3b84988c5ac38fa86304dc45-material",
+          "node": "node_a200",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a200"
+          ]
+        }
+      ],
+      "line_segments_not_surface": 0
+    },
+    "id": "p25_akagi_980eb7be846e0f7a4642",
+    "interpretation": "Actual all-detail surface contact or vertical burial screen; distinguish intended source-boundary contact and native detail before acceptance",
+    "kind": "original_scene",
+    "max_burial_sample_depth_m": 75.7310024652993,
+    "maximum_contact_height_above_root_m": null,
+    "provenance": {
+      "bounds_m": [
+        [
+          -2745.9595170987095,
+          1461.096787215934,
+          588.008350025001
+        ],
+        [
+          888.086010896056,
+          5884.632134093222,
+          1339.943050025001
+        ]
+      ],
+      "id": "p25_akagi_980eb7be846e0f7a4642",
+      "kind": "TSStatic",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/e753262ed86ce1d2fbaed6662711c39c756e83a8f49f642cf85e02a6871bdde7.dae",
+      "source": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+      "source_collisionType": "Visible Mesh Final",
+      "stage": "akagi"
+    },
+    "root_band_m": null,
+    "surface_contact_pairs": 145,
+    "xy_triangle_aabb_pairs": 9350,
+    "z_qualified_pairs": 7167
+  },
+  {
+    "above_root_burial_samples": null,
+    "above_root_contact_pairs": 1453,
+    "above_root_contact_witnesses": [],
+    "above_root_examples": [
+      {
+        "source_triangle": 0,
+        "terrain_triangle": 2607
+      },
+      {
+        "source_triangle": 0,
+        "terrain_triangle": 2594
+      },
+      {
+        "source_triangle": 0,
+        "terrain_triangle": 2604
+      },
+      {
+        "source_triangle": 0,
+        "terrain_triangle": 2605
+      },
+      {
+        "source_triangle": 0,
+        "terrain_triangle": 2616
+      },
+      {
+        "source_triangle": 0,
+        "terrain_triangle": 2615
+      },
+      {
+        "source_triangle": 0,
+        "terrain_triangle": 2608
+      },
+      {
+        "source_triangle": 1,
+        "terrain_triangle": 2607
+      },
+      {
+        "source_triangle": 1,
+        "terrain_triangle": 2616
+      },
+      {
+        "source_triangle": 1,
+        "terrain_triangle": 2615
+      },
+      {
+        "source_triangle": 1,
+        "terrain_triangle": 2608
+      },
+      {
+        "source_triangle": 8,
+        "terrain_triangle": 2496
+      }
+    ],
+    "burial_examples": [
+      {
+        "depth_m": 0.11670644307491784,
+        "point": [
+          -7357.251251212173,
+          2170.0147754694813,
+          667.9121015474475
+        ],
+        "terrain_triangle": 2607
+      },
+      {
+        "depth_m": 0.2334128802227724,
+        "point": [
+          -7356.590613437133,
+          2169.925950550971,
+          667.7950030946571
+        ],
+        "terrain_triangle": 2607
+      },
+      {
+        "depth_m": 0.35011624652361206,
+        "point": [
+          -7355.929975864073,
+          2169.8371255809284,
+          667.6779046416287
+        ],
+        "terrain_triangle": 2616
+      },
+      {
+        "depth_m": 0.1167054155077949,
+        "point": [
+          -7355.269403574298,
+          2169.746858857105,
+          667.9108055140717
+        ],
+        "terrain_triangle": 2616
+      },
+      {
+        "depth_m": 0.23341079277008703,
+        "point": [
+          -7354.608811164104,
+          2169.658124930635,
+          667.7937097434933
+        ],
+        "terrain_triangle": 2616
+      },
+      {
+        "depth_m": 0.3501131049227979,
+        "point": [
+          -7353.948219395764,
+          2169.569390569489,
+          667.6766139709753
+        ],
+        "terrain_triangle": 2624
+      },
+      {
+        "depth_m": 0.1167043683076372,
+        "point": [
+          -7353.287678102405,
+          2169.4792929807754,
+          667.9095263009737
+        ],
+        "terrain_triangle": 2624
+      },
+      {
+        "depth_m": 0.23340864084048007,
+        "point": [
+          -7352.627119101005,
+          2169.3907261318577,
+          667.7924419788213
+        ],
+        "terrain_triangle": 2624
+      },
+      {
+        "depth_m": 0.35011643789823665,
+        "point": [
+          -7351.9665612282715,
+          2169.3021580947343,
+          667.6753576514191
+        ],
+        "terrain_triangle": 2632
+      },
+      {
+        "depth_m": 0.11670547929929853,
+        "point": [
+          -7351.306032472733,
+          2169.212300184141,
+          667.9082885630787
+        ],
+        "terrain_triangle": 2632
+      },
+      {
+        "depth_m": 0.2334107760572124,
+        "point": [
+          -7350.645489919919,
+          2169.1239683882827,
+          667.7912228022286
+        ],
+        "terrain_triangle": 2632
+      },
+      {
+        "depth_m": 0.3500014786391148,
+        "point": [
+          -7281.14382460863,
+          2154.9280010242437,
+          667.5693706931642
+        ],
+        "terrain_triangle": 9
+      }
+    ],
+    "burial_sample_count": 127,
+    "contact_examples": [
+      {
+        "source_triangle": 0,
+        "terrain_triangle": 2607
+      },
+      {
+        "source_triangle": 0,
+        "terrain_triangle": 2594
+      },
+      {
+        "source_triangle": 0,
+        "terrain_triangle": 2604
+      },
+      {
+        "source_triangle": 0,
+        "terrain_triangle": 2605
+      },
+      {
+        "source_triangle": 0,
+        "terrain_triangle": 2616
+      },
+      {
+        "source_triangle": 0,
+        "terrain_triangle": 2615
+      },
+      {
+        "source_triangle": 0,
+        "terrain_triangle": 2608
+      },
+      {
+        "source_triangle": 1,
+        "terrain_triangle": 2607
+      },
+      {
+        "source_triangle": 1,
+        "terrain_triangle": 2616
+      },
+      {
+        "source_triangle": 1,
+        "terrain_triangle": 2615
+      },
+      {
+        "source_triangle": 1,
+        "terrain_triangle": 2608
+      },
+      {
+        "source_triangle": 8,
+        "terrain_triangle": 2496
+      }
+    ],
+    "degenerate_candidate_pairs": 0,
+    "geometry": {
+      "protected": "Unchanged physical deck, exact actual geometry"
+    },
+    "id": "haruna_akagi_3_7500_3301",
+    "interpretation": "Actual all-detail surface contact or vertical burial screen; distinguish intended source-boundary contact and native detail before acceptance",
+    "kind": "frozen_road",
+    "max_burial_sample_depth_m": 0.3502108635833565,
+    "maximum_contact_height_above_root_m": null,
+    "root_band_m": null,
+    "surface_contact_pairs": 1453,
+    "xy_triangle_aabb_pairs": 2693,
+    "z_qualified_pairs": 1831
+  }
+]

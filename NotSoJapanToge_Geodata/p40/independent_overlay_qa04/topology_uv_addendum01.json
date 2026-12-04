@@ -1,0 +1,44 @@
+{
+  "checks": [
+    {
+      "check": "terrain_all_original_generated_faces_exact_once",
+      "coordinate_matching_quantization_m": 1e-07,
+      "cyclic_rotation_preserves_winding": true,
+      "extra_faces": 0,
+      "missing_faces": 0,
+      "passed": true,
+      "serialized_triangles": 75824,
+      "source_triangles": 75824
+    },
+    {
+      "check": "foundation_all_original_generated_faces_exact_once",
+      "coordinate_matching_quantization_m": 1e-07,
+      "cyclic_rotation_preserves_winding": true,
+      "extra_faces": 0,
+      "missing_faces": 0,
+      "passed": true,
+      "serialized_triangles": 60016,
+      "source_triangles": 60016
+    },
+    {
+      "check": "all_terrain_and_foundation_upward_nonzero_winding",
+      "minimum_xy_signed_double_area": 0.00011851981595766497,
+      "passed": true
+    },
+    {
+      "check": "allterrainfoundationUVworldXY8",
+      "maximum_uv_coordinate_difference": 5.684341886080802e-14,
+      "passed": true
+    },
+    {
+      "check": "same_material_shared_vertex_UVphase_coherent",
+      "maximum_fractional_texture_phase_error": 0.0,
+      "passed": true,
+      "shared_vertex_pairs": 5977
+    }
+  ],
+  "passed": true,
+  "reviewed_overlay_manifest_sha256": "f8fb826626bfbe55e77743d51e0afe9273681004ce9b65204826d94a44b17550",
+  "schema": "nsjt-p40-independent-serialized-topology-UV-review/1",
+  "scope": "All actual serialized terrain/foundation triangles and UVs. Road/source equivalent numeric/topology/UV text protected separately by mainreview. Generated-only allowed4mmfoundationvisualoffset applied."
+}

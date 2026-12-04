@@ -1,0 +1,938 @@
+{
+  "actual_geometry": "D:\\NotSoJapanToge_Geodata\\p40r6\\interfaces12\\geometry.npz",
+  "all_mandatory_static_gates_passed": false,
+  "bounded_domain_observation": {
+    "bounds_m": [
+      -7539.07228345907,
+      1981.4179033602063,
+      -7209.044577769479,
+      2508.225130927089
+    ],
+    "meaning": "The sample gap is not a finite component inside this observation window. This does not prove that the complete omitted component is unbounded or infeasible.",
+    "missing_component_area_m2": 96860.34063045563,
+    "radius_m": 150,
+    "touches_inspection_boundary": true
+  },
+  "construction_decision_required": "Identify the complete finite semantic omitted-soil component and its genuine active ground/road/generated boundary, or establish a separately justified finite 3D seam against real active geometry. Extend/release generated terrain on that actual domain and treat the two raised props as obstacles. A fabricated 10.7m/29.2m curtain is not evidence of a source cliff. No such curtain was emitted.",
+  "fixed_contract_witnesses": [
+    {
+      "fully_fixed_facet_grade": 4.205595692262708,
+      "nearby_road_control_xyz_m": [
+        -7290.873770711527,
+        2155.8894154094314,
+        667.9424311908175
+      ],
+      "retained_upper_soil_z_m": 678.6427130722819,
+      "xy_m": [
+        -7291.109402025,
+        2153.355909975
+      ]
+    },
+    {
+      "height_gap_m": 29.1995624634424,
+      "lower_rim_xyz_m": [
+        -7360.8744443,
+        2148.0795478,
+        648.8545633371817
+      ],
+      "meaning": "Inherited generated controls cannot all remain fixed in this ordinary PL sheet.",
+      "upper_rim_xyz_m": [
+        -7360.877867216879,
+        2148.079961202272,
+        678.0541258006241
+      ]
+    }
+  ],
+  "historical_five_parent_source_policies": {
+    "p24_akina_4456273f90279ab7030c": {
+      "collision_enabled": false,
+      "current_map_activation_reviewed": true,
+      "native_render_or_contact": "Unknown; serialized ownership is not native acceptance",
+      "render_enabled": false,
+      "runtime_activation": "No source activation by inspected current map controller",
+      "serialized_collisionType": "None",
+      "serialized_hidden": "omitted",
+      "serialized_isRenderEnabled": false,
+      "state": "Disabled"
+    },
+    "p24_akina_b9a70580f505e0723fb9": {
+      "collision_enabled": false,
+      "current_map_activation_reviewed": true,
+      "native_render_or_contact": "Unknown; serialized ownership is not native acceptance",
+      "render_enabled": false,
+      "runtime_activation": "No source activation by inspected current map controller",
+      "serialized_collisionType": "None",
+      "serialized_hidden": "omitted",
+      "serialized_isRenderEnabled": false,
+      "state": "Disabled"
+    }
+  },
+  "native_ready": false,
+  "new_unsupported_rim": [
+    {
+      "active_coverage": [],
+      "active_support": [],
+      "disposition": "Introduced unsupported boundary; closure required",
+      "edge": [
+        69899,
+        292838
+      ],
+      "input_exterior_xy": [],
+      "input_exterior_xyz": [],
+      "length_m": 0.25584493204489467,
+      "retained_coverage": [],
+      "retained_support": [],
+      "segment_m": [
+        [
+          -7371.4910932,
+          2208.2337556,
+          664.1075000384869
+        ],
+        [
+          -7371.5013709,
+          2208.0,
+          664.2109858713545
+        ]
+      ]
+    },
+    {
+      "active_coverage": [],
+      "active_support": [],
+      "disposition": "Introduced unsupported boundary; closure required",
+      "edge": [
+        292797,
+        292798
+      ],
+      "input_exterior_xy": [],
+      "input_exterior_xyz": [],
+      "length_m": 0.9299435407085112,
+      "retained_coverage": [],
+      "retained_support": [],
+      "segment_m": [
+        [
+          -7374.729178801511,
+          2163.339896886704,
+          668.0028
+        ],
+        [
+          -7374.666846,
+          2164.0,
+          668.6548532881432
+        ]
+      ]
+    },
+    {
+      "active_coverage": [],
+      "active_support": [],
+      "disposition": "Introduced unsupported boundary; closure required",
+      "edge": [
+        292798,
+        292802
+      ],
+      "input_exterior_xy": [],
+      "input_exterior_xyz": [],
+      "length_m": 2.47442575211547,
+      "retained_coverage": [],
+      "retained_support": [],
+      "segment_m": [
+        [
+          -7374.666846,
+          2164.0,
+          668.6548532881432
+        ],
+        [
+          -7374.442345794847,
+          2166.3774523449356,
+          668.0066999049238
+        ]
+      ]
+    },
+    {
+      "active_coverage": [],
+      "active_support": [],
+      "disposition": "Introduced unsupported boundary; closure required",
+      "edge": [
+        292810,
+        292811
+      ],
+      "input_exterior_xy": [],
+      "input_exterior_xyz": [],
+      "length_m": 0.9059524813869382,
+      "retained_coverage": [],
+      "retained_support": [],
+      "segment_m": [
+        [
+          -7373.8209331031385,
+          2172.9581975728165,
+          668.0427997794739
+        ],
+        [
+          -7373.9061016052165,
+          2172.0562657544547,
+          668.0388985217998
+        ]
+      ]
+    },
+    {
+      "active_coverage": [],
+      "active_support": [],
+      "disposition": "Introduced unsupported boundary; closure required",
+      "edge": [
+        292817,
+        292818
+      ],
+      "input_exterior_xy": [],
+      "input_exterior_xyz": [],
+      "length_m": 5.0998445170255104,
+      "retained_coverage": [],
+      "retained_support": [],
+      "segment_m": [
+        [
+          -7372.3634523,
+          2188.3928854,
+          673.7974650870362
+        ],
+        [
+          -7372.2048555,
+          2192.0,
+          670.1958008307053
+        ]
+      ]
+    },
+    {
+      "active_coverage": [],
+      "active_support": [],
+      "disposition": "Introduced unsupported boundary; closure required",
+      "edge": [
+        292817,
+        292821
+      ],
+      "input_exterior_xy": [],
+      "input_exterior_xyz": [],
+      "length_m": 0.006276254124810297,
+      "retained_coverage": [],
+      "retained_support": [],
+      "segment_m": [
+        [
+          -7372.3634523,
+          2188.3928854,
+          673.7974650870362
+        ],
+        [
+          -7372.363870005434,
+          2188.388461655454,
+          673.8018976226765
+        ]
+      ]
+    },
+    {
+      "active_coverage": [],
+      "active_support": [],
+      "disposition": "Introduced unsupported boundary; closure required",
+      "edge": [
+        292818,
+        292822
+      ],
+      "input_exterior_xy": [],
+      "input_exterior_xyz": [],
+      "length_m": 4.72480815598749,
+      "retained_coverage": [],
+      "retained_support": [],
+      "segment_m": [
+        [
+          -7372.2048555,
+          2192.0,
+          670.1958008307053
+        ],
+        [
+          -7372.0289843,
+          2196.0,
+          667.6872392046142
+        ]
+      ]
+    },
+    {
+      "active_coverage": [],
+      "active_support": [],
+      "disposition": "Introduced unsupported boundary; closure required",
+      "edge": [
+        292822,
+        292827
+      ],
+      "input_exterior_xy": [],
+      "input_exterior_xyz": [],
+      "length_m": 0.6598542794508023,
+      "retained_coverage": [],
+      "retained_support": [],
+      "segment_m": [
+        [
+          -7372.0289843,
+          2196.0,
+          667.6872392046142
+        ],
+        [
+          -7372.0,
+          2196.6592174,
+          667.6872392046142
+        ]
+      ]
+    },
+    {
+      "active_coverage": [],
+      "active_support": [],
+      "disposition": "Introduced unsupported boundary; closure required",
+      "edge": [
+        292827,
+        292830
+      ],
+      "input_exterior_xy": [],
+      "input_exterior_xyz": [],
+      "length_m": 3.768751573362884,
+      "retained_coverage": [],
+      "retained_support": [],
+      "segment_m": [
+        [
+          -7372.0,
+          2196.6592174,
+          667.6872392046142
+        ],
+        [
+          -7371.8531132,
+          2200.0,
+          665.9491125379844
+        ]
+      ]
+    },
+    {
+      "active_coverage": [],
+      "active_support": [],
+      "disposition": "Introduced unsupported boundary; closure required",
+      "edge": [
+        292830,
+        292898
+      ],
+      "input_exterior_xy": [],
+      "input_exterior_xyz": [],
+      "length_m": 4.003864463716933,
+      "retained_coverage": [],
+      "retained_support": [],
+      "segment_m": [
+        [
+          -7371.8531132,
+          2200.0,
+          665.9491125379844
+        ],
+        [
+          -7371.6772421,
+          2204.0,
+          665.9491125379844
+        ]
+      ]
+    },
+    {
+      "active_coverage": [],
+      "active_support": [],
+      "disposition": "Introduced unsupported boundary; closure required",
+      "edge": [
+        292838,
+        292898
+      ],
+      "input_exterior_xy": [],
+      "input_exterior_xyz": [],
+      "length_m": 4.364861393932131,
+      "retained_coverage": [],
+      "retained_support": [],
+      "segment_m": [
+        [
+          -7371.5013709,
+          2208.0,
+          664.2109858713545
+        ],
+        [
+          -7371.6772421,
+          2204.0,
+          665.9491125379844
+        ]
+      ]
+    },
+    {
+      "active_coverage": [],
+      "active_support": [],
+      "disposition": "Introduced unsupported boundary; closure required",
+      "edge": [
+        292934,
+        292938
+      ],
+      "input_exterior_xy": [],
+      "input_exterior_xyz": [],
+      "length_m": 0.003553743188862849,
+      "retained_coverage": [],
+      "retained_support": [],
+      "segment_m": [
+        [
+          -7360.877867216879,
+          2148.079961202272,
+          678.0541258006241
+        ],
+        [
+          -7360.8744443,
+          2148.0795478,
+          678.0549870957242
+        ]
+      ]
+    }
+  ],
+  "new_unsupported_total_length_m": 27.19798108704524,
+  "prop_crossings": {
+    "p24_akina_aa091da4d89f144b1394": [
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.020556004579697744,
+          0.02248454735803304
+        ],
+        "new_face": 531534,
+        "point_count": 2,
+        "source_consumer": "p24_akina_aa091da4d89f144b1394",
+        "source_face": 2,
+        "witnesses": [
+          [
+            -7374.521664915292,
+            2163.4209804842467,
+            668.0828947993232
+          ],
+          [
+            -7374.393943839927,
+            2163.4209797537205,
+            668.0828940777059
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.07327791676179181,
+          0.03518367951361513
+        ],
+        "new_face": 531534,
+        "point_count": 2,
+        "source_consumer": "p24_akina_aa091da4d89f144b1394",
+        "source_face": 3,
+        "witnesses": [
+          [
+            -7374.721522059872,
+            2163.420981626543,
+            668.0828959276894
+          ],
+          [
+            -7374.521664915292,
+            2163.4209804842467,
+            668.0828947993232
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.14295130566023395,
+          0.11860092111008734
+        ],
+        "new_face": 531535,
+        "point_count": 2,
+        "source_consumer": "p24_akina_aa091da4d89f144b1394",
+        "source_face": 2,
+        "witnesses": [
+          [
+            -7374.393943839927,
+            2163.4209797537205,
+            668.0828940777059
+          ],
+          [
+            -7371.999999997658,
+            2163.1490116135783,
+            668.0828940624195
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.1415279657738891,
+          0.6448573857785975
+        ],
+        "new_face": 531538,
+        "point_count": 2,
+        "source_consumer": "p24_akina_aa091da4d89f144b1394",
+        "source_face": 1,
+        "witnesses": [
+          [
+            -7370.784239280572,
+            2163.444255190524,
+            668.0828725257431
+          ],
+          [
+            -7369.074098524704,
+            2163.8594945348045,
+            668.0828
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.08430355259500719,
+          0.2181603694833647
+        ],
+        "new_face": 531538,
+        "point_count": 2,
+        "source_consumer": "p24_akina_aa091da4d89f144b1394",
+        "source_face": 0,
+        "witnesses": [
+          [
+            -7369.074098524704,
+            2163.8594945348045,
+            668.0828
+          ],
+          [
+            -7368.495584711144,
+            2164.0,
+            668.0828
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.14103311489196685,
+          0.33412449999122645
+        ],
+        "new_face": 531538,
+        "point_count": 2,
+        "source_consumer": "p24_akina_aa091da4d89f144b1394",
+        "source_face": 2,
+        "witnesses": [
+          [
+            -7371.999999997658,
+            2163.1490116135783,
+            668.0828940624195
+          ],
+          [
+            -7370.784239280572,
+            2163.444255190524,
+            668.0828725257431
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.3089281395081878,
+          0.31997881569009934
+        ],
+        "new_face": 531542,
+        "point_count": 2,
+        "source_consumer": "p24_akina_aa091da4d89f144b1394",
+        "source_face": 0,
+        "witnesses": [
+          [
+            -7369.469767540914,
+            2164.7547704183626,
+            668.0828
+          ],
+          [
+            -7368.495584711144,
+            2164.0,
+            668.0828
+          ]
+        ]
+      }
+    ],
+    "p24_akina_c8d2f238ef8527474d13": [
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.0002575086707573829,
+          0.03497771545805334
+        ],
+        "new_face": 531546,
+        "point_count": 3,
+        "source_consumer": "p24_akina_c8d2f238ef8527474d13",
+        "source_face": 74,
+        "witnesses": [
+          [
+            -7373.4148973058855,
+            2171.9999999486186,
+            668.0386172259014
+          ],
+          [
+            -7373.414897305861,
+            2171.9999999486313,
+            668.0386172259014
+          ],
+          [
+            -7373.249363295778,
+            2172.0866560004774,
+            668.0391579416633
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.002752259367812609,
+          0.20658603191286995
+        ],
+        "new_face": 531546,
+        "point_count": 2,
+        "source_consumer": "p24_akina_c8d2f238ef8527474d13",
+        "source_face": 75,
+        "witnesses": [
+          [
+            -7373.249363295778,
+            2172.0866560004774,
+            668.0391579416633
+          ],
+          [
+            -7372.384010618358,
+            2172.539749837481,
+            668.0419663709644
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.003828867153426187,
+          0.04547424465790635
+        ],
+        "new_face": 531546,
+        "point_count": 2,
+        "source_consumer": "p24_akina_c8d2f238ef8527474d13",
+        "source_face": 154,
+        "witnesses": [
+          [
+            -7372.384010618358,
+            2172.539749837481,
+            668.0419663709644
+          ],
+          [
+            -7372.230875337517,
+            2172.6226890345483,
+            668.0418847282284
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.001560791573123742,
+          0.06856319840742013
+        ],
+        "new_face": 531546,
+        "point_count": 2,
+        "source_consumer": "p24_akina_c8d2f238ef8527474d13",
+        "source_face": 155,
+        "witnesses": [
+          [
+            -7372.230875337517,
+            2172.6226890345483,
+            668.0418847282284
+          ],
+          [
+            -7372.000000003276,
+            2172.7477401837773,
+            668.0417600938807
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.0002685333511127821,
+          0.00026273588035692153
+        ],
+        "new_face": 531550,
+        "point_count": 2,
+        "source_consumer": "p24_akina_c8d2f238ef8527474d13",
+        "source_face": 153,
+        "witnesses": [
+          [
+            -7369.793066778023,
+            2172.4926702630314,
+            668.0405
+          ],
+          [
+            -7368.000280165136,
+            2172.2861022980433,
+            668.0393428992276
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.0004834350032196969,
+          0.0002364315443304636
+        ],
+        "new_face": 531550,
+        "point_count": 2,
+        "source_consumer": "p24_akina_c8d2f238ef8527474d13",
+        "source_face": 154,
+        "witnesses": [
+          [
+            -7369.800651361338,
+            2172.4935468383505,
+            668.0405043358841
+          ],
+          [
+            -7369.793066778023,
+            2172.4926702630314,
+            668.0405
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.0003508908073344766,
+          0.00034331528959424877
+        ],
+        "new_face": 531550,
+        "point_count": 2,
+        "source_consumer": "p24_akina_c8d2f238ef8527474d13",
+        "source_face": 155,
+        "witnesses": [
+          [
+            -7372.000000003276,
+            2172.7477401837773,
+            668.0417600938807
+          ],
+          [
+            -7369.800651361338,
+            2172.4935468383505,
+            668.0405043358841
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.004281622998229886,
+          0.07415981651240572
+        ],
+        "new_face": 531645,
+        "point_count": 2,
+        "source_consumer": "p24_akina_c8d2f238ef8527474d13",
+        "source_face": 147,
+        "witnesses": [
+          [
+            -7365.876070787752,
+            2171.137453065432,
+            668.0339
+          ],
+          [
+            -7365.648572703216,
+            2171.759139803778,
+            668.0377929024983
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.008388278685118461,
+          0.004641774676009825
+        ],
+        "new_face": 531645,
+        "point_count": 2,
+        "source_consumer": "p24_akina_c8d2f238ef8527474d13",
+        "source_face": 150,
+        "witnesses": [
+          [
+            -7365.648572703216,
+            2171.759139803778,
+            668.0377929024983
+          ],
+          [
+            -7365.644756489669,
+            2171.76819158642,
+            668.0377909708308
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.004106655687048181,
+          0.1089470380800677
+        ],
+        "new_face": 531645,
+        "point_count": 2,
+        "source_consumer": "p24_akina_c8d2f238ef8527474d13",
+        "source_face": 151,
+        "witnesses": [
+          [
+            -7365.644756489669,
+            2171.76819158642,
+            668.0377909708308
+          ],
+          [
+            -7365.555186187001,
+            2171.9806458688913,
+            668.0377456326859
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.015054709565993887,
+          0.015054582539530292
+        ],
+        "new_face": 531646,
+        "point_count": 2,
+        "source_consumer": "p24_akina_c8d2f238ef8527474d13",
+        "source_face": 151,
+        "witnesses": [
+          [
+            -7365.510047682742,
+            2171.972972517232,
+            668.0377126053494
+          ],
+          [
+            -7364.000000000772,
+            2171.7916840777334,
+            668.0366144109461
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.010012988338734553,
+          0.02105008710524052
+        ],
+        "new_face": 531648,
+        "point_count": 2,
+        "source_consumer": "p24_akina_c8d2f238ef8527474d13",
+        "source_face": 151,
+        "witnesses": [
+          [
+            -7365.555186187001,
+            2171.9806458688913,
+            668.0377456326859
+          ],
+          [
+            -7365.510047682742,
+            2171.972972517232,
+            668.0377126053494
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.003026339816209463,
+          0.0030263202289844407
+        ],
+        "new_face": 531699,
+        "point_count": 3,
+        "source_consumer": "p24_akina_c8d2f238ef8527474d13",
+        "source_face": 151,
+        "witnesses": [
+          [
+            -7363.978816324821,
+            2171.7880064793403,
+            668.0365989043046
+          ],
+          [
+            -7363.10933369922,
+            2171.684755332472,
+            668.0359666666667
+          ],
+          [
+            -7363.10933369921,
+            2171.6847553324706,
+            668.0359666666667
+          ]
+        ]
+      },
+      {
+        "classification": "transverse interior/interior crossing",
+        "kind": "active_source",
+        "midpoint_distance_from_triangle_edges_m": [
+          0.003581884263494577,
+          0.008613336353327844
+        ],
+        "new_face": 531701,
+        "point_count": 2,
+        "source_consumer": "p24_akina_c8d2f238ef8527474d13",
+        "source_face": 151,
+        "witnesses": [
+          [
+            -7364.000000000772,
+            2171.7916840777334,
+            668.0366144109461
+          ],
+          [
+            -7363.978816324821,
+            2171.7880064793403,
+            668.0365989043046
+          ]
+        ]
+      }
+    ]
+  },
+  "reheighted_inherited_exterior_edges": 153,
+  "reheighted_inherited_total_length_m": 163.96734008804728,
+  "road_changed": false,
+  "road_screen": "317 finite all-sheet prism pairs are retained verbatim. Many involve side/underside of the 0.35m frozen slab; no blanket exemption or traffic pass is claimed.",
+  "schema": "nsjt-p40r6-sample1822-bounded-construction-decision/1",
+  "selected_domain_fit": "1332 new nondegenerate facets, 23432 old faces released; constrained solve actual grade <=1 succeeded. Geometry is not qualified because changed finite boundary and physical contacts remain.",
+  "source_changed": false,
+  "status": "Blocked actual local branch; not a global impossibility certificate",
+  "surviving_original_rims": "106 unchanged original exterior segments are recorded separately and are not presented as newly created holes. 153 reheighted original exterior segments require continuity work; 3 retained-supported T joints need index conformance.",
+  "unchanged_retained_overlap": [
+    {
+      "classification": "coplanar positive-area overlap",
+      "kind": "retained_generated",
+      "new_face": 532537,
+      "other_face": 105134,
+      "overlap_area_m2": 1.596959221846308e-09,
+      "point_count": 2,
+      "witnesses": [
+        [
+          -7317.2831175375,
+          2157.965327875,
+          668.2068824355845
+        ],
+        [
+          -7317.253534925,
+          2158.9592197125003,
+          667.9800619691453
+        ]
+      ]
+    }
+  ],
+  "visual_closure": "Active ground/road authorities here are collision only. Their physical support cannot by itself establish visible closure; generated render ownership must cover the actual qualified interface."
+}

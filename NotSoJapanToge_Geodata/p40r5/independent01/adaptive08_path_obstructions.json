@@ -1,0 +1,139 @@
+{
+  "schema": "nsjt-p40r5-independent-same-sheet-fixed-path/1",
+  "reviewed_local_construction": "adaptive08/local_construction.npz",
+  "fixed_control_count": 991,
+  "necessary_L2_edgepath_violation_count": 562,
+  "worst": [
+    {
+      "indices": [
+        89,
+        184
+      ],
+      "fixed_z_m": [
+        667.7184370712888,
+        674.0048509378005
+      ],
+      "edgegraph_horizontal_path_m": 3.396596109727407,
+      "height_difference_m": 6.28641386651168,
+      "necessary_grade": 1.8507981707063177
+    },
+    {
+      "indices": [
+        37,
+        184
+      ],
+      "fixed_z_m": [
+        667.7185157179414,
+        674.0048509378005
+      ],
+      "edgegraph_horizontal_path_m": 3.410082303360112,
+      "height_difference_m": 6.286335219859097,
+      "necessary_grade": 1.8434555710473264
+    },
+    {
+      "indices": [
+        90,
+        184
+      ],
+      "fixed_z_m": [
+        667.7185943639963,
+        674.0048509378005
+      ],
+      "edgegraph_horizontal_path_m": 3.4235929028589553,
+      "height_difference_m": 6.286256573804167,
+      "necessary_grade": 1.8361577302472714
+    },
+    {
+      "indices": [
+        91,
+        184
+      ],
+      "fixed_z_m": [
+        667.718673010649,
+        674.0048509378005
+      ],
+      "edgegraph_horizontal_path_m": 3.437110013674608,
+      "height_difference_m": 6.286177927151471,
+      "necessary_grade": 1.828913797388443
+    },
+    {
+      "indices": [
+        154,
+        184
+      ],
+      "fixed_z_m": [
+        667.7187516567204,
+        674.0048509378005
+      ],
+      "edgegraph_horizontal_path_m": 3.4506336325353164,
+      "height_difference_m": 6.286099281080055,
+      "necessary_grade": 1.821723182029444
+    },
+    {
+      "indices": [
+        93,
+        184
+      ],
+      "fixed_z_m": [
+        667.718830303373,
+        674.0048509378005
+      ],
+      "edgegraph_horizontal_path_m": 3.464157351354899,
+      "height_difference_m": 6.286020634427473,
+      "necessary_grade": 1.8145886565946228
+    },
+    {
+      "indices": [
+        94,
+        184
+      ],
+      "fixed_z_m": [
+        667.7189089494444,
+        674.0048509378005
+      ],
+      "edgegraph_horizontal_path_m": 3.4776809702156077,
+      "height_difference_m": 6.285941988356058,
+      "necessary_grade": 1.8075096715862193
+    },
+    {
+      "indices": [
+        91,
+        178
+      ],
+      "fixed_z_m": [
+        667.718673010649,
+        673.4541183441112
+      ],
+      "edgegraph_horizontal_path_m": 3.174558382091403,
+      "height_difference_m": 5.735445333462167,
+      "necessary_grade": 1.8066907717991465
+    },
+    {
+      "indices": [
+        154,
+        178
+      ],
+      "fixed_z_m": [
+        667.7187516567204,
+        673.4541183441112
+      ],
+      "edgegraph_horizontal_path_m": 3.1745589828909386,
+      "height_difference_m": 5.735366687390751,
+      "necessary_grade": 1.8066656560174517
+    },
+    {
+      "indices": [
+        93,
+        178
+      ],
+      "fixed_z_m": [
+        667.718830303373,
+        673.4541183441112
+      ],
+      "edgegraph_horizontal_path_m": 3.174643689421033,
+      "height_difference_m": 5.735288040738169,
+      "necessary_grade": 1.8065926767939513
+    }
+  ],
+  "scope": "EdgepathliesactualPLtriangulation. ViolationwouldproveactualL2incompatibilityonthismesh; absenceisnotfeasibilityproof."
+}

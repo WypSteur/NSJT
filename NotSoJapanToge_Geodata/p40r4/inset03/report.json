@@ -1,0 +1,72 @@
+{
+  "basis_columns": [
+    [
+      0.9981740032411087,
+      -0.06040413275280987
+    ],
+    [
+      0.06040413275280987,
+      0.9981740032411087
+    ]
+  ],
+  "config": {
+    "center_xy": [
+      -7132.802402087,
+      2164.852092472
+    ],
+    "coordinate_tolerance_m": 1e-08,
+    "grid_m": 4.0,
+    "inner_uv": [
+      -35.0,
+      -0.1,
+      15.0,
+      6.0
+    ],
+    "maximum_slope_degrees": 45.0,
+    "maximum_triangles": 600000,
+    "outer_uv": [
+      -70.0,
+      -2.0,
+      45.0,
+      35.0
+    ]
+  },
+  "construction_gate": "Blocked",
+  "cut_area_m2": 3903.3791536190693,
+  "degenerate_faces": 1,
+  "elapsed_seconds": 2.7708408999897074,
+  "finite_inset_area_m2": 284.31809536854104,
+  "finite_inset_triangles": 520,
+  "fixed_edge_grade_obstructions": 51,
+  "geometry_sha256": "b3a80ee1c8a8e90f279778496a03e3591fb8cfe42649b6b3516671d61dc78140",
+  "input_hashes": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r4_inset.py": "4e86a37cddf473fcc2b88972950e21729631128a4fdf6e0026d31680f4e2e96c",
+    "D:\\NotSoJapanToge_Geodata\\p33\\landscape03\\terrain_geometry.npz": "445f68880215d11937b1c5bc055c2df901214318075f0636e2bf6f638542dcf6",
+    "D:\\NotSoJapanToge_Geodata\\p40\\context01\\boundaries.npz": "ec27b68dbf60285169164f6fc18775b3748931f6e88b3e67e880438f79d708a0",
+    "D:\\NotSoJapanToge_Geodata\\p40r3\\coverage_composition03\\geometry.npz": "4184315c692d0c1114268ac26b1ca1ba81770ed6fd0582bfca5c48f6a3842724",
+    "D:\\NotSoJapanToge_Geodata\\p40r\\terrain_seed05\\active_constraints.npz": "9a999d552ffbf918c1e14dccb34a8c86ec83946f8f93e96f2bdf18d6e846f591"
+  },
+  "mandatory_remaining": [
+    "Finite interface conformance",
+    "Whole actual source/vehicle clearance",
+    "Physical ownership",
+    "Driver view coverage"
+  ],
+  "maximum_generated_slope_degrees": 85.54279411771034,
+  "native_ready": false,
+  "new_faces_over_45_degrees": 107,
+  "old_generated_parents_replaced": 6297,
+  "original_vertices_unchanged": true,
+  "outer_control_vertices": 205,
+  "ring_area_m2": 3619.061058250535,
+  "ring_solve": {
+    "fixed_vertices": 840,
+    "free_vertices": 411,
+    "maximum_weighted_mean_residual_m": 5.684341886080801e-13
+  },
+  "ring_triangles": 1064,
+  "road_control_vertices": 269,
+  "schema": "nsjt-p40r4-finite-inset/1",
+  "triangles": 550499,
+  "unconstrained_source_boundary_policy": "Separate original upper sheet; no forced heightfield weld"
+}

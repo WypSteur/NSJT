@@ -1,0 +1,27 @@
+{
+  "actual_coverage_geometry_sha256": "c64348ce120eb7bc64b242ff1b1698f65dd4a5714acf5dda433571376b502e40",
+  "after": {
+    "actual_surface_visible_beyond_expected_target": 193,
+    "expected_ground_occluded": 4114,
+    "expected_ground_realized_by_actual_visible_surface": 385,
+    "expected_skyline_unrealized_inside_footprint": 123,
+    "reference_coverage_unknown": 561
+  },
+  "before": {
+    "actual_surface_visible_beyond_expected_target": 191,
+    "expected_ground_occluded": 4113,
+    "expected_ground_realized_by_actual_visible_surface": 377,
+    "expected_skyline_unrealized_inside_footprint": 125,
+    "reference_coverage_unknown": 561,
+    "uncovered_expected_ground_visible": 9
+  },
+  "files": {
+    "01_bounded_coverage_before_after.png": "69f06edf14638838f2476994fd822bf85e4fd16c4c654486c8a814d72884ed1c",
+    "02_actual_patch_elevations.png": "4daa9e2408e29cd6792b1f050af9c3463696571c0e2b6ad8c2f5c447abf0e831"
+  },
+  "generator_script_sha256": "ff7e911d5b80c96cfcab3b9ce949cb69bea4b68a1a6ce65ef4fcf702f6c765a5",
+  "native": "Unknown",
+  "schema": "nsjt-p40r2-boundedcoverage-previews/1",
+  "unchanged_camera_count": 64,
+  "unchanged_rays": 3584
+}

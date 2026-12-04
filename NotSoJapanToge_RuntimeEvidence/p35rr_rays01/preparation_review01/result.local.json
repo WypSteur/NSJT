@@ -1,0 +1,46 @@
+{
+  "capacity": {
+    "deficits_bytes": {},
+    "observed_free_bytes": {
+      "C:": 7358849024,
+      "D:": 60411138048
+    },
+    "package_already_staged": false,
+    "passed": true,
+    "policy": {
+      "cache_budget_bytes": 1073741824,
+      "evidence_budget_bytes": 268435456,
+      "system_reserve_bytes": 2147483648
+    },
+    "policy_status": "Declared engineering headroom, not measured official minimum",
+    "required_free_bytes": {
+      "C:": 2147483648,
+      "D:": 1926209565
+    },
+    "staged_or_launched": false
+  },
+  "cause": "Unknown pending separately approved native observation",
+  "date": "2026-11-28",
+  "driving": "Not tested",
+  "independent_query_geometry_qa": "Passed bounded finite geometry isolation",
+  "independent_toolchain_qa": "Passed",
+  "methods": 3,
+  "package_unchanged": "73e756d2a44d77745a150cc94b70bf42230dce06f4d5555413a33e6cdb7f3b0d",
+  "preflight": {
+    "authorized": false,
+    "launch_budget": 0,
+    "phase": "Bootstrap",
+    "status": "Read-only preflight passed"
+  },
+  "profile_exists": false,
+  "protected_comparison": {
+    "added": [],
+    "changed": [],
+    "policy": "Current reviewed baseline; no restoration or attribution of historical drift",
+    "previous": "D:\\NotSoJapanToge_RuntimeEvidence\\p35ri_runtime01\\session_integrated01\\protected_after.local.json",
+    "removed": []
+  },
+  "queries": 20,
+  "staging_or_launch": false,
+  "status": "Static preparation Passed; exact runtime approval pending"
+}

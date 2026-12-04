@@ -1,0 +1,45 @@
+{
+  "authorization": {
+    "Bootstrap": false,
+    "Integrated": false
+  },
+  "basis_counts": {
+    "serialized_chunks": 2384
+  },
+  "collection_status": "Complete",
+  "collector_process_exit": 1,
+  "downstream_missing_evidence": "Camera/vehicle/progress/finish absent because precheck refused; not independent executed camera/vehicle failures",
+  "failure_category_counts": {
+    "Delayed effective camera mismatch": 4,
+    "Fewer than four required local images": 1,
+    "Finite-footprint/control mismatch": 4,
+    "Incomplete or duplicated start/finish protocol": 1,
+    "Initial/final vehicle identity not retained": 1,
+    "Missing/unexpected/duplicate camera evidence": 1,
+    "Missing/unexpected/duplicate traversal evidence": 1,
+    "Native basis does not implement mathematical world yaw": 2380,
+    "Native logger refused/stopped": 1,
+    "Ordered traversal checkpoints incomplete": 1,
+    "Stock vehicle configuration not established": 2,
+    "Traversal continuity guard failed/unavailable": 1
+  },
+  "launch_budget": {
+    "Bootstrap": 0,
+    "Integrated": 0
+  },
+  "mandatory_scope_integrity": "Passed, source/accepted/code/frozen evidence/staged bytes/protected comparison",
+  "native_basis_mismatches": 2380,
+  "native_diagnostic_verdict": "Failed",
+  "native_exit_code": 0,
+  "new_launch_or_retry_authorized": false,
+  "probe_mismatches": 4,
+  "protected_files": 66,
+  "stop": [
+    {
+      "frame": 0,
+      "reason": "Read-only world/transform/material/collision precheck failed; do not drive"
+    }
+  ],
+  "traversal": "Not started/accepted; precheck stopped before START_PASSED",
+  "visual_observation": "User screenshot shows vegetation intruding into the roadway; actual source consumer identities under investigation"
+}

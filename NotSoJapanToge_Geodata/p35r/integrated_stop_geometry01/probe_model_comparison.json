@@ -1,0 +1,444 @@
+[
+  {
+    "captured_native_TSStatic_collision_AABB_candidates": [
+      "p35_akina_terrain_planar_v1"
+    ],
+    "expected_hit": true,
+    "id": "akina_inside",
+    "native_distance_m": 5,
+    "native_implied_hit_z_m": 0.0,
+    "origin_m": [
+      -8381.94412806787,
+      5039.208957849137,
+      5.0
+    ],
+    "plane_geometry_relationships": [
+      {
+        "distance_outside_polygon_m": 0.0,
+        "distance_to_polygon_edge_m": 1791.999487780874,
+        "plane": "p35_akina_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": true,
+        "xy_inside_native_AABB": true
+      },
+      {
+        "distance_outside_polygon_m": 5795.50469180366,
+        "distance_to_polygon_edge_m": 5795.50469180366,
+        "plane": "p35_akagi_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": false
+      }
+    ],
+    "predicted_distance_by_model_m": {
+      "identity_basis": 5.0,
+      "native_finite": 5.000000000000001,
+      "native_finite_plus_infinite_z0": 5.0,
+      "opposite_basis": 5.0,
+      "planes_bounds_only": 5.0
+    }
+  },
+  {
+    "captured_native_TSStatic_collision_AABB_candidates": [
+      "p35_akina_terrain_planar_v1"
+    ],
+    "expected_hit": true,
+    "id": "akina_edge_inside",
+    "native_distance_m": 5,
+    "native_implied_hit_z_m": 0.0,
+    "origin_m": [
+      -8388.652084206298,
+      3249.221847567304,
+      5.0
+    ],
+    "plane_geometry_relationships": [
+      {
+        "distance_outside_polygon_m": 0.0,
+        "distance_to_polygon_edge_m": 2.0000563436612264,
+        "plane": "p35_akina_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": true,
+        "xy_inside_native_AABB": true
+      },
+      {
+        "distance_outside_polygon_m": 6318.787147375927,
+        "distance_to_polygon_edge_m": 6318.787147375927,
+        "plane": "p35_akagi_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": false
+      }
+    ],
+    "predicted_distance_by_model_m": {
+      "identity_basis": 10.0,
+      "native_finite": 5.000000000000001,
+      "native_finite_plus_infinite_z0": 5.0,
+      "opposite_basis": 10.0,
+      "planes_bounds_only": 5.0
+    }
+  },
+  {
+    "captured_native_TSStatic_collision_AABB_candidates": [
+      "p35_akina_terrain_planar_v1"
+    ],
+    "expected_hit": false,
+    "id": "akina_outside",
+    "native_distance_m": 5,
+    "native_implied_hit_z_m": 0.0,
+    "origin_m": [
+      -8388.667074055104,
+      3245.2218756543484,
+      5.0
+    ],
+    "plane_geometry_relationships": [
+      {
+        "distance_outside_polygon_m": 1.9999436563387993,
+        "distance_to_polygon_edge_m": 1.9999436563387993,
+        "plane": "p35_akina_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": true
+      },
+      {
+        "distance_outside_polygon_m": 6320.475679651622,
+        "distance_to_polygon_edge_m": 6320.475679651622,
+        "plane": "p35_akagi_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": false
+      }
+    ],
+    "predicted_distance_by_model_m": {
+      "identity_basis": 10.0,
+      "native_finite": 10.0,
+      "native_finite_plus_infinite_z0": 5.0,
+      "opposite_basis": 10.0,
+      "planes_bounds_only": 5.0
+    }
+  },
+  {
+    "captured_native_TSStatic_collision_AABB_candidates": [
+      "p35_akina_terrain_planar_v1"
+    ],
+    "expected_hit": true,
+    "id": "akina_rotated_only",
+    "native_distance_m": 5,
+    "native_implied_hit_z_m": 0.0,
+    "origin_m": [
+      -9982.369434503511,
+      6836.5260662276305,
+      5.0
+    ],
+    "plane_geometry_relationships": [
+      {
+        "distance_outside_polygon_m": 0.0,
+        "distance_to_polygon_edge_m": 0.6926268774092915,
+        "plane": "p35_akina_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": true,
+        "xy_inside_native_AABB": true
+      },
+      {
+        "distance_outside_polygon_m": 7343.912007243681,
+        "distance_to_polygon_edge_m": 7343.912007243681,
+        "plane": "p35_akagi_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": false
+      }
+    ],
+    "predicted_distance_by_model_m": {
+      "identity_basis": 5.0,
+      "native_finite": 5.000000000000001,
+      "native_finite_plus_infinite_z0": 5.0,
+      "opposite_basis": 5.0,
+      "planes_bounds_only": 5.0
+    }
+  },
+  {
+    "captured_native_TSStatic_collision_AABB_candidates": [
+      "p35_akina_terrain_planar_v1"
+    ],
+    "expected_hit": false,
+    "id": "akina_unrotated_only",
+    "native_distance_m": 5,
+    "native_implied_hit_z_m": 0.0,
+    "origin_m": [
+      -7313.444059682901,
+      6829.858227919514,
+      5.0
+    ],
+    "plane_geometry_relationships": [
+      {
+        "distance_outside_polygon_m": 2.641278960628306,
+        "distance_to_polygon_edge_m": 2.641278960628306,
+        "plane": "p35_akina_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": true
+      },
+      {
+        "distance_outside_polygon_m": 4675.1140084882145,
+        "distance_to_polygon_edge_m": 4675.1140084882145,
+        "plane": "p35_akagi_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": false
+      }
+    ],
+    "predicted_distance_by_model_m": {
+      "identity_basis": 5.0,
+      "native_finite": 10.0,
+      "native_finite_plus_infinite_z0": 5.0,
+      "opposite_basis": 5.0,
+      "planes_bounds_only": 5.0
+    }
+  },
+  {
+    "captured_native_TSStatic_collision_AABB_candidates": [
+      "p35_akagi_terrain_planar_v1"
+    ],
+    "expected_hit": true,
+    "id": "akagi_inside",
+    "native_distance_m": 5,
+    "native_implied_hit_z_m": 533.008350025001,
+    "origin_m": [
+      -835.3376252013037,
+      7662.76979961857,
+      538.008350025001
+    ],
+    "plane_geometry_relationships": [
+      {
+        "distance_outside_polygon_m": 5808.711099046658,
+        "distance_to_polygon_edge_m": 5808.711099046658,
+        "plane": "p35_akina_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": false
+      },
+      {
+        "distance_outside_polygon_m": 0.0,
+        "distance_to_polygon_edge_m": 1791.999656575795,
+        "plane": "p35_akagi_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": true,
+        "xy_inside_native_AABB": true
+      }
+    ],
+    "predicted_distance_by_model_m": {
+      "identity_basis": 4.9999882085910485,
+      "native_finite": 4.9999882085910485,
+      "native_finite_plus_infinite_z0": 4.9999882085910485,
+      "opposite_basis": 4.999988208591048,
+      "planes_bounds_only": 4.9999882085910485
+    }
+  },
+  {
+    "captured_native_TSStatic_collision_AABB_candidates": [
+      "p35_akagi_terrain_planar_v1"
+    ],
+    "expected_hit": true,
+    "id": "akagi_edge_inside",
+    "native_distance_m": 5,
+    "native_implied_hit_z_m": 533.008350025001,
+    "origin_m": [
+      -857.8599358642126,
+      5872.911817215198,
+      538.008350025001
+    ],
+    "plane_geometry_relationships": [
+      {
+        "distance_outside_polygon_m": 5728.907045613941,
+        "distance_to_polygon_edge_m": 5728.907045613941,
+        "plane": "p35_akina_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": false
+      },
+      {
+        "distance_outside_polygon_m": 0.0,
+        "distance_to_polygon_edge_m": 1.999977343794855,
+        "plane": "p35_akagi_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": true,
+        "xy_inside_native_AABB": true
+      }
+    ],
+    "predicted_distance_by_model_m": {
+      "identity_basis": 10.0,
+      "native_finite": 4.9999882085910485,
+      "native_finite_plus_infinite_z0": 4.9999882085910485,
+      "opposite_basis": 10.0,
+      "planes_bounds_only": 4.9999882085910485
+    }
+  },
+  {
+    "captured_native_TSStatic_collision_AABB_candidates": [
+      "p35_akagi_terrain_planar_v1"
+    ],
+    "expected_hit": false,
+    "id": "akagi_outside",
+    "native_distance_m": 10,
+    "native_implied_hit_z_m": null,
+    "origin_m": [
+      -857.9102650590704,
+      5868.912133856214,
+      538.008350025001
+    ],
+    "plane_geometry_relationships": [
+      {
+        "distance_outside_polygon_m": 5728.871705435236,
+        "distance_to_polygon_edge_m": 5728.871705435236,
+        "plane": "p35_akina_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": false
+      },
+      {
+        "distance_outside_polygon_m": 2.000022656204556,
+        "distance_to_polygon_edge_m": 2.000022656204556,
+        "plane": "p35_akagi_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": true
+      }
+    ],
+    "predicted_distance_by_model_m": {
+      "identity_basis": 10.0,
+      "native_finite": 10.0,
+      "native_finite_plus_infinite_z0": 10.0,
+      "opposite_basis": 10.0,
+      "planes_bounds_only": 4.9999882085910485
+    }
+  },
+  {
+    "captured_native_TSStatic_collision_AABB_candidates": [
+      "p35_akagi_terrain_planar_v1"
+    ],
+    "expected_hit": true,
+    "id": "akagi_rotated_only",
+    "native_distance_m": 5,
+    "native_implied_hit_z_m": 533.008350025001,
+    "origin_m": [
+      -2427.3345133510393,
+      9472.712015827903,
+      538.008350025001
+    ],
+    "plane_geometry_relationships": [
+      {
+        "distance_outside_polygon_m": 4927.949945279266,
+        "distance_to_polygon_edge_m": 4927.949945279266,
+        "plane": "p35_akina_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": false
+      },
+      {
+        "distance_outside_polygon_m": 0.0,
+        "distance_to_polygon_edge_m": 2.231759822277532,
+        "plane": "p35_akagi_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": true,
+        "xy_inside_native_AABB": true
+      }
+    ],
+    "predicted_distance_by_model_m": {
+      "identity_basis": 4.9999882085910485,
+      "native_finite": 4.9999882085910485,
+      "native_finite_plus_infinite_z0": 4.9999882085910485,
+      "opposite_basis": 4.999988208591049,
+      "planes_bounds_only": 4.9999882085910485
+    }
+  },
+  {
+    "captured_native_TSStatic_collision_AABB_candidates": [
+      "p35_akagi_terrain_planar_v1"
+    ],
+    "expected_hit": false,
+    "id": "akagi_unrotated_only",
+    "native_distance_m": 10,
+    "native_implied_hit_z_m": null,
+    "origin_m": [
+      196.6102070236193,
+      9450.700338065151,
+      538.008350025001
+    ],
+    "plane_geometry_relationships": [
+      {
+        "distance_outside_polygon_m": 7270.723205880082,
+        "distance_to_polygon_edge_m": 7270.723205880082,
+        "plane": "p35_akina_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": false
+      },
+      {
+        "distance_outside_polygon_m": 8.773560063970567,
+        "distance_to_polygon_edge_m": 8.773560063970567,
+        "plane": "p35_akagi_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": true
+      }
+    ],
+    "predicted_distance_by_model_m": {
+      "identity_basis": 4.9999882085910485,
+      "native_finite": 10.0,
+      "native_finite_plus_infinite_z0": 10.0,
+      "opposite_basis": 4.999988208591049,
+      "planes_bounds_only": 4.9999882085910485
+    }
+  },
+  {
+    "captured_native_TSStatic_collision_AABB_candidates": [
+      "p35i_positive_control"
+    ],
+    "expected_hit": true,
+    "id": "independent_positive_control",
+    "native_distance_m": 5,
+    "native_implied_hit_z_m": 100,
+    "origin_m": [
+      10000,
+      -10000,
+      105
+    ],
+    "plane_geometry_relationships": [
+      {
+        "distance_outside_polygon_m": 21231.121823358786,
+        "distance_to_polygon_edge_m": 21231.121823358786,
+        "plane": "p35_akina_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": false
+      },
+      {
+        "distance_outside_polygon_m": 18258.244828843865,
+        "distance_to_polygon_edge_m": 18258.244828843865,
+        "plane": "p35_akagi_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": false
+      }
+    ],
+    "predicted_distance_by_model_m": {
+      "identity_basis": 5.0,
+      "native_finite": 5.0,
+      "native_finite_plus_infinite_z0": 5.0,
+      "opposite_basis": 5.0,
+      "planes_bounds_only": 5.0
+    }
+  },
+  {
+    "captured_native_TSStatic_collision_AABB_candidates": [],
+    "expected_hit": false,
+    "id": "independent_negative_control",
+    "native_distance_m": 10,
+    "native_implied_hit_z_m": null,
+    "origin_m": [
+      10010,
+      -10000,
+      105
+    ],
+    "plane_geometry_relationships": [
+      {
+        "distance_outside_polygon_m": 21238.939882222687,
+        "distance_to_polygon_edge_m": 21238.939882222687,
+        "plane": "p35_akina_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": false
+      },
+      {
+        "distance_outside_polygon_m": 18263.212334383006,
+        "distance_to_polygon_edge_m": 18263.212334383006,
+        "plane": "p35_akagi_terrain_planar_v1",
+        "xy_inside_exact_native_polygon": false,
+        "xy_inside_native_AABB": false
+      }
+    ],
+    "predicted_distance_by_model_m": {
+      "identity_basis": 10.0,
+      "native_finite": 10.0,
+      "native_finite_plus_infinite_z0": 10.0,
+      "opposite_basis": 10.0,
+      "planes_bounds_only": 10.0
+    }
+  }
+]

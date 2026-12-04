@@ -1,0 +1,627 @@
+{
+  "access_projected_area_m2": 156670.62176263327,
+  "actual_access_geometry_rebuilt": true,
+  "findings": [
+    "Finite source+generated patch creates one actual planted contour and preserves source collar; origin is unused.",
+    "Independent node qualifier checks vertex links and all finite shared/nonshared simplex contact; retained node is qualified.",
+    "General implementation vertex-link and transitive endpoint-weld guards communicated to coordinator; no retained failure hidden."
+  ],
+  "native_acceptance": "Unknown",
+  "results": [
+    {
+      "consumer": "levels/not_so_japan_toge/forest/NSJT_FOREST_TYPE_86f7ad5e57e34890881ddec3f386273b4a6dfdef948c1b9f148ece3d8bb74a9a.forest4.json:141",
+      "independent_complete_node_qualification": {
+        "aabb_qualified_self_pairs_tested": 509,
+        "closed_edge_incidence": true,
+        "consistent_edge_orientation": true,
+        "convex_hull_used": false,
+        "degenerate_faces": [],
+        "edge_components": 1,
+        "faces": 76,
+        "invalid_vertex_links": [],
+        "native_physical_solid": "Unknown; finite geometric shell qualification only",
+        "outward_orientation_sign": 1,
+        "qualified": true,
+        "self_intersections": [],
+        "signed_volume_m3": 289.42903491062833,
+        "triangle_sha256": "fd5ed1d3efcdbf0cebbc3aa1582074621405d92da437dc721e4acd23687cf689",
+        "vertices": 40
+      },
+      "replayed_result": {
+        "actual_node_projected_area_m2": 53.10068704241068,
+        "actual_source_collar_top_z_m": 675.5205922995149,
+        "bottom_minus_soil_range_m": [
+          -4.567471145660647,
+          -4.542617600841027
+        ],
+        "combined_planted_contour": {
+          "connected_contours": 1,
+          "contacts": [
+            {
+              "node_facet": 46,
+              "segment_m": [
+                [
+                  -7673.13044108539,
+                  2200.389713033698,
+                  675.5055255867018
+                ],
+                [
+                  -7673.001624742701,
+                  2200.4471710129706,
+                  675.5081090264013
+                ]
+              ],
+              "soil_facet": 3
+            },
+            {
+              "node_facet": 51,
+              "segment_m": [
+                [
+                  -7673.095528680175,
+                  2201.3560514198325,
+                  675.5135554791644
+                ],
+                [
+                  -7672.629865187853,
+                  2201.2561537740457,
+                  675.5205922995149
+                ]
+              ],
+              "soil_facet": 4
+            },
+            {
+              "node_facet": 52,
+              "segment_m": [
+                [
+                  -7672.61502834989,
+                  2201.1144728119384,
+                  675.5197438148224
+                ],
+                [
+                  -7672.565519458763,
+                  2200.641699094379,
+                  675.5169125151785
+                ]
+              ],
+              "soil_facet": 4
+            },
+            {
+              "node_facet": 53,
+              "segment_m": [
+                [
+                  -7673.497116317753,
+                  2200.7961235902576,
+                  675.4919
+                ],
+                [
+                  -7673.4524560717955,
+                  2200.746672902517,
+                  675.4939983097586
+                ]
+              ],
+              "soil_facet": 2
+            },
+            {
+              "node_facet": 53,
+              "segment_m": [
+                [
+                  -7673.545557578115,
+                  2200.8500162898395,
+                  675.4919002663049
+                ],
+                [
+                  -7673.49711630282,
+                  2200.796123573656,
+                  675.4919000001024
+                ]
+              ],
+              "soil_facet": 11
+            },
+            {
+              "node_facet": 54,
+              "segment_m": [
+                [
+                  -7673.304842550974,
+                  2201.2638241619397,
+                  675.509360556276
+                ],
+                [
+                  -7673.234128269547,
+                  2201.385783850529,
+                  675.5114752475183
+                ]
+              ],
+              "soil_facet": 3
+            },
+            {
+              "node_facet": 62,
+              "segment_m": [
+                [
+                  -7673.001624742701,
+                  2200.4471710129706,
+                  675.5081090264013
+                ],
+                [
+                  -7672.8976395118225,
+                  2200.4935531578535,
+                  675.5101944725885
+                ]
+              ],
+              "soil_facet": 3
+            },
+            {
+              "node_facet": 62,
+              "segment_m": [
+                [
+                  -7672.8976395118225,
+                  2200.4935531578535,
+                  675.5101944725885
+                ],
+                [
+                  -7672.565519458763,
+                  2200.641699094379,
+                  675.5169125151785
+                ]
+              ],
+              "soil_facet": 4
+            },
+            {
+              "node_facet": 68,
+              "segment_m": [
+                [
+                  -7673.234128269547,
+                  2201.385783850529,
+                  675.5114752475183
+                ],
+                [
+                  -7673.135907484224,
+                  2201.3647137878256,
+                  675.5129452995251
+                ]
+              ],
+              "soil_facet": 3
+            },
+            {
+              "node_facet": 68,
+              "segment_m": [
+                [
+                  -7673.135907484224,
+                  2201.3647137878256,
+                  675.5129452995251
+                ],
+                [
+                  -7673.095528680175,
+                  2201.3560514198325,
+                  675.5135554791644
+                ]
+              ],
+              "soil_facet": 4
+            },
+            {
+              "node_facet": 69,
+              "segment_m": [
+                [
+                  -7672.629865187853,
+                  2201.2561537740457,
+                  675.5205922995149
+                ],
+                [
+                  -7672.61502834989,
+                  2201.1144728119384,
+                  675.5197438148224
+                ]
+              ],
+              "soil_facet": 4
+            },
+            {
+              "node_facet": 70,
+              "segment_m": [
+                [
+                  -7673.4524560717955,
+                  2200.746672902517,
+                  675.4939983097586
+                ],
+                [
+                  -7673.222977508651,
+                  2200.4925795242566,
+                  675.5047800933812
+                ]
+              ],
+              "soil_facet": 2
+            },
+            {
+              "node_facet": 70,
+              "segment_m": [
+                [
+                  -7673.222977508651,
+                  2200.4925795242566,
+                  675.5047800933812
+                ],
+                [
+                  -7673.13044108539,
+                  2200.389713033698,
+                  675.5055255867018
+                ]
+              ],
+              "soil_facet": 3
+            },
+            {
+              "node_facet": 71,
+              "segment_m": [
+                [
+                  -7673.522719387196,
+                  2200.8894947387503,
+                  675.4919
+                ],
+                [
+                  -7673.36478902579,
+                  2201.160435533357,
+                  675.5075678734346
+                ]
+              ],
+              "soil_facet": 2
+            },
+            {
+              "node_facet": 71,
+              "segment_m": [
+                [
+                  -7673.545557578115,
+                  2200.8500162898395,
+                  675.4919002663049
+                ],
+                [
+                  -7673.522719379901,
+                  2200.889494751347,
+                  675.4919000001078
+                ]
+              ],
+              "soil_facet": 11
+            },
+            {
+              "node_facet": 71,
+              "segment_m": [
+                [
+                  -7673.36478902579,
+                  2201.160435533357,
+                  675.5075678734346
+                ],
+                [
+                  -7673.304842550974,
+                  2201.2638241619397,
+                  675.509360556276
+                ]
+              ],
+              "soil_facet": 3
+            }
+          ],
+          "contour_vertex_count": 16,
+          "endpoint_weld_tolerance_m": 1e-05,
+          "maximum_actual_endpoint_weld_m": 2.232965097418391e-08,
+          "non_degree_two_vertices": {},
+          "qualified": true
+        },
+        "duplicate_soil_area_outside_numerical_shared_rim_m2": 0.0,
+        "generated_collar_top_z_m": 675.4919002663049,
+        "generated_side_contour": {
+          "connected_contours": 1,
+          "contacts": [
+            {
+              "node_facet": 53,
+              "segment_m": [
+                [
+                  -7673.545557578115,
+                  2200.8500162898395,
+                  675.4919002663049
+                ],
+                [
+                  -7673.49711630282,
+                  2200.796123573656,
+                  675.4919000001024
+                ]
+              ],
+              "soil_facet": 4
+            },
+            {
+              "node_facet": 71,
+              "segment_m": [
+                [
+                  -7673.545557578115,
+                  2200.8500162898395,
+                  675.4919002663049
+                ],
+                [
+                  -7673.522719379901,
+                  2200.889494751347,
+                  675.4919000001078
+                ]
+              ],
+              "soil_facet": 4
+            }
+          ],
+          "contour_vertex_count": 3,
+          "endpoint_weld_tolerance_m": 1e-05,
+          "maximum_actual_endpoint_weld_m": 0.0,
+          "non_degree_two_vertices": {
+            "1": 1,
+            "3": 1
+          },
+          "qualified": false
+        },
+        "generated_soil_duplicate_pairs": [],
+        "maximum_soil_overlap_height_delta_m": 2.5959252525353804e-09,
+        "native_collision_and_visual_acceptance": "Unknown; static geometry only",
+        "node_topology": {
+          "closed_two_manifold": true,
+          "connected_components": 1,
+          "consistent_edge_orientation": true,
+          "facet_count": 76,
+          "nonadjacent_self_contacts": [],
+          "qualified": true,
+          "signed_volume_m3": 289.42903491062833,
+          "vertex_count": 40
+        },
+        "node_vertex_minus_soil_range_m": [
+          -4.567471145660647,
+          11.309461378318588
+        ],
+        "origin_used_as_soil": false,
+        "original_source_contour": {
+          "connected_contours": 1,
+          "contacts": [
+            {
+              "node_facet": 46,
+              "segment_m": [
+                [
+                  -7673.13044108539,
+                  2200.389713033698,
+                  675.5055255867018
+                ],
+                [
+                  -7673.001624742701,
+                  2200.4471710129706,
+                  675.5081090264013
+                ]
+              ],
+              "soil_facet": 3
+            },
+            {
+              "node_facet": 51,
+              "segment_m": [
+                [
+                  -7673.095528680175,
+                  2201.3560514198325,
+                  675.5135554791644
+                ],
+                [
+                  -7672.629865187853,
+                  2201.2561537740457,
+                  675.5205922995149
+                ]
+              ],
+              "soil_facet": 4
+            },
+            {
+              "node_facet": 52,
+              "segment_m": [
+                [
+                  -7672.61502834989,
+                  2201.1144728119384,
+                  675.5197438148224
+                ],
+                [
+                  -7672.565519458763,
+                  2200.641699094379,
+                  675.5169125151785
+                ]
+              ],
+              "soil_facet": 4
+            },
+            {
+              "node_facet": 53,
+              "segment_m": [
+                [
+                  -7673.497116317753,
+                  2200.7961235902576,
+                  675.4919
+                ],
+                [
+                  -7673.4524560717955,
+                  2200.746672902517,
+                  675.4939983097586
+                ]
+              ],
+              "soil_facet": 2
+            },
+            {
+              "node_facet": 54,
+              "segment_m": [
+                [
+                  -7673.304842550974,
+                  2201.2638241619397,
+                  675.509360556276
+                ],
+                [
+                  -7673.234128269547,
+                  2201.385783850529,
+                  675.5114752475183
+                ]
+              ],
+              "soil_facet": 3
+            },
+            {
+              "node_facet": 62,
+              "segment_m": [
+                [
+                  -7673.001624742701,
+                  2200.4471710129706,
+                  675.5081090264013
+                ],
+                [
+                  -7672.8976395118225,
+                  2200.4935531578535,
+                  675.5101944725885
+                ]
+              ],
+              "soil_facet": 3
+            },
+            {
+              "node_facet": 62,
+              "segment_m": [
+                [
+                  -7672.8976395118225,
+                  2200.4935531578535,
+                  675.5101944725885
+                ],
+                [
+                  -7672.565519458763,
+                  2200.641699094379,
+                  675.5169125151785
+                ]
+              ],
+              "soil_facet": 4
+            },
+            {
+              "node_facet": 68,
+              "segment_m": [
+                [
+                  -7673.234128269547,
+                  2201.385783850529,
+                  675.5114752475183
+                ],
+                [
+                  -7673.135907484224,
+                  2201.3647137878256,
+                  675.5129452995251
+                ]
+              ],
+              "soil_facet": 3
+            },
+            {
+              "node_facet": 68,
+              "segment_m": [
+                [
+                  -7673.135907484224,
+                  2201.3647137878256,
+                  675.5129452995251
+                ],
+                [
+                  -7673.095528680175,
+                  2201.3560514198325,
+                  675.5135554791644
+                ]
+              ],
+              "soil_facet": 4
+            },
+            {
+              "node_facet": 69,
+              "segment_m": [
+                [
+                  -7672.629865187853,
+                  2201.2561537740457,
+                  675.5205922995149
+                ],
+                [
+                  -7672.61502834989,
+                  2201.1144728119384,
+                  675.5197438148224
+                ]
+              ],
+              "soil_facet": 4
+            },
+            {
+              "node_facet": 70,
+              "segment_m": [
+                [
+                  -7673.4524560717955,
+                  2200.746672902517,
+                  675.4939983097586
+                ],
+                [
+                  -7673.222977508651,
+                  2200.4925795242566,
+                  675.5047800933812
+                ]
+              ],
+              "soil_facet": 2
+            },
+            {
+              "node_facet": 70,
+              "segment_m": [
+                [
+                  -7673.222977508651,
+                  2200.4925795242566,
+                  675.5047800933812
+                ],
+                [
+                  -7673.13044108539,
+                  2200.389713033698,
+                  675.5055255867018
+                ]
+              ],
+              "soil_facet": 3
+            },
+            {
+              "node_facet": 71,
+              "segment_m": [
+                [
+                  -7673.522719387196,
+                  2200.8894947387503,
+                  675.4919
+                ],
+                [
+                  -7673.36478902579,
+                  2201.160435533357,
+                  675.5075678734346
+                ]
+              ],
+              "soil_facet": 2
+            },
+            {
+              "node_facet": 71,
+              "segment_m": [
+                [
+                  -7673.36478902579,
+                  2201.160435533357,
+                  675.5075678734346
+                ],
+                [
+                  -7673.304842550974,
+                  2201.2638241619397,
+                  675.509360556276
+                ]
+              ],
+              "soil_facet": 3
+            }
+          ],
+          "contour_vertex_count": 15,
+          "endpoint_weld_tolerance_m": 1e-05,
+          "maximum_actual_endpoint_weld_m": 0.0,
+          "non_degree_two_vertices": {
+            "24": 1,
+            "6": 1
+          },
+          "qualified": false
+        },
+        "placements_changed": false,
+        "policy": "Finite generated-side soil extension; original finite soil/collision retained, one source-anchored planted interface, bottom buried/top exposed, no protected-access intrusion. No root-height or exact-old-curve exemption.",
+        "protected_access_distance_m": 50.46373881527493,
+        "protected_access_overlap_m2": 0.0,
+        "reasons": [],
+        "schema": "nsjt-p40r4-per-node-root-soil/1",
+        "soil_conflicts": [],
+        "source_branch": "p24_akina_98cf72ca0ade7ba5a880",
+        "source_generated_duplicate_soil_area_m2": 1.4207116283415644e-07,
+        "source_geometry_changed": false,
+        "status": "Passed",
+        "top_minus_soil_range_m": [
+          11.173302489544312,
+          11.309461378318588
+        ],
+        "uncovered_soil_area_m2": 2.0641508029456377e-12
+      }
+    }
+  ],
+  "source_catalog": "D:\\NotSoJapanToge_Geodata\\p40r4\\roots02\\root_catalog.json",
+  "source_catalog_sha256": "e524d45cf61f1bd45594048eb39d44154104a055060e4e9cba79f405010725e3",
+  "status": "Actual retained root141 finite policy replay Passed"
+}

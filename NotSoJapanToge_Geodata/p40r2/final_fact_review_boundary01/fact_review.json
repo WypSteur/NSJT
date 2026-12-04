@@ -1,0 +1,60 @@
+{
+  "comments": [
+    "Whole-worldBlocked/nativeUnknown status matches actual artifacts. No source/collision/native promotion found.",
+    "Separated-sheet component contact checks are correctly limited;197junctions and complete source/vehicle clearance remain unqualified.",
+    "No doc edits, geometry changes, staging or game launch performed during review."
+  ],
+  "findings": [
+    {
+      "anchor": "source facet32893",
+      "document": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\P4_0R2_IMPLEMENTATION.md",
+      "evidence": "D:\\NotSoJapanToge_Geodata\\p40\\context01\\source_boundary_ledger.json",
+      "finding": "32893 is the concatenated context boundary triangle index, not a local facet ordinal inside the original mountain04 DAE. Its source consumer has2534triangles; context ledger offset30764 gives consumer-local triangle2129. Coordinates/heights/source consumer in the paragraph are correct.",
+      "recommended_correction": "Say context-global source triangle32893 (mountain04 consumer-local triangle2129) to avoid impossible original-mesh facet numbering.",
+      "severity": "medium"
+    },
+    {
+      "anchor": "historical_samples01/before_after.json replays the actual composed mesh",
+      "document": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\P4_0R2_IMPLEMENTATION.md",
+      "evidence": "D:\\NotSoJapanToge_Geodata\\p40r2\\historical_samples01\\before_after.json",
+      "finding": "This ledger was computed from ownership04/unified_geometry.npz, not composition02 or layered_ownership03. Coverage later lies elsewhere, but the exact input scope should be named.",
+      "recommended_correction": "Replace composed mesh with ownership04 integrated carved mesh.",
+      "severity": "low"
+    },
+    {
+      "anchor": "Source patch1822 trials | Actual residual27\u201345mm but88\u201389degree facets",
+      "document": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\P4_0R2_VERIFICATION.md",
+      "evidence": "D:\\NotSoJapanToge_Geodata\\p40r2\\source_patch1822_01\\attempts.json",
+      "finding": "27\u201345mm applies specifically to radii2/4/8m, not all five trials. Radii0.5/1m give773.213/155.352mm. Maximum affected slopes for2/4/8m are89.1846/88.3251/89.7580degrees. All remain correctly rejected in the reports.",
+      "recommended_correction": "Name radii2/4/8m in the table and describe slopes as88.3\u201389.8degrees, or approximately88\u201390degrees.",
+      "severity": "low"
+    }
+  ],
+  "gate_promotion_found": false,
+  "rejected_outputs_promoted": false,
+  "reviewed_documents": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\P4_0R2_IMPLEMENTATION.md": "1817c4d018c4c6bb320c1a20373767a08da967c6044692b1061de4d2d781f5f3",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\P4_0R2_VERIFICATION.md": "0784aa7c50aa921d6d87685954f2c3251eb3d736bb38004ef42c77c39e07d32d"
+  },
+  "schema": "nsjt-p40r2-independent-boundary-fact-review/1",
+  "scope": "Read-only factual review of ownership03/04, crossing02, historical1822 and readiness claims",
+  "verified_numbers": {
+    "crossing_regions": 189,
+    "fresh_crossing02_no_common_first_contact": 76,
+    "fresh_crossing02_slope_rejections": 1,
+    "fresh_crossing02_trials": 77,
+    "historical_lower_cliff_branch_cases": 2,
+    "historical_original_facet_matches": 18,
+    "historical_unresolved1822_residual_m": 3.32975268097357,
+    "independent_shared_boundary_contacts": 4177,
+    "independent_transverse_or_coplanar_area_contacts": 0,
+    "junctions": 197,
+    "junctions_four_facets": 1,
+    "junctions_three_facets": 196,
+    "layered_triangles": 543626,
+    "removed_regional_area_m2": 94.13086614895828,
+    "test_suite_seconds": 22.919,
+    "test_suite_tests": 156,
+    "unstable_witnesses": 41
+  }
+}

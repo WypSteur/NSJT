@@ -1,0 +1,20 @@
+{
+  "schema": "nsjt-p40r7-independent-reverse-T-joint-review/1",
+  "review_script_sha256": "aba3c679863cb8a6a0317d67110e73525a1a024d91a9604270dd67a90b7d84a4",
+  "geometry_sha256": "13a1a3545eb577e8fbc5f48bbf5a843fb50a292760993f9ea6d09ba185c8ca48",
+  "actual_new_rim_edges": 1019,
+  "all_mesh_used_vertices": 293106,
+  "finite_T_joint_candidates": [
+    {
+      "vertex": 292961,
+      "edge": [
+        292841,
+        292957
+      ],
+      "parameter": 0.9924746721062268,
+      "distance_m": 3.1901633348267505e-08,
+      "vertex_used_in_new_rim": true
+    }
+  ],
+  "scope": "Every used retained/generated vertex tested against actual new rim edges, strict finite interior >1e-7 from endpoints and XYZ distance<=1e-7; close distinct sheets still require review rather than automatic welding."
+}

@@ -1,0 +1,4408 @@
+{
+  "contact_counts": {
+    "active_source edge/face T-contact": 174,
+    "active_source shared boundary contact": 164,
+    "active_source transverse interior/interior crossing": 182,
+    "new/new coplanar boundary touch": 280,
+    "new/new shared boundary contact": 217,
+    "shared boundary contact": 996
+  },
+  "critical_contacts": [
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        5.0000005334064586e-05,
+        1.1425412705552985e-05
+      ],
+      "new_face": 554953,
+      "point_count": 3,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 368,
+      "witnesses": [
+        [
+          -7672.8583365152635,
+          2198.4665746348737,
+          675.4918
+        ],
+        [
+          -7672.568000020464,
+          2197.4077543384833,
+          675.4918
+        ],
+        [
+          -7672.5677803452,
+          2197.406953112634,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.499999966832284e-05,
+        4.2845150480965776e-05
+      ],
+      "new_face": 554954,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 368,
+      "witnesses": [
+        [
+          -7673.003614601013,
+          2198.996385399722,
+          675.4918
+        ],
+        [
+          -7672.8583365152635,
+          2198.4665746348737,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.999999969532835e-05,
+        0.00012360950475977266
+      ],
+      "new_face": 554957,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 368,
+      "witnesses": [
+        [
+          -7674.2277024676805,
+          2203.460478733055,
+          675.4918
+        ],
+        [
+          -7673.003614601013,
+          2198.996385399722,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.9911178100226634e-05,
+        0.00011991336682819636
+      ],
+      "new_face": 554958,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 367,
+      "witnesses": [
+        [
+          -7674.839746409216,
+          2205.6925253974728,
+          675.4918
+        ],
+        [
+          -7674.837571871268,
+          2205.6845951332475,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.4911177655772274e-05,
+        0.00023177865084674263
+      ],
+      "new_face": 554958,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 368,
+      "witnesses": [
+        [
+          -7674.837571871268,
+          2205.6845951332475,
+          675.4918
+        ],
+        [
+          -7674.2277024676805,
+          2203.460478733055,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        5.000000087965367e-05,
+        0.00032478253374375077
+      ],
+      "new_face": 554959,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 367,
+      "witnesses": [
+        [
+          -7674.840130773145,
+          2205.693387254164,
+          675.4918
+        ],
+        [
+          -7674.839746409216,
+          2205.6925253974728,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.997198789180083e-05,
+        0.0003704807767031395
+      ],
+      "new_face": 554959,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 366,
+      "witnesses": [
+        [
+          -7675.525792409216,
+          2207.2308417974727,
+          675.4918
+        ],
+        [
+          -7674.840130773145,
+          2205.693387254164,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5000000265058962e-05,
+        0.0003101269018091763
+      ],
+      "new_face": 554960,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 366,
+      "witnesses": [
+        [
+          -7675.868815392747,
+          2208.0000000032346,
+          675.4918
+        ],
+        [
+          -7675.525792409216,
+          2207.2308417974727,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.999996632258576e-05,
+        0.0001933162521645179
+      ],
+      "new_face": 554967,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 366,
+      "witnesses": [
+        [
+          -7677.515848922465,
+          2211.6931326697268,
+          675.4918
+        ],
+        [
+          -7675.868815392747,
+          2208.0000000032346,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        3.749696259433512e-05,
+        2.4153489288717684e-05
+      ],
+      "new_face": 554968,
+      "point_count": 4,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 366,
+      "witnesses": [
+        [
+          -7678.339364030762,
+          2213.5396951845987,
+          675.4918
+        ],
+        [
+          -7678.339364010254,
+          2213.5396951948665,
+          675.4918
+        ],
+        [
+          -7678.339168807934,
+          2213.539257493972,
+          675.4918
+        ],
+        [
+          -7677.515848922465,
+          2211.6931326697268,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.999991717663422e-05,
+        3.239072997895287e-05
+      ],
+      "new_face": 554971,
+      "point_count": 4,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 363,
+      "witnesses": [
+        [
+          -7679.44645467692,
+          2215.2616992615326,
+          675.4918
+        ],
+        [
+          -7678.339558790359,
+          2213.5399981620412,
+          675.4918
+        ],
+        [
+          -7678.339364030762,
+          2213.5396951845987,
+          675.4918
+        ],
+        [
+          -7678.339364010254,
+          2213.5396951948665,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5000000326396443e-05,
+        0.0001619864094787734
+      ],
+      "new_face": 554972,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 363,
+      "witnesses": [
+        [
+          -7680.000000007163,
+          2216.1227012953946,
+          675.4918
+        ],
+        [
+          -7679.44645467692,
+          2215.2616992615326,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        5.0000000694173535e-05,
+        0.0003108910273476821
+      ],
+      "new_face": 554979,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 363,
+      "witnesses": [
+        [
+          -7681.990210540496,
+          2219.2183380953948,
+          675.4918
+        ],
+        [
+          -7680.000000007163,
+          2216.1227012953946,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.4999999984763816e-05,
+        0.0004856429196204341
+      ],
+      "new_face": 554980,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 363,
+      "witnesses": [
+        [
+          -7682.98531580039,
+          2220.766156499657,
+          675.4918
+        ],
+        [
+          -7681.990210540496,
+          2219.2183380953948,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.999999999014208e-05,
+        0.0003973200483368369
+      ],
+      "new_face": 554985,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 363,
+      "witnesses": [
+        [
+          -7682.9858416045545,
+          2220.7667550719425,
+          675.4918
+        ],
+        [
+          -7682.98531580039,
+          2220.766156499657,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.992578466235921e-05,
+        0.0006408119638037789
+      ],
+      "new_face": 554985,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7683.339562233724,
+          2221.1694284996574,
+          675.4918
+        ],
+        [
+          -7682.9858416045545,
+          2220.7667550719425,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.4999999595616118e-05,
+        0.000607858553951754
+      ],
+      "new_face": 554986,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7683.516685447993,
+          2221.3710645017636,
+          675.4918
+        ],
+        [
+          -7683.339562233724,
+          2221.1694284996574,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.999999919110379e-05,
+        0.0005748725049482086
+      ],
+      "new_face": 554989,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7683.870931881326,
+          2221.774336501763,
+          675.4918
+        ],
+        [
+          -7683.516685447993,
+          2221.3710645017636,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.499999973175035e-05,
+        0.0005418864559447182
+      ],
+      "new_face": 554990,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7684.048055095595,
+          2221.9759725038693,
+          675.4918
+        ],
+        [
+          -7683.870931881326,
+          2221.774336501763,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.4302256833076103e-05,
+        0.00011738912426523409
+      ],
+      "new_face": 554993,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 376,
+      "witnesses": [
+        [
+          -7674.921252181714,
+          2167.7970624105096,
+          675.4918499313972
+        ],
+        [
+          -7674.21905091635,
+          2169.7835496603366,
+          675.4918254428811
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.3130634909329772e-05,
+        3.847930559672878e-05
+      ],
+      "new_face": 554994,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 376,
+      "witnesses": [
+        [
+          -7674.21905091635,
+          2169.7835496603366,
+          675.4918254428811
+        ],
+        [
+          -7673.550692394773,
+          2171.674297737964,
+          675.4918021345921
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.999999983617371e-05,
+        0.0005017722397908233
+      ],
+      "new_face": 554995,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7684.517040995595,
+          2222.509863237203,
+          675.4918
+        ],
+        [
+          -7684.048055095595,
+          2221.9759725038693,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.4999999838883096e-05,
+        0.0004580963141760861
+      ],
+      "new_face": 554996,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7684.751533946766,
+          2222.776808602841,
+          675.4918
+        ],
+        [
+          -7684.517040995595,
+          2222.509863237203,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.4440330896528287e-05,
+        0.00024352284249785328
+      ],
+      "new_face": 555000,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 376,
+      "witnesses": [
+        [
+          -7676.3489569698695,
+          2163.758188165028,
+          675.4918997180404
+        ],
+        [
+          -7674.921252181714,
+          2167.7970624105096,
+          675.4918499313972
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.999999967778228e-05,
+        0.0004144203885612391
+      ],
+      "new_face": 555003,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7685.2205198467655,
+          2223.3106993361744,
+          675.4918
+        ],
+        [
+          -7684.751533946766,
+          2222.776808602841,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.499999978388832e-05,
+        0.0003707444629466117
+      ],
+      "new_face": 555004,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7685.455012797936,
+          2223.577644701813,
+          675.4918
+        ],
+        [
+          -7685.2205198467655,
+          2223.3106993361744,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.9999998082605916e-05,
+        0.0003416274387291422
+      ],
+      "new_face": 555007,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7685.689505747936,
+          2223.8445900684796,
+          675.4918
+        ],
+        [
+          -7685.455012797936,
+          2223.577644701813,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.4999999022931688e-05,
+        0.0003197894759219383
+      ],
+      "new_face": 555008,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7685.8067522235215,
+          2223.9780627512987,
+          675.4918
+        ],
+        [
+          -7685.689505747936,
+          2223.8445900684796,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.99999980460414e-05,
+        0.0002979515131145148
+      ],
+      "new_face": 555011,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.041245173521,
+          2224.2450081179654,
+          675.4918
+        ],
+        [
+          -7685.8067522235215,
+          2223.9780627512987,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.4999999010611214e-05,
+        0.0002761135503070913
+      ],
+      "new_face": 555012,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.1584916491065,
+          2224.3784808007845,
+          675.4918
+        ],
+        [
+          -7686.041245173521,
+          2224.2450081179654,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        1.1909181235948962e-05,
+        0.0005520339904353901
+      ],
+      "new_face": 555013,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7677.413618186854,
+          2161.765978814875,
+          675.4918738510019
+        ],
+        [
+          -7677.11232663328,
+          2162.328668653626,
+          675.4918812815683
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.9999992080525796e-05,
+        0.00026155503918174613
+      ],
+      "new_face": 555015,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.275738124107,
+          2224.511953484118,
+          675.4918
+        ],
+        [
+          -7686.1584916491065,
+          2224.3784808007845,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.4999996036357443e-05,
+        0.0002506360572865043
+      ],
+      "new_face": 555016,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.3343613619,
+          2224.5786898255274,
+          675.4918
+        ],
+        [
+          -7686.275738124107,
+          2224.511953484118,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.3357667870311728e-05,
+        0.0006410198123081286
+      ],
+      "new_face": 555017,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7678.359211736854,
+          2159.9999954148752,
+          675.4918505304153
+        ],
+        [
+          -7677.906844420189,
+          2160.844833212186,
+          675.4918616868695
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.546738920425184e-05,
+        0.0005926640446598746
+      ],
+      "new_face": 555018,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7677.906844420189,
+          2160.844833212186,
+          675.4918616868695
+        ],
+        [
+          -7677.413618186854,
+          2161.765978814875,
+          675.4918738510019
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.999999207271487e-05,
+        0.0002397170760743092
+      ],
+      "new_face": 555019,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.4516078369,
+          2224.7121625088607,
+          675.4918
+        ],
+        [
+          -7686.3343613619,
+          2224.5786898255274,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.4999996034069495e-05,
+        0.0002287980944790808
+      ],
+      "new_face": 555020,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.510231074692,
+          2224.7788988502703,
+          675.4918
+        ],
+        [
+          -7686.4516078369,
+          2224.7121625088607,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.681999506553003e-05,
+        0.0006858977751851935
+      ],
+      "new_face": 555021,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7678.645301836854,
+          2159.4656956648746,
+          675.4918434747525
+        ],
+        [
+          -7678.498556398566,
+          2159.7397563576124,
+          675.4918470938443
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5467388859787983e-05,
+        0.0006712751514145222
+      ],
+      "new_face": 555022,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7678.498556398566,
+          2159.7397563576124,
+          675.4918470938443
+        ],
+        [
+          -7678.359211736854,
+          2159.9999954148752,
+          675.4918505304153
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.9999968305890175e-05,
+        0.00022151883804118598
+      ],
+      "new_face": 555023,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.568854312191,
+          2224.8456351919367,
+          675.4918
+        ],
+        [
+          -7686.510231074692,
+          2224.7788988502703,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.4999984152308414e-05,
+        0.0002160593476270443
+      ],
+      "new_face": 555024,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.598165931087,
+          2224.8790033626415,
+          675.4918
+        ],
+        [
+          -7686.568854312191,
+          2224.8456351919367,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        3.0282322664707113e-05,
+        0.000714700701088548
+      ],
+      "new_face": 555025,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7678.931391936854,
+          2158.931395914875,
+          675.4918364190897
+        ],
+        [
+          -7678.775992518751,
+          2159.2216187161625,
+          675.4918402516092
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.546738881861096e-05,
+        0.0007000780768887752
+      ],
+      "new_face": 555026,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7678.775992518751,
+          2159.2216187161625,
+          675.4918402516092
+        ],
+        [
+          -7678.645301836854,
+          2159.4656956648746,
+          675.4918434747525
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.999996830416829e-05,
+        0.0002105998571298828
+      ],
+      "new_face": 555027,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.656789168588,
+          2224.945739704308,
+          675.4918
+        ],
+        [
+          -7686.598165931087,
+          2224.8790033626415,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.4999984151488896e-05,
+        0.00020514036603181592
+      ],
+      "new_face": 555028,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.686100787484,
+          2224.9791078750127,
+          675.4918
+        ],
+        [
+          -7686.656789168588,
+          2224.945739704308,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        3.6748647763465305e-05,
+        0.00076113202052083
+      ],
+      "new_face": 555029,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7679.465691686854,
+          2157.9335416648755,
+          675.4918232419861
+        ],
+        [
+          -7679.1501011364135,
+          2158.522936236026,
+          675.4918310252003
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.546738918347434e-05,
+        0.0007338223532575038
+      ],
+      "new_face": 555030,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7679.1501011364135,
+          2158.522936236026,
+          675.4918310252003
+        ],
+        [
+          -7678.931391936854,
+          2158.931395914875,
+          675.4918364190897
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.321497244148677e-05,
+        0.0008146988812142745
+      ],
+      "new_face": 555031,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7679.9999914368545,
+          2156.935687414875,
+          675.4918100648827
+        ],
+        [
+          -7679.663809796046,
+          2157.5635377536646,
+          675.4918183559221
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5467388986852266e-05,
+        0.0007873892149672469
+      ],
+      "new_face": 555032,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7679.663809796046,
+          2157.5635377536646,
+          675.4918183559221
+        ],
+        [
+          -7679.465691686854,
+          2157.9335416648755,
+          675.4918232419861
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.99998732520076e-05,
+        0.00020150073863318347
+      ],
+      "new_face": 555033,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.715412406256,
+          2225.0124760458716,
+          675.4918
+        ],
+        [
+          -7686.686100787484,
+          2224.9791078750127,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.4999936569772758e-05,
+        0.00019877099342545374
+      ],
+      "new_face": 555034,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.730068215683,
+          2225.0291601311988,
+          675.4918
+        ],
+        [
+          -7686.715412406256,
+          2225.0124760458716,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.3523672908567026e-05,
+        0.0008336679113587588
+      ],
+      "new_face": 555035,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.0255138056045,
+          2156.8880220273745,
+          675.4918094354404
+        ],
+        [
+          -7680.009412755409,
+          2156.9180922298806,
+          675.4918098325305
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.546730692560157e-05,
+        0.0008323636066369652
+      ],
+      "new_face": 555036,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.009412755409,
+          2156.9180922298806,
+          675.4918098325305
+        ],
+        [
+          -7679.9999914368545,
+          2156.935687414875,
+          675.4918100648827
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.999987325075188e-05,
+        0.00019604124821860253
+      ],
+      "new_face": 555037,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.759379834455,
+          2225.0625283020577,
+          675.4918
+        ],
+        [
+          -7686.730068215683,
+          2225.0291601311988,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.499993656962404e-05,
+        0.0001933115023278261
+      ],
+      "new_face": 555038,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.774035643881,
+          2225.079212387385,
+          675.4918
+        ],
+        [
+          -7686.759379834455,
+          2225.0625283020577,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.383251142699847e-05,
+        0.0008362743760588624
+      ],
+      "new_face": 555039,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.0510361743545,
+          2156.8403566398747,
+          675.491808805998
+        ],
+        [
+          -7680.034893137364,
+          2156.8705052566106,
+          675.4918092041237
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5467306352989145e-05,
+        0.0008349700713370686
+      ],
+      "new_face": 555040,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.034893137364,
+          2156.8705052566106,
+          675.4918092041237
+        ],
+        [
+          -7680.0255138056045,
+          2156.8880220273745,
+          675.4918094354404
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.999987325199535e-05,
+        0.00019058175664262258
+      ],
+      "new_face": 555041,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.803347262631,
+          2225.112580558218,
+          675.4918
+        ],
+        [
+          -7686.774035643881,
+          2225.079212387385,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.499993662642457e-05,
+        0.00018785201173534554
+      ],
+      "new_face": 555042,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.818003072079,
+          2225.1292646435704,
+          675.4918
+        ],
+        [
+          -7686.803347262631,
+          2225.112580558218,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.414135013667146e-05,
+        0.0008388808606935768
+      ],
+      "new_face": 555043,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.0765585431045,
+          2156.7926912523753,
+          675.4918081765555
+        ],
+        [
+          -7680.060373891878,
+          2156.8229175875495,
+          675.4918085757076
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5467305573955793e-05,
+        0.0008375765549553293
+      ],
+      "new_face": 555044,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.060373891878,
+          2156.8229175875495,
+          675.4918085757076
+        ],
+        [
+          -7680.0510361743545,
+          2156.8403566398747,
+          675.491808805998
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.9999873251885686e-05,
+        0.0001851222665280551
+      ],
+      "new_face": 555045,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.847314690829,
+          2225.162632814404,
+          675.4918
+        ],
+        [
+          -7686.818003072079,
+          2225.1292646435704,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.4999936627819668e-05,
+        0.00018239252132076463
+      ],
+      "new_face": 555046,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 362,
+      "witnesses": [
+        [
+          -7686.8619705002775,
+          2225.179316899756,
+          675.4918
+        ],
+        [
+          -7686.847314690829,
+          2225.162632814404,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.4450188322531326e-05,
+        0.0008414873626952721
+      ],
+      "new_face": 555047,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.1020809118545,
+          2156.745025864875,
+          675.4918075471132
+        ],
+        [
+          -7680.085855014051,
+          2156.7753292318525,
+          675.4918079472825
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5467304849195063e-05,
+        0.0008401830573862814
+      ],
+      "new_face": 555048,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.085855014051,
+          2156.7753292318525,
+          675.4918079472825
+        ],
+        [
+          -7680.0765585431045,
+          2156.7926912523753,
+          675.4918081765555
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.475902667963997e-05,
+        0.0008440938835250134
+      ],
+      "new_face": 555049,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.1276032806045,
+          2156.697360477375,
+          675.4918069176708
+        ],
+        [
+          -7680.111336499002,
+          2156.727740198632,
+          675.4918073188484
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.54673039274393e-05,
+        0.0008427895788032198
+      ],
+      "new_face": 555050,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.111336499002,
+          2156.727740198632,
+          675.4918073188484
+        ],
+        [
+          -7680.1020809118545,
+          2156.745025864875,
+          675.4918075471132
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.5067865068898406e-05,
+        0.0008467004230697349
+      ],
+      "new_face": 555051,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.1531256493545,
+          2156.649695089875,
+          675.4918062882284
+        ],
+        [
+          -7680.136818341962,
+          2156.6801504968,
+          675.4918066904055
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.546730315591879e-05,
+        0.0008453961181332871
+      ],
+      "new_face": 555052,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.136818341962,
+          2156.6801504968,
+          675.4918066904055
+        ],
+        [
+          -7680.1276032806045,
+          2156.697360477375,
+          675.4918069176708
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.537670345987811e-05,
+        0.0008493069805771904
+      ],
+      "new_face": 555053,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.1786480181045,
+          2156.6020297023747,
+          675.4918056587861
+        ],
+        [
+          -7680.162300538281,
+          2156.6325601350354,
+          675.4918060619539
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5467302486441682e-05,
+        0.0008480026752681998
+      ],
+      "new_face": 555054,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.162300538281,
+          2156.6325601350354,
+          675.4918060619539
+        ],
+        [
+          -7680.1531256493545,
+          2156.649695089875,
+          675.4918062882284
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.5685541762520046e-05,
+        0.000851913555238317
+      ],
+      "new_face": 555055,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.2041703868545,
+          2156.554364314875,
+          675.4918050293437
+        ],
+        [
+          -7680.187783083317,
+          2156.584969122009,
+          675.4918054334936
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5467301723859475e-05,
+        0.0008506092503018692
+      ],
+      "new_face": 555056,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.187783083317,
+          2156.584969122009,
+          675.4918054334936
+        ],
+        [
+          -7680.1786480181045,
+          2156.6020297023747,
+          675.4918056587861
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.599438018368091e-05,
+        0.0008545201490785514
+      ],
+      "new_face": 555057,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.229692755604,
+          2156.5066989273755,
+          675.4918043999014
+        ],
+        [
+          -7680.213265972583,
+          2156.5373774661025,
+          675.4918048050249
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5467300895802122e-05,
+        0.0008532158433403041
+      ],
+      "new_face": 555058,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.213265972583,
+          2156.5373774661025,
+          675.4918048050249
+        ],
+        [
+          -7680.2041703868545,
+          2156.554364314875,
+          675.4918050293437
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.6303218166980636e-05,
+        0.0008571267581775338
+      ],
+      "new_face": 555059,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.255215124354,
+          2156.4590335398752,
+          675.491803770459
+        ],
+        [
+          -7680.238749201629,
+          2156.489785175625,
+          675.4918041765478
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5467300205502115e-05,
+        0.0008558224534557143
+      ],
+      "new_face": 555060,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.238749201629,
+          2156.489785175625,
+          675.4918041765478
+        ],
+        [
+          -7680.229692755604,
+          2156.5066989273755,
+          675.4918043999014
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.6612056579735695e-05,
+        0.0008597333855301347
+      ],
+      "new_face": 555061,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.280737493104,
+          2156.411368152375,
+          675.4918031410166
+        ],
+        [
+          -7680.264232766059,
+          2156.442192258786,
+          675.4918035480625
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.546729953449428e-05,
+        0.0008584290802211698
+      ],
+      "new_face": 555062,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.264232766059,
+          2156.442192258786,
+          675.4918035480625
+        ],
+        [
+          -7680.255215124354,
+          2156.4590335398752,
+          675.491803770459
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.692089489904323e-05,
+        0.0008623400301589204
+      ],
+      "new_face": 555063,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.306259861854,
+          2156.363702764875,
+          675.4918025115743
+        ],
+        [
+          -7680.289716661615,
+          2156.3945987235393,
+          675.491802919569
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5467298607498004e-05,
+        0.0008610357252224854
+      ],
+      "new_face": 555064,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.289716661615,
+          2156.3945987235393,
+          675.491802919569
+        ],
+        [
+          -7680.280737493104,
+          2156.411368152375,
+          675.4918031410166
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.7229733119237705e-05,
+        0.0008649466912196848
+      ],
+      "new_face": 555065,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.331782230604,
+          2156.316037377375,
+          675.4918018821319
+        ],
+        [
+          -7680.315200884051,
+          2156.3470045778154,
+          675.4918022910674
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.546729801557536e-05,
+        0.0008636423856960657
+      ],
+      "new_face": 555066,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.315200884051,
+          2156.3470045778154,
+          675.4918022910674
+        ],
+        [
+          -7680.306259861854,
+          2156.363702764875,
+          675.4918025115743
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.753857105012525e-05,
+        0.0008675533677594609
+      ],
+      "new_face": 555067,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.357304599354,
+          2156.268371989875,
+          675.4918012526895
+        ],
+        [
+          -7680.340685429249,
+          2156.2994098292997,
+          675.4918016625578
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.546729715327586e-05,
+        0.0008662490630376543
+      ],
+      "new_face": 555068,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.340685429249,
+          2156.2994098292997,
+          675.4918016625578
+        ],
+        [
+          -7680.331782230604,
+          2156.316037377375,
+          675.4918018821319
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.7847409156511966e-05,
+        0.000870160061748765
+      ],
+      "new_face": 555069,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.382826968104,
+          2156.2207066023757,
+          675.4918006232472
+        ],
+        [
+          -7680.366170293106,
+          2156.2518144856617,
+          675.4918010340405
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5467296356611362e-05,
+        0.000868855756812314
+      ],
+      "new_face": 555070,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.366170293106,
+          2156.2518144856617,
+          675.4918010340405
+        ],
+        [
+          -7680.357304599354,
+          2156.268371989875,
+          675.4918012526895
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        5.325813894450725e-05,
+        0.00026545860338655566
+      ],
+      "new_face": 555071,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 379,
+      "witnesses": [
+        [
+          -7680.4083576107305,
+          2156.1730462924515,
+          675.4917955153444
+        ],
+        [
+          -7680.408106345202,
+          2156.1735155499564,
+          675.4918
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.925666830801953e-05,
+        0.0008824272589323691
+      ],
+      "new_face": 555071,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.408106345202,
+          2156.1735155499564,
+          675.4918
+        ],
+        [
+          -7680.3913434248225,
+          2156.2048218597283,
+          675.4918004134136
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5467295476308106e-05,
+        0.0008762913471415846
+      ],
+      "new_face": 555072,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 378,
+      "witnesses": [
+        [
+          -7680.3913434248225,
+          2156.2048218597283,
+          675.4918004134136
+        ],
+        [
+          -7680.382826968104,
+          2156.2207066023757,
+          675.4918006232472
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.895432612475508e-05,
+        0.0007819369241537533
+      ],
+      "new_face": 555073,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.482311600998,
+          2156.074414470239,
+          675.4907611837089
+        ],
+        [
+          -7680.4338525578005,
+          2156.139030239139,
+          675.4914381705674
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        3.604724675279986e-05,
+        0.00038586734078094797
+      ],
+      "new_face": 555074,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 379,
+      "witnesses": [
+        [
+          -7680.424196950591,
+          2156.151905121574,
+          675.4915730621947
+        ],
+        [
+          -7680.408348002269,
+          2156.1730378417005,
+          675.4917954984076
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.8214750252188035e-05,
+        0.0007703266342688452
+      ],
+      "new_face": 555075,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.5562750009985,
+          2155.975790938989,
+          675.4897278936044
+        ],
+        [
+          -7680.508070930694,
+          2156.0400667245003,
+          675.4904013184178
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.576503667637216e-05,
+        0.000776121789886216
+      ],
+      "new_face": 555076,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.508070930694,
+          2156.0400667245003,
+          675.4904013184178
+        ],
+        [
+          -7680.482311600998,
+          2156.074414470239,
+          675.4907611837089
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.747517422082136e-05,
+        0.0007587159428543065
+      ],
+      "new_face": 555077,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.630238400999,
+          2155.8771674077393,
+          675.4886946034999
+        ],
+        [
+          -7680.582294447382,
+          2155.9410963510777,
+          675.4893643944079
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.576503726896083e-05,
+        0.0007645110974712846
+      ],
+      "new_face": 555078,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.582294447382,
+          2155.9410963510777,
+          675.4893643944079
+        ],
+        [
+          -7680.5562750009985,
+          2155.975790938989,
+          675.4897278936044
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.710528647282488e-05,
+        0.0007510373694674113
+      ],
+      "new_face": 555079,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.667220100999,
+          2155.827855642114,
+          675.4881779584476
+        ],
+        [
+          -7680.643314143358,
+          2155.8597320831705,
+          675.4885119315948
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.576498291991021e-05,
+        0.0007539349479133544
+      ],
+      "new_face": 555080,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.643314143358,
+          2155.8597320831705,
+          675.4885119315948
+        ],
+        [
+          -7680.630238400999,
+          2155.8771674077393,
+          675.4886946034999
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.6735500432399085e-05,
+        0.0007452369892886424
+      ],
+      "new_face": 555081,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.704201800999,
+          2155.778543876489,
+          675.4876613133954
+        ],
+        [
+          -7680.680362535975,
+          2155.8103313889483,
+          675.4879943548274
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.576498376055261e-05,
+        0.0007481345667332853
+      ],
+      "new_face": 555082,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.680362535975,
+          2155.8103313889483,
+          675.4879943548274
+        ],
+        [
+          -7680.667220100999,
+          2155.827855642114,
+          675.4881779584476
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.6365714076998826e-05,
+        0.0007394365539599375
+      ],
+      "new_face": 555083,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.741183500999,
+          2155.729232110864,
+          675.4871446683431
+        ],
+        [
+          -7680.717411612421,
+          2155.760929782902,
+          675.4874767685067
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764984497100056e-05,
+        0.0007423341316777957
+      ],
+      "new_face": 555084,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.717411612421,
+          2155.760929782902,
+          675.4874767685067
+        ],
+        [
+          -7680.704201800999,
+          2155.778543876489,
+          675.4876613133954
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.5995927725323676e-05,
+        0.0007336360649006138
+      ],
+      "new_face": 555085,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.778165200999,
+          2155.6799203452388,
+          675.4866280232909
+        ],
+        [
+          -7680.754461383254,
+          2155.7115272509527,
+          675.4869591724852
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764985177851447e-05,
+        0.0007365336428000518
+      ],
+      "new_face": 555086,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.754461383254,
+          2155.7115272509527,
+          675.4869591724852
+        ],
+        [
+          -7680.741183500999,
+          2155.729232110864,
+          675.4871446683431
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.5626141294262816e-05,
+        0.0007278355207845529
+      ],
+      "new_face": 555087,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.815146900999,
+          2155.6306085796136,
+          675.4861113782387
+        ],
+        [
+          -7680.7915118592555,
+          2155.6621237787253,
+          675.4864415666123
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764985786311958e-05,
+        0.0007307330989572807
+      ],
+      "new_face": 555088,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.7915118592555,
+          2155.6621237787253,
+          675.4864415666123
+        ],
+        [
+          -7680.778165200999,
+          2155.6799203452388,
+          675.4866280232909
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.525635497786295e-05,
+        0.0007220349206377427
+      ],
+      "new_face": 555089,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.852128600999,
+          2155.581296813989,
+          675.4855947331864
+        ],
+        [
+          -7680.828563051462,
+          2155.6127193515026,
+          675.4859239507338
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764986596989035e-05,
+        0.0007249324980820436
+      ],
+      "new_face": 555090,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.828563051462,
+          2155.6127193515026,
+          675.4859239507338
+        ],
+        [
+          -7680.815146900999,
+          2155.6306085796136,
+          675.4861113782387
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.48865685706546e-05,
+        0.0007162342632011154
+      ],
+      "new_face": 555091,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.889110300999,
+          2155.5319850483643,
+          675.4850780881342
+        ],
+        [
+          -7680.865614971097,
+          2155.56331395432,
+          675.4854063246929
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.576498733215441e-05,
+        0.0007191318406462491
+      ],
+      "new_face": 555092,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.865614971097,
+          2155.56331395432,
+          675.4854063246929
+        ],
+        [
+          -7680.852128600999,
+          2155.581296813989,
+          675.4855947331864
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.451678217573732e-05,
+        0.0007104335479293965
+      ],
+      "new_face": 555093,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.926092000999,
+          2155.482673282739,
+          675.4845614430819
+        ],
+        [
+          -7680.9026676296535,
+          2155.513907571852,
+          675.4848886883291
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.576498811063298e-05,
+        0.000713331125374114
+      ],
+      "new_face": 555094,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.9026676296535,
+          2155.513907571852,
+          675.4848886883291
+        ],
+        [
+          -7680.889110300999,
+          2155.5319850483643,
+          675.4850780881342
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.414699555569711e-05,
+        0.0007046327733525024
+      ],
+      "new_face": 555095,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.963073700998,
+          2155.433361517114,
+          675.4840447980297
+        ],
+        [
+          -7680.939721038911,
+          2155.464500188393,
+          675.4843710414779
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764988945341385e-05,
+        0.0007075303512519406
+      ],
+      "new_face": 555096,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.939721038911,
+          2155.464500188393,
+          675.4843710414779
+        ],
+        [
+          -7680.926092000999,
+          2155.482673282739,
+          675.4845614430819
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.396176354991548e-05,
+        0.0007008189192821094
+      ],
+      "new_face": 555097,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.981564550998,
+          2155.4087056343014,
+          675.4837864755036
+        ],
+        [
+          -7680.9699062898635,
+          2155.4242508753446,
+          675.4839493447857
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764790382719054e-05,
+        0.0007022677089599134
+      ],
+      "new_face": 555098,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.9699062898635,
+          2155.4242508753446,
+          675.4839493447857
+        ],
+        [
+          -7680.963073700998,
+          2155.433361517114,
+          675.4840447980297
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.377687351458429e-05,
+        0.0006979199183318964
+      ],
+      "new_face": 555099,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.0000554009985,
+          2155.3840497514893,
+          675.4835281529774
+        ],
+        [
+          -7680.988415305861,
+          2155.39957076981,
+          675.4836907684754
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764792048798208e-05,
+        0.0006993687068273112
+      ],
+      "new_face": 555100,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7680.988415305861,
+          2155.39957076981,
+          675.4836907684754
+        ],
+        [
+          -7680.981564550998,
+          2155.4087056343014,
+          675.4837864755036
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.359198361133289e-05,
+        0.0006950209103810595
+      ],
+      "new_face": 555101,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.018546250999,
+          2155.3593938686763,
+          675.4832698304514
+        ],
+        [
+          -7681.00692441872,
+          2155.3748905351217,
+          675.4834321908119
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764793337819997e-05,
+        0.0006964696988764743
+      ],
+      "new_face": 555102,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.00692441872,
+          2155.3748905351217,
+          675.4834321908119
+        ],
+        [
+          -7681.0000554009985,
+          2155.3840497514893,
+          675.4835281529774
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.34070935255364e-05,
+        0.0006921218937498384
+      ],
+      "new_face": 555103,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.0370371009985,
+          2155.3347379858637,
+          675.4830115079252
+        ],
+        [
+          -7681.0254336292055,
+          2155.350210170255,
+          675.4831736117844
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764794809109373e-05,
+        0.0006935706822452533
+      ],
+      "new_face": 555104,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.0254336292055,
+          2155.350210170255,
+          675.4831736117844
+        ],
+        [
+          -7681.018546250999,
+          2155.3593938686763,
+          675.4832698304514
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.322220338371631e-05,
+        0.0006892228693037543
+      ],
+      "new_face": 555105,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.055527950998,
+          2155.310082103051,
+          675.4827531853991
+        ],
+        [
+          -7681.043942938117,
+          2155.3255296741468,
+          675.4829150313819
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.576479618801617e-05,
+        0.0006906716577987528
+      ],
+      "new_face": 555106,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.043942938117,
+          2155.3255296741468,
+          675.4829150313819
+        ],
+        [
+          -7681.0370371009985,
+          2155.3347379858637,
+          675.4830115079252
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.303731303782161e-05,
+        0.0006863238368173768
+      ],
+      "new_face": 555107,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.074018800998,
+          2155.2854262202386,
+          675.482494862873
+        ],
+        [
+          -7681.0624523462275,
+          2155.3008490457646,
+          675.4826564495937
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764797512365394e-05,
+        0.0006877726260403857
+      ],
+      "new_face": 555108,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.0624523462275,
+          2155.3008490457646,
+          675.4826564495937
+        ],
+        [
+          -7681.055527950998,
+          2155.310082103051,
+          675.4827531853991
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.285242279130256e-05,
+        0.0006834247967918417
+      ],
+      "new_face": 555109,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.092509650997,
+          2155.260770337426,
+          675.4822365403469
+        ],
+        [
+          -7681.08096185436,
+          2155.2761682840123,
+          675.4823978664081
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764799003563042e-05,
+        0.0006848735857412188
+      ],
+      "new_face": 555110,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.08096185436,
+          2155.2761682840123,
+          675.4823978664081
+        ],
+        [
+          -7681.074018800998,
+          2155.2854262202386,
+          675.482494862873
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.266753262191665e-05,
+        0.0006805257490010593
+      ],
+      "new_face": 555111,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.111000500998,
+          2155.236114454614,
+          675.4819782178207
+        ],
+        [
+          -7681.099471463299,
+          2155.2514873878445,
+          675.482139281814
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764800344270732e-05,
+        0.0006819745379507783
+      ],
+      "new_face": 555112,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.099471463299,
+          2155.2514873878445,
+          675.482139281814
+        ],
+        [
+          -7681.092509650997,
+          2155.260770337426,
+          675.4822365403469
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.24826426262925e-05,
+        0.0006776266946717951
+      ],
+      "new_face": 555113,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.129491350998,
+          2155.2114585718014,
+          675.4817198952945
+        ],
+        [
+          -7681.117981173884,
+          2155.2268063561423,
+          675.4818806958001
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764801564493924e-05,
+        0.0006790754831667935
+      ],
+      "new_face": 555114,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.117981173884,
+          2155.2268063561423,
+          675.4818806958001
+        ],
+        [
+          -7681.111000500998,
+          2155.236114454614,
+          675.4819782178207
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.2297752378528306e-05,
+        0.0006747276304848526
+      ],
+      "new_face": 555115,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.147982200998,
+          2155.186802688989,
+          675.4814615727685
+        ],
+        [
+          -7681.13649098694,
+          2155.2021251878023,
+          675.4816221083546
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764802989684964e-05,
+        0.0006761764197073702
+      ],
+      "new_face": 555116,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.13649098694,
+          2155.2021251878023,
+          675.4816221083546
+        ],
+        [
+          -7681.129491350998,
+          2155.2114585718014,
+          675.4817198952945
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.211286192794136e-05,
+        0.0006718285585753125
+      ],
+      "new_face": 555117,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.166473050997,
+          2155.162146806176,
+          675.4812032502424
+        ],
+        [
+          -7681.1550009033135,
+          2155.177443881698,
+          675.4813635194657
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.576480438916637e-05,
+        0.000673277347797905
+      ],
+      "new_face": 555118,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.1550009033135,
+          2155.177443881698,
+          675.4813635194657
+        ],
+        [
+          -7681.147982200998,
+          2155.186802688989,
+          675.4814615727685
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.19279718753175e-05,
+        0.0006689294796265072
+      ],
+      "new_face": 555119,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.184963900998,
+          2155.137490923364,
+          675.4809449277162
+        ],
+        [
+          -7681.173510923819,
+          2155.1527624367436,
+          675.4811049291221
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764805824751503e-05,
+        0.0006703782675758335
+      ],
+      "new_face": 555120,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.173510923819,
+          2155.1527624367436,
+          675.4811049291221
+        ],
+        [
+          -7681.166473050997,
+          2155.162146806176,
+          675.4812032502424
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.1743081466797463e-05,
+        0.0006660303918602491
+      ],
+      "new_face": 555121,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.203454750998,
+          2155.1128350405515,
+          675.48068660519
+        ],
+        [
+          -7681.19202104935,
+          2155.1280808517477,
+          675.4808463373113
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764807145066847e-05,
+        0.0006674791800820323
+      ],
+      "new_face": 555122,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.19202104935,
+          2155.1280808517477,
+          675.4808463373113
+        ],
+        [
+          -7681.184963900998,
+          2155.137490923364,
+          675.4809449277162
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.1558191125632116e-05,
+        0.000663131295320846
+      ],
+      "new_face": 555123,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.221945600998,
+          2155.0881791577394,
+          675.480428282664
+        ],
+        [
+          -7681.210531280752,
+          2155.103399125582,
+          675.4805877440214
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764808493195084e-05,
+        0.0006645800839977663
+      ],
+      "new_face": 555124,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.210531280752,
+          2155.103399125582,
+          675.4805877440214
+        ],
+        [
+          -7681.203454750998,
+          2155.1128350405515,
+          675.48068660519
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.1373300578124184e-05,
+        0.0006602321901409516
+      ],
+      "new_face": 555125,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.240436450998,
+          2155.063523274927,
+          675.4801699601378
+        ],
+        [
+          -7681.229041618913,
+          2155.078717257062,
+          675.48032914924
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764809805390143e-05,
+        0.0006616809790911615
+      ],
+      "new_face": 555126,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.229041618913,
+          2155.078717257062,
+          675.48032914924
+        ],
+        [
+          -7681.221945600998,
+          2155.0881791577394,
+          675.480428282664
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.118841041039977e-05,
+        0.0006573330770013478
+      ],
+      "new_face": 555127,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.258927300998,
+          2155.038867392114,
+          675.4799116376117
+        ],
+        [
+          -7681.247552064691,
+          2155.0540352450435,
+          675.4800705529551
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764811136573046e-05,
+        0.0006587818654962716
+      ],
+      "new_face": 555128,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.247552064691,
+          2155.0540352450435,
+          675.4800705529551
+        ],
+        [
+          -7681.240436450998,
+          2155.063523274927,
+          675.4801699601378
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.1003519997353106e-05,
+        0.0006544339557593652
+      ],
+      "new_face": 555129,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.2774181509985,
+          2155.0142115093013,
+          675.4796533150856
+        ],
+        [
+          -7681.266062619001,
+          2155.0293530883087,
+          675.4798119551541
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764812611397794e-05,
+        0.0006558827439819067
+      ],
+      "new_face": 555130,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.266062619001,
+          2155.0293530883087,
+          675.4798119551541
+        ],
+        [
+          -7681.258927300998,
+          2155.038867392114,
+          675.4799116376117
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.081862946481523e-05,
+        0.000651534825455952
+      ],
+      "new_face": 555131,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.295909000998,
+          2154.9895556264887,
+          675.4793949925595
+        ],
+        [
+          -7681.284573282746,
+          2155.0046707856523,
+          675.4795533558242
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764813920555766e-05,
+        0.0006529836136785681
+      ],
+      "new_face": 555132,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.284573282746,
+          2155.0046707856523,
+          675.4795533558242
+        ],
+        [
+          -7681.2774181509985,
+          2155.0142115093013,
+          675.4796533150856
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.0633738863033956e-05,
+        0.0006486356858587428
+      ],
+      "new_face": 555133,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.314399850998,
+          2154.964899743676,
+          675.4791366700333
+        ],
+        [
+          -7681.303084056847,
+          2154.9799883358455,
+          675.4792947549527
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764815285643005e-05,
+        0.0006500844748088783
+      ],
+      "new_face": 555134,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.303084056847,
+          2154.9799883358455,
+          675.4792947549527
+        ],
+        [
+          -7681.295909000998,
+          2154.9895556264887,
+          675.4793949925595
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.044884831082459e-05,
+        0.0006457365384632348
+      ],
+      "new_face": 555135,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.332890700998,
+          2154.9402438608636,
+          675.4788783475072
+        ],
+        [
+          -7681.321594942203,
+          2154.955305737691,
+          675.4790361525269
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764816722423316e-05,
+        0.0006471853266857764
+      ],
+      "new_face": 555136,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.321594942203,
+          2154.955305737691,
+          675.4790361525269
+        ],
+        [
+          -7681.314399850998,
+          2154.964899743676,
+          675.4791366700333
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.026395817789415e-05,
+        0.0006428373830355445
+      ],
+      "new_face": 555137,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.351381550999,
+          2154.915587978052,
+          675.4786200249811
+        ],
+        [
+          -7681.340105939767,
+          2154.9306229899166,
+          675.4787775485333
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764817898286092e-05,
+        0.0006442861712575951
+      ],
+      "new_face": 555138,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.340105939767,
+          2154.9306229899166,
+          675.4787775485333
+        ],
+        [
+          -7681.332890700998,
+          2154.9402438608636,
+          675.4788783475072
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        4.00790673644625e-05,
+        0.0006399382172484797
+      ],
+      "new_face": 555139,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.369872400998,
+          2154.890932095239,
+          675.478361702455
+        ],
+        [
+          -7681.358617050485,
+          2154.9059400912624,
+          675.4785189429592
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.576481920004687e-05,
+        0.0006413870064714139
+      ],
+      "new_face": 555140,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.358617050485,
+          2154.9059400912624,
+          675.4785189429592
+        ],
+        [
+          -7681.351381550999,
+          2154.915587978052,
+          675.4786200249811
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        3.989417679674543e-05,
+        0.000637039042869041
+      ],
+      "new_face": 555141,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.388363250998,
+          2154.8662762124263,
+          675.4781033799288
+        ],
+        [
+          -7681.37712827532,
+          2154.8812570404434,
+          675.4782603357908
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764820547123377e-05,
+        0.0006384878318191766
+      ],
+      "new_face": 555142,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.37712827532,
+          2154.8812570404434,
+          675.4782603357908
+        ],
+        [
+          -7681.369872400998,
+          2154.890932095239,
+          675.478361702455
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        3.970928613401849e-05,
+        0.0006341398593898576
+      ],
+      "new_face": 555143,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.406854100998,
+          2154.841620329614,
+          675.4778450574028
+        ],
+        [
+          -7681.395639615203,
+          2154.856573836216,
+          675.478001727015
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764821895584383e-05,
+        0.0006355886480667778
+      ],
+      "new_face": 555144,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.395639615203,
+          2154.856573836216,
+          675.478001727015
+        ],
+        [
+          -7681.388363250998,
+          2154.8662762124263,
+          675.4781033799288
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        3.952439567644639e-05,
+        0.0006312406683010586
+      ],
+      "new_face": 555145,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.425344950999,
+          2154.8169644468016,
+          675.4775867348766
+        ],
+        [
+          -7681.414151071156,
+          2154.831890477223,
+          675.4777431166177
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764823203548967e-05,
+        0.0006326894565231838
+      ],
+      "new_face": 555146,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.414151071156,
+          2154.831890477223,
+          675.4777431166177
+        ],
+        [
+          -7681.406854100998,
+          2154.841620329614,
+          675.4778450574028
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        3.9339504649000204e-05,
+        0.0006283414658197038
+      ],
+      "new_face": 555147,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.443835800998,
+          2154.792308563989,
+          675.4773284123505
+        ],
+        [
+          -7681.432662644143,
+          2154.807206962174,
+          675.4774845045855
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.576482436509599e-05,
+        0.0006297902557703065
+      ],
+      "new_face": 555148,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.432662644143,
+          2154.807206962174,
+          675.4774845045855
+        ],
+        [
+          -7681.425344950999,
+          2154.8169644468016,
+          675.4775867348766
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        3.9154614204807746e-05,
+        0.000625442255074188
+      ],
+      "new_face": 555149,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.462326650998,
+          2154.767652681177,
+          675.4770700898243
+        ],
+        [
+          -7681.45117433518,
+          2154.782523289715,
+          675.477225890904
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764825778791927e-05,
+        0.0006268910442962894
+      ],
+      "new_face": 555150,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.45117433518,
+          2154.782523289715,
+          675.477225890904
+        ],
+        [
+          -7681.443835800998,
+          2154.792308563989,
+          675.4773284123505
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        3.8969723450154843e-05,
+        0.0006225430351896403
+      ],
+      "new_face": 555151,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.4808175009985,
+          2154.742996798364,
+          675.4768117672983
+        ],
+        [
+          -7681.469686145252,
+          2154.757839458535,
+          675.4769672755597
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764827114355084e-05,
+        0.0006239918236846388
+      ],
+      "new_face": 555152,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.469686145252,
+          2154.757839458535,
+          675.4769672755597
+        ],
+        [
+          -7681.462326650998,
+          2154.767652681177,
+          675.4770700898243
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        3.878483281509645e-05,
+        0.0006196438061088067
+      ],
+      "new_face": 555153,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.499308350999,
+          2154.7183409155514,
+          675.4765534447721
+        ],
+        [
+          -7681.488198075401,
+          2154.7331554672437,
+          675.4767086585377
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764828229098906e-05,
+        0.0006210925953318155
+      ],
+      "new_face": 555154,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.488198075401,
+          2154.7331554672437,
+          675.4767086585377
+        ],
+        [
+          -7681.4808175009985,
+          2154.742996798364,
+          675.4768117672983
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        3.859994207403249e-05,
+        0.0006167445673209561
+      ],
+      "new_face": 555155,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.5177992009985,
+          2154.693685032739,
+          675.476295122246
+        ],
+        [
+          -7681.506710126661,
+          2154.70847131446,
+          675.4764500398239
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764829867741514e-05,
+        0.0006181933555426647
+      ],
+      "new_face": 555156,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.506710126661,
+          2154.70847131446,
+          675.4764500398239
+        ],
+        [
+          -7681.499308350999,
+          2154.7183409155514,
+          675.4765534447721
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        3.841505106533209e-05,
+        0.0006138453177653275
+      ],
+      "new_face": 555157,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.536290050998,
+          2154.6690291499262,
+          675.4760367997199
+        ],
+        [
+          -7681.525222300087,
+          2154.683786998779,
+          675.4761914194033
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764831012415605e-05,
+        0.0006152941069883363
+      ],
+      "new_face": 555158,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.525222300087,
+          2154.683786998779,
+          675.4761914194033
+        ],
+        [
+          -7681.5177992009985,
+          2154.693685032739,
+          675.476295122246
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        3.823016051565406e-05,
+        0.0006109460601149552
+      ],
+      "new_face": 555159,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.554780900999,
+          2154.6443732671137,
+          675.4757784771938
+        ],
+        [
+          -7681.543734596711,
+          2154.659102518826,
+          675.4759327972616
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764832372474355e-05,
+        0.0006123948483374967
+      ],
+      "new_face": 555160,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.543734596711,
+          2154.659102518826,
+          675.4759327972616
+        ],
+        [
+          -7681.536290050998,
+          2154.6690291499262,
+          675.4760367997199
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        3.804526975191307e-05,
+        0.0006080467928533494
+      ],
+      "new_face": 555161,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.573271750999,
+          2154.619717384302,
+          675.4755201546676
+        ],
+        [
+          -7681.562247017623,
+          2154.6344178731456,
+          675.4756741733837
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.576483353834672e-05,
+        0.0006094955815302696
+      ],
+      "new_face": 555162,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.562247017623,
+          2154.6344178731456,
+          675.4756741733837
+        ],
+        [
+          -7681.554780900999,
+          2154.6443732671137,
+          675.4757784771938
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        3.786037882907799e-05,
+        0.0006051475149205811
+      ],
+      "new_face": 555163,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.591762600999,
+          2154.595061501489,
+          675.4752618321415
+        ],
+        [
+          -7681.580759563907,
+          2154.609733060293,
+          675.4754155477542
+        ]
+      ]
+    },
+    {
+      "classification": "transverse interior/interior crossing",
+      "kind": "active_source",
+      "midpoint_distance_from_triangle_edges_m": [
+        2.5764834892546397e-05,
+        0.0006065963034155796
+      ],
+      "new_face": 555164,
+      "point_count": 2,
+      "source_consumer": "p24_akina_249d492e0e983d9048e2",
+      "source_face": 380,
+      "witnesses": [
+        [
+          -7681.580759563907,
+          2154.609733060293,
+          675.4754155477542
+        ],
+        [
+          -7681.573271750999,
+          2154.619717384302,
+          675.4755201546676
+        ]
+      ]
+    }
+  ],
+  "native_acceptance": "Unknown",
+  "qualified_contacts": false,
+  "road_prism_conflicts": []
+}

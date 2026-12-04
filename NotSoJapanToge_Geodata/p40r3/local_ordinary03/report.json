@@ -1,0 +1,139 @@
+{
+  "added_triangles": 20,
+  "domains_xy": [
+    [
+      -6530.0,
+      -20.0,
+      -6450.0,
+      60.0
+    ],
+    [
+      -6410.0,
+      1070.0,
+      -6320.0,
+      1160.0
+    ]
+  ],
+  "elapsed_seconds": 22.807784600008745,
+  "history": [
+    {
+      "facets": 877,
+      "iteration": 0,
+      "locked_splits": 0,
+      "maximum_error_m": 3.0416992344981963,
+      "sampled_failures": 6,
+      "split_edges": 3,
+      "tolerance_m": 2.0,
+      "triangles": 543626
+    },
+    {
+      "facets": 883,
+      "iteration": 1,
+      "locked_splits": 0,
+      "maximum_error_m": 2.6045333631814174,
+      "sampled_failures": 3,
+      "split_edges": 2,
+      "tolerance_m": 2.0,
+      "triangles": 543632
+    },
+    {
+      "facets": 887,
+      "iteration": 2,
+      "locked_splits": 0,
+      "maximum_error_m": 2.160556289935016,
+      "sampled_failures": 6,
+      "split_edges": 3,
+      "tolerance_m": 2.0,
+      "triangles": 543636
+    },
+    {
+      "facets": 893,
+      "iteration": 3,
+      "locked_splits": 0,
+      "maximum_error_m": 2.15392307897298,
+      "sampled_failures": 2,
+      "split_edges": 2,
+      "tolerance_m": 2.0,
+      "triangles": 543642
+    },
+    {
+      "facets": 897,
+      "iteration": 4,
+      "maximum_error_m": 1.9980456425109878,
+      "sampled_failures": 0,
+      "tolerance_m": 2.0,
+      "triangles": 543646
+    }
+  ],
+  "inherited_distant_visual_steepened_faces": 11,
+  "input_geometry_sha256": "2e50a49ddc81be72edce51aaed6d7acbc014cb520ff45f6f425422cf6831dcd3",
+  "input_hashes": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r3_refine.py": "0024cd3590495b1a064893da597ad9eed3975bb50bf8f53fc7894253171c15a7",
+    "D:/NotSoJapanToge_Geodata/p40r2/layered_ownership03/ownership_manifest.json": "63e51fd101f2ecf25978abc40a1c81320a86d9b0574ca6bdded715b5c9f0d7d1",
+    "D:/NotSoJapanToge_Geodata/p40r2/layered_ownership03/unified_geometry.npz": "2e50a49ddc81be72edce51aaed6d7acbc014cb520ff45f6f425422cf6831dcd3",
+    "configs/p40r3_world.json": "080ff6b1578de80b46bb2c0d8125f4a91ef1768e21406169b77809ca7348b6f3"
+  },
+  "local_accuracy_gate": "Passed",
+  "native_acceptance": "Unknown",
+  "new_ordinary_slope_screen_violations": 0,
+  "old_vertices_unchanged": true,
+  "output_geometry_sha256": "8eb7d836a55a1ffb6de17348321c7e3a4e3d76a9c61a6f416d19db0067cf5485",
+  "outside_domain_accuracy": "Not established by this local operation",
+  "reference": {
+    "config": {
+      "allow_multisurface_engineering_seed": true,
+      "boundary_spacing_m": 16.0,
+      "chunk_size_m": 512.0,
+      "close_previous_construction_moat_m": 0.081,
+      "design_dem_manifest": "D:/NotSoJapanToge_Geodata/p40r/dem_extension01/manifest.json",
+      "design_dem_path": "D:/NotSoJapanToge_Geodata/p40r/dem_extension01/dem_extended.tif",
+      "design_dem_smoothing_projected_m": 60.0,
+      "far_error_m": 2.0,
+      "far_spacing_m": 96.0,
+      "maximum_refinement_passes": 6,
+      "maximum_triangles": 600000,
+      "middle_band_m": 500.0,
+      "middle_error_m": 0.5,
+      "middle_spacing_m": 32.0,
+      "near_band_m": 80.0,
+      "near_error_m": 0.1,
+      "near_spacing_m": 16.0,
+      "reference_relief_factor": 0.3,
+      "road_adaptation_m": 100.0,
+      "schema": "nsjt-p40r-terrain-config/1",
+      "seed": 4001,
+      "source_adaptation_m": 240.0
+    },
+    "constraints_sha256": "9a999d552ffbf918c1e14dccb34a8c86ec83946f8f93e96f2bdf18d6e846f591",
+    "design_dem_sha256": "5741f9f038dcb72a964945c427701e39b9fae0ddb041177f360f140d7fadc30e",
+    "geodata_factory_current_sha256": "0791648712e84715a0b6b824a9a85be60fe0ac44b4c5a1da1d341e84a181449f",
+    "geodata_factory_embedded_build_sha256": null,
+    "height_function_dependencies_fully_embedded": false,
+    "height_function_dependencies_verified": true,
+    "height_function_version_status": "Matched generating code",
+    "mapping_sha256": "b9852c2f7e2609d661d4ee95cbe1e386260db83082497ed97306c13b0aa9fee9",
+    "mesh_compiler_sha256": "114ea8edca0ee98a6e076379e333c258243895797ed57eb362943320c6cd4130",
+    "minimum_saved_jacobian": 0.26094589754759595,
+    "policy": "Saved successor positive mapping plus current declared ReconstructedField; no extrapolation outside verified map",
+    "supplementary_dependency_policy": "If factory build-time pin is absent, retain separate before/after code receipt; do not rewrite frozen manifest",
+    "supplementary_dependency_receipt": {
+      "hashes": {
+        "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\configs\\p40r_terrain_smooth.json": "a8d0b1cc419093e2ab7f658bce5f6947d96f4d37493a0bbfd0dcf5d09854c4c8",
+        "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40_mapping.py": "a72a1c52ca2427a251278538eeda59046f73f499e1bce7748acc563e40a2d14c",
+        "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40_terrain.py": "13a907ff81c66b89fd798c1342321cf09a06486c6fc7ed14d6bf412b882c066b",
+        "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r_geodata.py": "0791648712e84715a0b6b824a9a85be60fe0ac44b4c5a1da1d341e84a181449f",
+        "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p40r_terrain.py": "114ea8edca0ee98a6e076379e333c258243895797ed57eb362943320c6cd4130"
+      },
+      "path": "D:\\NotSoJapanToge_Geodata\\p40r\\seed05_code_receipt_during_build.json",
+      "sha256": "58de30b4c4db59df96e9a701f56c6b3c6ffbf900c12be66c41c261f3559e3b39",
+      "status": "Current dependency files match saved during-build receipt; not a pre-build snapshot",
+      "timing": "During seed05 computation; not falsely labelled preflight snapshot"
+    },
+    "terrain_generator_sha256": "114ea8edca0ee98a6e076379e333c258243895797ed57eb362943320c6cd4130"
+  },
+  "schema": "nsjt-p40r3-local-ordinary-refinement/1",
+  "semantic_policy": "Complete inherited collision-None chunks >500m from connector retain distant-visual policy; no new collision removal, no failed-face relabel",
+  "semantic_roles_changed": false,
+  "source_clearance": "Requires actual composed geometry recheck",
+  "visual_slope_native_acceptance": "Unknown; does not provide physical support"
+}

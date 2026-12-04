@@ -1,0 +1,58 @@
+{
+  "N13_accuracy_horizontal_stddev_m": 25,
+  "bbox": [
+    138.8,
+    36.35,
+    139.25,
+    36.6
+  ],
+  "files": {
+    "L03-b-21_5438-jgd2011_GML.zip": {
+      "retained_features": 48000,
+      "source_features": 640000,
+      "source_sha256": "8ecbfddf0531bf302788cd883efcf764c9057c436f5f6dc0bb69844417a77f9e"
+    },
+    "L03-b-21_5439-jgd2011_GML.zip": {
+      "retained_features": 60000,
+      "source_features": 640000,
+      "source_sha256": "5766da28efe3a7df608c436ac5dd45c220374bf64daaaf99c6f221853f2af73e"
+    },
+    "N13-24_5438_GEOJSON.zip": {
+      "retained_features": 64821,
+      "source_features": 494908,
+      "source_sha256": "04ade38617641227000df86b58505fc8d8de92b848198f67b71d9b1ef7d42503"
+    },
+    "N13-24_5439_GEOJSON.zip": {
+      "retained_features": 120059,
+      "source_features": 1267863,
+      "source_sha256": "87f097712975ca3122bd7ba7894378d5d377e399ea368a1848b8e03887212a57"
+    }
+  },
+  "landuse_counts": {
+    "100": 8651,
+    "1000": 3489,
+    "1100": 2252,
+    "1600": 914,
+    "200": 18874,
+    "500": 53485,
+    "600": 346,
+    "700": 19091,
+    "901": 675,
+    "902": 223
+  },
+  "landuse_file": "D:\\NotSoJapanToge_Geodata\\p32\\processed\\mlit_landuse_2021.tif",
+  "landuse_nodata_cells": 0,
+  "landuse_resolution": "1/800degree longitude by1/1200degree latitude (official nominal100m mesh, not exact100x100m)",
+  "landuse_sha256": "209cedcf97a21592e5b433cff604f1edab103127ce360b0a7b7b07aee1e92fbe",
+  "landuse_shape": [
+    300,
+    360
+  ],
+  "landuse_source_cells": 108000,
+  "landuse_year": 2021,
+  "road_file": "D:\\NotSoJapanToge_Geodata\\p32\\processed\\mlit_roads.local.geojson",
+  "road_segments": 184683,
+  "road_sha256": "73559f1861b07f02092aa0a937124a3168e264df3f5f0b82c28b4fe335eabe99",
+  "road_year": 2024,
+  "schema": "nsjt-mlit-normalization-1"
+}

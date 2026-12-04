@@ -1,0 +1,48 @@
+{
+  "center_world_xy": [
+    -7355.6987587,
+    2186.4665148
+  ],
+  "design": "Compact quintic generated transition toward explicitly extrapolated original facet plane; zero influence outside selected radius; original source and qualifiedcollars unchanged",
+  "geometry_sha256": "e42108546b15845cbd308f48c572f6d9b53cbfca69691e28d4166a4f0eb8b952",
+  "input_geometry": "D:\\NotSoJapanToge_Geodata\\p40r2\\ownership04\\unified_geometry.npz",
+  "input_geometry_sha256": "6bc08af8b7835ebcf0592ee3660ae340a652c4000953215de5dba6d6000c696e",
+  "native_ready": false,
+  "remaining_gates": [
+    "Full source/road/Forest clearance",
+    "Actual generated interval/boundary continuity",
+    "Native observation"
+  ],
+  "schema": "nsjt-p40r2-historical-source-patch/1",
+  "selected_attempt": {
+    "actual_sample_source_height_residuals_m": [
+      -0.7732129193331048
+    ],
+    "affected_triangles": 258,
+    "affected_triangles_over_45_degrees": 238,
+    "affected_vertices": 94,
+    "fixed_collar_constraints_over_0_1m": 0,
+    "maximum_affected_slope_degrees": 89.58149491419312,
+    "radius_m": 0.5,
+    "source_plane_z_at_sample": 673.7381497420491,
+    "status": "RejectedSourcePatch"
+  },
+  "source_facet_world_xyz": [
+    [
+      -7355.72095167284,
+      2186.360504033026,
+      673.791
+    ],
+    [
+      -7371.491093223422,
+      2208.2337556311454,
+      664.1075
+    ],
+    [
+      -7372.3634522599805,
+      2188.39288544581,
+      673.802
+    ]
+  ],
+  "source_original_changed": false
+}

@@ -1,0 +1,180 @@
+[
+  {
+    "above_root_burial_samples": null,
+    "above_root_contact_pairs": 1,
+    "above_root_contact_witnesses": [],
+    "above_root_examples": [
+      {
+        "source_triangle": 2117,
+        "terrain_triangle": 2
+      }
+    ],
+    "bounds_m": [
+      [
+        -8229.16883977044,
+        1205.1254457833309,
+        635.9705
+      ],
+      [
+        -6489.0613304598155,
+        2180.46906968985,
+        942.7783
+      ]
+    ],
+    "burial_examples": [],
+    "burial_sample_count": 0,
+    "collision_type": "None",
+    "contact_examples": [
+      {
+        "source_triangle": 2117,
+        "terrain_triangle": 2
+      }
+    ],
+    "degenerate_candidate_pairs": 0,
+    "geometry": {
+      "declared_detail_policy": "All instantiated source details retained; native active detail unknown",
+      "geometry_parts": [
+        {
+          "count": 2534,
+          "first_triangle": 0,
+          "geometry": "SM_akina_dry_Mountain_04_4a7d2283_4f31a85d-mesh",
+          "material_binding": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+          "material_symbol": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+          "node": "node_a200",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a200"
+          ]
+        }
+      ],
+      "line_segments_not_surface": 0
+    },
+    "id": "p24_akina_fadba82c27312994c3e3",
+    "interpretation": "Actual all-detail surface contact or vertical burial screen; distinguish intended source-boundary contact and native detail before acceptance",
+    "kind": "original_scene",
+    "max_burial_sample_depth_m": 0.0,
+    "maximum_contact_height_above_root_m": null,
+    "provenance": {
+      "bounds_m": [
+        [
+          -8229.16883977044,
+          1205.1254457833309,
+          635.9705
+        ],
+        [
+          -6489.0613304598155,
+          2180.46906968985,
+          942.7783
+        ]
+      ],
+      "id": "p24_akina_fadba82c27312994c3e3",
+      "kind": "TSStatic",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/526ebf2a96e1e07046c8d85daf25991189d7c0dd629b86e46cf8e5abfaec97d7.dae",
+      "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:669",
+      "source_collisionType": "None",
+      "stage": "akina"
+    },
+    "root_band_m": null,
+    "surface_contact_pairs": 1,
+    "xy_triangle_aabb_pairs": 1,
+    "z_qualified_pairs": 1
+  },
+  {
+    "above_root_burial_samples": null,
+    "above_root_contact_pairs": 3,
+    "above_root_contact_witnesses": [],
+    "above_root_examples": [
+      {
+        "source_triangle": 10459,
+        "terrain_triangle": 3
+      },
+      {
+        "source_triangle": 10584,
+        "terrain_triangle": 1
+      },
+      {
+        "source_triangle": 11112,
+        "terrain_triangle": 0
+      }
+    ],
+    "bounds_m": [
+      [
+        -9333.125887993321,
+        1208.3733712732785,
+        595.1389
+      ],
+      [
+        -7353.797960181506,
+        2706.8984686117687,
+        1044.377
+      ]
+    ],
+    "burial_examples": [],
+    "burial_sample_count": 0,
+    "collision_type": "None",
+    "contact_examples": [
+      {
+        "source_triangle": 10459,
+        "terrain_triangle": 3
+      },
+      {
+        "source_triangle": 10584,
+        "terrain_triangle": 1
+      },
+      {
+        "source_triangle": 11112,
+        "terrain_triangle": 0
+      }
+    ],
+    "degenerate_candidate_pairs": 0,
+    "geometry": {
+      "declared_detail_policy": "All instantiated source details retained; native active detail unknown",
+      "geometry_parts": [
+        {
+          "count": 11141,
+          "first_triangle": 0,
+          "geometry": "SM_akina_dry_Mountain_05_4a7d2284_4f31a85d-mesh",
+          "material_binding": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+          "material_symbol": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2-material",
+          "node": "node_a200",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a200"
+          ]
+        }
+      ],
+      "line_segments_not_surface": 0
+    },
+    "id": "p24_akina_4456273f90279ab7030c",
+    "interpretation": "Actual all-detail surface contact or vertical burial screen; distinguish intended source-boundary contact and native detail before acceptance",
+    "kind": "original_scene",
+    "max_burial_sample_depth_m": 0.0,
+    "maximum_contact_height_above_root_m": null,
+    "provenance": {
+      "bounds_m": [
+        [
+          -9333.125887993321,
+          1208.3733712732785,
+          595.1389
+        ],
+        [
+          -7353.797960181506,
+          2706.8984686117687,
+          1044.377
+        ]
+      ],
+      "id": "p24_akina_4456273f90279ab7030c",
+      "kind": "TSStatic",
+      "shape": "/levels/not_so_japan_toge/art/canonical/mesh/7c176f2b8718a2faeebb34453fad85639d4c1637c08024dccba0d06b3003f422.dae",
+      "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:670",
+      "source_collisionType": "None",
+      "stage": "akina"
+    },
+    "root_band_m": null,
+    "surface_contact_pairs": 3,
+    "xy_triangle_aabb_pairs": 7,
+    "z_qualified_pairs": 4
+  }
+]

@@ -1,0 +1,696 @@
+{
+  "code_sha256": "e23d9fcc12a795803e7002180ba0c795f84bd54a5aad38c83aee2a48bc1de20c",
+  "geometry_sha256": "7cfc5d1d5e1fc5ca41ff50db52caa932e4603de761b1e9ecd31c56f5e8027eca",
+  "rows": [
+    {
+      "aggregate_contact_degree": 2,
+      "branches": [
+        {
+          "contact_neighbor": [
+            -7606.220951839798,
+            1978.4485007198462,
+            665.3887359288894
+          ],
+          "matching_actual_source_contacts": [
+            {
+              "contact_classification": "transverse interior/interior crossing",
+              "generated_face": 73319,
+              "source_facet": 6216,
+              "source_normal": [
+                -0.5045041743201776,
+                0.8634092088580188,
+                -0.00027595776161587374
+              ],
+              "source_triangle": [
+                [
+                  -7606.167732392335,
+                  1978.4805841940924,
+                  668.4752
+                ],
+                [
+                  -7606.167736139797,
+                  1978.4795842011142,
+                  665.3533
+                ],
+                [
+                  -7610.856031297825,
+                  1975.741134181266,
+                  668.4752
+                ]
+              ]
+            }
+          ],
+          "outgoing_direction": [
+            -0.8627001398005245,
+            -0.5040768512041461,
+            0.040681652722922484
+          ],
+          "perpendicular_finite_sections": [
+            {
+              "fraction_toward_neighbor": 0.0,
+              "point": [
+                -7606.167736100273,
+                1978.4795947479754,
+                665.3862264773027
+              ],
+              "section": {
+                "buried_extent_m": 1.9314256860525347e-09,
+                "exposed_extent_m": 3.0889735226973016,
+                "finite_cross_section_z_m": [
+                  665.3862264753712,
+                  668.4752
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": false,
+                "remote_source_branch_height_offsets_m": []
+              }
+            },
+            {
+              "fraction_toward_neighbor": 0.001,
+              "point": [
+                -7606.167789316012,
+                1978.4795636539473,
+                665.3862289867543
+              ],
+              "section": {
+                "buried_extent_m": 0.03292898675431388,
+                "exposed_extent_m": 3.0889710132456685,
+                "finite_cross_section_z_m": [
+                  665.3533,
+                  668.4752
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": true,
+                "remote_source_branch_height_offsets_m": []
+              }
+            },
+            {
+              "fraction_toward_neighbor": 0.01,
+              "point": [
+                -7606.168268257668,
+                1978.4792838076942,
+                665.3862515718185
+              ],
+              "section": {
+                "buried_extent_m": 0.03295157181855757,
+                "exposed_extent_m": 3.088948428181425,
+                "finite_cross_section_z_m": [
+                  665.3533,
+                  668.4752
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": true,
+                "remote_source_branch_height_offsets_m": []
+              }
+            },
+            {
+              "fraction_toward_neighbor": 0.1,
+              "point": [
+                -7606.173057674226,
+                1978.4764853451625,
+                665.3864774224613
+              ],
+              "section": {
+                "buried_extent_m": 0.03317742246133548,
+                "exposed_extent_m": 3.088722577538647,
+                "finite_cross_section_z_m": [
+                  665.3533,
+                  668.4752
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": true,
+                "remote_source_branch_height_offsets_m": []
+              }
+            },
+            {
+              "fraction_toward_neighbor": 0.5,
+              "point": [
+                -7606.194343970035,
+                1978.4640477339108,
+                665.3874812030961
+              ],
+              "section": {
+                "buried_extent_m": 0.0341812030960682,
+                "exposed_extent_m": 3.087718796903914,
+                "finite_cross_section_z_m": [
+                  665.3533,
+                  668.4752
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": true,
+                "remote_source_branch_height_offsets_m": []
+              }
+            }
+          ]
+        },
+        {
+          "contact_neighbor": [
+            -7606.145735909058,
+            1978.4419182383408,
+            665.39105133795
+          ],
+          "matching_actual_source_contacts": [
+            {
+              "contact_classification": "transverse interior/interior crossing",
+              "generated_face": 73319,
+              "source_facet": 5985,
+              "source_normal": [
+                0.863566138205512,
+                0.5042355585656041,
+                -0.0001625510744062397
+              ],
+              "source_triangle": [
+                [
+                  -7604.348396109163,
+                  1975.364744421457,
+                  668.4752
+                ],
+                [
+                  -7606.167736139797,
+                  1978.4795842011142,
+                  665.3533
+                ],
+                [
+                  -7606.167732392335,
+                  1978.4805841940924,
+                  668.4752
+                ]
+              ]
+            }
+          ],
+          "outgoing_direction": [
+            0.5011957038933723,
+            -0.858324574644029,
+            0.10991720047824008
+          ],
+          "perpendicular_finite_sections": [
+            {
+              "fraction_toward_neighbor": 0.0,
+              "point": [
+                -7606.167736100273,
+                1978.4795947479754,
+                665.3862264773027
+              ],
+              "section": {
+                "buried_extent_m": -4.043840817757882e-10,
+                "exposed_extent_m": 3.0889735226973016,
+                "finite_cross_section_z_m": [
+                  665.386226477707,
+                  668.4752
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": false,
+                "remote_source_branch_height_offsets_m": []
+              }
+            },
+            {
+              "fraction_toward_neighbor": 0.001,
+              "point": [
+                -7606.167714100082,
+                1978.4795570714657,
+                665.3862313021633
+              ],
+              "section": {
+                "buried_extent_m": 0.03293130216331974,
+                "exposed_extent_m": 3.0889686978366626,
+                "finite_cross_section_z_m": [
+                  665.3533,
+                  668.4752
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": true,
+                "remote_source_branch_height_offsets_m": []
+              }
+            },
+            {
+              "fraction_toward_neighbor": 0.01,
+              "point": [
+                -7606.1675160983605,
+                1978.4792179828792,
+                665.3862747259092
+              ],
+              "section": {
+                "buried_extent_m": 0.0329747259091846,
+                "exposed_extent_m": 3.0889252740907978,
+                "finite_cross_section_z_m": [
+                  665.3533,
+                  668.4752
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": true,
+                "remote_source_branch_height_offsets_m": []
+              }
+            },
+            {
+              "fraction_toward_neighbor": 0.1,
+              "point": [
+                -7606.165536081152,
+                1978.475827097012,
+                665.3867089633674
+              ],
+              "section": {
+                "buried_extent_m": 0.03340896336737842,
+                "exposed_extent_m": 3.088491036632604,
+                "finite_cross_section_z_m": [
+                  665.3533,
+                  668.4752
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": true,
+                "remote_source_branch_height_offsets_m": []
+              }
+            },
+            {
+              "fraction_toward_neighbor": 0.5,
+              "point": [
+                -7606.156736004666,
+                1978.460756493158,
+                665.3886389076263
+              ],
+              "section": {
+                "buried_extent_m": 0.03533890762628289,
+                "exposed_extent_m": 3.0865610923736995,
+                "finite_cross_section_z_m": [
+                  665.3533,
+                  668.4752
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": true,
+                "remote_source_branch_height_offsets_m": []
+              }
+            }
+          ]
+        }
+      ],
+      "component": "p24_akina_63fe8432fdcb646ef991:component:5984",
+      "outgoing_branch_angle_degrees": 89.7277547297213,
+      "point": [
+        -7606.167736100273,
+        1978.4795947479754,
+        665.3862264773027
+      ],
+      "source_collisionType": "Visible Mesh Final",
+      "source_facets_incident_at_point": [
+        {
+          "distance_to_point_m": 3.141931159689193e-13,
+          "normal": [
+            0.863566138205512,
+            0.5042355585656041,
+            -0.0001625510744062397
+          ],
+          "source_facet": 5985,
+          "triangle": [
+            [
+              -7604.348396109163,
+              1975.364744421457,
+              668.4752
+            ],
+            [
+              -7606.167736139797,
+              1978.4795842011142,
+              665.3533
+            ],
+            [
+              -7606.167732392335,
+              1978.4805841940924,
+              668.4752
+            ]
+          ]
+        },
+        {
+          "distance_to_point_m": 1.1170068776183983e-13,
+          "normal": [
+            -0.5045041743201776,
+            0.8634092088580188,
+            -0.00027595776161587374
+          ],
+          "source_facet": 6216,
+          "triangle": [
+            [
+              -7606.167732392335,
+              1978.4805841940924,
+              668.4752
+            ],
+            [
+              -7606.167736139797,
+              1978.4795842011142,
+              665.3533
+            ],
+            [
+              -7610.856031297825,
+              1975.741134181266,
+              668.4752
+            ]
+          ]
+        }
+      ],
+      "standing_boundary_distance_m": 0.03292647899186598
+    },
+    {
+      "aggregate_contact_degree": 2,
+      "branches": [
+        {
+          "contact_neighbor": [
+            -7603.922247576078,
+            1976.0422763765519,
+            665.4632070749094
+          ],
+          "matching_actual_source_contacts": [
+            {
+              "contact_classification": "transverse interior/interior crossing",
+              "generated_face": 73329,
+              "source_facet": 6080,
+              "source_normal": [
+                -0.5047534649768108,
+                0.863263421055346,
+                -0.0004532788586025092
+              ],
+              "source_triangle": [
+                [
+                  -7603.908820923679,
+                  1976.0511019495036,
+                  667.32
+                ],
+                [
+                  -7603.908824671141,
+                  1976.0501019565254,
+                  665.4197
+                ],
+                [
+                  -7604.495109690408,
+                  1975.708296637399,
+                  667.32
+                ]
+              ]
+            }
+          ],
+          "outgoing_direction": [
+            -0.8632322733690994,
+            -0.5047306446987717,
+            0.008776019369787887
+          ],
+          "perpendicular_finite_sections": [
+            {
+              "fraction_toward_neighbor": 0.0,
+              "point": [
+                -7603.908824585612,
+                1976.0501247793986,
+                665.4630706105672
+              ],
+              "section": {
+                "buried_extent_m": -1.3728822523262352e-09,
+                "exposed_extent_m": 1.8569293894328212,
+                "finite_cross_section_z_m": [
+                  665.4630706119401,
+                  667.32
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": false,
+                "remote_source_branch_height_offsets_m": []
+              }
+            },
+            {
+              "fraction_toward_neighbor": 0.001,
+              "point": [
+                -7603.908838008602,
+                1976.0501169309957,
+                665.4630707470316
+              ],
+              "section": {
+                "buried_extent_m": 0.04337074703153121,
+                "exposed_extent_m": 1.8569292529684844,
+                "finite_cross_section_z_m": [
+                  665.4197,
+                  667.32
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": true,
+                "remote_source_branch_height_offsets_m": []
+              }
+            },
+            {
+              "fraction_toward_neighbor": 0.01,
+              "point": [
+                -7603.908958815517,
+                1976.05004629537,
+                665.4630719752106
+              ],
+              "section": {
+                "buried_extent_m": 0.043371975210561686,
+                "exposed_extent_m": 1.856928024789454,
+                "finite_cross_section_z_m": [
+                  665.4197,
+                  667.32
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": true,
+                "remote_source_branch_height_offsets_m": []
+              }
+            },
+            {
+              "fraction_toward_neighbor": 0.1,
+              "point": [
+                -7603.910166884659,
+                1976.049339939114,
+                665.4630842570015
+              ],
+              "section": {
+                "buried_extent_m": 0.04338425700143489,
+                "exposed_extent_m": 1.8569157429985808,
+                "finite_cross_section_z_m": [
+                  665.4197,
+                  667.32
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": true,
+                "remote_source_branch_height_offsets_m": []
+              }
+            },
+            {
+              "fraction_toward_neighbor": 0.5,
+              "point": [
+                -7603.915536080845,
+                1976.0462005779752,
+                665.4631388427383
+              ],
+              "section": {
+                "buried_extent_m": 0.0434388427382828,
+                "exposed_extent_m": 1.8568611572617328,
+                "finite_cross_section_z_m": [
+                  665.4197,
+                  667.32
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": true,
+                "remote_source_branch_height_offsets_m": []
+              }
+            }
+          ]
+        },
+        {
+          "contact_neighbor": [
+            -7603.897631485269,
+            1976.030942252777,
+            665.4641122485511
+          ],
+          "matching_actual_source_contacts": [
+            {
+              "contact_classification": "transverse interior/interior crossing",
+              "generated_face": 73329,
+              "source_facet": 6083,
+              "source_normal": [
+                0.8637206365940385,
+                0.5039708232448117,
+                -0.00026690735394609014
+              ],
+              "source_triangle": [
+                [
+                  -7603.42989347971,
+                  1975.2303014235447,
+                  667.32
+                ],
+                [
+                  -7603.908824671141,
+                  1976.0501019565254,
+                  665.4197
+                ],
+                [
+                  -7603.908820923679,
+                  1976.0511019495036,
+                  667.32
+                ]
+              ]
+            }
+          ],
+          "outgoing_direction": [
+            0.5034282634429859,
+            -0.8627659691768186,
+            0.04684939697759827
+          ],
+          "perpendicular_finite_sections": [
+            {
+              "fraction_toward_neighbor": 0.0,
+              "point": [
+                -7603.908824585612,
+                1976.0501247793986,
+                665.4630706105672
+              ],
+              "section": {
+                "buried_extent_m": 0.04337061056719449,
+                "exposed_extent_m": 1.8569293894328212,
+                "finite_cross_section_z_m": [
+                  665.4197,
+                  667.32
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": true,
+                "remote_source_branch_height_offsets_m": []
+              }
+            },
+            {
+              "fraction_toward_neighbor": 0.001,
+              "point": [
+                -7603.908813392512,
+                1976.050105596872,
+                665.4630716522053
+              ],
+              "section": {
+                "buried_extent_m": 0.043371652205223654,
+                "exposed_extent_m": 1.856928347794792,
+                "finite_cross_section_z_m": [
+                  665.4197,
+                  667.32
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": true,
+                "remote_source_branch_height_offsets_m": []
+              }
+            },
+            {
+              "fraction_toward_neighbor": 0.01,
+              "point": [
+                -7603.908712654608,
+                1976.0499329541324,
+                665.4630810269471
+              ],
+              "section": {
+                "buried_extent_m": 0.04338102694703139,
+                "exposed_extent_m": 1.8569189730529843,
+                "finite_cross_section_z_m": [
+                  665.4197,
+                  667.32
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": true,
+                "remote_source_branch_height_offsets_m": []
+              }
+            },
+            {
+              "fraction_toward_neighbor": 0.1,
+              "point": [
+                -7603.907705275577,
+                1976.0482065267365,
+                665.4631747743656
+              ],
+              "section": {
+                "buried_extent_m": 0.04347477436556346,
+                "exposed_extent_m": 1.8568252256344522,
+                "finite_cross_section_z_m": [
+                  665.4197,
+                  667.32
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": true,
+                "remote_source_branch_height_offsets_m": []
+              }
+            },
+            {
+              "fraction_toward_neighbor": 0.5,
+              "point": [
+                -7603.90322803544,
+                1976.0405335160879,
+                665.4635914295592
+              ],
+              "section": {
+                "buried_extent_m": 0.04389142955915304,
+                "exposed_extent_m": 1.8564085704408626,
+                "finite_cross_section_z_m": [
+                  665.4197,
+                  667.32
+                ],
+                "no_global_solid_inferred": true,
+                "qualified": true,
+                "remote_source_branch_height_offsets_m": []
+              }
+            }
+          ]
+        }
+      ],
+      "component": "p24_akina_63fe8432fdcb646ef991:component:6080",
+      "outgoing_branch_angle_degrees": 89.92551255892306,
+      "point": [
+        -7603.908824585612,
+        1976.0501247793986,
+        665.4630706105672
+      ],
+      "source_collisionType": "Visible Mesh Final",
+      "source_facets_incident_at_point": [
+        {
+          "distance_to_point_m": 2.2794982047769086e-13,
+          "normal": [
+            -0.5047534649768108,
+            0.863263421055346,
+            -0.0004532788586025092
+          ],
+          "source_facet": 6080,
+          "triangle": [
+            [
+              -7603.908820923679,
+              1976.0511019495036,
+              667.32
+            ],
+            [
+              -7603.908824671141,
+              1976.0501019565254,
+              665.4197
+            ],
+            [
+              -7604.495109690408,
+              1975.708296637399,
+              667.32
+            ]
+          ]
+        },
+        {
+          "distance_to_point_m": 3.6715075424353927e-13,
+          "normal": [
+            0.8637206365940385,
+            0.5039708232448117,
+            -0.00026690735394609014
+          ],
+          "source_facet": 6083,
+          "triangle": [
+            [
+              -7603.42989347971,
+              1975.2303014235447,
+              667.32
+            ],
+            [
+              -7603.908824671141,
+              1976.0501019565254,
+              665.4197
+            ],
+            [
+              -7603.908820923679,
+              1976.0511019495036,
+              667.32
+            ]
+          ]
+        }
+      ],
+      "standing_boundary_distance_m": 0.04337061657230734
+    }
+  ],
+  "schema": "nsjt-p40r6-independent-interior-extrema-geometry/1",
+  "scope": "Actual source normals/contact directions/finite sections; no inferred global solid or physical acceptance from pair counts"
+}

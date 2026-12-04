@@ -1,0 +1,114 @@
+{
+  "schema": "nsjt-p35r2-camera-review-final/1",
+  "verdict": "Passed bounded installed-source and cross-file review; native helper not executed",
+  "review_kind": "Read-only manual source review",
+  "no_native_or_test_execution": true,
+  "no_staging_or_profile_changes": true,
+  "files": [
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP35R2Integrated.lua",
+      "sha256": "58d8cbefcad076a38262c1ee249c0d22aa526a051cd552cd62cf18cef06f82ac",
+      "bytes": 27854
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r2_collect.py",
+      "sha256": "555d7353f6d38ee6739e8bfa9bf211d61dfde7f986031b0de293b964bc7289fd",
+      "bytes": 26541
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p35r2_lua.py",
+      "sha256": "a935b5621ae8967e02ae4ed0ccee6eece7e7477dc4da08fdf3ec1d009458fe98",
+      "bytes": 6936
+    },
+    {
+      "path": "D:\\NotSoJapanToge_Geodata\\p35r2\\protocol01\\contract.json",
+      "sha256": "6431060389ce8ba49dbda87fb8d88070c3c8df8b408711e934319a6e1a5fc14f",
+      "bytes": 2341599
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\screenshot.lua",
+      "sha256": "8e20874276c62236c56bf14d8f8d60a354111c74363244b6dafd3ee100c1e096",
+      "bytes": 48749
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\camera.lua",
+      "sha256": "a95a24a1d95c98235d7dfa58978c413778e83f129a3abce1f0bc5a0039c168d0",
+      "bytes": 77266
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\cameraModes\\free.lua",
+      "sha256": "4cbaa788d9e5c247dc3354977ff162b8e60d9717805adbd99a55b8e0dcdb21b4",
+      "bytes": 10058
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\server\\commands.lua",
+      "sha256": "c3142c4c9d4f8a0831678df9a921099f23c1099c4f0fe6eb98336463e5c49328",
+      "bytes": 9637
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\mcp\\tools\\system.lua",
+      "sha256": "cef5ddaf8f4da58db8b59b57abe598553fc8f8cfde3e344489f9b4623e776e2b",
+      "bytes": 10861
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\assetBrowser.lua",
+      "sha256": "4b87afc5253aab2b76d357a16462ea63ea969b9bcbe79923edc13d570a98b47e",
+      "bytes": 222171
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\main.lua",
+      "sha256": "6255dc3b80889437a6f8d06bb16aaeda694af74609a0ea31ead832c126e81d2a",
+      "bytes": 62624
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\input\\actions\\general.json",
+      "sha256": "61d435f3f8dc543c0f834cb30db95404f2f7634abaea2793b3cd63a9d623c13a",
+      "bytes": 4227
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+      "sha256": "e3d05c05332676aa0b90c869b61002e9ab0aaee020a93611715ae7871a4c929a",
+      "bytes": 45915256
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r2_native.ps1",
+      "sha256": "4f4a9977ab4c36679840467bd796ca1c2afab803d9691c378d04dd245c695381",
+      "bytes": 9003
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r2_runtime.py",
+      "sha256": "620f541ffb54da5a7632a2bf7eb10df47e593200b9200a3380146a314c0cb180",
+      "bytes": 20346
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p35r2_contract.py",
+      "sha256": "551d44deeb412cfcf79581b729df5bb56026bd46672778dbcdeeba5b003374f9",
+      "bytes": 14934
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p35r2_runtime.py",
+      "sha256": "4e15a560725894212ea83a5ee80d707fbb427f344d761653326c8fd19864a014",
+      "bytes": 9392
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p35r2_protocol.py",
+      "sha256": "48dd9fc4d04b59773511cca1ff7643b7662a6c5230081f3ab1c0fad5f8f16164",
+      "bytes": 16618
+    }
+  ],
+  "resolved": [
+    "Helper requires arrival before views",
+    "Helper requires exact contract camera order",
+    "Helper requires all four associated screenshots before resume",
+    "Wrapper order matches frozen contract",
+    "Association wording bounds position/forward/FOV",
+    "Runtime QA requires hashes of all three new test files"
+  ],
+  "limitations": [
+    "Roll continuity is not compared between ready and image",
+    "Camera return records installed command invocation, not delayed active-camera readback",
+    "Native job ID global uniqueness across runs is unproven in installed Lua; collector would fail closed on reuse",
+    "Motion collector has no maximum sample-gap bound; human continuous-driving review remains required",
+    "No native screenshot content, contact, friction or traversal accepted by this static review"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "status": "Actual BVH checks Passed; readiness false-positive found",
+  "source_code_sha256": "e7b5bae585212c59603e5905824a16e64d3b95b24d2fee60f358aaa49f0341f9",
+  "actual_report_sha256": "d71b00d6a1be771667ce65d8248181da940143036c10f084f6ae322154ec31ce",
+  "actual_geometry_triangle_count": 348015,
+  "brute_ray_checks": [
+    {
+      "ray_index": 0,
+      "brute_hit": true,
+      "stored_hit": true,
+      "distance_error_m": 0.0,
+      "passed": true
+    },
+    {
+      "ray_index": 155,
+      "brute_hit": true,
+      "stored_hit": true,
+      "distance_error_m": 1.7763568394002505e-15,
+      "passed": true
+    },
+    {
+      "ray_index": 311,
+      "brute_hit": false,
+      "stored_hit": false,
+      "distance_error_m": null,
+      "passed": true
+    },
+    {
+      "ray_index": 467,
+      "brute_hit": true,
+      "stored_hit": true,
+      "distance_error_m": 0.0,
+      "passed": true
+    },
+    {
+      "ray_index": 623,
+      "brute_hit": false,
+      "stored_hit": false,
+      "distance_error_m": null,
+      "passed": true
+    },
+    {
+      "ray_index": 778,
+      "brute_hit": true,
+      "stored_hit": true,
+      "distance_error_m": 3.552713678800501e-15,
+      "passed": true
+    },
+    {
+      "ray_index": 934,
+      "brute_hit": false,
+      "stored_hit": false,
+      "distance_error_m": null,
+      "passed": true
+    },
+    {
+      "ray_index": 1090,
+      "brute_hit": true,
+      "stored_hit": true,
+      "distance_error_m": 3.552713678800501e-15,
+      "passed": true
+    },
+    {
+      "ray_index": 1246,
+      "brute_hit": false,
+      "stored_hit": false,
+      "distance_error_m": null,
+      "passed": true
+    },
+    {
+      "ray_index": 1402,
+      "brute_hit": true,
+      "stored_hit": true,
+      "distance_error_m": 3.552713678800501e-15,
+      "passed": true
+    },
+    {
+      "ray_index": 1557,
+      "brute_hit": true,
+      "stored_hit": true,
+      "distance_error_m": 2.2737367544323206e-13,
+      "passed": true
+    },
+    {
+      "ray_index": 1713,
+      "brute_hit": true,
+      "stored_hit": true,
+      "distance_error_m": 0.0,
+      "passed": true
+    },
+    {
+      "ray_index": 1869,
+      "brute_hit": true,
+      "stored_hit": true,
+      "distance_error_m": 4.547473508864641e-13,
+      "passed": true
+    },
+    {
+      "ray_index": 2025,
+      "brute_hit": true,
+      "stored_hit": true,
+      "distance_error_m": 1.7763568394002505e-15,
+      "passed": true
+    },
+    {
+      "ray_index": 2180,
+      "brute_hit": true,
+      "stored_hit": true,
+      "distance_error_m": 7.105427357601002e-15,
+      "passed": true
+    },
+    {
+      "ray_index": 2336,
+      "brute_hit": true,
+      "stored_hit": true,
+      "distance_error_m": 8.881784197001252e-16,
+      "passed": true
+    },
+    {
+      "ray_index": 2492,
+      "brute_hit": true,
+      "stored_hit": true,
+      "distance_error_m": 1.4210854715202004e-14,
+      "passed": true
+    },
+    {
+      "ray_index": 2648,
+      "brute_hit": true,
+      "stored_hit": true,
+      "distance_error_m": 1.7763568394002505e-15,
+      "passed": true
+    },
+    {
+      "ray_index": 2804,
+      "brute_hit": true,
+      "stored_hit": true,
+      "distance_error_m": 0.0,
+      "passed": true
+    },
+    {
+      "ray_index": 2959,
+      "brute_hit": false,
+      "stored_hit": false,
+      "distance_error_m": null,
+      "passed": true
+    },
+    {
+      "ray_index": 3115,
+      "brute_hit": true,
+      "stored_hit": true,
+      "distance_error_m": 9.663381206337363e-13,
+      "passed": true
+    },
+    {
+      "ray_index": 3271,
+      "brute_hit": false,
+      "stored_hit": false,
+      "distance_error_m": null,
+      "passed": true
+    },
+    {
+      "ray_index": 3427,
+      "brute_hit": true,
+      "stored_hit": true,
+      "distance_error_m": 5.684341886080802e-14,
+      "passed": true
+    },
+    {
+      "ray_index": 3583,
+      "brute_hit": false,
+      "stored_hit": false,
+      "distance_error_m": null,
+      "passed": true
+    }
+  ],
+  "all_actual_ray_checks_pass": true,
+  "low_plane_case_gate": "Passed bounded sampled geometric model",
+  "low_plane_counts": {
+    "actual_surface_visible_beyond_expected_target": 8
+  },
+  "issue": "A plane100m below road may classify higherexpectedterrain as satisfiedbyrayhit2250mfarther; silhouettetolerance isdeclaredbutunused. KeepcategoryUnknownwithoutindependentqualityqualification.",
+  "native_rendering": "Unknown"
+}

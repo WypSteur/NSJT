@@ -1,0 +1,76 @@
+{
+  "schema": "nsjt-p34-offline-terrain-methods/1",
+  "native_implementation_available": false,
+  "files": {
+    "terrain_import_translation": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\terrainEditor.lua",
+      "sha256": "ae6f745ee2221c371f1d316f01f9d4648b868bdc54249a9ac00422e666945250",
+      "excerpts": [
+        {
+          "line": 1250,
+          "text": "    terrBlock:registerObject(terrBlockName)\n    if terrainImpExp.applyTransform[0] == true then\n      terrBlock:setPosition(vec3(terrainImpExp.transformPos.x[0], terrainImpExp.transformPos.y[0], terrainImpExp.transformPos.z[0]))\n    end\n    terrBlock:setTerrFileLvlFolder(\"/levels/\".. (true and getCurrentLevelIdentifier() or \"\") )\n  end\n\n  local materials = {}\n  local matArray = getImportMaterialNames()\n  for i,map in ipairs(terrainImpExp.textureMaps) do"
+        }
+      ],
+      "scope": "Installed Lua consumer, not native C++ proof of TerrainBlock arbitrary-yaw support"
+    },
+    "first_terrain_helper": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\terrain.lua",
+      "sha256": "39361d636d7414a3181e881766ea65868447cccdbfe692740dae21b3dc9f7f90",
+      "excerpts": [
+        {
+          "line": 14,
+          "text": "    local terrains = scenetree.findClassObjects(\"TerrainBlock\")\n    if next(terrains) then\n      terrain = scenetree.findObject(terrains[1])\n      terrainId = terrain:getId()\n    end\n  end\n  return terrain\nend\n\nlocal function getTerrainHeight(point)"
+        }
+      ],
+      "scope": "Installed Lua consumer, not native C++ proof of TerrainBlock arbitrary-yaw support"
+    },
+    "generic_object_rotation": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\api\\object.lua",
+      "sha256": "bedc5472416afc3f889ce3fb68ad9094ad46c1f765375899b6a6a77cf6e03e32",
+      "excerpts": [
+        {
+          "line": 842,
+          "text": "-- @param deltaRotation* [QuatF] the delta quaternion object\n-- @param centerPoint [vec3] if not nil, will be used to scale around it, relative to it\nlocal function rotateObjectSelection(gizmoTransform, centerPoint, initialTransformations, initialGizmoTransform)\n  if not initialTransformations then return end\n  for i = 1, tableSize(editor.selection.object) do\n    local object = Sim.findObjectById(editor.selection.object[i])\n    if editor.canManipulateObject(object) then\n\n      -- Rotate the positions\n      local initialObjectRot = QuatF(1,1,1,1)"
+        }
+      ],
+      "scope": "Installed Lua consumer, not native C++ proof of TerrainBlock arbitrary-yaw support"
+    },
+    "terrain_alignment_exclusion": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\objectTool.lua",
+      "sha256": "a0cf8ea6a5a2dc0d1be4db3091939e3163d25fd072b73e3e431aae7bae1b8b50",
+      "excerpts": [
+        {
+          "line": 835,
+          "text": "        local id = editor.selection.object[i]\n        local o = scenetree.findObjectById(id)\n        if o and o.getTransform and o.getScale and o:getClassName() ~= \"TerrainBlock\" and editor.canManipulateObject(o) then\n          local collisionEnabled = collisionEnabledState(o)\n          if collisionEnabled ~= nil then\n            table.insert(objectsToAlign, { obj = o, id = id, collisionEnabled = collisionEnabled })\n          end\n        end\n      end\n      if tableIsEmpty(objectsToAlign) then"
+        }
+      ],
+      "scope": "Installed Lua consumer, not native C++ proof of TerrainBlock arbitrary-yaw support"
+    },
+    "free_camera_switch": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\server\\commands.lua",
+      "sha256": "c3142c4c9d4f8a0831678df9a921099f23c1099c4f0fe6eb98336463e5c49328",
+      "excerpts": [
+        {
+          "line": 40,
+          "text": "\n-- function used by C++ side, if you rename or move, you need to edit C++ side too\nlocal function setFreeCamera(player)\n  local ctxId = core_camera.getContextIdForPlayer(player) -- nil = main view\n  core_camera.setContextCamera(ctxId, 'free') -- seeds the free cam with that view's current transform\n  core_camera.resetCamera(player)\n  if not ctxId then extensions.hook(\"onCameraToggled\", {cameraType='FreeCam'}) end\nend\n\n-- camera modifier for faster speed (typically shift key)"
+        },
+        {
+          "line": 170,
+          "text": "end\n\nlocal function setFreeCameraTransformJson(json)\n  setFreeCamera()\n\n  json = jsonDecode(json, nil)\n  if not json then return end\n\n  for i=1,7 do\n    if not json[i] then return end"
+        }
+      ],
+      "scope": "Installed Lua consumer, not native C++ proof of TerrainBlock arbitrary-yaw support"
+    },
+    "conditional_camera_setter": {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\camera.lua",
+      "sha256": "a95a24a1d95c98235d7dfa58978c413778e83f129a3abce1f0bc5a0039c168d0",
+      "excerpts": [
+        {
+          "line": 1761,
+          "text": "end\n\nlocal function setPosRot(pid, px, py, pz, rx, ry, rz, rw)\n  if not commands.isFreeCamera(pid) then return end\n  core_camera.setPosition(pid, vec3(px, py, pz))\n  if rx and ry and rz and rw then\n    proxy_PID(pid, 'setRotation', quat(rx, ry, rz, rw))\n  end\nend\n"
+        }
+      ],
+      "scope": "Installed Lua consumer, not native C++ proof of TerrainBlock arbitrary-yaw support"
+    }
+  }
+}
