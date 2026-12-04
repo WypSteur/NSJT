@@ -1,0 +1,47 @@
+{
+  "checks": {
+    "all13_original_archives_match": true,
+    "all17_installed_fingerprints_match": true,
+    "all191_completed_fingerprints_match": true,
+    "all6_toolchain_fingerprints_match": true,
+    "control_pair_sessions_absent": true,
+    "d3d12_initialized": true,
+    "empty_mods_database_and_folder": true,
+    "exact_effective_userpath": true,
+    "exact_executable_cwd_args": true,
+    "exe_still_reviewed_pin": true,
+    "exit_zero_clean_closure": true,
+    "log_stable_source_copy_match": true,
+    "menu_reached": true,
+    "native_integrity_closure_clean_empty_staging": true,
+    "no_game_running_now": true,
+    "no_level_loaded": true,
+    "no_level_override": true,
+    "only_identical_ini_timestamp_changed": true,
+    "protected_contents_unchanged": true,
+    "registry_observation_unchanged": true,
+    "steam_cloud_listener_disabled": true,
+    "version_build0405_observed": true
+  },
+  "checks_passed": 22,
+  "end_utc": "2026-11-07T16:42:50.4496091Z",
+  "exit_code": 0,
+  "log_sha256": "9ed46573fb68b7190075205c55314bc839979dd75c78107bf0262f0dc1d87b00",
+  "pid": 16296,
+  "remaining_starts": {
+    "Control": 1,
+    "Pair": 1
+  },
+  "reviewed_utc": "2026-11-07T16:44:28.102292+00:00",
+  "road_runtime_verified": false,
+  "severity_counts": {
+    "D": 484,
+    "I": 101,
+    "W": 14,
+    "unparsed": 3
+  },
+  "start_utc": "2026-11-07T16:41:13.2419124Z",
+  "status": "Verified by frozen evidence and fresh read-only review; bootstrap only",
+  "user_report": "done",
+  "warning_context": "11 extension-load timing warnings,1UI-app timing warning,1UI-signature warning,1swapchain-extent warning; no source map loaded"
+}

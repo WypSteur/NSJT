@@ -1,0 +1,545 @@
+{
+  "installed_api_evidence": [
+    {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\audioEventsList.lua",
+      "sha256": "e91aac93a07cfeb826bb9206c692ba6a0b8bf59462331a987908dbc627e55466",
+      "spans": [
+        {
+          "end": 105,
+          "lines": [
+            "    local eventObj = Sim.upcast(Sim.getSFXTrackSet():getObject(i))",
+            "    local eventDesc = eventObj:getField(\"description\", \"\")",
+            "",
+            "    local eventName = eventObj:getName()",
+            "    if not eventName then goto continue end",
+            "    local pathSplit = nil",
+            "    if not string.startswith(eventName, \"event:>\") then",
+            "      if not eventObj.getSoundFilename then",
+            "        goto continue",
+            "      end",
+            "      eventName = eventObj:getSoundFilename()",
+            "      pathSplit = getPathSplit(eventName, \"([^/]+)\")",
+            "    else",
+            "      pathSplit = getPathSplit(eventName, \"([^>]+)\")",
+            "    end",
+            "",
+            "    local numDirs = #pathSplit",
+            "    local currPath = newEvents",
+            "    local currPathStr = \"\"",
+            "",
+            "    for j, dir in ipairs(pathSplit or {}) do",
+            "      if #currPathStr == 0 then",
+            "        currPathStr = dir",
+            "      else",
+            "        currPathStr = currPathStr .. \">\" .. dir",
+            "      end",
+            "",
+            "      if j ~= numDirs then"
+          ],
+          "start": 78
+        }
+      ]
+    },
+    {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\api\\object.lua",
+      "sha256": "bedc5472416afc3f889ce3fb68ad9094ad46c1f765375899b6a6a77cf6e03e32",
+      "spans": [
+        {
+          "end": 350,
+          "lines": [
+            "local function getFields(objectId)",
+            "  local obj = Sim.findObjectById(objectId)",
+            "  if obj then",
+            "    return obj:getFieldsForEditor()",
+            "  end",
+            "  return nil",
+            "end",
+            "",
+            "local function getDynamicFields(objectId)",
+            "  local obj = Sim.findObjectById(objectId)",
+            "  if obj then",
+            "    return obj:getDynamicFields()",
+            "  end"
+          ],
+          "start": 338
+        },
+        {
+          "end": 411,
+          "lines": [
+            "    index = index + 1",
+            "  end",
+            "",
+            "  local dynamicFields = editor.getDynamicFields(objectID)",
+            "",
+            "  if dynamicFields then",
+            "    for _, fieldName in ipairs(dynamicFields) do",
+            "      local value = editor.getFieldValue(objectID, fieldName)",
+            "      if value then",
+            "        result.dynamicFields[fieldName] = value",
+            "      end",
+            "    end"
+          ],
+          "start": 400
+        }
+      ]
+    },
+    {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\materialEditor.lua",
+      "sha256": "694253b25d660ca81abedfe2d25fcf8a7e657b9848366934dc0c81101ae329fc",
+      "spans": [
+        {
+          "end": 237,
+          "lines": [
+            "",
+            "  local total = 0",
+            "  local seen = {}",
+            "  local fields = mat:getFields() or {}",
+            "  for k, field in pairs(fields) do",
+            "    if field.type == \"filename\" then",
+            "      for layer = 0, layers - 1 do",
+            "        local raw = mat:getField(k, layer) or \"\"",
+            "        if raw ~= \"\" then",
+            "          local _, abs = normalizePathForCheck(mat, raw)",
+            "          local isTagged = string.startswith(raw, \"@\") or string.startswith(raw, \"^\")",
+            "          if not isTagged and abs and abs ~= \"\" and not seen[abs] then",
+            "            local tex = editor.getTempTextureObj(abs)"
+          ],
+          "start": 225
+        }
+      ]
+    },
+    {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\audio.lua",
+      "sha256": "8b4c5b751b4bb7025644de4c13ec7d36fda4ac2481ad59da4187b992067b52ff",
+      "spans": [
+        {
+          "end": 105,
+          "lines": [
+            "  table.clear(fmodBankFileSize)",
+            "",
+            "  local platformDir = PlatformSwitches.audioFolderName",
+            "  local asset_directory = '/art/sound/fmod/'..platformDir",
+            "  local bankFiles = FS:findFiles(asset_directory, '*.bank', 0, true, false)",
+            "  bankFiles = tableMerge(bankFiles, FS:findFiles(asset_directory..'/mods', '*.bank', 0, true, false))",
+            "  for _,filepath in ipairs(bankFiles) do",
+            "    process_bank(filepath)"
+          ],
+          "start": 98
+        },
+        {
+          "end": 145,
+          "lines": [
+            "    -- Very important! Load banks sets with 'string' banks firsts, then 'preload' banks, then the rest",
+            "    local aIsPreload = string.find(a, \"preload\") ~= nil",
+            "    local bIsPreload = string.find(b, \"preload\") ~= nil",
+            "    local aIsStrings = fmod_banks[a].strings ~= nil",
+            "    local bIsStrings = fmod_banks[b].strings ~= nil",
+            "    local aBankSize = fmodBankFileSize[a] or 0",
+            "    local bBankSize = fmodBankFileSize[b] or 0",
+            "",
+            "    if aIsStrings ~= bIsStrings then",
+            "        return aIsStrings",
+            "    end",
+            "    if aIsPreload ~= bIsPreload then",
+            "        return aIsPreload",
+            "    end",
+            "    if aBankSize == bBankSize then",
+            "      return a < b",
+            "    end",
+            "",
+            "    return aBankSize > bBankSize",
+            "  end",
+            "  table.sort(fmodBanksLoadOrder, orderFunction)",
+            "",
+            "  -- log(\"I\", \"\", 'fmod_banks = '..dumps(fmod_banks))"
+          ],
+          "start": 123
+        }
+      ]
+    }
+  ],
+  "installed_lua_identifier_matches": {
+    "cloneOrigin": [],
+    "cubemap0": [],
+    "cubemap_ckmorning": [],
+    "event:>Ambient>3D Shared>Airplanes": []
+  },
+  "retained_original_log": {
+    "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p2\\akina\\session01\\runtime\\beamng.log",
+    "sha256": "add4dddf5aaf2f40e21b5225b619a069a20155bb033845de15d8b3771c145323",
+    "version_scope": "original accepted0.40.4 session; not current0.40.5 native proof"
+  },
+  "retained_original_log_matches": [
+    {
+      "line": 296,
+      "text": "  7.46647|D|fmod| Opened project 'ambient_maps' in 0.061 seconds. "
+    },
+    {
+      "line": 479,
+      "text": "155.34717|W|engine::TerrainMaterial::onAdd| TerrainMaterial::onAdd() - Internal name collision; 'ASPHALT' already exists!"
+    },
+    {
+      "line": 482,
+      "text": "156.77343|D|LoadingManager| Loaded     3x engine.loading.stage.Environment::CloudLayer           in 1.125s (0.375s each; 1.125s total so far in this category)"
+    },
+    {
+      "line": 530,
+      "text": "157.57790|I|collada| Importing COLLADA: satview.dae ..."
+    }
+  ],
+  "runtime_executed": false,
+  "satellite_evidence": [
+    {
+      "lines": [
+        {
+          "line": 2,
+          "text": "  \"rastMat\": {"
+        },
+        {
+          "line": 3,
+          "text": "    \"name\": \"rastMat\","
+        },
+        {
+          "line": 4,
+          "text": "    \"mapTo\": \"rastMat\","
+        },
+        {
+          "line": 8,
+          "text": "        \"colorMap\": \"levels/gameproject_akina_day_dry/art/satview/akina_sat.color.png\","
+        }
+      ],
+      "member": "levels/gameproject_akina_day_dry/art/satview/main.materials.json",
+      "sha256": "e1ddf28615a5486dc1c2a804b5b36fba22edf1326ab4ae30940e8e32adaaa2de"
+    },
+    {
+      "lines": [
+        {
+          "line": 14,
+          "text": "    <effect id=\"rastMat-effect\">"
+        },
+        {
+          "line": 18,
+          "text": "            <init_from>EXPORT_GOOGLE_SAT_WM</init_from>"
+        },
+        {
+          "line": 44,
+          "text": "      <init_from>/mnt/Data_SSD/gry/etko/akagi_sat.png</init_from>"
+        },
+        {
+          "line": 48,
+          "text": "    <material id=\"rastMat-material\" name=\"rastMat\">"
+        },
+        {
+          "line": 49,
+          "text": "      <instance_effect url=\"#rastMat-effect\"/>"
+        },
+        {
+          "line": 96,
+          "text": "        <polylist material=\"rastMat-material\" count=\"4096\">"
+        },
+        {
+          "line": 121,
+          "text": "                  <instance_material symbol=\"rastMat-material\" target=\"#rastMat-material\">"
+        }
+      ],
+      "member": "levels/gameproject_akina_day_dry/art/satview/satview.dae",
+      "sha256": "05e7e3da14a3ef16deac319cef629009b9323d13f44da8f6eb0215351f1163c4"
+    }
+  ],
+  "scope": "Targeted static environment contracts only",
+  "source_controller": {
+    "member": "levels/gameproject_akina_day_dry/mainlevel.lua",
+    "sha256": "fd0f06848baa216aa3b9fea8d617cebad7dc9389af4720c307738eb2a421ddf9"
+  },
+  "source_lua_mentions": {
+    "Airplanes": [],
+    "bigmap": [
+      {
+        "line": 53,
+        "text": "--bigmap"
+      },
+      {
+        "line": 54,
+        "text": "local bigmapvalue = 0"
+      },
+      {
+        "line": 1056,
+        "text": "          if bigmapvalue == 0 or bigmapvalue == 2 then"
+      },
+      {
+        "line": 1058,
+        "text": "            hideGroup(\"bigmap\", false)"
+      },
+      {
+        "line": 1059,
+        "text": "            bigmapvalue = 1"
+      },
+      {
+        "line": 1061,
+        "text": "        elseif bigmapvalue == 1 then"
+      },
+      {
+        "line": 1063,
+        "text": "          hideGroup(\"bigmap\", true)"
+      },
+      {
+        "line": 1064,
+        "text": "          bigmapvalue = 2"
+      }
+    ],
+    "cloneOrigin": [],
+    "cubemap0": [],
+    "cubemap_ckmorning": [],
+    "satview": []
+  },
+  "source_records": [
+    {
+      "line": 1,
+      "member": "levels/gameproject_akina_day_dry/main/missiongroup/bigmap/items.level.json",
+      "member_sha256": "d35043b12454183e9cca2b0e03f0fbcf3979cf61be7f958100245d0225249f0c",
+      "record": {
+        "__parent": "bigmap",
+        "class": "TSStatic",
+        "collisionType": "None",
+        "decalType": "None",
+        "hidden": true,
+        "isRenderEnabled": false,
+        "playAmbient": false,
+        "position": [
+          723.772095,
+          1219.71301,
+          251.218872
+        ],
+        "scale": [
+          0.699999988,
+          0.699999988,
+          0.699999988
+        ],
+        "shapeName": "/levels/GameProject_akina_day_dry/art/satview/satview.dae",
+        "useInstanceRenderData": true
+      }
+    },
+    {
+      "line": 1,
+      "member": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/cloud/items.level.json",
+      "member_sha256": "90b3082080ae55fedfec429f4b6f85be4d26cf285742dc1ac76742d9f1811f15",
+      "record": {
+        "Textures": [
+          {
+            "texDirection": null,
+            "texScale": null,
+            "texSpeed": 0.00200000009
+          },
+          {
+            "texDirection": [
+              0.800000012,
+              0.200000003
+            ],
+            "texScale": 2,
+            "texSpeed": 0.0250000004
+          },
+          {
+            "texDirection": [
+              0.200000003,
+              0.5
+            ],
+            "texScale": 0.5,
+            "texSpeed": 0.0350000001
+          }
+        ],
+        "__parent": "cloud",
+        "baseColor": [
+          1,
+          0.999989986,
+          0.999989986,
+          1
+        ],
+        "class": "CloudLayer",
+        "cloneOrigin": "clouds",
+        "coverage": 0.370000005,
+        "exposure": 2.79999995,
+        "height": 6,
+        "name": "clouds1",
+        "persistentId": "aad33424-c5e2-4c09-884c-1562b4a7aafa",
+        "texture": "levels/Utah/art/skies/clouds_fluffy.dds",
+        "windSpeed": 1.10000002
+      }
+    },
+    {
+      "line": 2,
+      "member": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/cloud/items.level.json",
+      "member_sha256": "90b3082080ae55fedfec429f4b6f85be4d26cf285742dc1ac76742d9f1811f15",
+      "record": {
+        "Textures": [
+          {
+            "texDirection": null,
+            "texSpeed": 0
+          },
+          {
+            "texDirection": [
+              0.800000012,
+              0.200000003
+            ],
+            "texSpeed": 0
+          },
+          {
+            "texDirection": [
+              0.200000003,
+              0.5
+            ],
+            "texSpeed": 0
+          }
+        ],
+        "__parent": "cloud",
+        "baseColor": [
+          1,
+          0.999989986,
+          0.999989986,
+          1
+        ],
+        "class": "CloudLayer",
+        "cloneOrigin": "clouds1",
+        "coverage": 0.300000012,
+        "cubemap0": "cubemap_ckmorning",
+        "exposure": 5.80000019,
+        "height": 2.5,
+        "name": "testclouds1",
+        "persistentId": "a5f2c5b0-2785-425e-bab4-a39a7fd3654e",
+        "texture": "levels/Utah/art/skies/clouds_fluffy_horizon.dds",
+        "windSpeed": 1.10000002
+      }
+    },
+    {
+      "line": 3,
+      "member": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/cloud/items.level.json",
+      "member_sha256": "90b3082080ae55fedfec429f4b6f85be4d26cf285742dc1ac76742d9f1811f15",
+      "record": {
+        "Textures": [
+          {
+            "texDirection": [
+              1,
+              0.5
+            ],
+            "texScale": 0.5
+          },
+          {
+            "texDirection": [
+              0.5,
+              1
+            ],
+            "texScale": null
+          },
+          {
+            "texDirection": null,
+            "texScale": 0
+          }
+        ],
+        "__parent": "cloud",
+        "baseColor": [
+          1,
+          0.999989986,
+          0.999989986,
+          1
+        ],
+        "class": "CloudLayer",
+        "coverage": 0.349999994,
+        "exposure": 1.29999995,
+        "height": 15,
+        "name": "CloudLayer_1",
+        "persistentId": "a0e9d212-48f2-4031-b978-5f10bd622fed",
+        "texture": "/levels/automation_test_track/art/skies/SkyNormals_02.dds",
+        "windSpeed": 1.10000002
+      }
+    },
+    {
+      "line": 4,
+      "member": "levels/gameproject_akina_day_dry/main/missiongroup/sounds/items.level.json",
+      "member_sha256": "65c5b3c27a801fa3e21dbbb303e1dcee2e5be620267ba15011099a6a1c5ca6c0",
+      "record": {
+        "__parent": "sounds",
+        "class": "SFXEmitter",
+        "fadeInTime": 0,
+        "fadeOutTime": 0,
+        "isLooping": false,
+        "maxDistance": 5000,
+        "name": "SFXEmitter_1",
+        "position": [
+          1135.9978,
+          2218.19653,
+          780.512146
+        ],
+        "referenceDistance": 2000,
+        "rotationMatrix": [
+          0.911109626,
+          0.412164092,
+          -1.49011612e-08,
+          -0.411075056,
+          0.908702254,
+          -0.0726466626,
+          -0.0299423076,
+          0.0661890283,
+          0.997357726
+        ],
+        "scale": [
+          5000,
+          5000,
+          5000
+        ],
+        "track": "event:>Ambient>3D Shared>Airplanes",
+        "useTrackDescriptionOnly": true
+      }
+    }
+  ],
+  "source_zip_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+  "stock_clone_provenance_example": {
+    "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\levels\\autotest.zip",
+    "member": "levels/autotest/main/MissionGroup/Level_objects/items.level.json",
+    "member_sha256": "232b26a132ddd3a386b663f571139cd2e6c1e06d67be6c4e246e7228ad53a78a",
+    "records": [
+      {
+        "Textures": [
+          {
+            "texSpeed": 0.00200000009
+          },
+          {
+            "texDirection": [
+              0.800000012,
+              0.200000003
+            ],
+            "texScale": 2,
+            "texSpeed": 0.0250000004
+          },
+          {
+            "texDirection": [
+              0.200000003,
+              0.5
+            ],
+            "texScale": 0.5,
+            "texSpeed": 0.0350000001
+          }
+        ],
+        "__parent": "Level_objects",
+        "baseColor": [
+          0.996078014,
+          0.996078014,
+          0.996078014,
+          0.996078014
+        ],
+        "class": "CloudLayer",
+        "cloneOrigin": "clouds",
+        "coverage": 0.200000003,
+        "exposure": 1.29999995,
+        "height": 7,
+        "name": "clouds1",
+        "persistentId": "a7574eda-79e6-4cd8-ad27-9060fbb691cc",
+        "position": [
+          -1278.56006,
+          -1211.32996,
+          -186.731003
+        ],
+        "texture": "levels/jungle_rock_island/art/skies/SkyNormals_05.dds",
+        "windSpeed": 0.200000003
+      }
+    ]
+  }
+}

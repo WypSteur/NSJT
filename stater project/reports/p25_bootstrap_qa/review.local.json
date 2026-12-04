@@ -1,0 +1,73 @@
+{
+  "schema": "nsjt-independent-p25-bootstrap-qa-1",
+  "checks": {
+    "closed_exit_zero_launched_not_staged": true,
+    "no_wrapper_collection_or_test_failure": true,
+    "no_automatic_further_start": true,
+    "exact_executable_cwd_and_suppression_arguments": true,
+    "effective_isolated_userpath_in_native_log": true,
+    "native_0405_build_and_d3d12": true,
+    "steam_cloud_listener_telemetry_suppressed": true,
+    "no_mission_level_load": true,
+    "no_level_diagnostic_observations": true,
+    "current_log_identical_to_closed_session": true,
+    "exact_empty_mod_directory_and_database": true,
+    "no_source_zip_generated_package_or_loose_overrides": true,
+    "game_closed_no_registry_override_normal_profile_distinct": true,
+    "discovery_executable_exact_version_hash": true,
+    "native_wypsteur_medium_integrity_context": true,
+    "source_archives_exact_count": true,
+    "source_archives_all_actual_file_pins_match": true,
+    "engine_code_exact_count": true,
+    "engine_code_all_actual_file_pins_match": true,
+    "toolchain_exact_count": true,
+    "toolchain_all_actual_file_pins_match": true,
+    "retention_exact_count": true,
+    "retention_all_actual_file_pins_match": true,
+    "preparation_records_exact_count": true,
+    "preparation_records_all_actual_file_pins_match": true,
+    "protected_preparation_before_after_current_66_files_match": true,
+    "only_permitted_identical_byte_ini_timestamp_change": true,
+    "review_did_not_modify_plan_log_or_closure": true,
+    "no_native_error_lines": true
+  },
+  "passed": 29,
+  "total": 29,
+  "session": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p25_runtime02\\session_bootstrap01",
+  "scope_actual_hashes_verified": {
+    "source_archives": 13,
+    "engine_code": 29,
+    "toolchain": 28,
+    "retention": 13853,
+    "preparation_records": 7
+  },
+  "log_sha256": "6e4450a149fc3fe0700814f8ae558c90461deba36768e55b4815ede7ce4bf54d",
+  "log_bytes": 78527,
+  "exit_code": 0,
+  "warnings": [
+    "  2.20824|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_manager: 155.11 ms",
+    "  2.21766|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_camera: 189.13 ms",
+    "  2.61720|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal career_career: 70.65 ms",
+    "  2.74047|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_markerInteraction: 68.81 ms",
+    "  2.74048|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_missions_missionScreen: 75.06 ms",
+    "  2.85920|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_vehicleSelector_general: 71.07 ms",
+    "  2.93363|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_tiles: 60.81 ms",
+    "  2.93365|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_general: 67.67 ms",
+    "  2.97604|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gridSelector: 194.61 ms",
+    "  3.22155|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_router: 187.39 ms",
+    "  3.24980|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_uiStateManager: 222.36 ms",
+    "  4.96254|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent",
+    " 22.77051|W|GELua.ui_apps.| getUIAppsData() took too long: 427 ms. This probably needs optimization.",
+    " 64.67557|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments."
+  ],
+  "errors": [],
+  "protected_timestamp_changes": [
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini"
+  ],
+  "verdict": "Bootstrap technical gate Passed; conditional Candidate may be reviewed/armed by coordinator under existing explicit approval",
+  "limits": [
+    "No visual menu rendering observation inferred from logs or the user report that the game was closed",
+    "No combined-stage loading, source mesh, terrain binding, omitted-position default, vegetation visibility or road contact tested in this empty Bootstrap",
+    "No staging or game launch performed by this review; no additional authorization created"
+  ]
+}

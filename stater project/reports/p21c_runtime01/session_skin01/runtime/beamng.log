@@ -1,0 +1,583 @@
+  0.00132|D|logging| -- Log started - v 0.40.5.0 - x64 - build 302427 - 2026-11-07 23:24:24 +0100 -----
+  0.00133|D|logging| -- buildbot 302427 on GitLab
+  0.00133|D|logging| -- Log Format: Time since startup | Message level: D(ebug), I(nfo), W(arning), E(rror), A(lways) | Message
+  0.00260|D|bng::Version::saveStoredVersion| Saving version '0.40.5.0' to ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'
+  0.00438|D|crashrpt| Installing crash reporter on path: C:\Users\WypSteur\BeamNG_P21C\skin01\current\temp\crashReports
+  0.08932|I|engine| Virtual Filesystem: user path: C:\Users\WypSteur\BeamNG_P21C\skin01\current\ (Command line argument (-userpath))
+  0.08941|I|engine| AMD Ryzen 7 7800X3D 8-Core Processor            ~4.20 GHz [HT,] 1 physical, 8 cores, 16 logical
+  0.08946|D|main| H2 6D081720EA623659E4097C7B12DD6A1E9E66
+  0.08981|D|ScePadInputDeviceSystem| init sce device system
+  0.09262|D|input| Initializing DirectInput...
+  0.10159|D|input| *** DirectInput device enumeration about to begin
+  0.10755|D|input| ** Souris [instance: Souris] detected, created as mouse0 (asynchronous)
+  0.10756|D|input|  - devtype 0x112
+  0.10756|D|input|  - A mouse or mouse-like device (such as a trackball)
+  0.10757|D|input|  + 3 axes
+  0.10757|D|input|  + 8 buttons
+  0.10765|D|input| ** Clavier [instance: Clavier] detected, created as keyboard0 (asynchronous)
+  0.10765|D|input|  - devtype 0x413
+  0.10766|D|input|  - Keyboard or keyboard-like:
+  0.10766|D|input|   - IBM PC Enhanced 101/102-key or Microsoft Natural keyboard.
+  0.10767|D|input|  + 128 buttons
+  0.15428|D|input| ** T500 RS Gear Shift [instance: T500 RS Gear Shift] detected, created as joystick0 (asynchronous)
+  0.15430|D|input|  - devtype 0x10114
+  0.15431|D|input|  - Joystick:
+  0.15431|D|input|   - limited (Joystick that does not provide the minimum number of device objects for action mapping.)
+  0.15432|D|input|  + 2 axes
+  0.15433|D|input|  + 10 buttons
+  0.15441|D|input| devName: joystick0, index:   0: New control: inst: 256, type: 2, wUsagePage: 0x9, wUsage: 0x0001, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 0', input control name: 'button0'
+  0.15441|D|input| devName: joystick0, index:   1: New control: inst: 257, type: 2, wUsagePage: 0x9, wUsage: 0x0002, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 1', input control name: 'button1'
+  0.15442|D|input| devName: joystick0, index:   2: New control: inst: 258, type: 2, wUsagePage: 0x9, wUsage: 0x0003, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 2', input control name: 'button2'
+  0.15443|D|input| devName: joystick0, index:   3: New control: inst: 259, type: 2, wUsagePage: 0x9, wUsage: 0x0004, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 3', input control name: 'button3'
+  0.15444|D|input| devName: joystick0, index:   4: New control: inst: 260, type: 2, wUsagePage: 0x9, wUsage: 0x0005, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 4', input control name: 'button4'
+  0.15444|D|input| devName: joystick0, index:   5: New control: inst: 261, type: 2, wUsagePage: 0x9, wUsage: 0x0006, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 5', input control name: 'button5'
+  0.15445|D|input| devName: joystick0, index:   6: New control: inst: 262, type: 2, wUsagePage: 0x9, wUsage: 0x0007, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 6', input control name: 'button6'
+  0.15446|D|input| devName: joystick0, index:   7: New control: inst: 263, type: 2, wUsagePage: 0x9, wUsage: 0x0008, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 7', input control name: 'button7'
+  0.15446|D|input| devName: joystick0, index:   8: New control: inst: 264, type: 2, wUsagePage: 0x9, wUsage: 0x0009, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 8', input control name: 'button8'
+  0.15447|D|input| devName: joystick0, index:   9: New control: inst: 265, type: 2, wUsagePage: 0x9, wUsage: 0x000A, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 9', input control name: 'button9'
+  0.15448|D|input| devName: joystick0, index:  10: New control: inst: 513, type: 4, wUsagePage: 0x1, wUsage: 0x0031, guid data1: 0xA36D02E1, flags:  256, tszName: 'Axe Y', input control name: 'yaxis'
+  0.15448|D|input| devName: joystick0, index:  11: New control: inst: 512, type: 4, wUsagePage: 0x1, wUsage: 0x0030, guid data1: 0xA36D02E0, flags:  256, tszName: 'Axe X', input control name: 'xaxis'
+  0.15505|D|input| devName: joystick0, 12 controls present:
+  0.15506|D|input|  - 2 axes
+  0.15506|D|input|  - 10 buttons
+  0.22874|D|input| * DirectInput device enumeration log messages:
+  0.22875|D|input|   >                Arctis Nova Pro - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.22876|D|input|   > Controller (Wooting Two HE (ARM)) - Direct Input device not registering, since its an XInput compatible device: 'Controller (Wooting Two HE (ARM))'
+  0.22877|D|input|   >                HyperX Quadcast - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.22878|D|input|   >         G502 HERO Gaming Mouse - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.22878|D|input|   >                      USB Audio - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.22879|D|input|   >           Wooting Two HE (ARM) - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.22920|D|input| *** DirectInput device enumeration finished after 0.128s: DirectInput code: 126ms, BeamNG code: 2ms
+  0.22922|D|ScePadInputDeviceSystem| reset sce device system
+  0.22927|D|platform| AMD Ryzen 7 7800X3D 8-Core Processor AuthenticAMD x64
+  0.22934|D|platform| Microsoft Windows 11 23H2 Pro (v10.0) (build 22631), 64-bit
+  0.22944|D|platform| Physical memory: 31.10 GB
+  0.22945|D|platform| Battery: online
+  0.22946|D|platform| Process Priority: Normal (0x20)
+  0.22980|D|engine| initializing 136 modules (only displaying anything above 0.1 s)...
+  0.22983|D|gfx| GFX Init:
+  0.22984|D|gfx|    Null device found
+  0.23633|D|fmod| FMOD API version: 2.03.14
+  0.24996|I|HTTP| curl version: 8.22.0-DEV, SSL: LibreSSL/4.3.1 (Schannel)
+  0.25010|D|sfx| Using default audio device: G27FC (NVIDIA High Definition Audio)
+  0.25813|D|engine::SFXFMODDevice::_init| SFXFMODDevice FMOD Driver info:
+  0.25814|D|engine::SFXFMODDevice::_init|  - id: 0
+  0.25814|D|engine::SFXFMODDevice::_init|  - name: G27FC (NVIDIA High Definition Audio)
+  0.25815|D|engine::SFXFMODDevice::_init|  - systemrate: 48000
+  0.25815|D|engine::SFXFMODDevice::_init|  - speakermode: 'Stereo' (internal id=3)
+  0.25816|D|engine::SFXFMODDevice::_init|  - speakermodechannels: 2
+  0.30453|D|sfx| Created FMOD device 'G27FC (NVIDIA High Definition Audio)'
+  0.30454|D|sfx|   CAPS_VoiceManagement
+  0.30455|D|sfx|   CAPS_MultiListener
+  0.30478|D|sfx|    Provider: FMOD
+  0.30479|D|sfx|    Hardware: false
+  0.30479|D|sfx|    Buffers: 16
+  0.31781|I|GELua.| ============== GELUA VM loading ===============
+  0.33230|D|GELua.| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+  0.46409|I|GELua.lua.utils| {
+  args = {},
+  defaultParseArgs = <function 1>
+}
+  0.47060|I|GELua.core_locales.core_locales| Locale files loaded from: /locales/translations/en-US/
+  0.47066|D|GELua.core_versionUpdate.| Current version: '"0.40.5.0.302427"' ('"0.40"'), last version: '"0.40.5.0.302427"' ('"0.40"'), newInstall: 'false'
+  0.47067|D|GELua.core_versionUpdate.| Folder cleanup skipped
+  0.47076|D|GELua.util_richPresence.Rich Presence| Rich Presence is enabled. internal=false settings=true
+  0.47083|D|GELua.gameplay_missions_progress.| Loaded 0 condition types from 0 files.
+  0.47316|D|GELua.gameplay_missions_missions.| Loaded 2 procedural Mission Generators from 2 files.
+  0.47639|D|GELua.gameplay_missions_unlocks.| Loaded 10 condition types from 4 files.
+  0.47641|I|GELua.gameplay_statistic.onExtensionLoaded| loading data
+  0.47851|I|GELua.ui_multiseat_assignmentCache.multiseatAssignmentCache| initialized with manual unload mode
+  0.49379|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=false, setting=
+  0.49380|D|GELua.core_modmanager.getModsDisabledAfterUpdate| Checking if mods should be disabled after update. updatedFromVersion: ''
+  0.49381|D|GELua.core_modmanager.getModsDisabledAfterUpdate| No need to disable mods: no version update detected
+  0.49404|D|engine|  - GameEngineLua in 0.19 seconds
+  0.49411|D|engine| ... all modules loaded in 0.264 seconds
+  0.49416|D|CommandListener| Command listener disabled
+  0.49417|D|engine::Platform::SteamSaveData::initSteamSDK| Steam not in use, Steam SaveData backend unavailable
+  0.49418|D|engine::Platform::EosSaveData::initPlatform| EOS not in use, EOS SaveData backend unavailable
+  0.49419|D|engine::MainLoop::init| SaveData cloud sync status: inactive
+  0.66108|D|gfx| Available adapters: 2
+  0.66110|D|gfx|  - name:NVIDIA GeForce RTX 4080 SUPER (D3D12), outputName:\\.\DISPLAY1, gfx:D3D12, gpu:NVIDIA GeForce RTX 4080 SUPER
+  0.66111|D|gfx|  - name:GFX Null Device, outputName:, gfx:, gpu:
+  0.66111|D|gfx| Attempting to create GFX device 0: NVIDIA GeForce RTX 4080 SUPER (D3D12) [with output \\.\DISPLAY1]
+  0.66112|D|gfx| shader model: 6.6 , available video modes: 206
+  0.66116|D|gfx| Device created, setting adapter and enumerating modes
+  0.74433|I|d3d12| runtime D3D12SDKVersion 619 (requested 619) from D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\D3D12\D3D12Core.dll
+  0.74435|I|d3d12| bindless enabled (resourceBindingTier2=true sm60=true)
+  0.74436|I|d3d12| GPU-driven multi-draw enabled (-nogfxgpudriven=false)
+  0.74437|I|d3d12| bindless cbv array enabled (resourceBindingTier3=true)
+  0.74437|I|d3d12| bindless primitive cbv array enabled (materialCbvArray=true)
+  0.74438|I|d3d12| indirect draw constants: enabled=true commandStride=52 prefixBytes=20 requiredRootDwords=5
+  0.74439|I|d3d12| shaderFloat16 enabled (native16BitOps=true sm62=true)
+  0.74441|I|d3d12| memory segments: local budget 15277 MB, non local budget 15156 MB
+  0.74442|I|d3d12| GPU upload heap (ReBAR) not supported: volatile ring budget 128 MB
+  0.79689|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent
+  0.79691|D|d3d12| GFXd3d12WindowTarget::init begin: size=1264x681 vsync=false usesSwapChain=true
+  0.80011|D|d3d12| GFXd3d12WindowTarget::init done
+  0.80013|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureWidth' to 8192.
+  0.80014|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureHeight' to 8192.
+  0.80015|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureSize' to 8192.
+  0.80015|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'autoMipMapLevel' to 1.
+  0.80016|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'lerpDetailBlend' to 1.
+  0.80016|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'fourStageDetailBlend' to 1.
+  0.80046|I|d3d12| D3D12 device: NVIDIA GeForce RTX 4080 SUPER
+  0.80047|I|d3d12| Vendor: NVIDIA (0x10de)
+  0.80048|I|d3d12| Device id: 0x2702, subsys id: 0x51101462, revision: 161
+  0.80048|I|d3d12| Driver version: 32.0.15.9636
+  0.80048|I|d3d12| Dedicated video memory: 16045 MB
+  0.80049|I|d3d12| Dedicated system memory: 0 MB
+  0.80049|I|d3d12| Shared system memory: 15924 MB
+  0.80991|I|DLSS| upscaler created
+  1.51978|I|DLSS| upscaler destroyed
+  1.51980|I|FSR| upscaler created (FSR 3)
+  1.52059|I|FSR| provider 0: '3.1.5' (FSR 3)
+  1.52060|I|FSR| provider 1: '2.3.4' (FSR 2)
+  1.52061|I|FSR| upscaler destroyed (FSR 3)
+  1.52061|I|FSR| upscaler created (FSR 4)
+  1.52062|I|FSR| upscaler destroyed (FSR 4)
+  1.52062|I|XeSS| upscaler created
+  1.55415|I|XeSS| context destroyed
+  1.55417|I|XeSS| upscaler destroyed
+  1.55418|I|fsrCustom| upscaler created
+  1.55419|I|fsrCustom| upscaler destroyed
+  1.55434|D|engine::ShaderGen::initShaderGen| Failed to remove file /temp/shaders/procedural/autogenConditioners.h
+  1.56578|I|bindless| descriptor ring: 5 sets x 65808 srv descriptors plus 8192 material cbvs and 8192 primitive cbvs
+  1.56915|I|bindless| arenas resident 320 MiB of at most 5120 MiB, page sizes byte 256 MiB / index 64 MiB, 16 pages each, 65536 texture and 256 cubemap slots
+  1.57105|D|engine::GFXd3d12Device::init| d3d12 render initialized
+  1.57169|I|d3d12| Crash diagnostics v2 enabled=false: buffer lifetime history (32768 events), draw/dispatch bindings and indirect snapshots; capture gaps are reported explicitly
+  1.57239|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false
+  1.57522|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+  1.57523|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+  1.57524|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1280 720: Passed.
+  1.58051|D|imgui| Loading 12 imgui fonts...
+  1.58056|D|imgui| Adding fonts to imgui:
+  1.58077|D|imgui| 	'cairo_bold'->'ui/common/Cairo-Bold.ttf' Scale: 1.3  RangeCount: 3
+  1.58090|D|imgui| 	'cairo_regular'->'ui/common/Cairo-Regular.ttf' Scale: 1.3  RangeCount: 3
+  1.58102|D|imgui| 	'cairo_regular_medium'->'ui/common/Cairo-Regular.ttf' Scale: 1.8  RangeCount: 3
+  1.58114|D|imgui| 	'cairo_semibold_large'->'ui/common/Cairo-SemiBold.ttf' Scale: 2  RangeCount: 3
+  1.58132|D|imgui| 	'icons'->'ui/common/fa-solid-900.ttf' Scale: 3  RangeCount: 1
+  1.58212|D|imgui| 	'notosans_jp_regular'->'ui/common/Noto_Sans_JP/static/NotoSansJP-Regular.ttf' Scale: 1  RangeCount: 3004
+  1.58298|D|imgui| 	'notosans_kr_regular'->'ui/common/Noto_Sans_KR/static/NotoSansKR-Regular.ttf' Scale: 1  RangeCount: 3
+  1.58445|D|imgui| 	'notosans_sc_regular'->'ui/common/Noto_Sans_SC/static/NotoSansSC-Regular.ttf' Scale: 1  RangeCount: 2506
+  1.58546|D|imgui| 	'notosans_tc_regular'->'ui/common/Noto_Sans_TC/static/NotoSansTC-Regular.ttf' Scale: 1  RangeCount: 7
+  1.58559|D|imgui| 	'opensans_regular'->'ui/common/Open_Sans/static/OpenSans-Regular.ttf' Scale: 1  RangeCount: 4
+  1.58571|D|imgui| 	'prompt_regular'->'ui/common/Prompt-Regular.ttf' Scale: 1  RangeCount: 3
+  1.58581|D|imgui| 	'robotomono_regular'->'ui/common/Roboto_Mono/static/RobotoMono-Regular.ttf' Scale: 1  RangeCount: 4
+  1.58582|D|imgui| font atlas contains 12 fonts
+  1.58583|D|imgui|  - cairo_bold           [24.3 px]
+  1.58583|D|imgui|  - cairo_regular        [24.3 px]
+  1.58584|D|imgui|  - cairo_regular_medium [33.7 px]
+  1.58585|D|imgui|  - cairo_semibold_large [37.4 px]
+  1.58586|D|imgui|  - icons                [56.1 px]
+  1.58586|D|imgui|  - notosans_jp_regular  [18.7 px]
+  1.58587|D|imgui|  - notosans_kr_regular  [18.7 px]
+  1.58587|D|imgui|  - notosans_sc_regular  [18.7 px]
+  1.58588|D|imgui|  - notosans_tc_regular  [18.7 px]
+  1.58588|D|imgui|  - opensans_regular     [18.7 px]
+  1.58588|D|imgui|  - prompt_regular       [18.7 px]
+  1.58589|D|imgui|  - robotomono_regular   [18.7 px]
+  1.59616|D|engine::Material::_mapMaterial| [Material::mapMaterial] - Cannot map unnamed Material - 
+  1.78596|I|GELua.| ============== GELUA VM loaded ================
+  1.83363|D|engine::run| Started up in 1.84 seconds: fs: 7ms, crashrpt: 13ms, fs: 72ms, platform: 140ms, modules: 265ms, TScmdline: 1293ms, cef2: 46ms
+  1.83387|I|input| Trying to acquire device 'mouse0' (attempt 1)
+  1.83389|D|input| Successfully set device 'mouse0' cooperative level scope=background, access=non-exclusive
+  1.83545|D|input| Successfully acquired device 'mouse0' with requested cooperative level scope=background, access=non-exclusive
+  1.83549|I|input| Trying to acquire device 'keyboard0' (attempt 1)
+  1.83552|D|input| Successfully set device 'keyboard0' cooperative level scope=background, access=non-exclusive
+  1.83556|D|input| Successfully acquired device 'keyboard0' with requested cooperative level scope=background, access=non-exclusive
+  1.83557|I|input| Trying to acquire device 'joystick0' (attempt 1)
+  1.83561|D|input| Successfully set device 'joystick0' cooperative level scope=background, access=exclusive
+  1.83571|D|input| Successfully acquired device 'joystick0' with requested cooperative level scope=background, access=exclusive
+  2.07293|D|fmod| Opened project 'main_preload' in 0.061 seconds. [Preload sample data]
+  2.48357|D|fmod| Opened project 'vehicle_preload' in 0.040 seconds. [Preload sample data]
+  2.64540|D|fmod| Opened project 'vehicle' in 0.122 seconds. 
+  2.73409|D|fmod| Opened project 'music' in 0.041 seconds. 
+  2.81436|D|fmod| Opened project 'ambient_maps' in 0.041 seconds. 
+  2.90486|D|fmod| Opened project 'ui' in 0.041 seconds. 
+  3.00432|D|fmod| Opened project 'speech' in 0.061 seconds. 
+  3.03956|I|GELua.core_input_bindings.bindings| Device connected: XBox Controller 1 (xinput0/0xXIDevice)
+  3.03962|I|GELua.core_input_bindings.bindings| Device connected: T500 RS Gear Shift (joystick0/0xB660044F)
+  3.04643|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 36 in file /settings/inputmaps/keyboard.json: { action = "launch_optick", control = "ctrl alt o" }
+  3.04647|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 37 in file /settings/inputmaps/keyboard.json: { action = "optick_rolling_capture", control = "ctrl alt shift o" }
+  3.05237|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 36 in file /settings/inputmaps/keyboard.json: { action = "launch_optick", control = "ctrl alt o" }
+  3.05243|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 37 in file /settings/inputmaps/keyboard.json: { action = "optick_rolling_capture", control = "ctrl alt shift o" }
+  3.06021|D|GELua.core_input_actions.bindings| Ignoring deprecated action: cui_advanced
+  3.06025|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 14 in file /settings/inputmaps/xidevice.json: { action = "cui_advanced", control = "btn_start" }
+  3.06151|D|GELua.core_input_actions.bindings| Ignoring deprecated action: cui_advanced
+  3.06154|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 14 in file /settings/inputmaps/xidevice.json: { action = "cui_advanced", control = "btn_start" }
+  3.06301|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+  3.06517|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+  3.06531|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+  3.06581|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+  3.06801|D|sfx| Using default audio device: G27FC (NVIDIA High Definition Audio)
+  3.06812|I|GELua.core_settings_graphic.settings_graphic| GraphicUpscalingSharpness 0.25
+  3.06817|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 1
+  3.06817|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 2
+  3.06818|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 3
+  3.06819|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 4
+  3.06819|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 5
+  3.06819|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 6
+  3.06820|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 7
+  3.06820|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 8
+  3.06836|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 9
+  3.06837|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 10
+  3.06903|D|GELua.core_settings_settings.| refreshLanguages(): oldLanguage = ""  appliedLanguage = "" userLanguage = ""
+  3.06903|D|GELua.core_settings_settings.|        switching language.
+  3.10243|D|engine::tryLoadLanguage| Loaded language 'fr-FR' (short fallback 'fr_FR') from directory '/locales/translations/fr_FR'
+  3.10244|D|engine::reloadLanguages| Switched to OS language: '' -> 'fr-FR' ('fr_FR')
+  3.10309|D|GELua.core_settings_settings.| set font: opensans_regular
+  3.10379|D|GELua.core_settings_graphic.graphic| Applying graphic settings: \\.\DISPLAY1, Window, 1280 x 720 165 Hz
+  3.10381|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false
+  3.10816|D|GELua.core_settings_graphic.graphic| Resizing window to 1280 x 720 via placement: 0 1 -1 -1 -1 -1 312 137 896 1608
+  3.11049|D|GELua.core_settings_graphic.graphic| Available Video Modes : { "1920 1080", "1680 1050", "1600 1024", "1600 900", "1440 1080", "1440 900", "1366 768", "1360 768", "1280 1024", "1280 960", "1280 800", "1280 768", "1280 720", "1176 664", "1152 864", "1024 768", "800 600", "720 576", "720 480", "640 480" }
+  3.11054|D|sfx| Using default audio device: G27FC (NVIDIA High Definition Audio)
+  3.11402|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+  3.11403|I|GELua.telemetry_core.telemetry| Telemetry disabled via settings - operating in no-op mode
+  3.11433|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+  3.12503|D|GELua.core_modmanager.initDB| mountEntry -- /mods/gameproject_akagi.zip:  : gameproject_akagi
+  3.16061|D|GELua.core_modmanager.initDB| mountEntry -- /mods/gameproject_akina_day_dry.zip:  : gameproject_akina_day_dry
+  3.16082|D|GELua.core_modmanager.initDB| mountEntry -- /mods/japan_p21b_material.zip:  : japan_p21b_material
+  3.16502|D|GELua.core_modmanager.initDB| Notification : took 0.31809999999988ms to reorganise 1929 files
+  3.17335|D|GELua.core_modmanager.initDB| Notification : took 8.3289ms to callback
+  3.17913|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 11
+  3.17959|D|GELua.core_versionUpdate.| Saving lastVersion to disk: "0.40.5.0.302427"
+  3.53207|I|GELua.core_locales.core_locales| Locale files loaded from: /locales/translations/fr_FR/
+  3.54769|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+  3.55182|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+  3.55361|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+  3.55375|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+  3.55425|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+  3.56365|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+  3.56685|I|GpuCull| registry: 64 instances, 1 groups, 1 cmds, 1 batches, 11 KiB scene + 0 KiB per view
+  7.68243|I|CEF.MainGEUI#local://local/ui/ui-vue/dist/runtime.js:798| [runtime-sfc] static cache: mode=base base=418 total=418
+  8.50701|D|GELua.util_richPresence.Rich Presence| Playing
+  8.50704|I|GELua.util_richPresence.Rich Presence| Setting activity to main_menu
+  8.59392|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+  8.86356|D|GELua.util_richPresence.Rich Presence| Playing
+ 11.00779|D|GELua.core_gamestate.gamestate| show main menu (true)
+ 11.00781|D|GELua.util_richPresence.Rich Presence| Playing
+ 11.00785|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 11.01656|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu (transition_1_00e93d97-b7b0-4750-9890-6a5576bc0e12)
+ 11.04171|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 11.04173|D|GELua.core_gamestate.gamestate| ui finished loading
+ 11.12000|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: menu after 0.07s
+ 11.17575|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+ 11.17579|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: menu after 0.03s
+ 11.24172|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_1_00e93d97-b7b0-4750-9890-6a5576bc0e12
+ 20.10834|D|ScePadInputDeviceSystem| removing unused sce devices
+ 35.37644|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+ 36.56017|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+ 37.05879|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| No existing configuration file found: settings/freeroamConfigurator.json
+ 37.05882|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=west_coast_usa, spawnPointName=spawns_industrial
+ 37.05910|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchVehicleTile: model=pickup, config=d15_4wd_A
+ 37.35056|I|GELua.core_vehiclePaints.| Found 260 paints, 52 paint collections, 59 multiPaintSetups in 4 paint libraries, 1 same-name paint names
+ 37.35226|I|GELua.ui_vehicleSelector_general.| Display data updated to version 11
+ 37.35549|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Saved configuration to settings/freeroamConfigurator.json
+ 37.35565|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu.freeroamLevels (transition_2_aa39d327-0632-4ea9-acf1-160fe72b1f28)
+ 37.41020|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: menu.freeroamLevels after 0.05s
+ 37.53517|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: menu.freeroamLevels after 0.02s
+ 37.55313|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_2_aa39d327-0632-4ea9-acf1-160fe72b1f28
+ 37.56824|I|GELua.ui_freeroamSelector_general.| Reloading gameplay data for gameplay selector
+ 37.56891|I|GELua.ui_freeroamSelector_general.| Freeroam selector display data updated to version 13
+ 40.70217|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+ 40.71836|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=japan_p21b_material, spawnPointName=p21b_spawn
+ 40.80222|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu.freeroamLevels.level (transition_3_4fd4a5ac-b157-44b6-afcf-922683cd370c)
+ 40.85197|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: menu.freeroamLevels.level after 0.03s
+ 40.90181|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_3_4fd4a5ac-b157-44b6-afcf-922683cd370c
+ 44.35247|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+ 44.36827|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=japan_p21b_material, spawnPointName=p21b_spawn
+ 47.83818|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+ 47.84274|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Saved configuration to settings/freeroamConfigurator.json
+ 47.84280|D|GELua.core_gamestate.gamestate| loading screen request from: freeroam; value before was: nil; first = true; loadingActive = true
+ 47.84281|D|GELua.core_gamestate.gamestate| sending show loading screen
+ 47.84283|D|GELua.core_gamestate.gamestate| exec fun direct
+ 47.89792|D|GELua.ge_extensions_gameplay_crawl_boundary.crawl_boundary| Reset boundary objects tracking
+ 47.89795|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 12
+ 47.89817|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Created crawl trails save directory: settings/cloud/crawlTrails/
+ 47.89882|D|GELua.core_gamestate.gamestate| loading screen request from: levels; value before was: nil; first = false; loadingActive = true
+ 47.89883|D|GELua.core_gamestate.gamestate| exec fun direct
+ 47.89886|D|GELua.core_gamestate.gamestate| loading screen request from: server.lua; value before was: nil; first = false; loadingActive = true
+ 47.89887|D|GELua.core_gamestate.gamestate| exec fun direct
+ 47.89887|I|GELua.levelLoading| Level loading: '/levels/japan_p21b_material/'...
+ 47.92039|D|LoadingManager| Starting to load objects for /levels/japan_p21b_material/main/
+ 47.95778|I|ScatterSky| coordinate grid VB ready: 760 segments
+ 47.95807|I|ScatterSky| equatorial grid VB ready: 816 segments
+ 47.95830|I|ScatterSky| meridian VB ready: 76 segments
+ 47.95852|I|ScatterSky| moon path VB ready: 72 segments
+ 47.95867|I|ScatterSky| loaded 743 constellation segments
+ 47.96503|I|ScatterSky| loaded 8404 stars (mag <= 6.5)
+ 47.96515|I|ScatterSky| star VB ready: 8404 stars, 16808 tris
+ 47.96555|I|ScatterSky| constellation VB ready: 743 segments
+ 47.96567|I|ScatterSky| loaded 88 constellation labels
+ 47.96601|D|LoadingManager| Loaded     1x engine.loading.stage.Environment::ScatterSky           in 0.044s (0.044s each; 0.044s total so far in this category)
+ 47.96972|I|collada| Importing COLLADA: SM_comn_carG_00_47539089_31c6f84c.dae ...
+ 47.97775|E|MaterialList.mapMaterials| [NO-MATERIAL] Unable to find material mapping to: MI_Comn_car_A_00 in unknown
+ 47.98052|I|Imposter| Rebuilding imposter '/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_comn_carG_00_47539089_31c6f84c.dae': shape file '/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_comn_carG_00_47539089_31c6f84c.dae' is newer than imposter '/temp//levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_comn_carG_00_47539089_31c6f84c.dae.imposter.dds'
+ 47.98284|I|collada| Importing COLLADA: SM_comn_carG_00_47539089_31c6f84c.dae ...
+ 47.98863|I|Imposter| Rebuilding imposter '/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_comn_carG_00_47539089_31c6f84c.dae': shape file '/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_comn_carG_00_47539089_31c6f84c.dae' is newer than imposter '/temp//levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_comn_carG_00_47539089_31c6f84c.dae.imposter.dds'
+ 47.98871|D|LoadingManager| Loaded     4x engine.loading.stage.Meshes::TSStatic             in 0.023s (0.006s each; 0.023s total so far in this category)
+ 47.98982|I|engine::SceneStaticManagerRender::_onObjectsReady| *** Built static data in 0.000s
+ 47.99075|I|GELua.levelLoading| Level loaded: /levels/japan_p21b_material/main.level.json
+ 47.99110|I|PhysicsPlugin| Physics collision reloading...
+ 47.99114|I|collisionCache| shared mesh cache: 0 unique meshes, 0 instances
+ 47.99115|I|collisionCache|   unique 0.00mb, total (no sharing) 0.00mb, saved by sharing 0.00mb
+ 47.99116|I|PhysicsPlugin| Physics collision reloaded in 0.000s (0 instances generated in 0.000s, using  0.00mb)
+ 47.99165|I|GELua.spawn.lua| spawning pickup at initial position (0.000000,-8.000000,4.000000)
+ 47.99173|D|GELua.spawn.lua| Spawning vehicle 'pickup', available memory: 19.583 GB free
+ 47.99180|I|spawn| Spawning object 'pickup' with config: vehicles/pickup/d15_4wd_A.pc
+ 48.04468|D|GELua.core_vehicle_manager.vehicleLoader| partConfigData [string] = "vehicles/pickup/d15_4wd_A.pc"
+ 48.36245|W|GELua.core_licensePlateDesign.licensePlateDesign| could not find vehicles/common/licenseplates/japan_p21b_material/licensePlate-default.sktemplate.json
+ 48.36340|I|flexPaint| loaded 3 atlas fonts from art/sktemplates/fonts.json
+ 48.46863|I|collada|  # Mesh Cache rebuilt summary: 10 of 185 files freshly loaded, 0 files already in cache
+ 48.46865|I|collada| 1460 of 3973 meshes loaded -> 36.75 % 
+ 48.49822|D|GELua.core_vehicle_manager.loader| GE load time: 0.45354750000001 s
+ 48.51273|I|vehicleOverrideMat| shape built, bindless partData=9734096 velocity=9742544
+ 48.74023|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=9734096 velocity=9742544 flexVisibility=false
+ 48.85341|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=9734096 velocity=9742544 flexVisibility=false
+ 48.96874|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=9734096 velocity=9742544 flexVisibility=false
+ 49.05748|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=9734096 velocity=9742544 flexVisibility=false
+ 49.14294|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+ 49.14320|D|GELua.core_camera.| Camera switched to "orbit"
+ 49.14432|D|GELua.util_richPresence.Rich Presence| Playing with Gavril D-Series
+ 49.14477|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+ 49.14478|I|inputRegistry| Created ffbid 0, ptr 0x1f089a3c780, on device xinput0 with axis id=0
+ 49.14484|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerr', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 49.14485|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerr' (abandoning search on this device)
+ 49.14485|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'up' (abandoning search on this device)
+ 49.14487|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 49.14487|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 49.14488|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+ 49.14488|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 49.14489|D|inputHelper|           Failed to assign any FFB interface for action "accelerate" in vehicle 'pickup', vehicle ID 18237. Dumping the 2 binding candidates that were considered:
+ 49.14489|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerr"
+ 49.14490|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "up"
+ 49.14490|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+ 49.14491|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x1efb2284c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+ 49.14491|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerl', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 49.14495|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerl' (abandoning search on this device)
+ 49.14496|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'down' (abandoning search on this device)
+ 49.14497|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 49.14497|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 49.14498|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+ 49.14498|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 49.14499|D|inputHelper|           Failed to assign any FFB interface for action "brake" in vehicle 'pickup', vehicle ID 18237. Dumping the 2 binding candidates that were considered:
+ 49.14499|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerl"
+ 49.14500|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "down"
+ 49.14500|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+ 49.14501|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x1efb2284c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+ 49.14503|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+ 49.15130|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+ 49.15400|D|GELua.core_input_bindings.bindings| Loaded 328 bindings for device keyboard0
+ 49.15418|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+ 49.15481|D|GELua.core_input_bindings.bindings| Loaded 81 bindings for device xinput0
+ 49.15482|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+ 49.15492|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerr', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 49.15493|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerr' (abandoning search on this device)
+ 49.15494|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'up' (abandoning search on this device)
+ 49.15495|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 49.15495|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 49.15496|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+ 49.15496|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 49.15499|D|inputHelper|           Failed to assign any FFB interface for action "accelerate" in vehicle 'pickup', vehicle ID 18237. Dumping the 2 binding candidates that were considered:
+ 49.15500|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerr"
+ 49.15500|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "up"
+ 49.15501|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+ 49.15501|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x1efb2284c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+ 49.15502|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerl', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 49.15503|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerl' (abandoning search on this device)
+ 49.15504|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'down' (abandoning search on this device)
+ 49.15505|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 49.15506|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 49.15506|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+ 49.15506|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 49.15507|D|inputHelper|           Failed to assign any FFB interface for action "brake" in vehicle 'pickup', vehicle ID 18237. Dumping the 2 binding candidates that were considered:
+ 49.15507|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerl"
+ 49.15508|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "down"
+ 49.15508|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+ 49.15509|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x1efb2284c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+ 49.15511|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+ 49.19425|D|libbeamng.:18237| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+ 49.19561|D|libbeamng.default.init:18237| spawning vehicle /vehicles/pickup/
+ 49.28263|W|libbeamng.:18237| [This extension is quite slow and should be optimized] extensionLoadInternal core_quickAccess: 86.37 ms
+ 49.33498|D|libbeamng.loader:18237| Vehicle loading took: 5.0448000000003 ms
+ 49.35273|D|libbeamng.controller.init:18237| Using relocated controller controller 'vehicleController' at '/vehicleController/vehicleController.lua', original file path: '/vehicleController.lua'
+ 49.37939|D|GELua.util_richPresence.Rich Presence| Playing Freeroam with Gavril D-Series
+ 49.37943|I|GELua.util_richPresence.Rich Presence| Setting activity to level_generic
+ 49.37953|D|GELua.util_richPresence.Rich Presence| Playing Freeroam on Japan P21b Material with Gavril D-Series
+ 49.38519|I|GELua.freeroam_freeroam.freeroam| Setting environment date to: 2026-06-20
+ 50.28096|D|GELua.clientStartMission| starting levelPath: /levels/japan_p21b_material/main.level.json
+ 50.28193|W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive
+ 50.28281|D|GELua.freeroam_facilities.| Loaded facilities on level japan_p21b_material (0 garages, 0 gasStations, 0 dealerships)
+ 50.28391|I|GELua.core_environment.environment.nightLights| Registered 0 night lights, 0 night emissive TSStatics and 0 day/night intensity lights
+ 50.28936|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: play (transition_4_4fc62c56-4f4e-4e99-a048-cafd50cec05b)
+ 50.28939|I|GELua.levelLoading| Loading screen disabled after 2.390s
+ 50.28939|I|GELua.levelLoading| Level loaded in 2.391s: init 0.002s + datablocks 0.019s + materials 0.001s + objects 0.071s + ai.map 0.000s + decals 0.000s + physics 0.000s + cam 0.000s + player 1.386s + fade 0.912s
+ 50.28940|D|GELua.core_gamestate.gamestate| loading screen request from: worldReadyState; value before was: nil; first = false; loadingActive = true
+ 50.28941|D|GELua.core_gamestate.gamestate| exec fun direct
+ 51.73724|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Source
+ 51.73727|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Taille de la carte
+ 51.73729|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Région
+ 51.73741|I|GELua.ui_vehicleSelector_general.| Reloading vehicle data for vehicle selector
+ 51.82320|I|GELua.P21B_PROP| {"sample":"first-update","collisionType":"None","variant":"skin","status":"Observed","name":"p21b_akina_original_flags","targets":["MI_Comn_car_A_00"],"renderEnabled":false,"shapeName":"/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_comn_carG_00_47539089_31c6f84c.dae","decalType":"None","materials":[{"name":"MI_Comn_car_A_00","mapTo":"MI_Comn_car_A_00","groundType":"","definitionFile":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/main.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}],"skin":"MI_Comn_car_A_00=p21b_akina_MI_Comn_car_A_00"}
+ 51.82326|I|GELua.P21B_PROP| {"sample":"first-update","collisionType":"None","variant":"skin","status":"Observed","name":"p21b_akina_visibility_diagnostic","targets":["MI_Comn_car_A_00"],"renderEnabled":false,"shapeName":"/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_comn_carG_00_47539089_31c6f84c.dae","decalType":"None","materials":[{"name":"MI_Comn_car_A_00","mapTo":"MI_Comn_car_A_00","groundType":"","definitionFile":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/main.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}],"skin":"MI_Comn_car_A_00=p21b_akina_MI_Comn_car_A_00"}
+ 51.82331|I|GELua.P21B_PROP| {"sample":"first-update","collisionType":"None","variant":"skin","status":"Observed","name":"p21b_akagi_original_flags","targets":["MI_Comn_car_A_00"],"renderEnabled":false,"shapeName":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_comn_carG_00_47539089_31c6f84c.dae","decalType":"None","materials":[{"name":"MI_Comn_car_A_00","mapTo":"MI_Comn_car_A_00","groundType":"","definitionFile":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/main.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}],"skin":"MI_Comn_car_A_00=p21b_akagi_MI_Comn_car_A_00"}
+ 51.82334|I|GELua.P21B_PROP| {"sample":"first-update","collisionType":"None","variant":"skin","status":"Observed","name":"p21b_akagi_visibility_diagnostic","targets":["MI_Comn_car_A_00"],"renderEnabled":false,"shapeName":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_comn_carG_00_47539089_31c6f84c.dae","decalType":"None","materials":[{"name":"MI_Comn_car_A_00","mapTo":"MI_Comn_car_A_00","groundType":"","definitionFile":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/main.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}],"skin":"MI_Comn_car_A_00=p21b_akagi_MI_Comn_car_A_00"}
+ 51.82337|I|GELua.P21B_DEFINITION| {"sample":"first-update","name":"MI_Comn_car_A_00","mapTo":"MI_Comn_car_A_00","variant":"skin","groundType":"","definitionFile":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/main.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}
+ 51.82372|I|GELua.P21B_DEFINITION| {"sample":"first-update","name":"p21b_akina_MI_Comn_car_A_00","mapTo":"p21b_akina_MI_Comn_car_A_00","variant":"skin","groundType":"","definitionFile":"/levels/japan_p21b_material/art/010_akina.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.png","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_o.data.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_o.data.png","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}
+ 51.82400|I|GELua.P21B_DEFINITION| {"sample":"first-update","name":"p21b_akagi_MI_Comn_car_A_00","mapTo":"p21b_akagi_MI_Comn_car_A_00","variant":"skin","groundType":"","definitionFile":"/levels/japan_p21b_material/art/020_akagi.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.png","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}
+ 51.82437|D|GELua.serverConnection| Everything should be loaded setting worldReadyState to 1
+ 51.84038|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 12
+ 51.87754|D|GELua.gameplay_missions_missions.| Found 544 file-based missions.
+ 52.48743|D|GELua._lua_ge_extensions_gameplay_missions_proceduralMissionGenerators_timeTrialMissions.| Hid 0 prodecural TimeTrials missions because they were hidden by real missions.
+ 52.48745|D|GELua.gameplay_missions_missions.| Found 0 procedural missions for level japan_p21b_material.
+ 52.48756|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/japan_p21b_material/crawls/
+ 52.73775|W|libbeamng.:18237| [This extension is quite slow and should be optimized] extensionLoadInternal gameplayInterfaceModules_interactBeamstate: 254.38 ms
+ 52.74073|I|GpuCull| more than 4 culled views in one frame, the pool wraps and the reused views get a barrier first
+ 54.19643|W|libbeamng.:18237| [This extension is quite slow and should be optimized] extensionLoadInternal gameplayInterfaceModules_interactCargoContainers: 443.05 ms
+ 54.20280|W|libbeamng.:18237| [This extension is quite slow and should be optimized] onExtensionLoaded gameplayInterface: 2357.76 ms
+ 54.20502|D|libbeamng.hydros.init:18237| FFB update rate heuristics: potentially supported freq:   0.0, clamped freq:  30.0, safe freq:  30.0
+ 54.20504|D|libbeamng.hydros.init:18237| FFB settings: requested freq: 0.000, rate selection mode: auto, final used frequency: 30.000
+ 54.20505|D|libbeamng.hydros.init:18237| FFB summary: vehicle: "/vehicles/pickup/" (id 18237), type: 'steering', strength: 100.000, smoothing: 14.000
+ 54.20513|D|libbeamng.hydros.init:18237| FFB update rate heuristics: potentially supported freq:   0.0, clamped freq:  30.0, safe freq:  30.0
+ 54.20514|D|libbeamng.hydros.init:18237| FFB settings: requested freq: 0.000, rate selection mode: auto, final used frequency: 30.000
+ 54.20515|D|libbeamng.hydros.init:18237| FFB summary: vehicle: "/vehicles/pickup/" (id 18237), type: 'steering', strength: 100.000, smoothing: 14.000
+ 54.47004|I|Imposter| Rebuilding imposter '/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_comn_carG_00_47539089_31c6f84c.dae': mNeedUpdate flag is set
+ 54.47034|I|Imposter| Rebuilding imposter '/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_comn_carG_00_47539089_31c6f84c.dae': mNeedUpdate flag is set
+ 58.21904|I|GELua.util_materialHotReload.materialHotReload| reloaded 0 material(s) from /levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/main.materials.json
+ 58.21992|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+ 58.22364|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+ 58.23193|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: play after 0.08s
+ 58.25554|D|GELua.gamestate| Checking material finished loading
+ 58.25556|D|GELua.core_gamestate.gamestate| show main menu (false)
+ 58.25557|D|GELua.core_gamestate.gamestate| sending hide loading screen; showing main menu (false)
+ 58.25860|I|Imposter| Rebuilding imposter '/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_comn_carG_00_47539089_31c6f84c.dae': mNeedUpdate flag is set
+ 58.25861|I|Imposter| Creating imposters for: '/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_comn_carG_00_47539089_31c6f84c.dae'
+ 58.36987|I|Imposter| Rebuilding imposter '/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_comn_carG_00_47539089_31c6f84c.dae': mNeedUpdate flag is set
+ 58.36989|I|Imposter| Creating imposters for: '/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_comn_carG_00_47539089_31c6f84c.dae'
+ 58.48548|W|transientPool| 'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope
+ 58.48550|W|transientPool| 'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope
+ 58.50789|I|GpuCull| registry: 192 instances, 5 groups, 5 cmds, 4 batches, 33 KiB scene + 1 KiB per view
+ 58.64614|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_4_4fc62c56-4f4e-4e99-a048-cafd50cec05b
+ 58.65997|I|engine::ResourceManager::reloadResource| File changed [/temp/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_comn_carG_00_47539089_31c6f84c.dae.imposter.dds]
+ 58.66001|I|engine::ResourceManager::reloadResource| File changed [/temp/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_comn_carG_00_47539089_31c6f84c.dae.imposter_normals.dds]
+ 58.66287|I|engine::ResourceManager::reloadResource| File changed [/temp/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_comn_carG_00_47539089_31c6f84c.dae.imposter.dds]
+ 58.66291|I|engine::ResourceManager::reloadResource| File changed [/temp/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_comn_carG_00_47539089_31c6f84c.dae.imposter_normals.dds]
+ 58.66606|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+ 58.90008|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+ 58.99899|I|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:51703| Loading Screen: deactivating (false)
+ 58.99911|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 1
+ 59.25046|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+ 60.02101|I|GELua.P21B_PROP| {"sample":"callback-target-3s","collisionType":"None","variant":"skin","status":"Observed","name":"p21b_akina_original_flags","targets":["MI_Comn_car_A_00"],"renderEnabled":false,"shapeName":"/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_comn_carG_00_47539089_31c6f84c.dae","decalType":"None","materials":[{"name":"MI_Comn_car_A_00","mapTo":"MI_Comn_car_A_00","groundType":"","definitionFile":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/main.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}],"skin":"MI_Comn_car_A_00=p21b_akina_MI_Comn_car_A_00"}
+ 60.02107|I|GELua.P21B_PROP| {"sample":"callback-target-3s","collisionType":"None","variant":"skin","status":"Observed","name":"p21b_akina_visibility_diagnostic","targets":["MI_Comn_car_A_00"],"renderEnabled":false,"shapeName":"/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_comn_carG_00_47539089_31c6f84c.dae","decalType":"None","materials":[{"name":"MI_Comn_car_A_00","mapTo":"MI_Comn_car_A_00","groundType":"","definitionFile":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/main.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}],"skin":"MI_Comn_car_A_00=p21b_akina_MI_Comn_car_A_00"}
+ 60.02116|I|GELua.P21B_PROP| {"sample":"callback-target-3s","collisionType":"None","variant":"skin","status":"Observed","name":"p21b_akagi_original_flags","targets":["MI_Comn_car_A_00"],"renderEnabled":false,"shapeName":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_comn_carG_00_47539089_31c6f84c.dae","decalType":"None","materials":[{"name":"MI_Comn_car_A_00","mapTo":"MI_Comn_car_A_00","groundType":"","definitionFile":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/main.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}],"skin":"MI_Comn_car_A_00=p21b_akagi_MI_Comn_car_A_00"}
+ 60.02119|I|GELua.P21B_PROP| {"sample":"callback-target-3s","collisionType":"None","variant":"skin","status":"Observed","name":"p21b_akagi_visibility_diagnostic","targets":["MI_Comn_car_A_00"],"renderEnabled":false,"shapeName":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_comn_carG_00_47539089_31c6f84c.dae","decalType":"None","materials":[{"name":"MI_Comn_car_A_00","mapTo":"MI_Comn_car_A_00","groundType":"","definitionFile":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/main.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}],"skin":"MI_Comn_car_A_00=p21b_akagi_MI_Comn_car_A_00"}
+ 60.02123|I|GELua.P21B_DEFINITION| {"sample":"callback-target-3s","name":"MI_Comn_car_A_00","mapTo":"MI_Comn_car_A_00","variant":"skin","groundType":"","definitionFile":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/main.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}
+ 60.02146|I|GELua.P21B_DEFINITION| {"sample":"callback-target-3s","name":"p21b_akina_MI_Comn_car_A_00","mapTo":"p21b_akina_MI_Comn_car_A_00","variant":"skin","groundType":"","definitionFile":"/levels/japan_p21b_material/art/010_akina.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.png","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_o.data.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_o.data.png","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}
+ 60.02164|I|GELua.P21B_DEFINITION| {"sample":"callback-target-3s","name":"p21b_akagi_MI_Comn_car_A_00","mapTo":"p21b_akagi_MI_Comn_car_A_00","variant":"skin","groundType":"","definitionFile":"/levels/japan_p21b_material/art/020_akagi.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.png","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}
+ 61.22012|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 2
+ 61.25283|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.58062, 0.22187, 0.39444
+ 61.25298|I|GELua.ui_apps_minimap_minimap.| Canvas Pos and size valid again: 320, 168, 1280, 720
+ 61.25300|I|GELua.ui_apps_minimap_minimap.| Window Pos and size: 320, 536.046875, 359.953125, 351.953125
+ 82.99423|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-07_23-25-47.png'!
+ 94.69590|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-07_23-25-59.png'!
+ 98.71991|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-07_23-26-03.png'!
+105.23753|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-07_23-26-09.png'!
+120.31961|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-07_23-26-24.png'!
+126.70726|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-07_23-26-31.png'!
+130.48847|W|d3d12| swap chain init: hwnd client extent 562x158 differs from target extent 1280x720, using client extent
+130.48849|D|d3d12| GFXd3d12WindowTarget::init begin: size=562x158 vsync=false usesSwapChain=true
+130.49019|D|d3d12| GFXd3d12WindowTarget::init done
+130.50894|I|GELua.editor_main.editor| Initializing editor modules...
+130.58642|D|GELua.editor_api_gui.gui| initialize
+130.64504|D|GELua.editor_main.editor| Loading editor state...
+130.64522|I|GELua.editor_main.editor| Unloading 0 editor extensions...
+131.23241|I|GELua.editor_main.editor| Loading editor extensions...
+131.43496|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_assemblySpline: 181.53 ms
+131.80542|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_dynamicDecalsTool: 179.45 ms
+131.94286|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_ezObjectSelect: 134.94 ms
+132.08801|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_heroRoadEditor: 122.64 ms
+132.20907|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_masterSpline: 94.55 ms
+132.53704|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_rallyEditor: 252.29 ms
+132.54418|D|GELua.editor_dataBlockEditor.editor_dataBlockEditor| initialized
+132.54419|D|GELua.editor_decalEditor.editor_decalEditor| initialized
+132.54584|D|GELua.editor_levelValidator.editor_levelValidator| initialized
+132.54585|D|GELua.editor_meshRoadEditor.editor_meshRoadEditor| initialized
+132.54586|D|GELua.editor_particleEditor.editor_particleEditor| initialized
+132.68897|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_roadArchitect: 95.72 ms
+132.69378|D|GELua.editor_riverEditor.editor_riverEditor| initialized
+132.69379|D|GELua.editor_roadEditor.editor_roadEditor| initialized
+132.74889|D|GELua.editor_sceneTree.editor_scene_tree| initialized
+132.74892|I|GELua.print| editor_vehicleDetailViewer loaded
+132.74928|I|GELua.editor_main.editor| Done.
+132.75028|W|GELua.editor_main.editor| Deprecated preferences file format, using default values.
+132.75111|D|GELua.editor_main.editor| Initializing editor extensions...
+132.75450|E|GELua.editor_terrainEditor.| No TerrainBlock object present
+132.80427|I|GELua.editor_biomeTool.| There's no Forest object.
+132.80499|I|GELua.editor_rallyEditor.| onEditorInitialized begin: clearing stale window refs windowCount=0 currentWindow=nil
+132.98595|I|GELua.editor_prefabInstanceEditor.prefabInstance| onEditorInitialized called....
+133.00317|I|GELua.editor_iesEditor.| Initialized
+133.00388|I|GELua.editor_forestEditor.| There's no Forest object.
+133.00444|W|GELua.editor_forestEditor.| There's no forest brushes file.
+133.00445|W|GELua.editor_forestEditor.| There's no ForestBrushGroup object.
+133.19261|I|GELua.editor_main.editor| Loading current windows state...
+133.19274|W|GELua.editor_main.editor| Editor windows state file 'settings/editor/windowsState.json' format version mismatch. Expected: 2 File: nil, will upgrade.
+133.19275|I|GELua.editor_main.editor| Loading settings/editor/layouts/Default/windowsState.json
+133.19792|I|GELua.editor_main.editor| Loading default imgui ini...
+133.19851|I|GELua.editor_main.editor| Activating editor...
+133.20025|D|GELua.util_richPresence.Rich Presence| Using World Editor on Japan P21b Material
+133.53603|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+146.81184|I|GELua.editor_main.editor| Loading all vehicles materials...
+146.86940|W|engine::MaterialManager::mapMaterial| Warning, duplicate material. Overwriting. Old: /vehicles/autobello/main.materials.json / autobello_lightglass_on / mapTo = autobello_lightglass_on vs new: /vehicles/autobello/main.materials.json / autobello_lightglass_on / mapTo = autobello_lightglass_on
+146.86941|W|engine::SimNameDictionary::insert| Warning! You have a duplicate datablock name of autobello_lightglass_on. This can cause problems. You should rename one of them. ID (this object) 20393 and 20391 are conflicting.
+147.01481|I|GELua.editor_main.editor| Gathering tags from materials...
+163.67576|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+172.09533|E|Crashreport| *** A crash has happened in C++ code on main thread "===>>> BeamNGMain <<<===". To fix it, please provide a programmer with the crash report (ZIP file when available, or DMP file otherwise).
+172.09536|E|Crashreport| *** If the previous log lines are timestamped milliseconds away from this line, they might be related to the crash. Otherwise, the logs are likely unrelated.
+172.09536|E|PlayerActionLog| Last 7 player actions (oldest first, consecutive repeats merged):
+172.09537|E|PlayerActionLog|  -     3.117s (    1x) apply video mode \\.\DISPLAY1, Window, 1280 x 720 165 Hz
+172.09538|E|PlayerActionLog|  -     3.192s (    1x) change setting folderCleanupRequested
+172.09538|E|PlayerActionLog|  -    47.912s (    1x) load level /levels/japan_p21b_material/main.level.json
+172.09539|E|PlayerActionLog|  -    48.005s (    1x) spawn vehicle 'pickup' config 'vehicles/pickup/d15_4wd_A.pc'
+172.09539|E|PlayerActionLog|  -    49.156s (    1x) change setting cameraConfig
+172.09540|E|PlayerActionLog|  -    82.968s (    6x) take screenshot
+172.09541|E|PlayerActionLog|  -   133.205s (    1x) change setting BeamNGWaypointDrawDebug
+188.95605|E|Crashreport| *** For context, this is the current GELUA callstack (which may or may NOT have called the buggy C++ code):
+188.96624|E|GELua.main_static_crashrpt| 
+=============== Stack Traceback >> START >>
+(1) main chunk of line at line 1
+(2) method C function 'renderWorld'
+(3) Lua upvalue 'materialPreview' at file 'lua/ge/extensions/editor/materialEditor.lua:2945'
+  previewSize = nil
+(4) Lua upvalue 'drawGui' at file 'lua/ge/extensions/editor/materialEditor.lua:2975'
+(5) Lua local 'func' at file 'lua/ge/extensions/editor/materialEditor.lua:3697'
+(6) Lua field 'hook' at line 846 of chunk 'lua/common/extensions.lua'
+  funcName = string[11]: "onEditorGui"
+  funcList = table: 0x01f080d6ef68  {1:function: 0x01eff5a62060, 2:function: 0x01f082ae9948, 3:function: 0x01f0833c64a8, 4:function: 0x01ef9eb470d0, 5:function: 0x01efaac52018, 6:function: 0x01f080bb41e8, 7:function: 0x01f0d4f85c60, 8:function: 0x01f082818658, 9:function: 0x01efb1588720, 10:function: 0x01f080388280, 11:function: 0x01f0eca73068, 12:function: 0x01f0eca64cf8, 13:function: 0x01f0da63c8e8, 14:function: 0x01f0da5eb528, 15:function: 0x01f0da5bd068, 16:function: 0x01f0da5b7cd8, 17:function: 0x01f0d91a4ee0, 18:function: 0x01f0da5a7d30, 19:function: 0x01f0da5356d0, 20:function: 0x01f0da4ae910, 21:function: 0x01f0da494508, 22:function: 0x01f0da47bbf0, 23:function: 0x01f0da46a718, 24:function: 0x01f0823aaff8, 25:function: 0x01f0da3da958 (more...)}
+  (for generator) = C function: builtin#6
+  (for state) = table: 0x01f080d6ef68  {1:function: 0x01eff5a62060, 2:function: 0x01f082ae9948, 3:function: 0x01f0833c64a8, 4:function: 0x01ef9eb470d0, 5:function: 0x01efaac52018, 6:function: 0x01f080bb41e8, 7:function: 0x01f0d4f85c60, 8:function: 0x01f082818658, 9:function: 0x01efb1588720, 10:function: 0x01f080388280, 11:function: 0x01f0eca73068, 12:function: 0x01f0eca64cf8, 13:function: 0x01f0da63c8e8, 14:function: 0x01f0da5eb528, 15:function: 0x01f0da5bd068, 16:function: 0x01f0da5b7cd8, 17:function: 0x01f0d91a4ee0, 18:function: 0x01f0da5a7d30, 19:function: 0x01f0da5356d0, 20:function: 0x01f0da4ae910, 21:function: 0x01f0da494508, 22:function: 0x01f0da47bbf0, 23:function: 0x01f0da46a718, 24:function: 0x01f0823aaff8, 25:function: 0x01f0da3da958 (more...)}
+  (for control) = number: 59
+  _ = number: 59
+  func = Lua function 'onEditorGui' (defined at line 3552 of chunk @lua/ge/extensions/editor/materialEditor.lua)
+(7) Lua field 'presentGui' at line 506 of chunk 'lua/ge/extensions/editor/api/gui.lua'
+  dtReal = number: 0.00491718
+  dtSim = number: 0.0045
+  dtRaw = number: 0.0047376
+  io = userdata: (...)
+(8) Lua local 'func' at line 29 of chunk 'lua/ge/extensions/editor/mainUpdate.lua'
+  dtReal = number: 0.00491718
+  dtSim = number: 0.0045
+  dtRaw = number: 0.0047376
+(9) Lua field 'hook' at line 846 of chunk 'lua/common/extensions.lua'
+  funcName = string[8]: "onUpdate"
+  funcList = table: 0x01f0821d35b8  {1:function: 0x01eff6252d98, 2:function: 0x01eff642c660, 3:function: 0x01eff5adca60, 4:function: 0x01efaab275c8, 5:function: 0x01eff58c9ae0, 6:function: 0x01f080fc0bc8, 7:function: 0x01eff5f83c18, 8:function: 0x01eff5ff75b0, 9:function: 0x01efa74e8768, 10:function: 0x01efa6e9cd58, 11:function: 0x01efaad9e8f8, 12:function: 0x01efaa29e0d0, 13:function: 0x01eff59c5930, 14:function: 0x01eff6240e60, 15:function: 0x01eff58ca9b0, 16:function: 0x01eff5f37c30, 17:function: 0x01eff5518cb0, 18:function: 0x01eff5f36530, 19:function: 0x01eff6194de8, 20:function: 0x01eff5f6d020, 21:function: 0x01efaad791e0, 22:function: 0x01efaa8e88d8, 23:function: 0x01efaa8eec90, 24:function: 0x01eff5d358a8, 25:function: 0x01eff5bb6330 (more...)}
+  (for generator) = C function: builtin#6
+  (for state) = table: 0x01f0821d35b8  {1:function: 0x01eff6252d98, 2:function: 0x01eff642c660, 3:function: 0x01eff5adca60, 4:function: 0x01efaab275c8, 5:function: 0x01eff58c9ae0, 6:function: 0x01f080fc0bc8, 7:function: 0x01eff5f83c18, 8:function: 0x01eff5ff75b0, 9:function: 0x01efa74e8768, 10:function: 0x01efa6e9cd58, 11:function: 0x01efaad9e8f8, 12:function: 0x01efaa29e0d0, 13:function: 0x01eff59c5930, 14:function: 0x01eff6240e60, 15:function: 0x01eff58ca9b0, 16:function: 0x01eff5f37c30, 17:function: 0x01eff5518cb0, 18:function: 0x01eff5f36530, 19:function: 0x01eff6194de8, 20:function: 0x01eff5f6d020, 21:function: 0x01efaad791e0, 22:function: 0x01efaa8e88d8, 23:function: 0x01efaa8eec90, 24:function: 0x01eff5d358a8, 25:function: 0x01eff5bb6330 (more...)}
+  (for control) = number: 40
+  _ = number: 40
+  func = Lua function '?' (defined at line 13 of chunk lua/ge/extensions/editor/mainUpdate.lua)
+(10) Lua function 'update' at file '/lua/ge/main.lua:1006' (best guess)
+  dtReal = number: 0.00491718
+  dtSim = number: 0.0045
+  dtRaw = number: 0.0047376
+--------------- << END <<
+

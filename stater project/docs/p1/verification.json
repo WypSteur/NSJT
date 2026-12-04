@@ -1,0 +1,73 @@
+{
+  "status": "Verified by test",
+  "all_checks_passed": true,
+  "checks": {
+    "pilot_geometry_catalog.json_repeat_exit_zero": true,
+    "pilot_geometry_catalog.json_repeat_exact_json_equal": true,
+    "dependencies.json_repeat_exit_zero": true,
+    "dependencies.json_repeat_exact_json_equal": true,
+    "unit_tests_pass": true,
+    "catalog_geometry_dependency_integrity": true,
+    "pilot_coverage_exact": true,
+    "complete_source_triangle_counts": true,
+    "known_polygon_limitation_explicit": true,
+    "all_dae_unit_metre_zup": true,
+    "road_and_collision_node_chains_identity": true,
+    "nonidentity_effect_nodes_preserved": true,
+    "forest_transform_counts_and_resolution": true,
+    "four_geometry_supported_candidates": true,
+    "pilot_all_member_crc_pass": true,
+    "catalog_member_and_dependency_candidates_exist": true,
+    "endpoint_barycentric_reconstruction_from_sources": true,
+    "all_13_source_zip_bytes_sizes_times_unchanged": true,
+    "catalog_source_hashes_match_manifests": true,
+    "local_git_has_no_remote": true,
+    "git_ignores_sources_extracted_assets_cache_binary_install_paths": true,
+    "no_tracked_raw_asset_files": true
+  },
+  "catalog_errors": [],
+  "source_triangle_reconstruction_residual_m": [
+    0.0,
+    1.1368683772161603e-13,
+    0.0,
+    2.2247786310271853e-16
+  ],
+  "pilot_full_crc_results": {
+    "gameproject_akina_day_dry": null,
+    "gameproject_akagi": null
+  },
+  "commands": [
+    {
+      "command": [
+        "python",
+        "tools/p1_investigate.py",
+        "..\\Initial D The Arcade Map Ports",
+        "--output",
+        "reports\\p1",
+        "--no-previews"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python",
+        "tools/p1_dependencies.py",
+        "..\\Initial D The Arcade Map Ports",
+        "--output",
+        "reports\\p1\\dependencies.json"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "test_command": "python -m unittest discover -s tests -v",
+  "test_exit_code": 0,
+  "test_stdout": "",
+  "test_stderr": "test_classification (test_audit_map_archives.AuditTests.test_classification) ... ok\ntest_inventory_conflicts_and_no_extraction (test_audit_map_archives.AuditTests.test_inventory_conflicts_and_no_extraction) ... ok\ntest_suspicious_path (test_audit_map_archives.AuditTests.test_suspicious_path) ... ok\ntest_documented_terrain_arrays_and_truncation (test_p1_context.ContextTests.test_documented_terrain_arrays_and_truncation) ... ok\ntest_forest_scalar_scale_yaw_and_position (test_p1_context.ContextTests.test_forest_scalar_scale_yaw_and_position) ... ok\ntest_broken_measured_endpoint_reference_rejected (test_p1_contract.CatalogContractTests.test_broken_measured_endpoint_reference_rejected) ... ok\ntest_duplicate_identity_and_engine_claim_rejected (test_p1_contract.CatalogContractTests.test_duplicate_identity_and_engine_claim_rejected) ... ok\ntest_identity_and_hash_consistency (test_p1_contract.CatalogContractTests.test_identity_and_hash_consistency) ... ok\ntest_archive_relationships_determinism_and_no_extraction (test_p1_dependencies.DependencyTests.test_archive_relationships_determinism_and_no_extraction) ... ok\ntest_dae_binding_and_internal_reference_validation (test_p1_dependencies.DependencyTests.test_dae_binding_and_internal_reference_validation) ... ok\ntest_jsonl_and_existing_comment_dialect (test_p1_dependencies.DependencyTests.test_jsonl_and_existing_comment_dialect) ... ok\ntest_material_conflicts_separate_paths_definition_and_payload (test_p1_dependencies.DependencyTests.test_material_conflicts_separate_paths_definition_and_payload) ... ok\ntest_path_resolution_keeps_runtime_uncertainty (test_p1_dependencies.DependencyTests.test_path_resolution_keeps_runtime_uncertainty) ... ok\ntest_stage_root_normalization_does_not_hide_other_differences (test_p1_dependencies.DependencyTests.test_stage_root_normalization_does_not_hide_other_differences) ... ok\ntest_ai_without_geometry_never_fabricates_endpoint (test_p1_endpoints.EndpointTests.test_ai_without_geometry_never_fabricates_endpoint) ... ok\ntest_barycentric_rejects_outside_and_degenerate (test_p1_endpoints.EndpointTests.test_barycentric_rejects_outside_and_degenerate) ... ok\ntest_boundary_probe_reports_mesh_edge_without_clearance_claim (test_p1_endpoints.EndpointTests.test_boundary_probe_reports_mesh_edge_without_clearance_claim) ... ok\ntest_cross_section_does_not_bridge_separate_decks (test_p1_endpoints.EndpointTests.test_cross_section_does_not_bridge_separate_decks) ... ok\ntest_interleaved_nearby_decks_preserve_full_lower_span (test_p1_endpoints.EndpointTests.test_interleaved_nearby_decks_preserve_full_lower_span) ... ok\ntest_invalid_vectors_and_candidate_rejected (test_p1_endpoints.EndpointTests.test_invalid_vectors_and_candidate_rejected) ... ok\ntest_measured_grade_bank_width_and_direction (test_p1_endpoints.EndpointTests.test_measured_grade_bank_width_and_direction) ... ok\ntest_accessor_stride_offset_interleaved_indices_and_bindings (test_p1_geometry.GeometryTests.test_accessor_stride_offset_interleaved_indices_and_bindings) ... ok\ntest_invalid_position_and_other_attribute_reference_reported (test_p1_geometry.GeometryTests.test_invalid_position_and_other_attribute_reference_reported) ... ok\ntest_matrix_text_parent_hierarchy_and_transform_order (test_p1_geometry.GeometryTests.test_matrix_text_parent_hierarchy_and_transform_order) ... ok\ntest_polylist_and_lines (test_p1_geometry.GeometryTests.test_polylist_and_lines) ... ok\ntest_reflection_and_affine_roundtrip (test_p1_geometry.GeometryTests.test_reflection_and_affine_roundtrip) ... ok\ntest_scene_jsonl_source_references_no_extraction (test_p1_geometry.GeometryTests.test_scene_jsonl_source_references_no_extraction) ... ok\ntest_scene_rotation_scale_translation_and_transpose_alternative (test_p1_geometry.GeometryTests.test_scene_rotation_scale_translation_and_transpose_alternative) ... ok\ntest_unsupported_and_missing_geometry_do_not_silently_pass (test_p1_geometry.GeometryTests.test_unsupported_and_missing_geometry_do_not_silently_pass) ... ok\ntest_warped_polygon_preserves_references_without_guessing_tessellation (test_p1_geometry.GeometryTests.test_warped_polygon_preserves_references_without_guessing_tessellation) ... ok\n\n----------------------------------------------------------------------\nRan 30 tests in 1.265s\n\nOK\n",
+  "python_version": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]",
+  "in_game_verified": false,
+  "limitations": [
+    "CRC and SHA do not establish upstream authenticity or asset rights",
+    "No compatibility, contact, performance or artistic acceptance established"
+  ],
+  "snapshot_note": "Portable documentation copy: executable paths replaced with python; original local evidence remains under reports/p1."
+}

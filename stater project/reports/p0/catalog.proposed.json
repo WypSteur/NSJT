@@ -1,0 +1,2132 @@
+{
+  "schema_version": "p0-draft-1",
+  "status": "Proposed",
+  "scope": "Observed source records; four pilot asset candidates only; no measured endpoints",
+  "sources": [
+    {
+      "source_id": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "archive_name": "gameproject_akagi.zip",
+      "local_path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_akagi.zip",
+      "archive_size_bytes": 253634036,
+      "archive_sha256": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "level_root": "levels/gameproject_akagi/",
+      "source_url": null,
+      "declared_version": null,
+      "declared_authors": {
+        "status": "Observed",
+        "value": "Car_Killer, SEGA",
+        "evidence_refs": [
+          {
+            "report": "text_metadata.json",
+            "archive": "gameproject_akagi.zip",
+            "member": "levels/gameproject_akagi/info.json"
+          }
+        ],
+        "method": "Read info.json",
+        "uncertainty": null
+      },
+      "rights": {
+        "private_local_use": "unknown",
+        "modification": "unknown",
+        "redistribution": "unknown",
+        "handling": "restricted-local-only",
+        "holders": null,
+        "permission_evidence": null,
+        "conditions": null,
+        "credits": null
+      },
+      "integrity_evidence_refs": [
+        "archive_integrity_before.json",
+        "archive_integrity_after.json"
+      ]
+    },
+    {
+      "source_id": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "archive_name": "gameproject_akina_day_dry.zip",
+      "local_path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_akina_day_dry.zip",
+      "archive_size_bytes": 300953102,
+      "archive_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "level_root": "levels/gameproject_akina_day_dry/",
+      "source_url": null,
+      "declared_version": null,
+      "declared_authors": {
+        "status": "Observed",
+        "value": "Car_Killer, SEGA",
+        "evidence_refs": [
+          {
+            "report": "text_metadata.json",
+            "archive": "gameproject_akina_day_dry.zip",
+            "member": "levels/gameproject_akina_day_dry/info.json"
+          }
+        ],
+        "method": "Read info.json",
+        "uncertainty": null
+      },
+      "rights": {
+        "private_local_use": "unknown",
+        "modification": "unknown",
+        "redistribution": "unknown",
+        "handling": "restricted-local-only",
+        "holders": null,
+        "permission_evidence": null,
+        "conditions": null,
+        "credits": null
+      },
+      "integrity_evidence_refs": [
+        "archive_integrity_before.json",
+        "archive_integrity_after.json"
+      ]
+    },
+    {
+      "source_id": "f5d0df730d88bbbf52d8da0682ceca317bbc4ef5df2d594953eb3f4935ed6c50",
+      "archive_name": "gameproject_akinako_day_dry.zip",
+      "local_path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_akinako_day_dry.zip",
+      "archive_size_bytes": 133249644,
+      "archive_sha256": "f5d0df730d88bbbf52d8da0682ceca317bbc4ef5df2d594953eb3f4935ed6c50",
+      "level_root": "levels/gameproject_akinako_day_dry/",
+      "source_url": null,
+      "declared_version": null,
+      "declared_authors": {
+        "status": "Observed",
+        "value": "Car_Killer, SEGA",
+        "evidence_refs": [
+          {
+            "report": "text_metadata.json",
+            "archive": "gameproject_akinako_day_dry.zip",
+            "member": "levels/gameproject_akinako_day_dry/info.json"
+          }
+        ],
+        "method": "Read info.json",
+        "uncertainty": null
+      },
+      "rights": {
+        "private_local_use": "unknown",
+        "modification": "unknown",
+        "redistribution": "unknown",
+        "handling": "restricted-local-only",
+        "holders": null,
+        "permission_evidence": null,
+        "conditions": null,
+        "credits": null
+      },
+      "integrity_evidence_refs": [
+        "archive_integrity_before.json",
+        "archive_integrity_after.json"
+      ]
+    },
+    {
+      "source_id": "0851148dc54e56947d99e8ccb4fbed6ac44717486eb95a0979e93c94e58df26c",
+      "archive_name": "gameproject_hakone_day_dry.zip",
+      "local_path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_hakone_day_dry.zip",
+      "archive_size_bytes": 296055914,
+      "archive_sha256": "0851148dc54e56947d99e8ccb4fbed6ac44717486eb95a0979e93c94e58df26c",
+      "level_root": "levels/gameproject_hakone_day_dry/",
+      "source_url": null,
+      "declared_version": null,
+      "declared_authors": {
+        "status": "Observed",
+        "value": "Car_Killer, SEGA",
+        "evidence_refs": [
+          {
+            "report": "text_metadata.json",
+            "archive": "gameproject_hakone_day_dry.zip",
+            "member": "levels/gameproject_hakone_day_dry/info.json"
+          }
+        ],
+        "method": "Read info.json",
+        "uncertainty": null
+      },
+      "rights": {
+        "private_local_use": "unknown",
+        "modification": "unknown",
+        "redistribution": "unknown",
+        "handling": "restricted-local-only",
+        "holders": null,
+        "permission_evidence": null,
+        "conditions": null,
+        "credits": null
+      },
+      "integrity_evidence_refs": [
+        "archive_integrity_before.json",
+        "archive_integrity_after.json"
+      ]
+    },
+    {
+      "source_id": "53b668925f24831d312813477dc110c9b885bd6801f434f1777b9d9f632110c6",
+      "archive_name": "gameproject_happo_day_dry.zip",
+      "local_path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_happo_day_dry.zip",
+      "archive_size_bytes": 229948726,
+      "archive_sha256": "53b668925f24831d312813477dc110c9b885bd6801f434f1777b9d9f632110c6",
+      "level_root": "levels/gameproject_happo_day_dry/",
+      "source_url": null,
+      "declared_version": null,
+      "declared_authors": {
+        "status": "Observed",
+        "value": "Car_Killer, SEGA",
+        "evidence_refs": [
+          {
+            "report": "text_metadata.json",
+            "archive": "gameproject_happo_day_dry.zip",
+            "member": "levels/gameproject_happo_day_dry/info.json"
+          }
+        ],
+        "method": "Read info.json",
+        "uncertainty": null
+      },
+      "rights": {
+        "private_local_use": "unknown",
+        "modification": "unknown",
+        "redistribution": "unknown",
+        "handling": "restricted-local-only",
+        "holders": null,
+        "permission_evidence": null,
+        "conditions": null,
+        "credits": null
+      },
+      "integrity_evidence_refs": [
+        "archive_integrity_before.json",
+        "archive_integrity_after.json"
+      ]
+    },
+    {
+      "source_id": "4982da193f124c448bc68a28673b8fc52bb986f85b30680d26c8a11b8bf9d6d5",
+      "archive_name": "gameproject_iroha_day_dry.zip",
+      "local_path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_iroha_day_dry.zip",
+      "archive_size_bytes": 299577635,
+      "archive_sha256": "4982da193f124c448bc68a28673b8fc52bb986f85b30680d26c8a11b8bf9d6d5",
+      "level_root": "levels/gameproject_iroha_day_dry/",
+      "source_url": null,
+      "declared_version": null,
+      "declared_authors": {
+        "status": "Observed",
+        "value": "Car_Killer, SEGA",
+        "evidence_refs": [
+          {
+            "report": "text_metadata.json",
+            "archive": "gameproject_iroha_day_dry.zip",
+            "member": "levels/gameproject_iroha_day_dry/info.json"
+          }
+        ],
+        "method": "Read info.json",
+        "uncertainty": null
+      },
+      "rights": {
+        "private_local_use": "unknown",
+        "modification": "unknown",
+        "redistribution": "unknown",
+        "handling": "restricted-local-only",
+        "holders": null,
+        "permission_evidence": null,
+        "conditions": null,
+        "credits": null
+      },
+      "integrity_evidence_refs": [
+        "archive_integrity_before.json",
+        "archive_integrity_after.json"
+      ]
+    },
+    {
+      "source_id": "7e82baa5a1b6da7c2b628f0fd4d2ea5025c589c55b8fbcad76a124dbd5ec51dc",
+      "archive_name": "gameproject_momiji_day_dry.zip",
+      "local_path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_momiji_day_dry.zip",
+      "archive_size_bytes": 254162811,
+      "archive_sha256": "7e82baa5a1b6da7c2b628f0fd4d2ea5025c589c55b8fbcad76a124dbd5ec51dc",
+      "level_root": "levels/gameproject_momiji_day_dry/",
+      "source_url": null,
+      "declared_version": null,
+      "declared_authors": {
+        "status": "Observed",
+        "value": "Car_Killer, SEGA",
+        "evidence_refs": [
+          {
+            "report": "text_metadata.json",
+            "archive": "gameproject_momiji_day_dry.zip",
+            "member": "levels/gameproject_momiji_day_dry/info.json"
+          }
+        ],
+        "method": "Read info.json",
+        "uncertainty": null
+      },
+      "rights": {
+        "private_local_use": "unknown",
+        "modification": "unknown",
+        "redistribution": "unknown",
+        "handling": "restricted-local-only",
+        "holders": null,
+        "permission_evidence": null,
+        "conditions": null,
+        "credits": null
+      },
+      "integrity_evidence_refs": [
+        "archive_integrity_before.json",
+        "archive_integrity_after.json"
+      ]
+    },
+    {
+      "source_id": "be795203966ebdc2507e7dce2825c707d2b7a63bae7893e39417878997a7a992",
+      "archive_name": "gameproject_myogi_day_dry.zip",
+      "local_path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_myogi_day_dry.zip",
+      "archive_size_bytes": 279655226,
+      "archive_sha256": "be795203966ebdc2507e7dce2825c707d2b7a63bae7893e39417878997a7a992",
+      "level_root": "levels/gameproject_myogi_day_dry/",
+      "source_url": null,
+      "declared_version": null,
+      "declared_authors": {
+        "status": "Observed",
+        "value": "Car_Killer, SEGA",
+        "evidence_refs": [
+          {
+            "report": "text_metadata.json",
+            "archive": "gameproject_myogi_day_dry.zip",
+            "member": "levels/gameproject_myogi_day_dry/info.json"
+          }
+        ],
+        "method": "Read info.json",
+        "uncertainty": null
+      },
+      "rights": {
+        "private_local_use": "unknown",
+        "modification": "unknown",
+        "redistribution": "unknown",
+        "handling": "restricted-local-only",
+        "holders": null,
+        "permission_evidence": null,
+        "conditions": null,
+        "credits": null
+      },
+      "integrity_evidence_refs": [
+        "archive_integrity_before.json",
+        "archive_integrity_after.json"
+      ]
+    },
+    {
+      "source_id": "b5886cdd8f06b7b66b8465e84335c7238de4291e23d66a8313814cb3e069cdc8",
+      "archive_name": "gameproject_odawara_day_dry.zip",
+      "local_path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_odawara_day_dry.zip",
+      "archive_size_bytes": 205283727,
+      "archive_sha256": "b5886cdd8f06b7b66b8465e84335c7238de4291e23d66a8313814cb3e069cdc8",
+      "level_root": "levels/gameproject_odawara_day_dry/",
+      "source_url": null,
+      "declared_version": null,
+      "declared_authors": {
+        "status": "Observed",
+        "value": "Car_Killer, SEGA",
+        "evidence_refs": [
+          {
+            "report": "text_metadata.json",
+            "archive": "gameproject_odawara_day_dry.zip",
+            "member": "levels/gameproject_odawara_day_dry/info.json"
+          }
+        ],
+        "method": "Read info.json",
+        "uncertainty": null
+      },
+      "rights": {
+        "private_local_use": "unknown",
+        "modification": "unknown",
+        "redistribution": "unknown",
+        "handling": "restricted-local-only",
+        "holders": null,
+        "permission_evidence": null,
+        "conditions": null,
+        "credits": null
+      },
+      "integrity_evidence_refs": [
+        "archive_integrity_before.json",
+        "archive_integrity_after.json"
+      ]
+    },
+    {
+      "source_id": "cd8d249d24108ae9325d4ae5903c7b2acaca60ab3da429bd9c2a0cd8730501a2",
+      "archive_name": "gameproject_sadamine_day_dry.zip",
+      "local_path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_sadamine_day_dry.zip",
+      "archive_size_bytes": 289774637,
+      "archive_sha256": "cd8d249d24108ae9325d4ae5903c7b2acaca60ab3da429bd9c2a0cd8730501a2",
+      "level_root": "levels/gameproject_sadamine_day_dry/",
+      "source_url": null,
+      "declared_version": null,
+      "declared_authors": {
+        "status": "Observed",
+        "value": "Car_Killer, SEGA",
+        "evidence_refs": [
+          {
+            "report": "text_metadata.json",
+            "archive": "gameproject_sadamine_day_dry.zip",
+            "member": "levels/gameproject_sadamine_day_dry/info.json"
+          }
+        ],
+        "method": "Read info.json",
+        "uncertainty": null
+      },
+      "rights": {
+        "private_local_use": "unknown",
+        "modification": "unknown",
+        "redistribution": "unknown",
+        "handling": "restricted-local-only",
+        "holders": null,
+        "permission_evidence": null,
+        "conditions": null,
+        "credits": null
+      },
+      "integrity_evidence_refs": [
+        "archive_integrity_before.json",
+        "archive_integrity_after.json"
+      ]
+    },
+    {
+      "source_id": "ee5fd86cbcd237ab59b9a025b6639f02767d508f6ce139b8d9ca6f3e22c01266",
+      "archive_name": "gameproject_tsuchisaka_day_dry.zip",
+      "local_path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_tsuchisaka_day_dry.zip",
+      "archive_size_bytes": 270297242,
+      "archive_sha256": "ee5fd86cbcd237ab59b9a025b6639f02767d508f6ce139b8d9ca6f3e22c01266",
+      "level_root": "levels/gameproject_tsuchisaka_day_dry/",
+      "source_url": null,
+      "declared_version": null,
+      "declared_authors": {
+        "status": "Observed",
+        "value": "Car_Killer, SEGA",
+        "evidence_refs": [
+          {
+            "report": "text_metadata.json",
+            "archive": "gameproject_tsuchisaka_day_dry.zip",
+            "member": "levels/gameproject_tsuchisaka_day_dry/info.json"
+          }
+        ],
+        "method": "Read info.json",
+        "uncertainty": null
+      },
+      "rights": {
+        "private_local_use": "unknown",
+        "modification": "unknown",
+        "redistribution": "unknown",
+        "handling": "restricted-local-only",
+        "holders": null,
+        "permission_evidence": null,
+        "conditions": null,
+        "credits": null
+      },
+      "integrity_evidence_refs": [
+        "archive_integrity_before.json",
+        "archive_integrity_after.json"
+      ]
+    },
+    {
+      "source_id": "1555e970bc99c269e6ddf860429ee8ec0c3d40fa8f3b1b2468eb28c947fbba6b",
+      "archive_name": "gameproject_usui_day_dry.zip",
+      "local_path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_usui_day_dry.zip",
+      "archive_size_bytes": 148098458,
+      "archive_sha256": "1555e970bc99c269e6ddf860429ee8ec0c3d40fa8f3b1b2468eb28c947fbba6b",
+      "level_root": "levels/gameproject_usui_day_dry/",
+      "source_url": null,
+      "declared_version": null,
+      "declared_authors": {
+        "status": "Observed",
+        "value": "Car_Killer, SEGA",
+        "evidence_refs": [
+          {
+            "report": "text_metadata.json",
+            "archive": "gameproject_usui_day_dry.zip",
+            "member": "levels/gameproject_usui_day_dry/info.json"
+          }
+        ],
+        "method": "Read info.json",
+        "uncertainty": null
+      },
+      "rights": {
+        "private_local_use": "unknown",
+        "modification": "unknown",
+        "redistribution": "unknown",
+        "handling": "restricted-local-only",
+        "holders": null,
+        "permission_evidence": null,
+        "conditions": null,
+        "credits": null
+      },
+      "integrity_evidence_refs": [
+        "archive_integrity_before.json",
+        "archive_integrity_after.json"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f:levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+      "source_id": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "member_path": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+      "virtual_path_key": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+      "format": "COLLADA 1.4.1 (sampled header)",
+      "kind": "mesh",
+      "size_bytes": 178478,
+      "zip_crc32": "ff40cd1b",
+      "member_sha256": null,
+      "role": {
+        "status": "Proposed",
+        "value": "road-candidate",
+        "evidence_refs": [
+          {
+            "report": "text_metadata.json",
+            "archive": "gameproject_akagi.zip",
+            "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae"
+          }
+        ],
+        "method": "Filename, header and independent scene inspection; no geometry/physics validation",
+        "uncertainty": null
+      },
+      "material_bindings": [],
+      "dependencies": [],
+      "scene_instances": [],
+      "rights_override": null,
+      "observations": [
+        {
+          "status": "Observed",
+          "value": {
+            "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          },
+          "evidence_refs": [
+            {
+              "report": "text_metadata.json",
+              "archive": "gameproject_akagi.zip",
+              "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae"
+            }
+          ],
+          "method": "Read first 8192 bytes of DAE",
+          "uncertainty": null
+        }
+      ],
+      "unknowns": [
+        "Full dependency/binding graph not cataloged",
+        "Drivable surface and collision behavior unverified",
+        "Per-asset origin/permissions unknown",
+        "Scene instances not cataloged; empty array is not absence of source instances"
+      ]
+    },
+    {
+      "asset_id": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f:levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/collision.dae",
+      "source_id": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "member_path": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/collision.dae",
+      "virtual_path_key": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/collision.dae",
+      "format": "COLLADA 1.4.1 (sampled header)",
+      "kind": "mesh",
+      "size_bytes": 2521440,
+      "zip_crc32": "cb425eaa",
+      "member_sha256": null,
+      "role": {
+        "status": "Proposed",
+        "value": "collision-candidate",
+        "evidence_refs": [
+          {
+            "report": "text_metadata.json",
+            "archive": "gameproject_akagi.zip",
+            "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/collision.dae"
+          }
+        ],
+        "method": "Filename, header and independent scene inspection; no geometry/physics validation",
+        "uncertainty": null
+      },
+      "material_bindings": [],
+      "dependencies": [],
+      "scene_instances": [],
+      "rights_override": null,
+      "observations": [
+        {
+          "status": "Observed",
+          "value": {
+            "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/collision.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          },
+          "evidence_refs": [
+            {
+              "report": "text_metadata.json",
+              "archive": "gameproject_akagi.zip",
+              "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/collision.dae"
+            }
+          ],
+          "method": "Read first 8192 bytes of DAE",
+          "uncertainty": null
+        }
+      ],
+      "unknowns": [
+        "Full dependency/binding graph not cataloged",
+        "Drivable surface and collision behavior unverified",
+        "Per-asset origin/permissions unknown",
+        "Scene instances not cataloged; empty array is not absence of source instances"
+      ]
+    },
+    {
+      "asset_id": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e:levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+      "source_id": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "member_path": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+      "virtual_path_key": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+      "format": "COLLADA 1.4.1 (sampled header)",
+      "kind": "mesh",
+      "size_bytes": 12914,
+      "zip_crc32": "a60a83db",
+      "member_sha256": null,
+      "role": {
+        "status": "Proposed",
+        "value": "road-candidate",
+        "evidence_refs": [
+          {
+            "report": "text_metadata.json",
+            "archive": "gameproject_akina_day_dry.zip",
+            "member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae"
+          }
+        ],
+        "method": "Filename, header and independent scene inspection; no geometry/physics validation",
+        "uncertainty": null
+      },
+      "material_bindings": [],
+      "dependencies": [],
+      "scene_instances": [],
+      "rights_override": null,
+      "observations": [
+        {
+          "status": "Observed",
+          "value": {
+            "member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          },
+          "evidence_refs": [
+            {
+              "report": "text_metadata.json",
+              "archive": "gameproject_akina_day_dry.zip",
+              "member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae"
+            }
+          ],
+          "method": "Read first 8192 bytes of DAE",
+          "uncertainty": null
+        }
+      ],
+      "unknowns": [
+        "Full dependency/binding graph not cataloged",
+        "Drivable surface and collision behavior unverified",
+        "Per-asset origin/permissions unknown",
+        "Scene instances not cataloged; empty array is not absence of source instances"
+      ]
+    },
+    {
+      "asset_id": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e:levels/gameproject_akina_day_dry/art/gameproject/shapes/collsision.dae",
+      "source_id": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "member_path": "levels/gameproject_akina_day_dry/art/gameproject/shapes/collsision.dae",
+      "virtual_path_key": "levels/gameproject_akina_day_dry/art/gameproject/shapes/collsision.dae",
+      "format": "COLLADA 1.4.1 (sampled header)",
+      "kind": "mesh",
+      "size_bytes": 2399287,
+      "zip_crc32": "4fa2e4fc",
+      "member_sha256": null,
+      "role": {
+        "status": "Proposed",
+        "value": "collision-candidate",
+        "evidence_refs": [
+          {
+            "report": "text_metadata.json",
+            "archive": "gameproject_akina_day_dry.zip",
+            "member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/collsision.dae"
+          }
+        ],
+        "method": "Filename, header and independent scene inspection; no geometry/physics validation",
+        "uncertainty": null
+      },
+      "material_bindings": [],
+      "dependencies": [],
+      "scene_instances": [],
+      "rights_override": null,
+      "observations": [
+        {
+          "status": "Observed",
+          "value": {
+            "member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/collsision.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          },
+          "evidence_refs": [
+            {
+              "report": "text_metadata.json",
+              "archive": "gameproject_akina_day_dry.zip",
+              "member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/collsision.dae"
+            }
+          ],
+          "method": "Read first 8192 bytes of DAE",
+          "uncertainty": null
+        }
+      ],
+      "unknowns": [
+        "Full dependency/binding graph not cataloged",
+        "Drivable surface and collision behavior unverified",
+        "Per-asset origin/permissions unknown",
+        "Scene instances not cataloged; empty array is not absence of source instances"
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "stage_id": "gameproject_akagi",
+      "display_name": "Mount Akagi, Japan",
+      "source_id": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "local_frame": {
+        "frame_id": "gameproject_akagi:unvalidated-source",
+        "units": null,
+        "up_axis": null,
+        "handedness": null,
+        "forward_axis": null,
+        "north_reference": null,
+        "source_to_frame": null,
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "authored_hints": [
+          {
+            "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          },
+          {
+            "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/collision.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          }
+        ]
+      },
+      "bounds": null,
+      "road_asset_ids": [
+        "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f:levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae"
+      ],
+      "collision_asset_ids": [
+        "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f:levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/collision.dae"
+      ],
+      "road_representation": {
+        "status": "Observed",
+        "value": {
+          "TSStatic_count": 1354,
+          "DecalRoad_count": 10,
+          "MeshRoad_count": 0
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read line-delimited scene JSON; does not identify road surface",
+        "uncertainty": null
+      },
+      "terrain_representation": {
+        "status": "Observed",
+        "value": {
+          "payloads": [
+            {
+              "member": "levels/gameproject_akagi/terrain.ter",
+              "size_bytes": 196625,
+              "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104",
+              "first_five_bytes_hex": "0900010000"
+            }
+          ],
+          "metadata": [
+            {
+              "member": "levels/gameproject_akagi/terrain.terrain.json",
+              "fields": {
+                "binaryFormat": "version(char), size(unsigned int), heightMap(heightMapSize * heightMapItemSize), layerMap(layerMapSize * layerMapItemSize), layerTextureMap(layerMapSize * layerMapItemSize), materialNames",
+                "datafile": "/levels/gameproject_akagi/terrain.ter",
+                "heightMapItemSize": 2,
+                "heightMapSize": 65536,
+                "heightmapImage": "/levels/gameproject_akagi/terrain.terrainheightmap.png",
+                "layerMapItemSize": 1,
+                "layerMapSize": 65536,
+                "materials": [
+                  "ASPHALT"
+                ],
+                "size": 256,
+                "version": 9
+              }
+            }
+          ]
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read bounded terrain payload hash and companion JSON; no height measurements",
+        "uncertainty": null
+      },
+      "collision_representation": {
+        "status": "Observed",
+        "value": {
+          "<absent>": 1,
+          "None": 1004,
+          "Visible Mesh Final": 349
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Count explicitly serialized TSStatic collisionType values; absent is not an engine default",
+        "uncertainty": null
+      },
+      "preservation_policy": {
+        "status": "Proposed",
+        "rigid_placement_only": true,
+        "scale_after_unit_validation": 1,
+        "preserve": [
+          "road_geometry",
+          "relative_scene_placement",
+          "collisions",
+          "ground_models",
+          "checkpoints"
+        ]
+      },
+      "placement": null,
+      "endpoints": [],
+      "observations": [],
+      "unknowns": [
+        "Validated coordinate frame and units",
+        "Which meshes supply road surfaces",
+        "Collision coverage and ground model behavior",
+        "Measured endpoints and bounds",
+        "Full material/dependency graph",
+        "License scope and upstream version"
+      ]
+    },
+    {
+      "stage_id": "gameproject_akina_day_dry",
+      "display_name": "Mount Akina, Japan",
+      "source_id": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "local_frame": {
+        "frame_id": "gameproject_akina_day_dry:unvalidated-source",
+        "units": null,
+        "up_axis": null,
+        "handedness": null,
+        "forward_axis": null,
+        "north_reference": null,
+        "source_to_frame": null,
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "authored_hints": [
+          {
+            "member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/collsision.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          }
+        ]
+      },
+      "bounds": null,
+      "road_asset_ids": [
+        "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e:levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae"
+      ],
+      "collision_asset_ids": [
+        "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e:levels/gameproject_akina_day_dry/art/gameproject/shapes/collsision.dae"
+      ],
+      "road_representation": {
+        "status": "Observed",
+        "value": {
+          "TSStatic_count": 1008,
+          "DecalRoad_count": 1,
+          "MeshRoad_count": 0
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read line-delimited scene JSON; does not identify road surface",
+        "uncertainty": null
+      },
+      "terrain_representation": {
+        "status": "Observed",
+        "value": {
+          "payloads": [
+            {
+              "member": "levels/gameproject_akina_day_dry/terrain.ter",
+              "size_bytes": 196625,
+              "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104",
+              "first_five_bytes_hex": "0900010000"
+            }
+          ],
+          "metadata": [
+            {
+              "member": "levels/gameproject_akina_day_dry/terrain.terrain.json",
+              "fields": {
+                "binaryFormat": "version(char), size(unsigned int), heightMap(heightMapSize * heightMapItemSize), layerMap(layerMapSize * layerMapItemSize), layerTextureMap(layerMapSize * layerMapItemSize), materialNames",
+                "datafile": "/levels/gameproject_akina_day_dry/terrain.ter",
+                "heightMapItemSize": 2,
+                "heightMapSize": 65536,
+                "heightmapImage": "/levels/gameproject_akina_day_dry/terrain.terrainheightmap.png",
+                "layerMapItemSize": 1,
+                "layerMapSize": 65536,
+                "materials": [
+                  "ASPHALT"
+                ],
+                "size": 256,
+                "version": 9
+              }
+            }
+          ]
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read bounded terrain payload hash and companion JSON; no height measurements",
+        "uncertainty": null
+      },
+      "collision_representation": {
+        "status": "Observed",
+        "value": {
+          "<absent>": 1,
+          "None": 657,
+          "Visible Mesh Final": 350
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Count explicitly serialized TSStatic collisionType values; absent is not an engine default",
+        "uncertainty": null
+      },
+      "preservation_policy": {
+        "status": "Proposed",
+        "rigid_placement_only": true,
+        "scale_after_unit_validation": 1,
+        "preserve": [
+          "road_geometry",
+          "relative_scene_placement",
+          "collisions",
+          "ground_models",
+          "checkpoints"
+        ]
+      },
+      "placement": null,
+      "endpoints": [],
+      "observations": [],
+      "unknowns": [
+        "Validated coordinate frame and units",
+        "Which meshes supply road surfaces",
+        "Collision coverage and ground model behavior",
+        "Measured endpoints and bounds",
+        "Full material/dependency graph",
+        "License scope and upstream version"
+      ]
+    },
+    {
+      "stage_id": "gameproject_akinako_day_dry",
+      "display_name": "Lake Akina, Japan",
+      "source_id": "f5d0df730d88bbbf52d8da0682ceca317bbc4ef5df2d594953eb3f4935ed6c50",
+      "local_frame": {
+        "frame_id": "gameproject_akinako_day_dry:unvalidated-source",
+        "units": null,
+        "up_axis": null,
+        "handedness": null,
+        "forward_axis": null,
+        "north_reference": null,
+        "source_to_frame": null,
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "authored_hints": [
+          {
+            "member": "levels/gameproject_akinako_day_dry/art/gameproject/shapes/sm_akinako_dry_road_00_76dffc47_7d14129f.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          },
+          {
+            "member": "levels/gameproject_akinako_day_dry/art/gameproject/shapes/collision.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          }
+        ]
+      },
+      "bounds": null,
+      "road_asset_ids": [],
+      "collision_asset_ids": [],
+      "road_representation": {
+        "status": "Observed",
+        "value": {
+          "TSStatic_count": 580,
+          "DecalRoad_count": 1,
+          "MeshRoad_count": 0
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read line-delimited scene JSON; does not identify road surface",
+        "uncertainty": null
+      },
+      "terrain_representation": {
+        "status": "Observed",
+        "value": {
+          "payloads": [
+            {
+              "member": "levels/gameproject_akinako_day_dry/terrain.ter",
+              "size_bytes": 196625,
+              "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104",
+              "first_five_bytes_hex": "0900010000"
+            }
+          ],
+          "metadata": [
+            {
+              "member": "levels/gameproject_akinako_day_dry/terrain.terrain.json",
+              "fields": {
+                "binaryFormat": "version(char), size(unsigned int), heightMap(heightMapSize * heightMapItemSize), layerMap(layerMapSize * layerMapItemSize), layerTextureMap(layerMapSize * layerMapItemSize), materialNames",
+                "datafile": "/levels/gameproject_akinako_day_dry/terrain.ter",
+                "heightMapItemSize": 2,
+                "heightMapSize": 65536,
+                "heightmapImage": "/levels/gameproject_akinako_day_dry/terrain.terrainheightmap.png",
+                "layerMapItemSize": 1,
+                "layerMapSize": 65536,
+                "materials": [
+                  "ASPHALT"
+                ],
+                "size": 256,
+                "version": 9
+              }
+            }
+          ]
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read bounded terrain payload hash and companion JSON; no height measurements",
+        "uncertainty": null
+      },
+      "collision_representation": {
+        "status": "Observed",
+        "value": {
+          "None": 440,
+          "Visible Mesh Final": 140
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Count explicitly serialized TSStatic collisionType values; absent is not an engine default",
+        "uncertainty": null
+      },
+      "preservation_policy": {
+        "status": "Proposed",
+        "rigid_placement_only": true,
+        "scale_after_unit_validation": 1,
+        "preserve": [
+          "road_geometry",
+          "relative_scene_placement",
+          "collisions",
+          "ground_models",
+          "checkpoints"
+        ]
+      },
+      "placement": null,
+      "endpoints": [],
+      "observations": [],
+      "unknowns": [
+        "Validated coordinate frame and units",
+        "Which meshes supply road surfaces",
+        "Collision coverage and ground model behavior",
+        "Measured endpoints and bounds",
+        "Full material/dependency graph",
+        "License scope and upstream version"
+      ]
+    },
+    {
+      "stage_id": "gameproject_hakone_day_dry",
+      "display_name": "Turnpike Hakone, Japan",
+      "source_id": "0851148dc54e56947d99e8ccb4fbed6ac44717486eb95a0979e93c94e58df26c",
+      "local_frame": {
+        "frame_id": "gameproject_hakone_day_dry:unvalidated-source",
+        "units": null,
+        "up_axis": null,
+        "handedness": null,
+        "forward_axis": null,
+        "north_reference": null,
+        "source_to_frame": null,
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "authored_hints": [
+          {
+            "member": "levels/gameproject_hakone_day_dry/art/gameproject/shapes/road_01_0ee0a6ee_6b86efbe.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          },
+          {
+            "member": "levels/gameproject_hakone_day_dry/art/gameproject/shapes/collision.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          }
+        ]
+      },
+      "bounds": null,
+      "road_asset_ids": [],
+      "collision_asset_ids": [],
+      "road_representation": {
+        "status": "Observed",
+        "value": {
+          "TSStatic_count": 1135,
+          "DecalRoad_count": 1,
+          "MeshRoad_count": 0
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read line-delimited scene JSON; does not identify road surface",
+        "uncertainty": null
+      },
+      "terrain_representation": {
+        "status": "Observed",
+        "value": {
+          "payloads": [
+            {
+              "member": "levels/gameproject_hakone_day_dry/terrain.ter",
+              "size_bytes": 196625,
+              "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104",
+              "first_five_bytes_hex": "0900010000"
+            }
+          ],
+          "metadata": [
+            {
+              "member": "levels/gameproject_hakone_day_dry/terrain.terrain.json",
+              "fields": {
+                "binaryFormat": "version(char), size(unsigned int), heightMap(heightMapSize * heightMapItemSize), layerMap(layerMapSize * layerMapItemSize), layerTextureMap(layerMapSize * layerMapItemSize), materialNames",
+                "datafile": "/levels/gameproject_hakone_day_dry/terrain.ter",
+                "heightMapItemSize": 2,
+                "heightMapSize": 65536,
+                "heightmapImage": "/levels/gameproject_hakone_day_dry/terrain.terrainheightmap.png",
+                "layerMapItemSize": 1,
+                "layerMapSize": 65536,
+                "materials": [
+                  "ASPHALT"
+                ],
+                "size": 256,
+                "version": 9
+              }
+            }
+          ]
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read bounded terrain payload hash and companion JSON; no height measurements",
+        "uncertainty": null
+      },
+      "collision_representation": {
+        "status": "Observed",
+        "value": {
+          "<absent>": 1,
+          "None": 647,
+          "Visible Mesh Final": 487
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Count explicitly serialized TSStatic collisionType values; absent is not an engine default",
+        "uncertainty": null
+      },
+      "preservation_policy": {
+        "status": "Proposed",
+        "rigid_placement_only": true,
+        "scale_after_unit_validation": 1,
+        "preserve": [
+          "road_geometry",
+          "relative_scene_placement",
+          "collisions",
+          "ground_models",
+          "checkpoints"
+        ]
+      },
+      "placement": null,
+      "endpoints": [],
+      "observations": [],
+      "unknowns": [
+        "Validated coordinate frame and units",
+        "Which meshes supply road surfaces",
+        "Collision coverage and ground model behavior",
+        "Measured endpoints and bounds",
+        "Full material/dependency graph",
+        "License scope and upstream version"
+      ]
+    },
+    {
+      "stage_id": "gameproject_happo_day_dry",
+      "display_name": "Happogahara, Japan",
+      "source_id": "53b668925f24831d312813477dc110c9b885bd6801f434f1777b9d9f632110c6",
+      "local_frame": {
+        "frame_id": "gameproject_happo_day_dry:unvalidated-source",
+        "units": null,
+        "up_axis": null,
+        "handedness": null,
+        "forward_axis": null,
+        "north_reference": null,
+        "source_to_frame": null,
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "authored_hints": [
+          {
+            "member": "levels/gameproject_happo_day_dry/art/gameproject/shapes/roadCol.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          },
+          {
+            "member": "levels/gameproject_happo_day_dry/art/gameproject/shapes/collision.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          }
+        ]
+      },
+      "bounds": null,
+      "road_asset_ids": [],
+      "collision_asset_ids": [],
+      "road_representation": {
+        "status": "Observed",
+        "value": {
+          "TSStatic_count": 698,
+          "DecalRoad_count": 1,
+          "MeshRoad_count": 0
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read line-delimited scene JSON; does not identify road surface",
+        "uncertainty": null
+      },
+      "terrain_representation": {
+        "status": "Observed",
+        "value": {
+          "payloads": [
+            {
+              "member": "levels/gameproject_happo_day_dry/terrain.ter",
+              "size_bytes": 196625,
+              "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104",
+              "first_five_bytes_hex": "0900010000"
+            }
+          ],
+          "metadata": [
+            {
+              "member": "levels/gameproject_happo_day_dry/terrain.terrain.json",
+              "fields": {
+                "binaryFormat": "version(char), size(unsigned int), heightMap(heightMapSize * heightMapItemSize), layerMap(layerMapSize * layerMapItemSize), layerTextureMap(layerMapSize * layerMapItemSize), materialNames",
+                "datafile": "/levels/gameproject_happo_day_dry/terrain.ter",
+                "heightMapItemSize": 2,
+                "heightMapSize": 65536,
+                "heightmapImage": "/levels/gameproject_happo_day_dry/terrain.terrainheightmap.png",
+                "layerMapItemSize": 1,
+                "layerMapSize": 65536,
+                "materials": [
+                  "ASPHALT"
+                ],
+                "size": 256,
+                "version": 9
+              }
+            }
+          ]
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read bounded terrain payload hash and companion JSON; no height measurements",
+        "uncertainty": null
+      },
+      "collision_representation": {
+        "status": "Observed",
+        "value": {
+          "<absent>": 2,
+          "None": 519,
+          "Visible Mesh Final": 177
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Count explicitly serialized TSStatic collisionType values; absent is not an engine default",
+        "uncertainty": null
+      },
+      "preservation_policy": {
+        "status": "Proposed",
+        "rigid_placement_only": true,
+        "scale_after_unit_validation": 1,
+        "preserve": [
+          "road_geometry",
+          "relative_scene_placement",
+          "collisions",
+          "ground_models",
+          "checkpoints"
+        ]
+      },
+      "placement": null,
+      "endpoints": [],
+      "observations": [],
+      "unknowns": [
+        "Validated coordinate frame and units",
+        "Which meshes supply road surfaces",
+        "Collision coverage and ground model behavior",
+        "Measured endpoints and bounds",
+        "Full material/dependency graph",
+        "License scope and upstream version"
+      ]
+    },
+    {
+      "stage_id": "gameproject_iroha_day_dry",
+      "display_name": "Irohazaka, Japan",
+      "source_id": "4982da193f124c448bc68a28673b8fc52bb986f85b30680d26c8a11b8bf9d6d5",
+      "local_frame": {
+        "frame_id": "gameproject_iroha_day_dry:unvalidated-source",
+        "units": null,
+        "up_axis": null,
+        "handedness": null,
+        "forward_axis": null,
+        "north_reference": null,
+        "source_to_frame": null,
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "authored_hints": [
+          {
+            "member": "levels/gameproject_iroha_day_dry/art/gameproject/shapes/sm_iroha_dry_road_00_78206459_267c4f4a.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          },
+          {
+            "member": "levels/gameproject_iroha_day_dry/art/gameproject/shapes/collision.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          }
+        ]
+      },
+      "bounds": null,
+      "road_asset_ids": [],
+      "collision_asset_ids": [],
+      "road_representation": {
+        "status": "Observed",
+        "value": {
+          "TSStatic_count": 953,
+          "DecalRoad_count": 2,
+          "MeshRoad_count": 0
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read line-delimited scene JSON; does not identify road surface",
+        "uncertainty": null
+      },
+      "terrain_representation": {
+        "status": "Observed",
+        "value": {
+          "payloads": [
+            {
+              "member": "levels/gameproject_iroha_day_dry/terrain.ter",
+              "size_bytes": 196625,
+              "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104",
+              "first_five_bytes_hex": "0900010000"
+            }
+          ],
+          "metadata": [
+            {
+              "member": "levels/gameproject_iroha_day_dry/terrain.terrain.json",
+              "fields": {
+                "binaryFormat": "version(char), size(unsigned int), heightMap(heightMapSize * heightMapItemSize), layerMap(layerMapSize * layerMapItemSize), layerTextureMap(layerMapSize * layerMapItemSize), materialNames",
+                "datafile": "/levels/gameproject_iroha_day_dry/terrain.ter",
+                "heightMapItemSize": 2,
+                "heightMapSize": 65536,
+                "heightmapImage": "/levels/gameproject_iroha_day_dry/terrain.terrainheightmap.png",
+                "layerMapItemSize": 1,
+                "layerMapSize": 65536,
+                "materials": [
+                  "ASPHALT"
+                ],
+                "size": 256,
+                "version": 9
+              }
+            }
+          ]
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read bounded terrain payload hash and companion JSON; no height measurements",
+        "uncertainty": null
+      },
+      "collision_representation": {
+        "status": "Observed",
+        "value": {
+          "<absent>": 1,
+          "None": 613,
+          "Visible Mesh Final": 339
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Count explicitly serialized TSStatic collisionType values; absent is not an engine default",
+        "uncertainty": null
+      },
+      "preservation_policy": {
+        "status": "Proposed",
+        "rigid_placement_only": true,
+        "scale_after_unit_validation": 1,
+        "preserve": [
+          "road_geometry",
+          "relative_scene_placement",
+          "collisions",
+          "ground_models",
+          "checkpoints"
+        ]
+      },
+      "placement": null,
+      "endpoints": [],
+      "observations": [],
+      "unknowns": [
+        "Validated coordinate frame and units",
+        "Which meshes supply road surfaces",
+        "Collision coverage and ground model behavior",
+        "Measured endpoints and bounds",
+        "Full material/dependency graph",
+        "License scope and upstream version"
+      ]
+    },
+    {
+      "stage_id": "gameproject_momiji_day_dry",
+      "display_name": "Nichien Momiji Line, Japan",
+      "source_id": "7e82baa5a1b6da7c2b628f0fd4d2ea5025c589c55b8fbcad76a124dbd5ec51dc",
+      "local_frame": {
+        "frame_id": "gameproject_momiji_day_dry:unvalidated-source",
+        "units": null,
+        "up_axis": null,
+        "handedness": null,
+        "forward_axis": null,
+        "north_reference": null,
+        "source_to_frame": null,
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "authored_hints": [
+          {
+            "member": "levels/gameproject_momiji_day_dry/art/gameproject/shapes/seg_road00_5b46cff3_7d3c4e17.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          },
+          {
+            "member": "levels/gameproject_momiji_day_dry/art/gameproject/shapes/collision.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          }
+        ]
+      },
+      "bounds": null,
+      "road_asset_ids": [],
+      "collision_asset_ids": [],
+      "road_representation": {
+        "status": "Observed",
+        "value": {
+          "TSStatic_count": 1048,
+          "DecalRoad_count": 1,
+          "MeshRoad_count": 0
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read line-delimited scene JSON; does not identify road surface",
+        "uncertainty": null
+      },
+      "terrain_representation": {
+        "status": "Observed",
+        "value": {
+          "payloads": [
+            {
+              "member": "levels/gameproject_momiji_day_dry/terrain.ter",
+              "size_bytes": 196625,
+              "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104",
+              "first_five_bytes_hex": "0900010000"
+            }
+          ],
+          "metadata": [
+            {
+              "member": "levels/gameproject_momiji_day_dry/terrain.terrain.json",
+              "fields": {
+                "binaryFormat": "version(char), size(unsigned int), heightMap(heightMapSize * heightMapItemSize), layerMap(layerMapSize * layerMapItemSize), layerTextureMap(layerMapSize * layerMapItemSize), materialNames",
+                "datafile": "/levels/gameproject_momiji_day_dry/terrain.ter",
+                "heightMapItemSize": 2,
+                "heightMapSize": 65536,
+                "heightmapImage": "/levels/gameproject_momiji_day_dry/terrain.terrainheightmap.png",
+                "layerMapItemSize": 1,
+                "layerMapSize": 65536,
+                "materials": [
+                  "ASPHALT"
+                ],
+                "size": 256,
+                "version": 9
+              }
+            }
+          ]
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read bounded terrain payload hash and companion JSON; no height measurements",
+        "uncertainty": null
+      },
+      "collision_representation": {
+        "status": "Observed",
+        "value": {
+          "<absent>": 1,
+          "None": 636,
+          "Visible Mesh Final": 411
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Count explicitly serialized TSStatic collisionType values; absent is not an engine default",
+        "uncertainty": null
+      },
+      "preservation_policy": {
+        "status": "Proposed",
+        "rigid_placement_only": true,
+        "scale_after_unit_validation": 1,
+        "preserve": [
+          "road_geometry",
+          "relative_scene_placement",
+          "collisions",
+          "ground_models",
+          "checkpoints"
+        ]
+      },
+      "placement": null,
+      "endpoints": [],
+      "observations": [],
+      "unknowns": [
+        "Validated coordinate frame and units",
+        "Which meshes supply road surfaces",
+        "Collision coverage and ground model behavior",
+        "Measured endpoints and bounds",
+        "Full material/dependency graph",
+        "License scope and upstream version"
+      ]
+    },
+    {
+      "stage_id": "gameproject_myogi_day_dry",
+      "display_name": "Myogi Line, Japan",
+      "source_id": "be795203966ebdc2507e7dce2825c707d2b7a63bae7893e39417878997a7a992",
+      "local_frame": {
+        "frame_id": "gameproject_myogi_day_dry:unvalidated-source",
+        "units": null,
+        "up_axis": null,
+        "handedness": null,
+        "forward_axis": null,
+        "north_reference": null,
+        "source_to_frame": null,
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "authored_hints": [
+          {
+            "member": "levels/gameproject_myogi_day_dry/art/gameproject/shapes/sm_myogi_dry_road_00_236c4567_0c7a12ea.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          }
+        ]
+      },
+      "bounds": null,
+      "road_asset_ids": [],
+      "collision_asset_ids": [],
+      "road_representation": {
+        "status": "Observed",
+        "value": {
+          "TSStatic_count": 942,
+          "DecalRoad_count": 1,
+          "MeshRoad_count": 0
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read line-delimited scene JSON; does not identify road surface",
+        "uncertainty": null
+      },
+      "terrain_representation": {
+        "status": "Observed",
+        "value": {
+          "payloads": [
+            {
+              "member": "levels/gameproject_myogi_day_dry/terrain.ter",
+              "size_bytes": 196625,
+              "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104",
+              "first_five_bytes_hex": "0900010000"
+            }
+          ],
+          "metadata": [
+            {
+              "member": "levels/gameproject_myogi_day_dry/terrain.terrain.json",
+              "fields": {
+                "binaryFormat": "version(char), size(unsigned int), heightMap(heightMapSize * heightMapItemSize), layerMap(layerMapSize * layerMapItemSize), layerTextureMap(layerMapSize * layerMapItemSize), materialNames",
+                "datafile": "/levels/gameproject_myogi_day_dry/terrain.ter",
+                "heightMapItemSize": 2,
+                "heightMapSize": 65536,
+                "heightmapImage": "/levels/gameproject_myogi_day_dry/terrain.terrainheightmap.png",
+                "layerMapItemSize": 1,
+                "layerMapSize": 65536,
+                "materials": [
+                  "ASPHALT"
+                ],
+                "size": 256,
+                "version": 9
+              }
+            }
+          ]
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read bounded terrain payload hash and companion JSON; no height measurements",
+        "uncertainty": null
+      },
+      "collision_representation": {
+        "status": "Observed",
+        "value": {
+          "<absent>": 2,
+          "None": 580,
+          "Visible Mesh Final": 360
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Count explicitly serialized TSStatic collisionType values; absent is not an engine default",
+        "uncertainty": null
+      },
+      "preservation_policy": {
+        "status": "Proposed",
+        "rigid_placement_only": true,
+        "scale_after_unit_validation": 1,
+        "preserve": [
+          "road_geometry",
+          "relative_scene_placement",
+          "collisions",
+          "ground_models",
+          "checkpoints"
+        ]
+      },
+      "placement": null,
+      "endpoints": [],
+      "observations": [],
+      "unknowns": [
+        "Validated coordinate frame and units",
+        "Which meshes supply road surfaces",
+        "Collision coverage and ground model behavior",
+        "Measured endpoints and bounds",
+        "Full material/dependency graph",
+        "License scope and upstream version"
+      ]
+    },
+    {
+      "stage_id": "gameproject_odawara_day_dry",
+      "display_name": "Odawara Pikes Peak, Japan",
+      "source_id": "b5886cdd8f06b7b66b8465e84335c7238de4291e23d66a8313814cb3e069cdc8",
+      "local_frame": {
+        "frame_id": "gameproject_odawara_day_dry:unvalidated-source",
+        "units": null,
+        "up_axis": null,
+        "handedness": null,
+        "forward_axis": null,
+        "north_reference": null,
+        "source_to_frame": null,
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "authored_hints": [
+          {
+            "member": "levels/gameproject_odawara_day_dry/art/gameproject/shapes/road_00_2291ffee_332763b7.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          }
+        ]
+      },
+      "bounds": null,
+      "road_asset_ids": [],
+      "collision_asset_ids": [],
+      "road_representation": {
+        "status": "Observed",
+        "value": {
+          "TSStatic_count": 137,
+          "DecalRoad_count": 22,
+          "MeshRoad_count": 0
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read line-delimited scene JSON; does not identify road surface",
+        "uncertainty": null
+      },
+      "terrain_representation": {
+        "status": "Observed",
+        "value": {
+          "payloads": [
+            {
+              "member": "levels/gameproject_odawara_day_dry/terrain.ter",
+              "size_bytes": 196625,
+              "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104",
+              "first_five_bytes_hex": "0900010000"
+            }
+          ],
+          "metadata": [
+            {
+              "member": "levels/gameproject_odawara_day_dry/terrain.terrain.json",
+              "fields": {
+                "binaryFormat": "version(char), size(unsigned int), heightMap(heightMapSize * heightMapItemSize), layerMap(layerMapSize * layerMapItemSize), layerTextureMap(layerMapSize * layerMapItemSize), materialNames",
+                "datafile": "/levels/gameproject_odawara_day_dry/terrain.ter",
+                "heightMapItemSize": 2,
+                "heightMapSize": 65536,
+                "heightmapImage": "/levels/gameproject_odawara_day_dry/terrain.terrainheightmap.png",
+                "layerMapItemSize": 1,
+                "layerMapSize": 65536,
+                "materials": [
+                  "ASPHALT"
+                ],
+                "size": 256,
+                "version": 9
+              }
+            }
+          ]
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read bounded terrain payload hash and companion JSON; no height measurements",
+        "uncertainty": null
+      },
+      "collision_representation": {
+        "status": "Observed",
+        "value": {
+          "<absent>": 1,
+          "None": 29,
+          "Visible Mesh Final": 107
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Count explicitly serialized TSStatic collisionType values; absent is not an engine default",
+        "uncertainty": null
+      },
+      "preservation_policy": {
+        "status": "Proposed",
+        "rigid_placement_only": true,
+        "scale_after_unit_validation": 1,
+        "preserve": [
+          "road_geometry",
+          "relative_scene_placement",
+          "collisions",
+          "ground_models",
+          "checkpoints"
+        ]
+      },
+      "placement": null,
+      "endpoints": [],
+      "observations": [],
+      "unknowns": [
+        "Validated coordinate frame and units",
+        "Which meshes supply road surfaces",
+        "Collision coverage and ground model behavior",
+        "Measured endpoints and bounds",
+        "Full material/dependency graph",
+        "License scope and upstream version"
+      ]
+    },
+    {
+      "stage_id": "gameproject_sadamine_day_dry",
+      "display_name": "Sadamine Touge, Japan",
+      "source_id": "cd8d249d24108ae9325d4ae5903c7b2acaca60ab3da429bd9c2a0cd8730501a2",
+      "local_frame": {
+        "frame_id": "gameproject_sadamine_day_dry:unvalidated-source",
+        "units": null,
+        "up_axis": null,
+        "handedness": null,
+        "forward_axis": null,
+        "north_reference": null,
+        "source_to_frame": null,
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "authored_hints": [
+          {
+            "member": "levels/gameproject_sadamine_day_dry/art/gameproject/shapes/road_00_3920d189_71689581.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          },
+          {
+            "member": "levels/gameproject_sadamine_day_dry/art/gameproject/shapes/collision.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          }
+        ]
+      },
+      "bounds": null,
+      "road_asset_ids": [],
+      "collision_asset_ids": [],
+      "road_representation": {
+        "status": "Observed",
+        "value": {
+          "TSStatic_count": 621,
+          "DecalRoad_count": 3,
+          "MeshRoad_count": 0
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read line-delimited scene JSON; does not identify road surface",
+        "uncertainty": null
+      },
+      "terrain_representation": {
+        "status": "Observed",
+        "value": {
+          "payloads": [
+            {
+              "member": "levels/gameproject_sadamine_day_dry/terrain.ter",
+              "size_bytes": 196625,
+              "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104",
+              "first_five_bytes_hex": "0900010000"
+            }
+          ],
+          "metadata": [
+            {
+              "member": "levels/gameproject_sadamine_day_dry/terrain.terrain.json",
+              "fields": {
+                "binaryFormat": "version(char), size(unsigned int), heightMap(heightMapSize * heightMapItemSize), layerMap(layerMapSize * layerMapItemSize), layerTextureMap(layerMapSize * layerMapItemSize), materialNames",
+                "datafile": "/levels/gameproject_sadamine_day_dry/terrain.ter",
+                "heightMapItemSize": 2,
+                "heightMapSize": 65536,
+                "heightmapImage": "/levels/gameproject_sadamine_day_dry/terrain.terrainheightmap.png",
+                "layerMapItemSize": 1,
+                "layerMapSize": 65536,
+                "materials": [
+                  "ASPHALT"
+                ],
+                "size": 256,
+                "version": 9
+              }
+            }
+          ]
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read bounded terrain payload hash and companion JSON; no height measurements",
+        "uncertainty": null
+      },
+      "collision_representation": {
+        "status": "Observed",
+        "value": {
+          "<absent>": 1,
+          "None": 308,
+          "Visible Mesh Final": 312
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Count explicitly serialized TSStatic collisionType values; absent is not an engine default",
+        "uncertainty": null
+      },
+      "preservation_policy": {
+        "status": "Proposed",
+        "rigid_placement_only": true,
+        "scale_after_unit_validation": 1,
+        "preserve": [
+          "road_geometry",
+          "relative_scene_placement",
+          "collisions",
+          "ground_models",
+          "checkpoints"
+        ]
+      },
+      "placement": null,
+      "endpoints": [],
+      "observations": [],
+      "unknowns": [
+        "Validated coordinate frame and units",
+        "Which meshes supply road surfaces",
+        "Collision coverage and ground model behavior",
+        "Measured endpoints and bounds",
+        "Full material/dependency graph",
+        "License scope and upstream version"
+      ]
+    },
+    {
+      "stage_id": "gameproject_tsuchisaka_day_dry",
+      "display_name": "Tsuchisaka Pass, Japan",
+      "source_id": "ee5fd86cbcd237ab59b9a025b6639f02767d508f6ce139b8d9ca6f3e22c01266",
+      "local_frame": {
+        "frame_id": "gameproject_tsuchisaka_day_dry:unvalidated-source",
+        "units": null,
+        "up_axis": null,
+        "handedness": null,
+        "forward_axis": null,
+        "north_reference": null,
+        "source_to_frame": null,
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "authored_hints": [
+          {
+            "member": "levels/gameproject_tsuchisaka_day_dry/art/gameproject/shapes/road_00_149b5a2a_628cd0fe.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          },
+          {
+            "member": "levels/gameproject_tsuchisaka_day_dry/art/gameproject/shapes/collision.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          }
+        ]
+      },
+      "bounds": null,
+      "road_asset_ids": [],
+      "collision_asset_ids": [],
+      "road_representation": {
+        "status": "Observed",
+        "value": {
+          "TSStatic_count": 664,
+          "DecalRoad_count": 1,
+          "MeshRoad_count": 0
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read line-delimited scene JSON; does not identify road surface",
+        "uncertainty": null
+      },
+      "terrain_representation": {
+        "status": "Observed",
+        "value": {
+          "payloads": [
+            {
+              "member": "levels/gameproject_tsuchisaka_day_dry/terrain.ter",
+              "size_bytes": 196625,
+              "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104",
+              "first_five_bytes_hex": "0900010000"
+            }
+          ],
+          "metadata": [
+            {
+              "member": "levels/gameproject_tsuchisaka_day_dry/terrain.terrain.json",
+              "fields": {
+                "binaryFormat": "version(char), size(unsigned int), heightMap(heightMapSize * heightMapItemSize), layerMap(layerMapSize * layerMapItemSize), layerTextureMap(layerMapSize * layerMapItemSize), materialNames",
+                "datafile": "/levels/gameproject_tsuchisaka_day_dry/terrain.ter",
+                "heightMapItemSize": 2,
+                "heightMapSize": 65536,
+                "heightmapImage": "/levels/gameproject_tsuchisaka_day_dry/terrain.terrainheightmap.png",
+                "layerMapItemSize": 1,
+                "layerMapSize": 65536,
+                "materials": [
+                  "ASPHALT"
+                ],
+                "size": 256,
+                "version": 9
+              }
+            }
+          ]
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read bounded terrain payload hash and companion JSON; no height measurements",
+        "uncertainty": null
+      },
+      "collision_representation": {
+        "status": "Observed",
+        "value": {
+          "<absent>": 1,
+          "None": 386,
+          "Visible Mesh Final": 277
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Count explicitly serialized TSStatic collisionType values; absent is not an engine default",
+        "uncertainty": null
+      },
+      "preservation_policy": {
+        "status": "Proposed",
+        "rigid_placement_only": true,
+        "scale_after_unit_validation": 1,
+        "preserve": [
+          "road_geometry",
+          "relative_scene_placement",
+          "collisions",
+          "ground_models",
+          "checkpoints"
+        ]
+      },
+      "placement": null,
+      "endpoints": [],
+      "observations": [],
+      "unknowns": [
+        "Validated coordinate frame and units",
+        "Which meshes supply road surfaces",
+        "Collision coverage and ground model behavior",
+        "Measured endpoints and bounds",
+        "Full material/dependency graph",
+        "License scope and upstream version"
+      ]
+    },
+    {
+      "stage_id": "gameproject_usui_day_dry",
+      "display_name": "Usui Pass, Japan",
+      "source_id": "1555e970bc99c269e6ddf860429ee8ec0c3d40fa8f3b1b2468eb28c947fbba6b",
+      "local_frame": {
+        "frame_id": "gameproject_usui_day_dry:unvalidated-source",
+        "units": null,
+        "up_axis": null,
+        "handedness": null,
+        "forward_axis": null,
+        "north_reference": null,
+        "source_to_frame": null,
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "authored_hints": [
+          {
+            "member": "levels/gameproject_usui_day_dry/art/gameproject/shapes/sm_usui_dry_road_00_3a574051_693dd1e0.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          },
+          {
+            "member": "levels/gameproject_usui_day_dry/art/gameproject/shapes/collision.dae",
+            "prefix_bytes_limit": 8192,
+            "collada_version": "1.4.1",
+            "declared_unit_attributes": "name=\"meter\" meter=\"1\"/",
+            "declared_up_axis": "Z_UP"
+          }
+        ]
+      },
+      "bounds": null,
+      "road_asset_ids": [],
+      "collision_asset_ids": [],
+      "road_representation": {
+        "status": "Observed",
+        "value": {
+          "TSStatic_count": 397,
+          "DecalRoad_count": 1,
+          "MeshRoad_count": 0
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read line-delimited scene JSON; does not identify road surface",
+        "uncertainty": null
+      },
+      "terrain_representation": {
+        "status": "Observed",
+        "value": {
+          "payloads": [
+            {
+              "member": "levels/gameproject_usui_day_dry/terrain.ter",
+              "size_bytes": 196625,
+              "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104",
+              "first_five_bytes_hex": "0900010000"
+            }
+          ],
+          "metadata": [
+            {
+              "member": "levels/gameproject_usui_day_dry/terrain.terrain.json",
+              "fields": {
+                "binaryFormat": "version(char), size(unsigned int), heightMap(heightMapSize * heightMapItemSize), layerMap(layerMapSize * layerMapItemSize), layerTextureMap(layerMapSize * layerMapItemSize), materialNames",
+                "datafile": "/levels/gameproject_usui_day_dry/terrain.ter",
+                "heightMapItemSize": 2,
+                "heightMapSize": 65536,
+                "heightmapImage": "/levels/gameproject_usui_day_dry/terrain.terrainheightmap.png",
+                "layerMapItemSize": 1,
+                "layerMapSize": 65536,
+                "materials": [
+                  "ASPHALT"
+                ],
+                "size": 256,
+                "version": 9
+              }
+            }
+          ]
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Read bounded terrain payload hash and companion JSON; no height measurements",
+        "uncertainty": null
+      },
+      "collision_representation": {
+        "status": "Observed",
+        "value": {
+          "<absent>": 1,
+          "None": 267,
+          "Visible Mesh Final": 129
+        },
+        "evidence_refs": [
+          "text_metadata.json"
+        ],
+        "method": "Count explicitly serialized TSStatic collisionType values; absent is not an engine default",
+        "uncertainty": null
+      },
+      "preservation_policy": {
+        "status": "Proposed",
+        "rigid_placement_only": true,
+        "scale_after_unit_validation": 1,
+        "preserve": [
+          "road_geometry",
+          "relative_scene_placement",
+          "collisions",
+          "ground_models",
+          "checkpoints"
+        ]
+      },
+      "placement": null,
+      "endpoints": [],
+      "observations": [],
+      "unknowns": [
+        "Validated coordinate frame and units",
+        "Which meshes supply road surfaces",
+        "Collision coverage and ground model behavior",
+        "Measured endpoints and bounds",
+        "Full material/dependency graph",
+        "License scope and upstream version"
+      ]
+    }
+  ]
+}

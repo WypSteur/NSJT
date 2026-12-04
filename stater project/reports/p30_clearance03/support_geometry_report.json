@@ -1,0 +1,2007 @@
+{
+  "schema": "nsjt-connector-backend-1",
+  "backend": "explicit-static-triangle-deck",
+  "native_status": "Unknown",
+  "source_asset_edits": false,
+  "position_origin_m": [
+    2074.29,
+    2126.02,
+    668.01685
+  ],
+  "deck_vertices": 38992,
+  "deck_triangles": 77980,
+  "top_triangles": 34104,
+  "earthwork_vertices": 19944,
+  "earthwork_triangles": 39568,
+  "deck_thickness_m": 0.35,
+  "lateral_breakpoints": [
+    0.0,
+    0.14269798576945664,
+    0.19003038594466773,
+    0.49999996169961913,
+    0.5210578788593885,
+    0.8544597608346455,
+    0.940488968939841,
+    1.0
+  ],
+  "first_cross_section_world": [
+    [
+      2074.66,
+      2128.835,
+      668.0292
+    ],
+    [
+      2074.5544034824416,
+      2128.031610278578,
+      668.0256896292811
+    ],
+    [
+      2074.519377503629,
+      2127.7651288451784,
+      668.0245252521477
+    ],
+    [
+      2074.29,
+      2126.02,
+      668.0169
+    ],
+    [
+      2074.2744171424956,
+      2125.901443935472,
+      668.0163777636944
+    ],
+    [
+      2074.0276997687324,
+      2124.0243914837347,
+      668.0081093976548
+    ],
+    [
+      2073.9640381596114,
+      2123.5400470792038,
+      668.0059758734573
+    ],
+    [
+      2073.92,
+      2123.205,
+      668.0045
+    ]
+  ],
+  "last_cross_section_world": [
+    [
+      6752.7679,
+      1972.03,
+      470.046
+    ],
+    [
+      6751.5889,
+      1971.796,
+      470.0376
+    ],
+    [
+      6751.197899999999,
+      1971.718,
+      470.0359
+    ],
+    [
+      6748.636883746561,
+      1971.209542294107,
+      470.020075073242
+    ],
+    [
+      6748.4628999999995,
+      1971.175,
+      470.019
+    ],
+    [
+      6745.7089,
+      1970.625,
+      470.0021
+    ],
+    [
+      6744.9989,
+      1970.48,
+      469.997
+    ],
+    [
+      6744.5079,
+      1970.39,
+      469.951
+    ]
+  ],
+  "bounds_world": {
+    "min": [
+      2073.92,
+      1970.39,
+      0.0
+    ],
+    "max": [
+      6752.7679,
+      2552.856555086847,
+      668.0292
+    ]
+  },
+  "support_mode": "technical_viaduct",
+  "support_policy": "Intentional elevated technical deck with visible twin girders and sparse design-datum piers; approach spans leave declared end setbacks without columns; support collision None. Deck is sole generated tire-support surface.",
+  "piers": [
+    {
+      "station_m": 21.99999886511404,
+      "frame_index": 11,
+      "center_m": [
+        2096.112462447719,
+        2123.231672819303,
+        666.3758327941314
+      ],
+      "design_height_m": 666.3758327941314,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 83.99997699460312,
+      "frame_index": 42,
+      "center_m": [
+        2157.894462641279,
+        2118.310809089188,
+        665.9649255915539
+      ],
+      "design_height_m": 665.9649255915539,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 145.99995874100946,
+      "frame_index": 73,
+      "center_m": [
+        2219.866902914514,
+        2118.837132206672,
+        664.9044955642908
+      ],
+      "design_height_m": 664.9044955642908,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 207.9999504329568,
+      "frame_index": 104,
+      "center_m": [
+        2281.675713858902,
+        2123.3591948703997,
+        663.3692119876865
+      ],
+      "design_height_m": 663.3692119876865,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 269.99994669277896,
+      "frame_index": 135,
+      "center_m": [
+        2343.2338758532132,
+        2130.4871067539857,
+        661.5237558560221
+      ],
+      "design_height_m": 661.5237558560221,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 331.9999447923862,
+      "frame_index": 166,
+      "center_m": [
+        2404.5574611330676,
+        2139.375559118267,
+        659.4674326228168
+      ],
+      "design_height_m": 659.4674326228168,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 393.99994368344113,
+      "frame_index": 197,
+      "center_m": [
+        2465.6820621685656,
+        2149.515108699929,
+        657.2597310283544
+      ],
+      "design_height_m": 657.2597310283544,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 455.99994305482477,
+      "frame_index": 228,
+      "center_m": [
+        2526.641571470032,
+        2160.58271125993,
+        654.9381767948323
+      ],
+      "design_height_m": 654.9381767948323,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 517.9999426671079,
+      "frame_index": 259,
+      "center_m": [
+        2587.464283153316,
+        2172.3620598076936,
+        652.5277593255039
+      ],
+      "design_height_m": 652.5277593255039,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 579.9999424117602,
+      "frame_index": 290,
+      "center_m": [
+        2648.1731232999437,
+        2184.7012336196126,
+        650.0459152987559
+      ],
+      "design_height_m": 650.0459152987559,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 641.9999422426177,
+      "frame_index": 321,
+      "center_m": [
+        2708.7866297937394,
+        2197.4892580602973,
+        647.5052732726004
+      ],
+      "design_height_m": 647.5052732726004,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 703.9999421214195,
+      "frame_index": 352,
+      "center_m": [
+        2769.3199857452023,
+        2210.642022032817,
+        644.9153007252864
+      ],
+      "design_height_m": 644.9153007252864,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 765.9999420393968,
+      "frame_index": 383,
+      "center_m": [
+        2829.7857896465503,
+        2224.0938791709236,
+        642.2832798480131
+      ],
+      "design_height_m": 642.2832798480131,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 827.9999419829029,
+      "frame_index": 414,
+      "center_m": [
+        2890.1946569307074,
+        2237.7922078679294,
+        639.6149356345921
+      ],
+      "design_height_m": 639.6149356345921,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 889.9999419442858,
+      "frame_index": 445,
+      "center_m": [
+        2950.5557125860105,
+        2251.693631505419,
+        636.914874448038
+      ],
+      "design_height_m": 636.914874448038,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 951.9999419177067,
+      "frame_index": 476,
+      "center_m": [
+        3010.876914231643,
+        2265.7616262831093,
+        634.1868510849204
+      ],
+      "design_height_m": 634.1868510849204,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 1013.9999419000944,
+      "frame_index": 507,
+      "center_m": [
+        3071.1653526156006,
+        2279.9646053277233,
+        631.4339880774035
+      ],
+      "design_height_m": 631.4339880774035,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 1075.9999418892028,
+      "frame_index": 538,
+      "center_m": [
+        3131.4274519855667,
+        2294.2746540207386,
+        628.6589085792768
+      ],
+      "design_height_m": 628.6589085792768,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 1137.999941883059,
+      "frame_index": 569,
+      "center_m": [
+        3191.669163997377,
+        2308.6664349705898,
+        625.8638569927416
+      ],
+      "design_height_m": 625.8638569927416,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 1199.9999418801233,
+      "frame_index": 600,
+      "center_m": [
+        3251.8961029711677,
+        2323.116421701626,
+        623.0507652336462
+      ],
+      "design_height_m": 623.0507652336462,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 1261.9999418790767,
+      "frame_index": 631,
+      "center_m": [
+        3312.1136948651465,
+        2337.602133874319,
+        620.221331742908
+      ],
+      "design_height_m": 620.221331742908,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 1323.9999418788,
+      "frame_index": 662,
+      "center_m": [
+        3372.3272923281183,
+        2352.1015404472305,
+        617.377061806584
+      ],
+      "design_height_m": 617.377061806584,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 1385.9999418781215,
+      "frame_index": 693,
+      "center_m": [
+        3432.5423018512597,
+        2366.592428192215,
+        614.5193088874681
+      ],
+      "design_height_m": 614.5193088874681,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 1447.9999418757538,
+      "frame_index": 724,
+      "center_m": [
+        3492.7643112147302,
+        2381.0517698457484,
+        611.6493177425803
+      ],
+      "design_height_m": 611.6493177425803,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 1509.999941870182,
+      "frame_index": 755,
+      "center_m": [
+        3552.9992331492163,
+        2395.455005156486,
+        608.7682480189957
+      ],
+      "design_height_m": 608.7682480189957,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 1571.999941859314,
+      "frame_index": 786,
+      "center_m": [
+        3613.253469340211,
+        2409.775203358806,
+        605.8772100965256
+      ],
+      "design_height_m": 605.8772100965256,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 1633.9999418404286,
+      "frame_index": 817,
+      "center_m": [
+        3673.5341173700986,
+        2423.9819788864374,
+        602.977294664779
+      ],
+      "design_height_m": 602.977294664779,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 1695.999941809913,
+      "frame_index": 848,
+      "center_m": [
+        3733.8492210387562,
+        2438.0401139405976,
+        600.0696121924759
+      ],
+      "design_height_m": 600.0696121924759,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 1757.9999417642912,
+      "frame_index": 879,
+      "center_m": [
+        3794.2081152406713,
+        2451.9075885977513,
+        597.1553367363515
+      ],
+      "design_height_m": 597.1553367363515,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 1819.9999416875648,
+      "frame_index": 910,
+      "center_m": [
+        3854.6218763615716,
+        2465.532826944367,
+        594.2357698867444
+      ],
+      "design_height_m": 594.2357698867444,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 1881.999941566746,
+      "frame_index": 941,
+      "center_m": [
+        3915.1039524484318,
+        2478.8505636754458,
+        591.3124317154494
+      ],
+      "design_height_m": 591.3124317154494,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 1943.9999413766789,
+      "frame_index": 972,
+      "center_m": [
+        3975.6710371529202,
+        2491.7755045029835,
+        588.3872031421087
+      ],
+      "design_height_m": 588.3872031421087,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 2005.9999410546413,
+      "frame_index": 1003,
+      "center_m": [
+        4036.3443394554934,
+        2504.19193143974,
+        585.4625613586539
+      ],
+      "design_height_m": 585.4625613586539,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 2067.9999405162175,
+      "frame_index": 1034,
+      "center_m": [
+        4097.151327002823,
+        2515.9362295262945,
+        582.5419977898753
+      ],
+      "design_height_m": 582.5419977898753,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 2129.9999394895767,
+      "frame_index": 1065,
+      "center_m": [
+        4158.127982479264,
+        2526.765510683264,
+        579.6308091366964
+      ],
+      "design_height_m": 579.6308091366964,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 2191.9999374580666,
+      "frame_index": 1096,
+      "center_m": [
+        4219.32061242401,
+        2536.2989234085635,
+        576.7377025059386
+      ],
+      "design_height_m": 576.7377025059386,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 2253.9999328218564,
+      "frame_index": 1127,
+      "center_m": [
+        4280.781825652367,
+        2543.9061844306966,
+        573.8782262319187
+      ],
+      "design_height_m": 573.8782262319187,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 2315.999922577016,
+      "frame_index": 1158,
+      "center_m": [
+        4342.535870857188,
+        2548.542980369946,
+        571.081349522022
+      ],
+      "design_height_m": 571.081349522022,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 2377.999909538371,
+      "frame_index": 1189,
+      "center_m": [
+        4404.462898488818,
+        2549.045496432579,
+        568.3874998083206
+      ],
+      "design_height_m": 568.3874998083206,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 2439.999908519034,
+      "frame_index": 1220,
+      "center_m": [
+        4466.373840564475,
+        2546.996385042326,
+        565.7810168597625
+      ],
+      "design_height_m": 44.08807414768387,
+      "base_z_m": 521.6929427120787,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4464.46983137436,
+            2549.5217066067917
+          ],
+          [
+            4464.280826525129,
+            2544.625353150702
+          ],
+          [
+            4468.2778497545905,
+            2544.4710634778603
+          ],
+          [
+            4468.466854603822,
+            2549.36741693395
+          ]
+        ],
+        "source_max_z_m": 521.6729427120787,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4541
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 2501.999907638216,
+      "frame_index": 1251,
+      "center_m": [
+        4528.256796638882,
+        2544.0729089066713,
+        563.3624921155616
+      ],
+      "design_height_m": 52.320170429707844,
+      "base_z_m": 511.0423216858538,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4526.396790455721,
+            2546.6308137130704
+          ],
+          [
+            4526.123049603548,
+            2541.738466020413
+          ],
+          [
+            4530.116802822044,
+            2541.515004100272
+          ],
+          [
+            4530.390543674217,
+            2546.4073517929296
+          ]
+        ],
+        "source_max_z_m": 511.0223216858538,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4091
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 2563.9999070436506,
+      "frame_index": 1282,
+      "center_m": [
+        4590.092544657348,
+        2540.1518602634087,
+        561.1489413186071
+      ],
+      "design_height_m": 71.91098148092522,
+      "base_z_m": 489.23795983768184,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4588.268798722661,
+            2542.7357431488563
+          ],
+          [
+            4587.926086167653,
+            2537.847742728987
+          ],
+          [
+            4591.916290592036,
+            2537.567977377961
+          ],
+          [
+            4592.259003147044,
+            2542.45597779783
+          ]
+        ],
+        "source_max_z_m": 489.21795983768186,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4093
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 2625.9999067051867,
+      "frame_index": 1313,
+      "center_m": [
+        4651.881131620676,
+        2535.4839337490785,
+        559.0641731825522
+      ],
+      "design_height_m": 87.89967544937059,
+      "base_z_m": 471.1644977331816,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4650.084130284813,
+            2538.0864875331354
+          ],
+          [
+            4649.691025956223,
+            2533.2022814577485
+          ],
+          [
+            4653.678132956538,
+            2532.8813799650216
+          ],
+          [
+            4654.0712372851285,
+            2537.7655860404084
+          ]
+        ],
+        "source_max_z_m": 471.1444977331816,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4093
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 2687.999906497264,
+      "frame_index": 1344,
+      "center_m": [
+        4713.627655726018,
+        2530.257040287264,
+        557.0577553344689
+      ],
+      "design_height_m": 100.57383417868965,
+      "base_z_m": 456.4839211557792,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4711.851480681293,
+            2532.8738517459847
+          ],
+          [
+            4711.419411610206,
+            2527.992938274327
+          ],
+          [
+            4715.403830770743,
+            2527.640228828543
+          ],
+          [
+            4715.83589984183,
+            2532.5211423002006
+          ]
+        ],
+        "source_max_z_m": 456.46392115577925,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4095
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 2749.9999063439623,
+      "frame_index": 1375,
+      "center_m": [
+        4775.336448368423,
+        2524.5842326404795,
+        555.1006594921869
+      ],
+      "design_height_m": 101.17117572392164,
+      "base_z_m": 453.92948376826524,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4773.5775218437275,
+            2527.212668959039
+          ],
+          [
+            4773.1133615845,
+            2522.3347026559827
+          ],
+          [
+            4777.095374893118,
+            2521.95579632192
+          ],
+          [
+            4777.559535152345,
+            2526.8337626249763
+          ]
+        ],
+        "source_max_z_m": 453.90948376826526,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4095
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 2811.999906232919,
+      "frame_index": 1406,
+      "center_m": [
+        4837.010467774206,
+        2518.5346114776885,
+        553.1753105254121
+      ],
+      "design_height_m": 105.48205920443348,
+      "base_z_m": 447.6932513209786,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4835.266557017638,
+            2521.173034353788
+          ],
+          [
+            4834.774590453961,
+            2516.2977939596926
+          ],
+          [
+            4838.7543785307735,
+            2515.896188601589
+          ],
+          [
+            4839.246345094451,
+            2520.7714289956843
+          ]
+        ],
+        "source_max_z_m": 447.67325132097864,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4096
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 2873.999906138093,
+      "frame_index": 1437,
+      "center_m": [
+        4898.651556399688,
+        2512.1519241733513,
+        551.2703113588561
+      ],
+      "design_height_m": 109.94419315895868,
+      "base_z_m": 441.32611819989745,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4896.92123125146,
+            2514.7992766019884
+          ],
+          [
+            4896.40421046704,
+            2509.9266295279144
+          ],
+          [
+            4900.381881547916,
+            2509.504571744714
+          ],
+          [
+            4900.898902332337,
+            2514.377218818788
+          ]
+        ],
+        "source_max_z_m": 441.30611819989747,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4096
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 2935.999906052485,
+      "frame_index": 1468,
+      "center_m": [
+        4960.260716908981,
+        2505.46444405566,
+        549.377788435216
+      ],
+      "design_height_m": 115.01161071574342,
+      "base_z_m": 434.36617771947255,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4958.543056432675,
+            2508.1200310883405
+          ],
+          [
+            4958.002767614657,
+            2503.2499091193213
+          ],
+          [
+            4961.978377385286,
+            2502.8088570229793
+          ],
+          [
+            4962.518666203304,
+            2507.6789789919985
+          ]
+        ],
+        "source_max_z_m": 434.34617771947256,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3636
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 2997.999905976789,
+      "frame_index": 1499,
+      "center_m": [
+        5021.838312291171,
+        2498.4904294959647,
+        547.4919852963188
+      ],
+      "design_height_m": 120.48328036598605,
+      "base_z_m": 427.0087049303328,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5020.1327395894,
+            2501.153796117175
+          ],
+          [
+            5019.5703209337535,
+            2496.28618014467
+          ],
+          [
+            5023.5438849929415,
+            2495.8270628747546
+          ],
+          [
+            5024.106303648588,
+            2500.694678847259
+          ]
+        ],
+        "source_max_z_m": 426.9887049303328,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4098
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 3059.9999059014053,
+      "frame_index": 1530,
+      "center_m": [
+        5083.384190644762,
+        2491.2412210773946,
+        545.6084746730717
+      ],
+      "design_height_m": 125.21587949647483,
+      "base_z_m": 420.39259517659684,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5081.690376017717,
+            2493.912080865779
+          ],
+          [
+            5081.106503852909,
+            2489.0469916276297
+          ],
+          [
+            5085.078005271807,
+            2488.57036128901
+          ],
+          [
+            5085.661877436616,
+            2493.4354505271594
+          ]
+        ],
+        "source_max_z_m": 420.37259517659686,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4099
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 3121.9999058256117,
+      "frame_index": 1561,
+      "center_m": [
+        5144.897761041861,
+        2483.7230962024832,
+        543.7236891216703
+      ],
+      "design_height_m": 132.3167901622303,
+      "base_z_m": 411.40689895944,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5143.215563494592,
+            2486.4012880201026
+          ],
+          [
+            5142.610564918465,
+            2481.5387807735387
+          ],
+          [
+            5146.579958589129,
+            2481.044904384864
+          ],
+          [
+            5147.1849571652565,
+            2485.9074116314277
+          ]
+        ],
+        "source_max_z_m": 411.38689895944003,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4101
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 3183.99990574729,
+      "frame_index": 1592,
+      "center_m": [
+        5206.378027143655,
+        2475.938348334821,
+        541.8346251148066
+      ],
+      "design_height_m": 138.18174282442487,
+      "base_z_m": 403.65288229038174,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5204.707458831871,
+            2478.6238094713235
+          ],
+          [
+            5204.0813806959295,
+            2473.763971390925
+          ],
+          [
+            5208.04859545544,
+            2473.2528871983186
+          ],
+          [
+            5208.674673591381,
+            2478.1127252787173
+          ]
+        ],
+        "source_max_z_m": 403.63288229038176,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4102
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 3245.999905665482,
+      "frame_index": 1623,
+      "center_m": [
+        5267.823609898126,
+        2467.88605097109,
+        539.9386485629219
+      ],
+      "design_height_m": 145.6327204346544,
+      "base_z_m": 394.3059281282675,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5266.164814773998,
+            2470.5788002606023
+          ],
+          [
+            5265.517465854022,
+            2465.7217497795173
+          ],
+          [
+            5269.482405022254,
+            2465.1933016815774
+          ],
+          [
+            5270.12975394223,
+            2470.0503521626624
+          ]
+        ],
+        "source_max_z_m": 394.2859281282675,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4104
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 3307.9999055799276,
+      "frame_index": 1654,
+      "center_m": [
+        5329.232737412128,
+        2459.5624375736174,
+        538.0333591390843
+      ],
+      "design_height_m": 152.89301115506157,
+      "base_z_m": 385.1403479840227,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5327.585979673636,
+            2462.2625651540693
+          ],
+          [
+            5326.916954566129,
+            2457.408452938069
+          ],
+          [
+            5330.87949515062,
+            2456.8623099931656
+          ],
+          [
+            5331.548520258127,
+            2461.716422209166
+          ]
+        ],
+        "source_max_z_m": 385.1203479840227,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4104
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 3369.9999054890422,
+      "frame_index": 1685,
+      "center_m": [
+        5390.603219480562,
+        2450.96111322311,
+        536.116489937093
+      ],
+      "design_height_m": 164.72735841946167,
+      "base_z_m": 371.3891315176313,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5388.968879146958,
+            2453.6687748847576
+          ],
+          [
+            5388.2775691165425,
+            2448.817786280169
+          ],
+          [
+            5392.237559814166,
+            2448.253451561462
+          ],
+          [
+            5392.928869844582,
+            2453.1044401660506
+          ]
+        ],
+        "source_max_z_m": 371.36913151763133,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3650
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 3431.9999053923307,
+      "frame_index": 1716,
+      "center_m": [
+        5451.932395208045,
+        2442.073061679423,
+        534.1858254287072
+      ],
+      "design_height_m": 178.92635005733985,
+      "base_z_m": 355.25947537136733,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5450.310969600005,
+            2444.7884767485407
+          ],
+          [
+            5449.5965628764025,
+            2439.94083577243
+          ],
+          [
+            5453.553820816085,
+            2439.3576466103054
+          ],
+          [
+            5454.268227539687,
+            2444.205287586416
+          ]
+        ],
+        "source_max_z_m": 355.23947537136735,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3650
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 3493.999905282912,
+      "frame_index": 1747,
+      "center_m": [
+        5513.21709791617,
+        2432.8867841194206,
+        532.2391448514467
+      ],
+      "design_height_m": 193.1453657457626,
+      "base_z_m": 339.09377910568406,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5511.609207716828,
+            2435.610235809255
+          ],
+          [
+            5510.870681876561,
+            2430.7662106665393
+          ],
+          [
+            5514.8249881155125,
+            2430.1633324295863
+          ],
+          [
+            5515.563513955779,
+            2435.0073575723018
+          ]
+        ],
+        "source_max_z_m": 339.0737791056841,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3131
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 3555.999905160477,
+      "frame_index": 1778,
+      "center_m": [
+        5574.453533632287,
+        2423.3878933747965,
+        530.2741498631309
+      ],
+      "design_height_m": 215.9621226392776,
+      "base_z_m": 314.3120272238533,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5572.85993474924,
+            2426.1197320596298
+          ],
+          [
+            5572.096039271071,
+            2421.2796428354072
+          ],
+          [
+            5576.047132515334,
+            2420.656054689963
+          ],
+          [
+            5576.811027993503,
+            2425.4961439141857
+          ]
+        ],
+        "source_max_z_m": 314.2920272238533,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3655
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 3617.999905022954,
+      "frame_index": 1809,
+      "center_m": [
+        5635.637193810752,
+        2413.5590238789773,
+        528.2884153381175
+      ],
+      "design_height_m": 175.94812578985682,
+      "base_z_m": 352.34028954826067,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5634.058794295234,
+            2416.299672519247
+          ],
+          [
+            5633.2680249384875,
+            2411.463901244215
+          ],
+          [
+            5637.21559332627,
+            2410.8183752387076
+          ],
+          [
+            5638.006362683017,
+            2415.6541465137398
+          ]
+        ],
+        "source_max_z_m": 352.3202895482607,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3656
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 3679.9999048648097,
+      "frame_index": 1840,
+      "center_m": [
+        5696.762700127199,
+        2403.3794006749,
+        526.2793265361598
+      ],
+      "design_height_m": 140.25397048050576,
+      "base_z_m": 386.0253560556541,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5695.200583771466,
+            2406.1293629457587
+          ],
+          [
+            5694.381146290452,
+            2401.29836695997
+          ],
+          [
+            5698.324816482933,
+            2400.629438404041
+          ],
+          [
+            5699.1442539639465,
+            2405.46043438983
+          ]
+        ],
+        "source_max_z_m": 386.0053560556541,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3660
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 3741.9999046834405,
+      "frame_index": 1871,
+      "center_m": [
+        5757.823602967139,
+        2392.8242817355076,
+        524.2440095357684
+      ],
+      "design_height_m": 122.89019281812205,
+      "base_z_m": 401.3538167176464,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5756.279061156477,
+            2395.5841532171376
+          ],
+          [
+            5755.428822107941,
+            2390.758482946559
+          ],
+          [
+            5759.368144777801,
+            2390.0644102538777
+          ],
+          [
+            5760.218383826336,
+            2394.890080524456
+          ]
+        ],
+        "source_max_z_m": 401.3338167176464,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3662
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 3803.999904472767,
+      "frame_index": 1902,
+      "center_m": [
+        5818.812120212075,
+        2381.8642556017458,
+        522.1792523400441
+      ],
+      "design_height_m": 105.01668135397267,
+      "base_z_m": 417.1625709860714,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5817.286694390499,
+            2384.6347386034745
+          ],
+          [
+            5816.403115642293,
+            2379.815061374062
+          ],
+          [
+            5820.33754603365,
+            2379.093772600017
+          ],
+          [
+            5821.221124781856,
+            2383.9134498294293
+          ]
+        ],
+        "source_max_z_m": 417.1425709860714,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3664
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 3865.99990421657,
+      "frame_index": 1933,
+      "center_m": [
+        5879.718759381413,
+        2370.46416938548,
+        520.0813983493144
+      ],
+      "design_height_m": 84.71576435696346,
+      "base_z_m": 435.365633992351,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5878.214298226546,
+            2373.246092575199
+          ],
+          [
+            5877.29434910432,
+            2368.433225071048
+          ],
+          [
+            5881.223220536281,
+            2367.6822461957613
+          ],
+          [
+            5882.143169658507,
+            2372.495113699912
+          ]
+        ],
+        "source_max_z_m": 435.345633992351,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3139
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 3927.999903912839,
+      "frame_index": 1964,
+      "center_m": [
+        5940.53188551841,
+        2358.582144249,
+        517.9462451361247
+      ],
+      "design_height_m": 61.57887489909194,
+      "base_z_m": 456.3673702370328,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5939.050621055425,
+            2361.376487748053
+          ],
+          [
+            5938.090662403829,
+            2356.571440465536
+          ],
+          [
+            5942.013149981394,
+            2355.787800749947
+          ],
+          [
+            5942.97310863299,
+            2360.592848032464
+          ]
+        ],
+        "source_max_z_m": 456.3473702370328,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3669
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 3989.9999035463993,
+      "frame_index": 1995,
+      "center_m": [
+        6001.236975512023,
+        2346.1674972653723,
+        515.7688569418137
+      ],
+      "design_height_m": 26.887178118063616,
+      "base_z_m": 488.8816788237501,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5999.781628551588,
+            2348.975426257486
+          ],
+          [
+            5998.777253259142,
+            2344.1794664711742
+          ],
+          [
+            6002.692322472457,
+            2343.3595682732584
+          ],
+          [
+            6003.696697764904,
+            2348.1555280595703
+          ]
+        ],
+        "source_max_z_m": 488.86167882375014,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3670
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 4051.9999030956506,
+      "frame_index": 2026,
+      "center_m": [
+        6061.815702626679,
+        2333.15864600817,
+        513.5433703377728
+      ],
+      "design_height_m": 15.090830650030739,
+      "base_z_m": 498.45253968774205,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            6060.389628531596,
+            2335.981554557048
+          ],
+          [
+            6059.335443651063,
+            2331.1962965454404
+          ],
+          [
+            6063.241776721762,
+            2330.3357374592915
+          ],
+          [
+            6064.295961602295,
+            2335.1209954708993
+          ]
+        ],
+        "source_max_z_m": 498.43253968774206,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4176
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 4113.999902525371,
+      "frame_index": 2057,
+      "center_m": [
+        6122.244505212965,
+        2319.47970864541,
+        511.2626912725093
+      ],
+      "design_height_m": 8.304598297827567,
+      "base_z_m": 502.95809297468173,
+      "base_provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            6120.851901797987,
+            2322.319278283329
+          ],
+          [
+            6119.741221622551,
+            2317.546816701724
+          ],
+          [
+            6123.637108627943,
+            2316.640139007491
+          ],
+          [
+            6124.747788803379,
+            2321.412600589096
+          ]
+        ],
+        "source_max_z_m": 502.93809297468175,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4177
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "station_m": 4175.999901770868,
+      "frame_index": 2088,
+      "center_m": [
+        6182.492469194043,
+        2305.035821232082,
+        508.9180806133288
+      ],
+      "design_height_m": 508.9180806133288,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 4237.999900751181,
+      "frame_index": 2119,
+      "center_m": [
+        6242.518106980906,
+        2289.706538380081,
+        506.4985750360565
+      ],
+      "design_height_m": 506.4985750360565,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 4299.999899320913,
+      "frame_index": 2150,
+      "center_m": [
+        6302.264040042396,
+        2273.3353905610174,
+        503.99008022987596
+      ],
+      "design_height_m": 503.99008022987596,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 4361.999897310139,
+      "frame_index": 2181,
+      "center_m": [
+        6361.648181273524,
+        2255.714190643349,
+        501.37401872741634
+      ],
+      "design_height_m": 501.37401872741634,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 4423.999894252232,
+      "frame_index": 2212,
+      "center_m": [
+        6420.547966137582,
+        2236.5573065814374,
+        498.62513661114457
+      ],
+      "design_height_m": 498.62513661114457,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 4485.999889065713,
+      "frame_index": 2243,
+      "center_m": [
+        6478.770417761663,
+        2215.458145049173,
+        495.70784290767716
+      ],
+      "design_height_m": 495.70784290767716,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 4547.999880998332,
+      "frame_index": 2274,
+      "center_m": [
+        6535.990500126695,
+        2191.8115584625452,
+        492.56980663727956
+      ],
+      "design_height_m": 492.56980663727956,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 4609.999862822367,
+      "frame_index": 2305,
+      "center_m": [
+        6591.611651990108,
+        2164.669816256156,
+        489.13044485110515
+      ],
+      "design_height_m": 489.13044485110515,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 4671.999820102234,
+      "frame_index": 2336,
+      "center_m": [
+        6644.414753469716,
+        2132.47489380095,
+        485.26089783599997
+      ],
+      "design_height_m": 485.26089783599997,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 4733.99970607205,
+      "frame_index": 2367,
+      "center_m": [
+        6691.6265727657865,
+        2092.6939691768594,
+        480.7635468149972
+      ],
+      "design_height_m": 480.7635468149972,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    },
+    {
+      "station_m": 4795.99943667814,
+      "frame_index": 2398,
+      "center_m": [
+        6727.229683601089,
+        2042.5175835161474,
+        475.46314975277494
+      ],
+      "design_height_m": 475.46314975277494,
+      "base_z_m": 0.0,
+      "base_provenance": {
+        "status": "Generated design datum; not measured source ground"
+      }
+    }
+  ],
+  "structural_engineering": "Unknown; support dimensions are prototype design data, not structural certification",
+  "corridor_design_base_z_m": 0.0,
+  "embankment_slope_hv": 2.0,
+  "elevations": "Generated design data; no claim of measured natural ground or structural engineering",
+  "native_unknowns": [
+    "DAE native import",
+    "material binding",
+    "native collision",
+    "seam wheel contact",
+    "friction equivalence"
+  ],
+  "meshroad_disposition": "Evaluated, not active: Catmull-Rom and transverse straight slices do not preserve arbitrary crowned seam vertices",
+  "files": {
+    "levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/deck.dae": {
+      "sha256": "f68a21f99f63140cdcfe6155613481d5db8f53962b745abe43862bf9af4655ec",
+      "bytes": 12765016
+    },
+    "levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/viaduct_support.dae": {
+      "sha256": "efb9d0b9a7a17ed045db4cfcdf927ab28f0b47d42f1a84169066ae6bf9c1c28c",
+      "bytes": 6386746
+    },
+    "levels/not_so_japan_toge/art/generated/connectors/main.materials.json": {
+      "sha256": "479dcc5165432909d2ed1d4c589b8681bf3b1aa7f32cfa4f626c5280183a2574",
+      "bytes": 1309
+    }
+  },
+  "candidate_id": "conn_5e0e1e56d7608c906504",
+  "candidate_fingerprint": "67a65339203547ba35227de9f08aebb1697b22647311a5c13573f7e0027ec8cf",
+  "input_profile_fingerprint": "85d525113473a6b47256261179c25942f198601d4c834ed31b36b3a0ab2679e5",
+  "qualified_profile_fingerprint": "0d3b19d25ff4fb23fc18f07eab2e1961fa15cc6557cb5099cee4da62b66ad15a",
+  "profile_fingerprint": "0d3b19d25ff4fb23fc18f07eab2e1961fa15cc6557cb5099cee4da62b66ad15a",
+  "geometry_fingerprint": "747c0624ddac03bb4c7e570953e45ac8fb582c7f6f4d7ab572790025fa5f8dea"
+}

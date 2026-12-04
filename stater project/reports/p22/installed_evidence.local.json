@@ -1,0 +1,41 @@
+{
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+      "sha256": "43f546374d820e7249d0307cb44767f1253922c3334b4c03f59585ca93a53aea",
+      "size_bytes": 45918840
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\server\\server.lua",
+      "sha256": "bb55560cf98c2f81895fb505731de3bc9d617ad5931ec6edac806c7585b38d6f",
+      "size_bytes": 14232
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\forest.lua",
+      "sha256": "69ea8796ea3dd44b482de7ef463d960a6679eb4fed70e15419eb65c163ee9ed6",
+      "size_bytes": 634
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\environment.lua",
+      "sha256": "8df6ff0868b72b555f2ff3e5c6c8d963be7325cc461cee8da7eb0e15e138af8a",
+      "size_bytes": 68063
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\freeroam\\freeroam.lua",
+      "sha256": "a46edaa0f559dbcc58ac1c3cc8ab032273871a680ebf53b4902d22336fb42263",
+      "size_bytes": 15935
+    }
+  ],
+  "game_started": false,
+  "installed_leads": {
+    "lua/ge/extensions/core/environment.lua:365,1217-1225": "global theLevelInfo fallbacks/fields",
+    "lua/ge/extensions/core/forest.lua:9-16": "getForestObject selects first class Forest result and caches its ID; no safe multiple-manager assumption",
+    "lua/ge/server/server.lua:194": "looks up reserved theLevelInfo name"
+  },
+  "official_references": [
+    "https://documentation.beamng.com/modding/levels/level_formats/items/",
+    "https://documentation.beamng.com/modding/levels/level_formats/forest/",
+    "https://documentation.beamng.com/modding/levels/level_classes/terrainblock/"
+  ],
+  "status": "Observed"
+}

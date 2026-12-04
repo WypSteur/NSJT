@@ -1,0 +1,994 @@
+{
+  "schema": "nsjt-connections-1",
+  "id": "technical_two_lane_v1",
+  "seed": 3001,
+  "road_category": "temporary mountain connector",
+  "design_rationale": "Declared prototype screening limits, not a public-road standard or proven vehicle safety threshold. Low-speed stock-car native acceptance remains required.",
+  "width_m": 7.0,
+  "max_grade": 0.12,
+  "min_horizontal_radius_m": 45.0,
+  "min_vertical_radius_m": 250.0,
+  "max_crossfall": 0.12,
+  "max_bank_rate_radians_per_m": 0.002,
+  "sample_spacing_m": 2.0,
+  "deck_depth_m": 0.35,
+  "vehicle_clearance_m": 4.5,
+  "lateral_clearance_m": 0.5,
+  "seam_tolerance_m": 0.01,
+  "transition_length_m": 80.0,
+  "cross_section_transition_m": 20.0,
+  "max_seam_normal_discontinuity_degrees": 3.0,
+  "support_mode": "technical_viaduct",
+  "corridor_base_z_m": 0.0,
+  "pier_spacing_m": 60.0,
+  "support_end_setback_m": 20.0,
+  "shoulder_width_m": 2.0,
+  "ground_type": "ASPHALT_OLD",
+  "permissions": {
+    "bridge": true,
+    "generated_earthworks": true,
+    "tunnel_excavation_in_sources": false,
+    "source_barrier_removal": false
+  },
+  "weights": {
+    "length": 1.0,
+    "grade_squared": 200.0,
+    "curvature_squared": 400.0,
+    "infrastructure": 0.2
+  },
+  "geographic_elevation_provenance": "Generated design elevations between measured source ports; no DEM claim",
+  "pier_foundations": [
+    {
+      "frame_index": 1220,
+      "base_z_m": 521.6929427120787,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4464.46983137436,
+            2549.5217066067917
+          ],
+          [
+            4464.280826525129,
+            2544.625353150702
+          ],
+          [
+            4468.2778497545905,
+            2544.4710634778603
+          ],
+          [
+            4468.466854603822,
+            2549.36741693395
+          ]
+        ],
+        "source_max_z_m": 521.6729427120787,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4541
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1251,
+      "base_z_m": 511.0423216858538,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4526.396790455721,
+            2546.6308137130704
+          ],
+          [
+            4526.123049603548,
+            2541.738466020413
+          ],
+          [
+            4530.116802822044,
+            2541.515004100272
+          ],
+          [
+            4530.390543674217,
+            2546.4073517929296
+          ]
+        ],
+        "source_max_z_m": 511.0223216858538,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4091
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1282,
+      "base_z_m": 489.23795983768184,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4588.268798722661,
+            2542.7357431488563
+          ],
+          [
+            4587.926086167653,
+            2537.847742728987
+          ],
+          [
+            4591.916290592036,
+            2537.567977377961
+          ],
+          [
+            4592.259003147044,
+            2542.45597779783
+          ]
+        ],
+        "source_max_z_m": 489.21795983768186,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4093
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1313,
+      "base_z_m": 471.1644977331816,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4650.084130284813,
+            2538.0864875331354
+          ],
+          [
+            4649.691025956223,
+            2533.2022814577485
+          ],
+          [
+            4653.678132956538,
+            2532.8813799650216
+          ],
+          [
+            4654.0712372851285,
+            2537.7655860404084
+          ]
+        ],
+        "source_max_z_m": 471.1444977331816,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4093
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1344,
+      "base_z_m": 456.4839211557792,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4711.851480681293,
+            2532.8738517459847
+          ],
+          [
+            4711.419411610206,
+            2527.992938274327
+          ],
+          [
+            4715.403830770743,
+            2527.640228828543
+          ],
+          [
+            4715.83589984183,
+            2532.5211423002006
+          ]
+        ],
+        "source_max_z_m": 456.46392115577925,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4095
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1375,
+      "base_z_m": 453.92948376826524,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4773.5775218437275,
+            2527.212668959039
+          ],
+          [
+            4773.1133615845,
+            2522.3347026559827
+          ],
+          [
+            4777.095374893118,
+            2521.95579632192
+          ],
+          [
+            4777.559535152345,
+            2526.8337626249763
+          ]
+        ],
+        "source_max_z_m": 453.90948376826526,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4095
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1406,
+      "base_z_m": 447.6932513209786,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4835.266557017638,
+            2521.173034353788
+          ],
+          [
+            4834.774590453961,
+            2516.2977939596926
+          ],
+          [
+            4838.7543785307735,
+            2515.896188601589
+          ],
+          [
+            4839.246345094451,
+            2520.7714289956843
+          ]
+        ],
+        "source_max_z_m": 447.67325132097864,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4096
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1437,
+      "base_z_m": 441.32611819989745,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4896.92123125146,
+            2514.7992766019884
+          ],
+          [
+            4896.40421046704,
+            2509.9266295279144
+          ],
+          [
+            4900.381881547916,
+            2509.504571744714
+          ],
+          [
+            4900.898902332337,
+            2514.377218818788
+          ]
+        ],
+        "source_max_z_m": 441.30611819989747,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4096
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1468,
+      "base_z_m": 434.36617771947255,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            4958.543056432675,
+            2508.1200310883405
+          ],
+          [
+            4958.002767614657,
+            2503.2499091193213
+          ],
+          [
+            4961.978377385286,
+            2502.8088570229793
+          ],
+          [
+            4962.518666203304,
+            2507.6789789919985
+          ]
+        ],
+        "source_max_z_m": 434.34617771947256,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3636
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1499,
+      "base_z_m": 427.0087049303328,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5020.1327395894,
+            2501.153796117175
+          ],
+          [
+            5019.5703209337535,
+            2496.28618014467
+          ],
+          [
+            5023.5438849929415,
+            2495.8270628747546
+          ],
+          [
+            5024.106303648588,
+            2500.694678847259
+          ]
+        ],
+        "source_max_z_m": 426.9887049303328,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4098
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1530,
+      "base_z_m": 420.39259517659684,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5081.690376017717,
+            2493.912080865779
+          ],
+          [
+            5081.106503852909,
+            2489.0469916276297
+          ],
+          [
+            5085.078005271807,
+            2488.57036128901
+          ],
+          [
+            5085.661877436616,
+            2493.4354505271594
+          ]
+        ],
+        "source_max_z_m": 420.37259517659686,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4099
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1561,
+      "base_z_m": 411.40689895944,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5143.215563494592,
+            2486.4012880201026
+          ],
+          [
+            5142.610564918465,
+            2481.5387807735387
+          ],
+          [
+            5146.579958589129,
+            2481.044904384864
+          ],
+          [
+            5147.1849571652565,
+            2485.9074116314277
+          ]
+        ],
+        "source_max_z_m": 411.38689895944003,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4101
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1592,
+      "base_z_m": 403.65288229038174,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5204.707458831871,
+            2478.6238094713235
+          ],
+          [
+            5204.0813806959295,
+            2473.763971390925
+          ],
+          [
+            5208.04859545544,
+            2473.2528871983186
+          ],
+          [
+            5208.674673591381,
+            2478.1127252787173
+          ]
+        ],
+        "source_max_z_m": 403.63288229038176,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4102
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1623,
+      "base_z_m": 394.3059281282675,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5266.164814773998,
+            2470.5788002606023
+          ],
+          [
+            5265.517465854022,
+            2465.7217497795173
+          ],
+          [
+            5269.482405022254,
+            2465.1933016815774
+          ],
+          [
+            5270.12975394223,
+            2470.0503521626624
+          ]
+        ],
+        "source_max_z_m": 394.2859281282675,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4104
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1654,
+      "base_z_m": 385.1403479840227,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5327.585979673636,
+            2462.2625651540693
+          ],
+          [
+            5326.916954566129,
+            2457.408452938069
+          ],
+          [
+            5330.87949515062,
+            2456.8623099931656
+          ],
+          [
+            5331.548520258127,
+            2461.716422209166
+          ]
+        ],
+        "source_max_z_m": 385.1203479840227,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4104
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1685,
+      "base_z_m": 371.3891315176313,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5388.968879146958,
+            2453.6687748847576
+          ],
+          [
+            5388.2775691165425,
+            2448.817786280169
+          ],
+          [
+            5392.237559814166,
+            2448.253451561462
+          ],
+          [
+            5392.928869844582,
+            2453.1044401660506
+          ]
+        ],
+        "source_max_z_m": 371.36913151763133,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3650
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1716,
+      "base_z_m": 355.25947537136733,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5450.310969600005,
+            2444.7884767485407
+          ],
+          [
+            5449.5965628764025,
+            2439.94083577243
+          ],
+          [
+            5453.553820816085,
+            2439.3576466103054
+          ],
+          [
+            5454.268227539687,
+            2444.205287586416
+          ]
+        ],
+        "source_max_z_m": 355.23947537136735,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3650
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1747,
+      "base_z_m": 339.09377910568406,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5511.609207716828,
+            2435.610235809255
+          ],
+          [
+            5510.870681876561,
+            2430.7662106665393
+          ],
+          [
+            5514.8249881155125,
+            2430.1633324295863
+          ],
+          [
+            5515.563513955779,
+            2435.0073575723018
+          ]
+        ],
+        "source_max_z_m": 339.0737791056841,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3131
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1778,
+      "base_z_m": 314.3120272238533,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5572.85993474924,
+            2426.1197320596298
+          ],
+          [
+            5572.096039271071,
+            2421.2796428354072
+          ],
+          [
+            5576.047132515334,
+            2420.656054689963
+          ],
+          [
+            5576.811027993503,
+            2425.4961439141857
+          ]
+        ],
+        "source_max_z_m": 314.2920272238533,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3655
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1809,
+      "base_z_m": 352.34028954826067,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5634.058794295234,
+            2416.299672519247
+          ],
+          [
+            5633.2680249384875,
+            2411.463901244215
+          ],
+          [
+            5637.21559332627,
+            2410.8183752387076
+          ],
+          [
+            5638.006362683017,
+            2415.6541465137398
+          ]
+        ],
+        "source_max_z_m": 352.3202895482607,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3656
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1840,
+      "base_z_m": 386.0253560556541,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5695.200583771466,
+            2406.1293629457587
+          ],
+          [
+            5694.381146290452,
+            2401.29836695997
+          ],
+          [
+            5698.324816482933,
+            2400.629438404041
+          ],
+          [
+            5699.1442539639465,
+            2405.46043438983
+          ]
+        ],
+        "source_max_z_m": 386.0053560556541,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3660
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1871,
+      "base_z_m": 401.3538167176464,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5756.279061156477,
+            2395.5841532171376
+          ],
+          [
+            5755.428822107941,
+            2390.758482946559
+          ],
+          [
+            5759.368144777801,
+            2390.0644102538777
+          ],
+          [
+            5760.218383826336,
+            2394.890080524456
+          ]
+        ],
+        "source_max_z_m": 401.3338167176464,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3662
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1902,
+      "base_z_m": 417.1625709860714,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5817.286694390499,
+            2384.6347386034745
+          ],
+          [
+            5816.403115642293,
+            2379.815061374062
+          ],
+          [
+            5820.33754603365,
+            2379.093772600017
+          ],
+          [
+            5821.221124781856,
+            2383.9134498294293
+          ]
+        ],
+        "source_max_z_m": 417.1425709860714,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3664
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1933,
+      "base_z_m": 435.365633992351,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5878.214298226546,
+            2373.246092575199
+          ],
+          [
+            5877.29434910432,
+            2368.433225071048
+          ],
+          [
+            5881.223220536281,
+            2367.6822461957613
+          ],
+          [
+            5882.143169658507,
+            2372.495113699912
+          ]
+        ],
+        "source_max_z_m": 435.345633992351,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3139
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1964,
+      "base_z_m": 456.3673702370328,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5939.050621055425,
+            2361.376487748053
+          ],
+          [
+            5938.090662403829,
+            2356.571440465536
+          ],
+          [
+            5942.013149981394,
+            2355.787800749947
+          ],
+          [
+            5942.97310863299,
+            2360.592848032464
+          ]
+        ],
+        "source_max_z_m": 456.3473702370328,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3669
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 1995,
+      "base_z_m": 488.8816788237501,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            5999.781628551588,
+            2348.975426257486
+          ],
+          [
+            5998.777253259142,
+            2344.1794664711742
+          ],
+          [
+            6002.692322472457,
+            2343.3595682732584
+          ],
+          [
+            6003.696697764904,
+            2348.1555280595703
+          ]
+        ],
+        "source_max_z_m": 488.86167882375014,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 3670
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 2026,
+      "base_z_m": 498.45253968774205,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            6060.389628531596,
+            2335.981554557048
+          ],
+          [
+            6059.335443651063,
+            2331.1962965454404
+          ],
+          [
+            6063.241776721762,
+            2330.3357374592915
+          ],
+          [
+            6064.295961602295,
+            2335.1209954708993
+          ]
+        ],
+        "source_max_z_m": 498.43253968774206,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4176
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    },
+    {
+      "frame_index": 2057,
+      "base_z_m": 502.95809297468173,
+      "provenance": {
+        "status": "Generated foundation elevation above highest retained source triangle clipped to entire rectangular footprint",
+        "footprint_xy_m": [
+          [
+            6120.851901797987,
+            2322.319278283329
+          ],
+          [
+            6119.741221622551,
+            2317.546816701724
+          ],
+          [
+            6123.637108627943,
+            2316.640139007491
+          ],
+          [
+            6124.747788803379,
+            2321.412600589096
+          ]
+        ],
+        "source_max_z_m": 502.93809297468175,
+        "clearance_m": 0.02,
+        "limiting_triangles": [
+          {
+            "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+            "triangle_index": 4177
+          }
+        ],
+        "geotechnical_support": "Unknown; 0.02 m gap deliberately protects source geometry"
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "code": [
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p34_fixture.py",
+      "sha256": "cd03b55d9452388a02a054ac98307579deefb1c7a6d610731d95e9ad3949a679"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p34_runtime.py",
+      "sha256": "7cc158da968ed1464243c7d63343a8ed5daf9e84f4d831c3d5ce269cdba36230"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p34_native.ps1",
+      "sha256": "3bbf7638721806c4906e3aae6e7868d1466747387b1913865e4662dc59e642e8"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP34Terrain.lua",
+      "sha256": "ae886faae979b6e87a498365d64db01c8df8528d228233362f51b92acf4a221b"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p31r0406_runtime.py",
+      "sha256": "cc94d2cc9c2833d17a20c16562d2597c39e7a210c1447a9fe4d00677d5a17c9f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p34_fixture.py",
+      "sha256": "b0ced051a5fe81eda8a2732e68cf72de8f1091b858343d2f0d6e6141deb3abe7"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p34_runtime.py",
+      "sha256": "f320c3ed82791924eb783b252140203be80c85b685e5cea43e9694961a85f1c0"
+    }
+  ],
+  "fixture": {
+    "bytes": 119636,
+    "path": "D:\\NotSoJapanToge_Geodata\\p34\\fixture03\\nsjt_p34_terrain.zip",
+    "sha256": "a21106817e6729684eff288b0fb211553fd8b3c8dce8d53731ba1756284d5bfa"
+  },
+  "host_amendment": {
+    "discovery": "Existing capability-checked read-only discovery_shell, preferring pwsh; no installation/module/environment repair",
+    "fresh_evidence_root": "D:\\NotSoJapanToge_RuntimeEvidence\\p34_terrain02",
+    "package_logger_fixture_unchanged": true,
+    "preparation_failure_retained": "D:\\NotSoJapanToge_RuntimeEvidence\\p34_terrain01\\preparation_failure.local.json",
+    "profile": "D:\\NotSoJapanToge_Runtime\\terrain_transform01",
+    "qa_record": "reports/p34_qa01/final_review02.local.json"
+  },
+  "native_acceptance": "Unknown",
+  "plan_review": "Pending new root preparation; unauthorized flags/budgets0 required",
+  "resolved_findings": [
+    "Capacity reserve now raises and fails native wrapper",
+    "Descendant alias checks cover mod DB/package/logger/screenshots paths"
+  ],
+  "schema": "nsjt-p34-independent-review/2",
+  "scope": "Static fixture03/toolchain host02 amendment only; no native acceptance or staging/start authorization",
+  "static_checks": {
+    "actual_dependency_checks": 40,
+    "actual_fixture02": 104,
+    "fixture03_only_spawnposition_delta": true,
+    "fixture03_three_file_repeat_byte_identical": true,
+    "minimum_spawn_probe_xy_m": 99.99998209999974,
+    "tests_passed": 7,
+    "tests_skipped": 0
+  },
+  "supersedes": "reports/p34_qa01/final_review.local.json",
+  "verdict": "Passed"
+}

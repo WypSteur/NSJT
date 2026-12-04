@@ -1,0 +1,43 @@
+{
+  "schema": "nsjt-p31s-prepared-plan-independent-review-1",
+  "verdict": "Passed",
+  "checks": {
+    "plan_schema": true,
+    "unapproved_both": true,
+    "budgets_zero_both": true,
+    "approval_record_absent": true,
+    "profile_D_fresh": true,
+    "effective_D_current": true,
+    "evidence_D": true,
+    "sessions_absent": true,
+    "source_archives_13": true,
+    "installed_39_pins": true,
+    "exact_0406_pin": true,
+    "package_unchanged": true,
+    "no_original_zip_runtime": true,
+    "no_teleport_scope": true,
+    "exact_flags": true,
+    "all_frozen_preparation_pinned": true,
+    "archive_resolution_descriptor_pinned": true,
+    "archive21": true,
+    "full_retention25511": true,
+    "protected46_new_reference": true,
+    "historical98to46_preserved": true,
+    "read_only_prepare_no_runtime_mutation": true,
+    "no_game_process_at_discovery": true,
+    "capacity_passed": true,
+    "historical66unchanged": true,
+    "qa_toolchain18unchanged": true
+  },
+  "plan_path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\plan.local.json",
+  "plan_sha256": "c755691a99a469b5755ba3dd127b03d4c1264b0dfecf5d161aca6be2012b1398",
+  "qa_sha256": "ade9673f57ad2ddaae136f983946e58411e505ad946acbaaae15e052dc38aabe",
+  "preparation_result_sha256": "b9dd1bb6fdee9728553fe5f166bfa97fbc4322204c4348606c112a5b7a11fae4",
+  "protected_baseline_sha256": "84e0b2627007a3ca816485d5c17023fde6b9d04d4fcbcbc5ef9677954b57a511",
+  "notes": [
+    "52historical rootgt86/vbench/vspawnJSON absences are recorded without attribution or restoration;46remaining current protectedfiles form newreference",
+    "Does not rehash all25511retention files again; full archive-aware preparation succeeded; independent package/member review and frozen records validated separately",
+    "Runtime geometry/collision/crossing and actual shell removal remain Unknown; no staging or game launch was performed"
+  ],
+  "reviewed_at_utc": "2026-11-20T08:40:53.588666+00:00"
+}

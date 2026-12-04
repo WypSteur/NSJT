@@ -1,0 +1,56 @@
+{
+  "checks": {
+    "104_current_toolchain_match": true,
+    "13_source_archives_unchanged": true,
+    "1758_history_21_engine_match": true,
+    "35_protected_contents_registry_unchanged": true,
+    "approval_for_conditional_binding": true,
+    "binding_not_started": true,
+    "bootstrap_start_consumed": true,
+    "effective_userpath_exact": true,
+    "empty_mods_no_loose_level": true,
+    "exit0_clean_collection": true,
+    "frozen_current_log_match": true,
+    "integrity_closure_pass": true,
+    "native_context_matches_plan": true,
+    "no_error_severity_lines": true,
+    "no_game_process": true,
+    "no_level_loaded": true,
+    "only_allowed_identical_byte_timestamp": true,
+    "reusable_gate_actual_evidence_pass": true,
+    "steam_cloud_listener_suppressed": true,
+    "version_renderer": true
+  },
+  "errors": [],
+  "exit": {
+    "EndUtc": "2026-11-08T18:20:41.1102565Z",
+    "ExitCode": 0,
+    "Pid": 19040
+  },
+  "launch": {
+    "Args": [
+      "-userpath",
+      "C:\\Users\\WypSteur\\BeamNG_P22S\\binding01",
+      "-nosteam",
+      "-notelemetry",
+      "-nosubmitcrashreport",
+      "-nocmdlistener"
+    ],
+    "Executable": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+    "Phase": "Bootstrap",
+    "StartUtc": "2026-11-08T18:18:21.0361404Z",
+    "WorkingDirectory": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64"
+  },
+  "log_bytes": 57329,
+  "log_sha256": "12c6d6e7d936e206a956124b0b809f52e5c4242421366e0a6f30fc00c50cb8d1",
+  "material_binding": "Unknown; diagnostic not run",
+  "no_launch_staging_or_profile_write_by_coordinator": true,
+  "protected_mtime_changes": [
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini"
+  ],
+  "status": "Verified runtime empty-menu bootstrap only",
+  "warnings": [
+    "  1.14042|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent",
+    "136.05057|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments."
+  ]
+}

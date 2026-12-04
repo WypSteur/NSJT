@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<CrashRpt version="1403">
+    <CrashGUID>4b751554-c5c8-4ced-a684-d96503e17a70</CrashGUID>
+    <AppName>BeamNG.drive</AppName>
+    <AppVersion>0.40.5.0</AppVersion>
+    <ImageName>D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\BeamNG.drive.x64.exe</ImageName>
+    <OperatingSystem>Windows 10 Pro Build 22631</OperatingSystem>
+    <OSIs64Bit>1</OSIs64Bit>
+    <GeoLocation>fr-fr</GeoLocation>
+    <SystemTimeUTC>2026-11-07T22:27:33Z</SystemTimeUTC>
+    <ExceptionAddress>0x7ff6457abb4c</ExceptionAddress>
+    <ExceptionModule>D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\BeamNG.drive.x64.exe</ExceptionModule>
+    <ExceptionModuleBase>0x7ff644bb0000</ExceptionModuleBase>
+    <ExceptionModuleVersion>0.40.5.0</ExceptionModuleVersion>
+    <ExceptionType>0</ExceptionType>
+    <ExceptionCode>0</ExceptionCode>
+    <GUIResourceCount>23</GUIResourceCount>
+    <OpenHandleCount>1687</OpenHandleCount>
+    <MemoryUsageKbytes>2693296</MemoryUsageKbytes>
+    <CustomProps>
+        <Prop name="H2" value="6D081720EA623659E4097C7B12DD6A1E9E66" />
+        <Prop name="buildinfo" value="buildbot 302427 on GitLab" />
+        <Prop name="buildnumber" value="302427" />
+        <Prop name="version" value="0.40.5.0" />
+    </CustomProps>
+    <FileList>
+        <FileItem name="beamng.1.log" description="BeamNG previous log file" />
+        <FileItem name="beamng.log" description="BeamNG Log File" />
+        <FileItem name="crashdump.dmp" description="Crash Minidump" />
+        <FileItem name="crashrpt.xml" description="Crash Description XML" />
+        <FileItem name="db.json" description="local mod database file" />
+        <FileItem name="settings.json" description="Settings file cloud" />
+        <FileItem name="xinputcache.json" description="Input Cache File" />
+    </FileList>
+</CrashRpt>

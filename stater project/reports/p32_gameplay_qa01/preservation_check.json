@@ -1,0 +1,105 @@
+{
+  "schema": "nsjt-p32-gameplay-preservation-qa/1",
+  "checks": [
+    {
+      "check": "Historical evidence byte preservation",
+      "path": "tools/p32_stage.py",
+      "passed": true,
+      "sha256": "0d1832ba1319f246676ca7a6ce4b3ebd920038b10c75119669f5235458494201"
+    },
+    {
+      "check": "Historical evidence byte preservation",
+      "path": "tools/p32_routes.py",
+      "passed": true,
+      "sha256": "d8916c607b50a7371cc519989a2d1763043d43c80072432be0ca6bb54d8b19fc"
+    },
+    {
+      "check": "Historical evidence byte preservation",
+      "path": "tools/p32_corridor.py",
+      "passed": true,
+      "sha256": "5bac8b4d08686c2234282856c63c962d30b1f6d116e1189f816f999565024826"
+    },
+    {
+      "check": "Historical evidence byte preservation",
+      "path": "reports/p32_routes01/final02/compression_candidates.json",
+      "passed": true,
+      "sha256": "855a0d6ad6dcb578df02e52fe54bfd1133afd767d5d855d40b1a3bf7fcacf91f"
+    },
+    {
+      "check": "Historical evidence byte preservation",
+      "path": "reports/p30_ports01/catalog.json",
+      "passed": true,
+      "sha256": "7a7999e724f932a48e40e288243fb239f510192f3a7d8431bf001cd72ccebe82"
+    },
+    {
+      "check": "Original archive SHA256",
+      "stage": "akina",
+      "passed": true,
+      "sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e"
+    },
+    {
+      "check": "Actual original road triangle rigid invariants",
+      "port": "nsjt.port.akina.start.v1",
+      "triangles": 40,
+      "uniform_Z_offset": 0,
+      "max_Z_offset_error_m": 0.0,
+      "max_edge_length_error_m": 1.5027978861326119e-12,
+      "max_edge_grade_error": 1.3379054808471125e-16,
+      "passed": true
+    },
+    {
+      "check": "Actual original road triangle rigid invariants",
+      "port": "nsjt.port.akina.end.v1",
+      "triangles": 96,
+      "uniform_Z_offset": 0,
+      "max_Z_offset_error_m": 0.0,
+      "max_edge_length_error_m": 9.192646643896296e-13,
+      "max_edge_grade_error": 1.5838025335668249e-15,
+      "passed": true
+    },
+    {
+      "check": "All actual source forest placement uniformZ/nonspatial metadata",
+      "stage": "akina",
+      "count": 44024,
+      "max_Z_offset_error_m": 0,
+      "nonspatial_exact": true,
+      "passed": true
+    },
+    {
+      "check": "Original archive SHA256",
+      "stage": "akagi",
+      "passed": true,
+      "sha256": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f"
+    },
+    {
+      "check": "Actual original road triangle rigid invariants",
+      "port": "nsjt.port.akagi.start.v1",
+      "triangles": 816,
+      "uniform_Z_offset": 728.008350025,
+      "max_Z_offset_error_m": 1.1368683772161603e-13,
+      "max_edge_length_error_m": 1.156408302449563e-12,
+      "max_edge_grade_error": 5.688002152615113e-13,
+      "passed": true
+    },
+    {
+      "check": "Actual original road triangle rigid invariants",
+      "port": "nsjt.port.akagi.end.v1",
+      "triangles": 504,
+      "uniform_Z_offset": 728.008350025,
+      "max_Z_offset_error_m": 0.0,
+      "max_edge_length_error_m": 3.8824499171141724e-13,
+      "max_edge_grade_error": 2.069733273657448e-13,
+      "passed": true
+    },
+    {
+      "check": "All actual source forest placement uniformZ/nonspatial metadata",
+      "stage": "akagi",
+      "count": 25313,
+      "max_Z_offset_error_m": 1.1368683772161603e-13,
+      "nonspatial_exact": true,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "native_status": "Not run"
+}

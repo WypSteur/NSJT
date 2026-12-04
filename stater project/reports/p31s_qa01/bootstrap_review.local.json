@@ -1,0 +1,97 @@
+{
+  "schema": "nsjt-p31s-independent-bootstrap-review-1",
+  "verdict": "Passed",
+  "scope": "Empty-menu isolation/bootstrap only; no connector rendering/contact/crossing established",
+  "reviewed_at_utc": "2026-11-20T09:03:00.387219+00:00",
+  "session": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_bootstrap01",
+  "checks": {
+    "native_exit_zero": true,
+    "no_wrapper_failure": true,
+    "no_collection_errors": true,
+    "no_test_failures": true,
+    "no_package_staged": true,
+    "exact_log_build": true,
+    "exact_userpath": true,
+    "D3D12_initialized": true,
+    "Steam_inactive": true,
+    "command_listener_disabled": true,
+    "no_level_load": true,
+    "log_current_equals_collected": true,
+    "empty_mod_database_only": true,
+    "no_loose_level_or_lua": true,
+    "protected46_same_set": true,
+    "protected46_same_bytes": true,
+    "registry_observation_identical": true,
+    "only_allowed_identical_byte_INI_mtime": true,
+    "both_capacity_gates_passed": true,
+    "exact_native_args_cwd_exe": true,
+    "installed_pin_before_after": true,
+    "no_running_game_after": true,
+    "reported_integrity_scope_complete": true,
+    "bootstrap_consumed": true,
+    "no_automatic_further_start": true
+  },
+  "evidence_pins": [
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_bootstrap01\\exit.local.json",
+      "sha256": "45ebaf5969e4feca7d11d4e44cb28fdde1400ab034595113abfe68a4dae111d4"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_bootstrap01\\launch.local.json",
+      "sha256": "f68a34fff5c6621353d27eda402b53c876c87799fc4dae2a6e1dd2e82ae26b0d"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_bootstrap01\\closure.local.json",
+      "sha256": "a1d50cbbd0190f8bfcbaf01b358c025fb8f12280b6592ebd46417b424f14c66a"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_bootstrap01\\integrity_closure.local.json",
+      "sha256": "2fda4152a8069960249aaae76e7038307d779919792dee76a5a85699b7076c99"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_bootstrap01\\protected_before.local.json",
+      "sha256": "c7c156825b944c2bff7cd10480b1d9a05b715e13d0376b681a08cd4cd601972e"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_bootstrap01\\protected_after.local.json",
+      "sha256": "39230120f0ebb5b898a7acca1ae9246a22526ed3225d17d6af170543ce919005"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_bootstrap01\\discovery_before.local.json",
+      "sha256": "12cde3dfa595b9e6900f36d06f495be1424df78edc86ac17c52ed0d696af569f"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_bootstrap01\\discovery_after.local.json",
+      "sha256": "12cde3dfa595b9e6900f36d06f495be1424df78edc86ac17c52ed0d696af569f"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_bootstrap01\\capacity_before_staging.local.json",
+      "sha256": "333d690302e3e9a33867a7dc3a9aed2778c2097626f41e199d685d37d7f7dd17"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_bootstrap01\\capacity_prelaunch.local.json",
+      "sha256": "c3f442686caf716d6f9d2ffc80b063765d2307dcbe668358e599c74a38c7efc0"
+    },
+    {
+      "path": "D:\\NotSoJapanToge_RuntimeEvidence\\p31s_runtime01\\session_bootstrap01\\runtime\\beamng.log",
+      "sha256": "e2dd75958859e8bb4ed4496f4acd86d7d64186de76dbb5bc9987eacfadc7822f"
+    }
+  ],
+  "log_sha256": "e2dd75958859e8bb4ed4496f4acd86d7d64186de76dbb5bc9987eacfadc7822f",
+  "warnings": {
+    "error_lines": 0,
+    "warning_lines": 15,
+    "scope": "Slow extension/UI warnings, client-extent swapchain warning and ui_router.navigate signature warning observed in empty-menu control; no map or connector loaded"
+  },
+  "protected_mtime_changes": [
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini"
+  ],
+  "integrity_note": "Native collector reports 25511retained/13source hashes; independent review compares small authoritative snapshots, not another simultaneous full retention rehash",
+  "unknowns": [
+    "Corrected connector import and actual visible roadway",
+    "Generated collision and continuous vehicle crossing",
+    "Shell-exclusion actual visual result",
+    "Exact numerical tire physics"
+  ],
+  "next_gate": "Coordinator must record reviewed Bootstrap proof before separately approved conditional Crossing; do not auto-launch"
+}

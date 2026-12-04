@@ -1,0 +1,21 @@
+# Independent QA — final preparation review
+
+2026-11-07. Reviewed final engineering artifacts read-only. No staging, game launch, profile edit or engineering-file edit was performed by this reviewer.
+
+**Verified by static review/tests:** no blocking defect found in the bounded P2.1B characterization preparation. This is not runtime/material-isolation or full-stage acceptance.
+
+Final candidates reviewed: build/p21b/release02 (order_ab/order_ba/skin) and build/p22/preparation02 (complete control/pair metadata). Earlier release01/preparation01 remain retained history, not the runtime candidates.
+
+- P21B final verifier passes all three variants against the actual pinned ZIPs, exact original source records/definitions, allowed generated visibility/skin differences, installed floor/template provenance and file ledgers. The originals retain their 3-D rotations and noncolliding settings. Diagnostic render-enabled copies and support plane are explicitly labelled. Source slots/geometry/ZIP bytes remain unchanged.
+- Independent source-to-P22 comparison passed 18 checks covering all 2448 scene records, 69337 forest placements, protected source fields, translated positions/AI nodes, forest item/type attributes, scene identity uniqueness and parent resolution. Final preparation02 scene/forest/type files are byte-identical to those checked data files; all 38 final ledger entries match. Evidence: independent_p22_comparison.json and final_artifact_comparison.json.
+- P22 correctly refuses nonzero yaw and scaling rather than claiming unverified orientation semantics. Every source scene/forest record remains represented. Reserved roots, global ownership, controllers, shared materials, omitted-position defaults and unresolved cloneOrigin are explicit blockers. Nonstandard filenames/no level loader/no ZIP and runtime_ready:false prevent mistaking this metadata for a working level.
+- tools/p21b_runtime.py and p21b_native_material.ps1 default to no authorization. Only Bootstrap/Characterize gates exist, with a fixed fresh profile, exact known executable/arguments/Bin64 context, archive/package/entry/build/toolchain/retention checks and one unique session marker. Characterize requires a reviewed successful empty bootstrap and unchanged effective log, D3D12, suppression context, no level load, empty mods and no loose-level override. Copies refuse overwrite and compare hashes. Failure preserves evidence and stops; no automatic transition or retry. Native script is human-operated outside Codex; no script invocation for launching was performed in this review.
+- `python -m unittest discover -s tests -p test_p21b_runtime.py -v`: 7 tests passed in 0.029 s in this independent run. These are actual guard behaviors, not simulated engine verification.
+
+**Remaining Unknowns:** true duplicate-definition native overwrite/merge behavior, effective per-instance skin binding, visibility of original false-flag props, full-stage controller/terrain/forest behavior, all-stage performance and precision. Merely registering two namespaced materials or reading original target names must not be promoted to per-instance binding success. The source opacity field is a provenance discriminator, not guaranteed visible shader behavior.
+
+**Scope and recommendation:** one fresh bootstrap then one reviewed order_ab characterization is the earliest supported engine gate. Reverse order, skin, and any full-stage package remain separately gated. The final architecture remains one loaded level with all 12 stages and continuously connected roads; temporary fixtures do not become a region-switching system. No connectors, new landscape or scenery are implemented.
+
+Runtime plan/pin review to be appended after coordinator preparation. No new runtime authorization exists at this review point.
+
+Final runtime plan review: reports/p21b_runtime01/plan.local.json passes read-only Bootstrap preflight, including all source/build/package/toolchain/retention/engine checks. Both authorization flags are false; only Bootstrap and Characterize exist, each with one unused budget. Fresh profile is absent; Bootstrap review remains false. Plan retains 308 evidence/profile files, 11 toolchain pins and 17 engine pins. Package pin is the final reviewed order_ab fixture. No staging or launch was performed. Evidence: runtime_plan_review.json.

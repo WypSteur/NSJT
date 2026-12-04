@@ -1,0 +1,552 @@
+  0.00096|D|logging| -- Log started - v 0.40.5.0 - x64 - build 302427 - 2026-11-08 23:39:18 +0100 -----
+  0.00097|D|logging| -- buildbot 302427 on GitLab
+  0.00097|D|logging| -- Log Format: Time since startup | Message level: D(ebug), I(nfo), W(arning), E(rror), A(lways) | Message
+  0.00206|D|bng::Version::saveStoredVersion| Saving version '0.40.5.0' to ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'
+  0.00383|D|crashrpt| Installing crash reporter on path: C:\Users\WypSteur\BeamNG_P23\roads01\current\temp\crashReports
+  0.09036|I|engine| Virtual Filesystem: user path: C:\Users\WypSteur\BeamNG_P23\roads01\current\ (Command line argument (-userpath))
+  0.09045|I|engine| AMD Ryzen 7 7800X3D 8-Core Processor            ~4.20 GHz [HT,] 1 physical, 8 cores, 16 logical
+  0.09051|D|main| H2 6D081720EA623659E4097C7B12DD6A1E9E66
+  0.09089|D|ScePadInputDeviceSystem| init sce device system
+  0.09393|D|input| Initializing DirectInput...
+  0.10338|D|input| *** DirectInput device enumeration about to begin
+  0.11012|D|input| ** Souris [instance: Souris] detected, created as mouse0 (asynchronous)
+  0.11013|D|input|  - devtype 0x112
+  0.11014|D|input|  - A mouse or mouse-like device (such as a trackball)
+  0.11014|D|input|  + 3 axes
+  0.11015|D|input|  + 8 buttons
+  0.11024|D|input| ** Clavier [instance: Clavier] detected, created as keyboard0 (asynchronous)
+  0.11024|D|input|  - devtype 0x413
+  0.11025|D|input|  - Keyboard or keyboard-like:
+  0.11025|D|input|   - IBM PC Enhanced 101/102-key or Microsoft Natural keyboard.
+  0.11026|D|input|  + 128 buttons
+  0.15571|D|input| ** T500 RS Gear Shift [instance: T500 RS Gear Shift] detected, created as joystick0 (asynchronous)
+  0.15572|D|input|  - devtype 0x10114
+  0.15573|D|input|  - Joystick:
+  0.15573|D|input|   - limited (Joystick that does not provide the minimum number of device objects for action mapping.)
+  0.15574|D|input|  + 2 axes
+  0.15574|D|input|  + 10 buttons
+  0.15580|D|input| devName: joystick0, index:   0: New control: inst: 256, type: 2, wUsagePage: 0x9, wUsage: 0x0001, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 0', input control name: 'button0'
+  0.15580|D|input| devName: joystick0, index:   1: New control: inst: 257, type: 2, wUsagePage: 0x9, wUsage: 0x0002, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 1', input control name: 'button1'
+  0.15581|D|input| devName: joystick0, index:   2: New control: inst: 258, type: 2, wUsagePage: 0x9, wUsage: 0x0003, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 2', input control name: 'button2'
+  0.15581|D|input| devName: joystick0, index:   3: New control: inst: 259, type: 2, wUsagePage: 0x9, wUsage: 0x0004, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 3', input control name: 'button3'
+  0.15582|D|input| devName: joystick0, index:   4: New control: inst: 260, type: 2, wUsagePage: 0x9, wUsage: 0x0005, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 4', input control name: 'button4'
+  0.15582|D|input| devName: joystick0, index:   5: New control: inst: 261, type: 2, wUsagePage: 0x9, wUsage: 0x0006, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 5', input control name: 'button5'
+  0.15583|D|input| devName: joystick0, index:   6: New control: inst: 262, type: 2, wUsagePage: 0x9, wUsage: 0x0007, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 6', input control name: 'button6'
+  0.15583|D|input| devName: joystick0, index:   7: New control: inst: 263, type: 2, wUsagePage: 0x9, wUsage: 0x0008, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 7', input control name: 'button7'
+  0.15584|D|input| devName: joystick0, index:   8: New control: inst: 264, type: 2, wUsagePage: 0x9, wUsage: 0x0009, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 8', input control name: 'button8'
+  0.15584|D|input| devName: joystick0, index:   9: New control: inst: 265, type: 2, wUsagePage: 0x9, wUsage: 0x000A, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 9', input control name: 'button9'
+  0.15585|D|input| devName: joystick0, index:  10: New control: inst: 513, type: 4, wUsagePage: 0x1, wUsage: 0x0031, guid data1: 0xA36D02E1, flags:  256, tszName: 'Axe Y', input control name: 'yaxis'
+  0.15585|D|input| devName: joystick0, index:  11: New control: inst: 512, type: 4, wUsagePage: 0x1, wUsage: 0x0030, guid data1: 0xA36D02E0, flags:  256, tszName: 'Axe X', input control name: 'xaxis'
+  0.15599|D|input| devName: joystick0, 12 controls present:
+  0.15600|D|input|  - 2 axes
+  0.15600|D|input|  - 10 buttons
+  0.23068|D|input| * DirectInput device enumeration log messages:
+  0.23069|D|input|   >                Arctis Nova Pro - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.23070|D|input|   > Controller (Wooting Two HE (ARM)) - Direct Input device not registering, since its an XInput compatible device: 'Controller (Wooting Two HE (ARM))'
+  0.23071|D|input|   >                HyperX Quadcast - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.23072|D|input|   >         G502 HERO Gaming Mouse - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.23072|D|input|   >                      USB Audio - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.23073|D|input|   >           Wooting Two HE (ARM) - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.23116|D|input| *** DirectInput device enumeration finished after 0.128s: DirectInput code: 126ms, BeamNG code: 1ms
+  0.23118|D|ScePadInputDeviceSystem| reset sce device system
+  0.23122|D|platform| AMD Ryzen 7 7800X3D 8-Core Processor AuthenticAMD x64
+  0.23127|D|platform| Microsoft Windows 11 23H2 Pro (v10.0) (build 22631), 64-bit
+  0.23134|D|platform| Physical memory: 31.10 GB
+  0.23134|D|platform| Battery: online
+  0.23135|D|platform| Process Priority: Normal (0x20)
+  0.23166|D|engine| initializing 136 modules (only displaying anything above 0.1 s)...
+  0.23169|D|gfx| GFX Init:
+  0.23170|D|gfx|    Null device found
+  0.24569|D|fmod| FMOD API version: 2.03.14
+  0.26268|I|HTTP| curl version: 8.22.0-DEV, SSL: LibreSSL/4.3.1 (Schannel)
+  0.26280|D|sfx| Using default audio device: G27FC (NVIDIA High Definition Audio)
+  0.27089|D|engine::SFXFMODDevice::_init| SFXFMODDevice FMOD Driver info:
+  0.27090|D|engine::SFXFMODDevice::_init|  - id: 0
+  0.27090|D|engine::SFXFMODDevice::_init|  - name: G27FC (NVIDIA High Definition Audio)
+  0.27091|D|engine::SFXFMODDevice::_init|  - systemrate: 48000
+  0.27091|D|engine::SFXFMODDevice::_init|  - speakermode: 'Stereo' (internal id=3)
+  0.27092|D|engine::SFXFMODDevice::_init|  - speakermodechannels: 2
+  0.32503|D|sfx| Created FMOD device 'G27FC (NVIDIA High Definition Audio)'
+  0.32504|D|sfx|   CAPS_VoiceManagement
+  0.32505|D|sfx|   CAPS_MultiListener
+  0.32522|D|sfx|    Provider: FMOD
+  0.32522|D|sfx|    Hardware: false
+  0.32523|D|sfx|    Buffers: 16
+  0.33829|I|GELua.| ============== GELUA VM loading ===============
+  0.35310|D|GELua.| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+  0.48855|I|GELua.lua.utils| {
+  args = {},
+  defaultParseArgs = <function 1>
+}
+  0.49494|I|GELua.core_locales.core_locales| Locale files loaded from: /locales/translations/en-US/
+  0.49500|D|GELua.core_versionUpdate.| Current version: '"0.40.5.0.302427"' ('"0.40"'), last version: '"0.40.5.0.302427"' ('"0.40"'), newInstall: 'false'
+  0.49501|D|GELua.core_versionUpdate.| Folder cleanup skipped
+  0.49509|D|GELua.util_richPresence.Rich Presence| Rich Presence is enabled. internal=false settings=true
+  0.49516|D|GELua.gameplay_missions_progress.| Loaded 0 condition types from 0 files.
+  0.49754|D|GELua.gameplay_missions_missions.| Loaded 2 procedural Mission Generators from 2 files.
+  0.50089|D|GELua.gameplay_missions_unlocks.| Loaded 10 condition types from 4 files.
+  0.50090|I|GELua.gameplay_statistic.onExtensionLoaded| loading data
+  0.50287|I|GELua.ui_multiseat_assignmentCache.multiseatAssignmentCache| initialized with manual unload mode
+  0.51830|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=false, setting=
+  0.51832|D|GELua.core_modmanager.getModsDisabledAfterUpdate| Checking if mods should be disabled after update. updatedFromVersion: ''
+  0.51833|D|GELua.core_modmanager.getModsDisabledAfterUpdate| No need to disable mods: no version update detected
+  0.51859|D|engine|  - GameEngineLua in 0.19 seconds
+  0.51865|D|engine| ... all modules loaded in 0.287 seconds
+  0.51870|D|CommandListener| Command listener disabled
+  0.51872|D|engine::Platform::SteamSaveData::initSteamSDK| Steam not in use, Steam SaveData backend unavailable
+  0.51873|D|engine::Platform::EosSaveData::initPlatform| EOS not in use, EOS SaveData backend unavailable
+  0.51873|D|engine::MainLoop::init| SaveData cloud sync status: inactive
+  0.68181|D|gfx| Available adapters: 2
+  0.68183|D|gfx|  - name:NVIDIA GeForce RTX 4080 SUPER (D3D12), outputName:\\.\DISPLAY1, gfx:D3D12, gpu:NVIDIA GeForce RTX 4080 SUPER
+  0.68184|D|gfx|  - name:GFX Null Device, outputName:, gfx:, gpu:
+  0.68184|D|gfx| Attempting to create GFX device 0: NVIDIA GeForce RTX 4080 SUPER (D3D12) [with output \\.\DISPLAY1]
+  0.68185|D|gfx| shader model: 6.6 , available video modes: 206
+  0.68189|D|gfx| Device created, setting adapter and enumerating modes
+  0.76206|I|d3d12| runtime D3D12SDKVersion 619 (requested 619) from D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\D3D12\D3D12Core.dll
+  0.76208|I|d3d12| bindless enabled (resourceBindingTier2=true sm60=true)
+  0.76208|I|d3d12| GPU-driven multi-draw enabled (-nogfxgpudriven=false)
+  0.76209|I|d3d12| bindless cbv array enabled (resourceBindingTier3=true)
+  0.76210|I|d3d12| bindless primitive cbv array enabled (materialCbvArray=true)
+  0.76211|I|d3d12| indirect draw constants: enabled=true commandStride=52 prefixBytes=20 requiredRootDwords=5
+  0.76211|I|d3d12| shaderFloat16 enabled (native16BitOps=true sm62=true)
+  0.76213|I|d3d12| memory segments: local budget 15277 MB, non local budget 15156 MB
+  0.76213|I|d3d12| GPU upload heap (ReBAR) not supported: volatile ring budget 128 MB
+  0.81118|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent
+  0.81120|D|d3d12| GFXd3d12WindowTarget::init begin: size=1264x681 vsync=false usesSwapChain=true
+  0.81433|D|d3d12| GFXd3d12WindowTarget::init done
+  0.81435|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureWidth' to 8192.
+  0.81436|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureHeight' to 8192.
+  0.81437|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureSize' to 8192.
+  0.81437|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'autoMipMapLevel' to 1.
+  0.81438|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'lerpDetailBlend' to 1.
+  0.81438|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'fourStageDetailBlend' to 1.
+  0.81466|I|d3d12| D3D12 device: NVIDIA GeForce RTX 4080 SUPER
+  0.81467|I|d3d12| Vendor: NVIDIA (0x10de)
+  0.81467|I|d3d12| Device id: 0x2702, subsys id: 0x51101462, revision: 161
+  0.81468|I|d3d12| Driver version: 32.0.15.9636
+  0.81468|I|d3d12| Dedicated video memory: 16045 MB
+  0.81469|I|d3d12| Dedicated system memory: 0 MB
+  0.81469|I|d3d12| Shared system memory: 15924 MB
+  0.83163|I|DLSS| upscaler created
+  1.47351|I|DLSS| upscaler destroyed
+  1.47353|I|FSR| upscaler created (FSR 3)
+  1.47426|I|FSR| provider 0: '3.1.5' (FSR 3)
+  1.47427|I|FSR| provider 1: '2.3.4' (FSR 2)
+  1.47428|I|FSR| upscaler destroyed (FSR 3)
+  1.47429|I|FSR| upscaler created (FSR 4)
+  1.47429|I|FSR| upscaler destroyed (FSR 4)
+  1.47430|I|XeSS| upscaler created
+  1.50895|I|XeSS| context destroyed
+  1.50897|I|XeSS| upscaler destroyed
+  1.50898|I|fsrCustom| upscaler created
+  1.50899|I|fsrCustom| upscaler destroyed
+  1.50912|D|engine::ShaderGen::initShaderGen| Failed to remove file /temp/shaders/procedural/autogenConditioners.h
+  1.52113|I|bindless| descriptor ring: 5 sets x 65808 srv descriptors plus 8192 material cbvs and 8192 primitive cbvs
+  1.52434|I|bindless| arenas resident 320 MiB of at most 5120 MiB, page sizes byte 256 MiB / index 64 MiB, 16 pages each, 65536 texture and 256 cubemap slots
+  1.52645|D|engine::GFXd3d12Device::init| d3d12 render initialized
+  1.52714|I|d3d12| Crash diagnostics v2 enabled=false: buffer lifetime history (32768 events), draw/dispatch bindings and indirect snapshots; capture gaps are reported explicitly
+  1.52793|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false
+  1.53498|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+  1.53500|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+  1.53500|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1280 720: Passed.
+  1.54026|D|imgui| Loading 12 imgui fonts...
+  1.54031|D|imgui| Adding fonts to imgui:
+  1.54051|D|imgui| 	'cairo_bold'->'ui/common/Cairo-Bold.ttf' Scale: 1.3  RangeCount: 3
+  1.54063|D|imgui| 	'cairo_regular'->'ui/common/Cairo-Regular.ttf' Scale: 1.3  RangeCount: 3
+  1.54073|D|imgui| 	'cairo_regular_medium'->'ui/common/Cairo-Regular.ttf' Scale: 1.8  RangeCount: 3
+  1.54084|D|imgui| 	'cairo_semibold_large'->'ui/common/Cairo-SemiBold.ttf' Scale: 2  RangeCount: 3
+  1.54100|D|imgui| 	'icons'->'ui/common/fa-solid-900.ttf' Scale: 3  RangeCount: 1
+  1.54182|D|imgui| 	'notosans_jp_regular'->'ui/common/Noto_Sans_JP/static/NotoSansJP-Regular.ttf' Scale: 1  RangeCount: 3004
+  1.54271|D|imgui| 	'notosans_kr_regular'->'ui/common/Noto_Sans_KR/static/NotoSansKR-Regular.ttf' Scale: 1  RangeCount: 3
+  1.54415|D|imgui| 	'notosans_sc_regular'->'ui/common/Noto_Sans_SC/static/NotoSansSC-Regular.ttf' Scale: 1  RangeCount: 2506
+  1.54512|D|imgui| 	'notosans_tc_regular'->'ui/common/Noto_Sans_TC/static/NotoSansTC-Regular.ttf' Scale: 1  RangeCount: 7
+  1.54523|D|imgui| 	'opensans_regular'->'ui/common/Open_Sans/static/OpenSans-Regular.ttf' Scale: 1  RangeCount: 4
+  1.54536|D|imgui| 	'prompt_regular'->'ui/common/Prompt-Regular.ttf' Scale: 1  RangeCount: 3
+  1.54547|D|imgui| 	'robotomono_regular'->'ui/common/Roboto_Mono/static/RobotoMono-Regular.ttf' Scale: 1  RangeCount: 4
+  1.54548|D|imgui| font atlas contains 12 fonts
+  1.54548|D|imgui|  - cairo_bold           [24.3 px]
+  1.54549|D|imgui|  - cairo_regular        [24.3 px]
+  1.54549|D|imgui|  - cairo_regular_medium [33.7 px]
+  1.54551|D|imgui|  - cairo_semibold_large [37.4 px]
+  1.54551|D|imgui|  - icons                [56.1 px]
+  1.54552|D|imgui|  - notosans_jp_regular  [18.7 px]
+  1.54552|D|imgui|  - notosans_kr_regular  [18.7 px]
+  1.54552|D|imgui|  - notosans_sc_regular  [18.7 px]
+  1.54553|D|imgui|  - notosans_tc_regular  [18.7 px]
+  1.54554|D|imgui|  - opensans_regular     [18.7 px]
+  1.54554|D|imgui|  - prompt_regular       [18.7 px]
+  1.54554|D|imgui|  - robotomono_regular   [18.7 px]
+  1.55609|D|engine::Material::_mapMaterial| [Material::mapMaterial] - Cannot map unnamed Material - 
+  1.75993|I|GELua.| ============== GELUA VM loaded ================
+  1.80824|D|engine::run| Started up in 1.81 seconds: fs: 5ms, crashrpt: 14ms, fs: 73ms, platform: 141ms, modules: 287ms, TScmdline: 1243ms, cef2: 47ms
+  1.80896|I|input| Trying to acquire device 'mouse0' (attempt 1)
+  1.80902|D|input| Successfully set device 'mouse0' cooperative level scope=background, access=non-exclusive
+  1.81113|D|input| Successfully acquired device 'mouse0' with requested cooperative level scope=background, access=non-exclusive
+  1.81117|I|input| Trying to acquire device 'keyboard0' (attempt 1)
+  1.81117|D|input| Successfully set device 'keyboard0' cooperative level scope=background, access=non-exclusive
+  1.81120|D|input| Successfully acquired device 'keyboard0' with requested cooperative level scope=background, access=non-exclusive
+  1.81121|I|input| Trying to acquire device 'joystick0' (attempt 1)
+  1.81123|D|input| Successfully set device 'joystick0' cooperative level scope=background, access=exclusive
+  1.81131|D|input| Successfully acquired device 'joystick0' with requested cooperative level scope=background, access=exclusive
+  1.98202|D|fmod| Opened project 'main_preload' in 0.042 seconds. [Preload sample data]
+  2.39850|D|fmod| Opened project 'vehicle_preload' in 0.062 seconds. [Preload sample data]
+  2.55391|D|fmod| Opened project 'vehicle' in 0.122 seconds. 
+  2.64300|D|fmod| Opened project 'music' in 0.041 seconds. 
+  2.73184|D|fmod| Opened project 'ambient_maps' in 0.040 seconds. 
+  2.81299|D|fmod| Opened project 'ui' in 0.041 seconds. 
+  2.90231|D|fmod| Opened project 'speech' in 0.041 seconds. 
+  2.94747|I|GELua.core_input_bindings.bindings| Device connected: XBox Controller 1 (xinput0/0xXIDevice)
+  2.94752|I|GELua.core_input_bindings.bindings| Device connected: T500 RS Gear Shift (joystick0/0xB660044F)
+  2.95463|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 36 in file /settings/inputmaps/keyboard.json: { action = "launch_optick", control = "ctrl alt o" }
+  2.95470|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 37 in file /settings/inputmaps/keyboard.json: { action = "optick_rolling_capture", control = "ctrl alt shift o" }
+  2.96075|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 36 in file /settings/inputmaps/keyboard.json: { action = "launch_optick", control = "ctrl alt o" }
+  2.96083|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 37 in file /settings/inputmaps/keyboard.json: { action = "optick_rolling_capture", control = "ctrl alt shift o" }
+  2.96865|D|GELua.core_input_actions.bindings| Ignoring deprecated action: cui_advanced
+  2.96872|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 14 in file /settings/inputmaps/xidevice.json: { action = "cui_advanced", control = "btn_start" }
+  2.96995|D|GELua.core_input_actions.bindings| Ignoring deprecated action: cui_advanced
+  2.96999|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 14 in file /settings/inputmaps/xidevice.json: { action = "cui_advanced", control = "btn_start" }
+  2.97133|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+  2.97362|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+  2.97376|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+  2.97429|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+  2.97651|D|sfx| Using default audio device: G27FC (NVIDIA High Definition Audio)
+  2.97658|I|GELua.core_settings_graphic.settings_graphic| GraphicUpscalingSharpness 0.25
+  2.97666|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 1
+  2.97666|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 2
+  2.97667|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 3
+  2.97668|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 4
+  2.97668|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 5
+  2.97669|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 6
+  2.97669|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 7
+  2.97670|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 8
+  2.97685|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 9
+  2.97687|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 10
+  2.97755|D|GELua.core_settings_settings.| refreshLanguages(): oldLanguage = ""  appliedLanguage = "" userLanguage = ""
+  2.97756|D|GELua.core_settings_settings.|        switching language.
+  3.01301|D|engine::tryLoadLanguage| Loaded language 'fr-FR' (short fallback 'fr_FR') from directory '/locales/translations/fr_FR'
+  3.01302|D|engine::reloadLanguages| Switched to OS language: '' -> 'fr-FR' ('fr_FR')
+  3.01365|D|GELua.core_settings_settings.| set font: opensans_regular
+  3.01437|D|GELua.core_settings_graphic.graphic| Applying graphic settings: \\.\DISPLAY1, Window, 1280 x 720 165 Hz
+  3.01439|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false
+  3.01894|D|GELua.core_settings_graphic.graphic| Resizing window to 1280 x 720 via placement: 0 1 -1 -1 -1 -1 312 137 896 1608
+  3.02122|D|GELua.core_settings_graphic.graphic| Available Video Modes : { "1920 1080", "1680 1050", "1600 1024", "1600 900", "1440 1080", "1440 900", "1366 768", "1360 768", "1280 1024", "1280 960", "1280 800", "1280 768", "1280 720", "1176 664", "1152 864", "1024 768", "800 600", "720 576", "720 480", "640 480" }
+  3.02127|D|sfx| Using default audio device: G27FC (NVIDIA High Definition Audio)
+  3.02431|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+  3.02433|I|GELua.telemetry_core.telemetry| Telemetry disabled via settings - operating in no-op mode
+  3.02463|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+  3.02565|D|GELua.core_modmanager.initDB| mountEntry -- /mods/japan_p23_roads.zip:  : japan_p23_roads
+  3.05902|D|GELua.core_modmanager.initDB| Notification : took 0.030199999999869ms to reorganise 48 files
+  3.06484|D|GELua.core_modmanager.initDB| Notification : took 5.8248999999999ms to callback
+  3.06982|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 11
+  3.07022|D|GELua.core_versionUpdate.| Saving lastVersion to disk: "0.40.5.0.302427"
+  3.25401|I|GELua.core_locales.core_locales| Locale files loaded from: /locales/translations/fr_FR/
+  3.26815|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+  3.27399|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+  3.27562|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+  3.27574|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+  3.27616|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+  3.28559|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+  3.28847|I|GpuCull| registry: 64 instances, 1 groups, 1 cmds, 1 batches, 11 KiB scene + 0 KiB per view
+  7.46535|I|CEF.MainGEUI#local://local/ui/ui-vue/dist/runtime.js:798| [runtime-sfc] static cache: mode=base base=418 total=418
+  8.30503|D|GELua.util_richPresence.Rich Presence| Playing
+  8.30505|I|GELua.util_richPresence.Rich Presence| Setting activity to main_menu
+  8.40716|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+  8.68345|D|GELua.util_richPresence.Rich Presence| Playing
+  9.72779|D|GELua.core_gamestate.gamestate| show main menu (true)
+  9.72782|D|GELua.util_richPresence.Rich Presence| Playing
+  9.72788|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+  9.73465|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu (transition_1_688841f5-c780-4e6b-94c5-ce4cb88a35e7)
+  9.79074|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+  9.79076|D|GELua.core_gamestate.gamestate| ui finished loading
+  9.84971|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: menu after 0.05s
+  9.92855|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+  9.92866|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_1_688841f5-c780-4e6b-94c5-ce4cb88a35e7
+ 20.09521|D|ScePadInputDeviceSystem| removing unused sce devices
+ 85.38117|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Loaded configuration from settings/freeroamConfigurator.json
+ 85.38130|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu.freeroamLevels (transition_2_050c4542-248a-4825-aa6b-e2d7170ae13d)
+ 85.44726|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: menu.freeroamLevels after 0.05s
+ 85.46866|E|cef_local| request_fail | reason=NOT_FOUND url=levels/japan_p23_roads/_preview.png
+ 85.46874|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/japan_p23_roads/_preview.png | response: 404 - Not Found
+ 85.48066|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: menu.freeroamLevels after 0.02s
+ 85.49914|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_2_050c4542-248a-4825-aa6b-e2d7170ae13d
+ 85.51394|I|GELua.ui_freeroamSelector_general.| Reloading gameplay data for gameplay selector
+ 85.59368|E|cef_local| request_fail | reason=NOT_FOUND url=levels/japan_p23_roads/_preview.png
+ 85.59419|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/japan_p23_roads/_preview.png | response: 404 - Not Found
+ 85.61514|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+ 87.86493|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+ 87.88087|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=japan_p23_roads, spawnPointName=p23_spawn_akina
+ 87.96443|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu.freeroamLevels.level (transition_3_a24a4b28-fcf6-417a-90d9-f4fb2b927fca)
+ 88.01416|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: menu.freeroamLevels.level after 0.03s
+ 88.03088|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_3_a24a4b28-fcf6-417a-90d9-f4fb2b927fca
+ 88.07631|E|cef_local| request_fail | reason=NOT_FOUND url=levels/japan_p23_roads/_preview.png
+ 88.07637|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/japan_p23_roads/_preview.png | response: 404 - Not Found
+ 88.08175|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+100.71396|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+100.71589|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Saved configuration to settings/freeroamConfigurator.json
+101.00014|I|GELua.core_vehiclePaints.| Found 260 paints, 52 paint collections, 59 multiPaintSetups in 4 paint libraries, 1 same-name paint names
+101.00073|D|GELua.core_gamestate.gamestate| loading screen request from: freeroam; value before was: nil; first = true; loadingActive = true
+101.00074|D|GELua.core_gamestate.gamestate| sending show loading screen
+101.00076|D|GELua.core_gamestate.gamestate| exec fun direct
+101.05629|D|GELua.ge_extensions_gameplay_crawl_boundary.crawl_boundary| Reset boundary objects tracking
+101.05630|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 12
+101.05692|D|GELua.core_gamestate.gamestate| loading screen request from: levels; value before was: nil; first = false; loadingActive = true
+101.05693|D|GELua.core_gamestate.gamestate| exec fun direct
+101.05697|D|GELua.core_gamestate.gamestate| loading screen request from: server.lua; value before was: nil; first = false; loadingActive = true
+101.05697|D|GELua.core_gamestate.gamestate| exec fun direct
+101.05698|I|GELua.levelLoading| Level loading: '/levels/japan_p23_roads/'...
+101.07791|D|LoadingManager| Starting to load objects for /levels/japan_p23_roads/main/
+101.11499|I|ScatterSky| coordinate grid VB ready: 760 segments
+101.11525|I|ScatterSky| equatorial grid VB ready: 816 segments
+101.11545|I|ScatterSky| meridian VB ready: 76 segments
+101.11564|I|ScatterSky| moon path VB ready: 72 segments
+101.11578|I|ScatterSky| loaded 743 constellation segments
+101.12236|I|ScatterSky| loaded 8404 stars (mag <= 6.5)
+101.12247|I|ScatterSky| star VB ready: 8404 stars, 16808 tris
+101.12286|I|ScatterSky| constellation VB ready: 743 segments
+101.12296|I|ScatterSky| loaded 88 constellation labels
+101.12346|D|LoadingManager| Loaded     1x engine.loading.stage.Environment::ScatterSky           in 0.043s (0.043s each; 0.043s total so far in this category)
+101.26217|I|collada| Importing COLLADA: d96e0c49b872240627973715dbc7c40a4af962fd866b7503b37d3acbae301f3e.dae ...
+101.43330|I|collada| Importing COLLADA: e07a27d4b70f7cee1caef2ed1eb6c27f4c065ba670f38fec5930535f4d35ba35.dae ...
+101.45940|D|LoadingManager| Loaded     4x engine.loading.stage.Meshes::TSStatic             in 0.336s (0.084s each; 0.336s total so far in this category)
+101.45959|I|engine::SceneStaticManagerRender::_onObjectsReady| *** Built static data in 0.000s
+101.46049|I|GELua.levelLoading| Level loaded: /levels/japan_p23_roads/main.level.json
+101.46083|I|PhysicsPlugin| Physics collision reloading...
+101.46200|I|libbeamng.engine.staticCollision| *** Loaded Static Collision in 0.001s, Verts: 1346, Tris: 1539, Memory: 0.07MB
+101.46201|I|collisionCache| shared mesh cache: 5 unique meshes, 5 instances
+101.46202|I|collisionCache|   unique 0.05mb, total (no sharing) 0.05mb, saved by sharing 0.00mb
+101.46203|I|PhysicsPlugin| Physics collision reloaded in 0.001s (5 instances generated in 0.000s, using  0.05mb)
+101.46261|I|GELua.spawn.lua| spawning vivace at initial position (0.000000,0.000000,31.500000)
+101.46268|D|GELua.spawn.lua| Spawning vehicle 'vivace', available memory: 19.106 GB free
+101.46275|I|spawn| Spawning object 'vivace' with config: vehicles/vivace/ardente_S_410Q_DCT.pc
+101.51814|D|GELua.core_vehicle_manager.vehicleLoader| partConfigData [string] = "vehicles/vivace/ardente_S_410Q_DCT.pc"
+101.84400|W|GELua.core_licensePlateDesign.licensePlateDesign| could not find vehicles/common/licenseplates/japan_p23_roads/licensePlate-default.sktemplate.json
+101.86316|I|flexPaint| loaded 3 atlas fonts from art/sktemplates/fonts.json
+101.95607|I|collada|  # Mesh Cache rebuilt summary: 7 of 186 files freshly loaded, 0 files already in cache
+101.95609|I|collada| 768 of 3807 meshes loaded -> 20.17 % 
+101.99775|D|GELua.core_vehicle_manager.loader| GE load time: 0.4796087 s
+102.00297|I|vehicleOverrideMat| shape built, bindless partData=15521904 velocity=15532512
+102.38400|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=15521904 velocity=15532512 flexVisibility=false
+102.38542|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=15521904 velocity=15532512 flexVisibility=false
+102.38715|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=15521904 velocity=15532512 flexVisibility=false
+102.38843|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=15521904 velocity=15532512 flexVisibility=false
+102.47962|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+102.47989|D|GELua.core_camera.| Camera switched to "orbit"
+102.48112|D|GELua.util_richPresence.Rich Presence| Playing with Cherrier FCV
+102.48153|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+102.48154|I|inputRegistry| Created ffbid 0, ptr 0x208b924f380, on device xinput0 with axis id=0
+102.48159|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerr', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+102.48160|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerr' (abandoning search on this device)
+102.48160|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'up' (abandoning search on this device)
+102.48162|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+102.48162|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+102.48163|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+102.48163|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+102.48163|D|inputHelper|           Failed to assign any FFB interface for action "accelerate" in vehicle 'vivace', vehicle ID 18230. Dumping the 2 binding candidates that were considered:
+102.48164|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerr"
+102.48164|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "up"
+102.48165|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+102.48165|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x20880254c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+102.48166|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerl', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+102.48166|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerl' (abandoning search on this device)
+102.48167|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'down' (abandoning search on this device)
+102.48168|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+102.48168|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+102.48169|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+102.48169|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+102.48170|D|inputHelper|           Failed to assign any FFB interface for action "brake" in vehicle 'vivace', vehicle ID 18230. Dumping the 2 binding candidates that were considered:
+102.48170|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerl"
+102.48170|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "down"
+102.48171|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+102.48171|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x20880254c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+102.48174|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+102.48657|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+102.48908|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+102.48924|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+102.48983|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+102.48985|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+102.48988|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerr', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+102.48989|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerr' (abandoning search on this device)
+102.48989|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'up' (abandoning search on this device)
+102.48990|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+102.48990|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+102.48991|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+102.48991|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+102.48992|D|inputHelper|           Failed to assign any FFB interface for action "accelerate" in vehicle 'vivace', vehicle ID 18230. Dumping the 2 binding candidates that were considered:
+102.48992|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerr"
+102.48993|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "up"
+102.48993|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+102.48994|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x20880254c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+102.48994|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerl', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+102.48995|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerl' (abandoning search on this device)
+102.48999|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'down' (abandoning search on this device)
+102.49000|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+102.49001|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+102.49001|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+102.49002|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+102.49002|D|inputHelper|           Failed to assign any FFB interface for action "brake" in vehicle 'vivace', vehicle ID 18230. Dumping the 2 binding candidates that were considered:
+102.49003|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerl"
+102.49003|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "down"
+102.49004|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+102.49004|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x20880254c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+102.49006|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+102.53210|D|libbeamng.:18230| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+102.53344|D|libbeamng.default.init:18230| spawning vehicle /vehicles/vivace/
+102.59418|D|libbeamng.loader:18230| Vehicle loading took: 7.6200000000028 ms
+102.61489|D|libbeamng.controller.init:18230| Using relocated controller controller 'vehicleController' at '/vehicleController/vehicleController.lua', original file path: '/vehicleController.lua'
+102.61491|D|libbeamng.controller.init:18230| Using relocated controller controller 'adaptiveBrakeLights' at '/braking/adaptiveBrakeLights.lua', original file path: '/adaptiveBrakeLights.lua'
+102.61491|D|libbeamng.controller.init:18230| Using relocated controller controller 'postCrashBrake' at '/braking/postCrashBrake.lua', original file path: '/postCrashBrake.lua'
+102.66636|D|GELua.util_richPresence.Rich Presence| Playing Freeroam with Cherrier FCV
+102.66641|I|GELua.util_richPresence.Rich Presence| Setting activity to level_generic
+102.66653|D|GELua.util_richPresence.Rich Presence| Playing Freeroam on Japan P23 Roads with Cherrier FCV
+102.68732|I|GELua.freeroam_freeroam.freeroam| Setting environment date to: 2026-06-20
+102.72909|D|GELua.clientStartMission| starting levelPath: /levels/japan_p23_roads/main.level.json
+102.72992|W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive
+102.73034|D|GELua.freeroam_facilities.| Loaded facilities on level japan_p23_roads (0 garages, 0 gasStations, 0 dealerships)
+102.73122|I|GELua.core_environment.environment.nightLights| Registered 0 night lights, 0 night emissive TSStatics and 0 day/night intensity lights
+102.73844|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: play (transition_4_d9d23617-1f28-4479-9389-691aa29550f6)
+102.73847|I|GELua.levelLoading| Loading screen disabled after 1.681s
+102.73848|I|GELua.levelLoading| Level loaded in 1.681s: init 0.002s + datablocks 0.018s + materials 0.001s + objects 0.383s + ai.map 0.000s + decals 0.000s + physics 0.001s + cam 0.000s + player 1.200s + fade 0.077s
+102.73849|D|GELua.core_gamestate.gamestate| loading screen request from: worldReadyState; value before was: nil; first = false; loadingActive = true
+102.73849|D|GELua.core_gamestate.gamestate| exec fun direct
+102.74008|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Source
+102.74010|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Taille de la carte
+102.74011|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Région
+102.74017|I|GELua.ui_vehicleSelector_general.| Reloading vehicle data for vehicle selector
+102.83051|I|GELua.ui_uinavi.| No minimap data found in levels info.json. Creating minimap data from terrainblock data...
+102.83232|D|GELua.serverConnection| Everything should be loaded setting worldReadyState to 1
+102.84832|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 12
+102.86958|D|libbeamng.hydros.init:18230| FFB update rate heuristics: potentially supported freq:   0.0, clamped freq:  30.0, safe freq:  30.0
+102.86959|D|libbeamng.hydros.init:18230| FFB settings: requested freq: 0.000, rate selection mode: auto, final used frequency: 30.000
+102.86961|D|libbeamng.hydros.init:18230| FFB summary: vehicle: "/vehicles/vivace/" (id 18230), type: 'steering', strength: 100.000, smoothing: 14.000
+102.86971|D|libbeamng.hydros.init:18230| FFB update rate heuristics: potentially supported freq:   0.0, clamped freq:  30.0, safe freq:  30.0
+102.86972|D|libbeamng.hydros.init:18230| FFB settings: requested freq: 0.000, rate selection mode: auto, final used frequency: 30.000
+102.86974|D|libbeamng.hydros.init:18230| FFB summary: vehicle: "/vehicles/vivace/" (id 18230), type: 'steering', strength: 100.000, smoothing: 14.000
+102.88795|D|GELua.gameplay_missions_missions.| Found 544 file-based missions.
+102.89218|D|GELua._lua_ge_extensions_gameplay_missions_proceduralMissionGenerators_timeTrialMissions.| Hid 0 prodecural TimeTrials missions because they were hidden by real missions.
+102.89220|D|GELua.gameplay_missions_missions.| Found 0 procedural missions for level japan_p23_roads.
+102.89227|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/japan_p23_roads/crawls/
+102.90128|D|GELua.gamestate| Checking material finished loading
+102.90129|D|GELua.core_gamestate.gamestate| show main menu (false)
+102.90130|D|GELua.core_gamestate.gamestate| sending hide loading screen; showing main menu (false)
+102.90500|I|GpuCull| registry: 256 instances, 7 groups, 5 cmds, 3 batches, 44 KiB scene + 2 KiB per view
+102.91224|I|GpuCull| more than 4 culled views in one frame, the pool wraps and the reused views get a barrier first
+103.01166|I|GpuCull| registry: 320 instances, 9 groups, 8 cmds, 5 batches, 55 KiB scene + 2 KiB per view
+103.20489|I|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:51703| Loading Screen: deactivating (false)
+103.22037|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+103.22070|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 1
+103.22118|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: play after 0.06s
+103.51964|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_4_d9d23617-1f28-4479-9389-691aa29550f6
+103.97350|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+104.27906|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+104.98571|D|engine::BNGCefClient::OnBeforeContextMenu| MainGEUI | local://local/ui/entrypoints/main/index.html#/play
+104.98574|D|engine::BNGCefClient::OnContextMenuDismissed| MainGEUI | local://local/ui/entrypoints/main/index.html#/play
+105.36431|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 2
+105.36436|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.58062, 0.22187, 0.39444
+105.36460|I|GELua.ui_apps_minimap_minimap.| Canvas Pos and size valid again: 320, 168, 1280, 720
+105.36467|I|GELua.ui_apps_minimap_minimap.| Window Pos and size: 320, 536.046875, 359.953125, 351.953125
+105.54228|I|GELua.P23_ROADS_CONSUMER| {"skin":"","name":"p23_akina_road","targets":["NSJT_MATERIAL_f350fadb6d0a4a80119909f5d06976a8af8ae5ad4f3d0999a51efed72d2c8b8e"],"renderEnabled":false,"shapeName":"/levels/japan_p23_roads/art/canonical/mesh/cf0c9184b502cd4af50d035644d4f420cc90abc15a305c4c9122c65bfcefece5.dae","collisionType":"Visible Mesh Final","materials":[{"name":"NSJT_MATERIAL_f350fadb6d0a4a80119909f5d06976a8af8ae5ad4f3d0999a51efed72d2c8b8e","mapTo":"NSJT_MATERIAL_f350fadb6d0a4a80119909f5d06976a8af8ae5ad4f3d0999a51efed72d2c8b8e","groundType":"ASPHALT_OLD","definitionFile":"/levels/japan_p23_roads/art/canonical/material/f350fadb6d0a4a80119909f5d06976a8af8ae5ad4f3d0999a51efed72d2c8b8e.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/ecb0393e3a57dcb58cb658b86b77bcb790d82f06abaad57e9cf94ac4120551b3.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/ecb0393e3a57dcb58cb658b86b77bcb790d82f06abaad57e9cf94ac4120551b3.normal.png"},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/48cc3cf7ee81b204e9bf5e9a2258764bbf3f337f5b6eb8b6710a8f2e2fe22c8b.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/48cc3cf7ee81b204e9bf5e9a2258764bbf3f337f5b6eb8b6710a8f2e2fe22c8b.data.png"},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/181fa432a0956ddb617829b177581202e33662d802f1f7d06f0c7f6a8ab74544.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/181fa432a0956ddb617829b177581202e33662d802f1f7d06f0c7f6a8ab74544.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/5f84377a37c6307870dfe475c9d16dec54e093f1891048b2132f97c6a593dd74.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/5f84377a37c6307870dfe475c9d16dec54e093f1891048b2132f97c6a593dd74.data.png"}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"1":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/06d08184c1ce573244c72b92e79aeecc59b245bcaacd9983a10ac2fe227fd317.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/06d08184c1ce573244c72b92e79aeecc59b245bcaacd9983a10ac2fe227fd317.normal.png"},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/a56d7693d54cdca6b972dc42cc442a2a22bf1053856d694c43d64c3bc02c7c8c.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/a56d7693d54cdca6b972dc42cc442a2a22bf1053856d694c43d64c3bc02c7c8c.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/474d435b9909726f33a31947e8edfce36ba708d1ae7001a786ed0fef5f3e5f64.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/474d435b9909726f33a31947e8edfce36ba708d1ae7001a786ed0fef5f3e5f64.data.png"}}}}],"status":"Observed"}
+105.54267|I|GELua.P23_ROADS_CONSUMER| {"skin":"","name":"p23_akina_markings","targets":["NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558","NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f"],"renderEnabled":false,"shapeName":"/levels/japan_p23_roads/art/canonical/mesh/242ffe587acfdda095a34c7ff056f7bce81ab6bc78ab5d7f89810c77a71e678f.dae","collisionType":"None","materials":[{"name":"NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558","mapTo":"NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558","groundType":"","definitionFile":"/levels/japan_p23_roads/art/canonical/material/50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/681404ad947bbff867ced7b2cad057f472a10f930001a52f5b2828f353dd9b9f.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/681404ad947bbff867ced7b2cad057f472a10f930001a52f5b2828f353dd9b9f.normal.png"},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/42d64fdd930ef195e59060a57eb4c160b87ff020751612eaa3df357486301641.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/42d64fdd930ef195e59060a57eb4c160b87ff020751612eaa3df357486301641.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/fd60ee4b566271454f75f3cbaa3a710ba55353d232839ad84a6e137098c46c28.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/fd60ee4b566271454f75f3cbaa3a710ba55353d232839ad84a6e137098c46c28.data.png"}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}}}},{"name":"NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f","mapTo":"NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f","groundType":"","definitionFile":"/levels/japan_p23_roads/art/canonical/material/dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/8298455026f22029a7825e186372df26c09faf2024d3228d36a8e0fc9a02ae16.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/8298455026f22029a7825e186372df26c09faf2024d3228d36a8e0fc9a02ae16.normal.png"},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/195e95daca3f2f761548d6bfc23e951f8e0ae62b4ca3121b67defa5d14776484.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/195e95daca3f2f761548d6bfc23e951f8e0ae62b4ca3121b67defa5d14776484.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/94fe6dfb5dd695b88e8664e24ab7d69dd6729f3c901b21dfc7c6d432cdd1db49.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/94fe6dfb5dd695b88e8664e24ab7d69dd6729f3c901b21dfc7c6d432cdd1db49.data.png"}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}}}}],"status":"Observed"}
+105.54330|I|GELua.P23_ROADS_CONSUMER| {"skin":"","name":"p23_akagi_road","targets":["NSJT_MATERIAL_35a630c1b4abdf733ced4d6e24baa58b5b342e4df6834a1a55302bc6e954a8e8","NSJT_MATERIAL_15536c05df912e193205dcb756a0cb6b2008bcce40d503adf4343f6a4d888a2a","NSJT_MATERIAL_09758fd08c1495717fa1c6d7c298ca69c215a4f906f9d32bec05caa3b283cb2d"],"renderEnabled":false,"shapeName":"/levels/japan_p23_roads/art/canonical/mesh/d96e0c49b872240627973715dbc7c40a4af962fd866b7503b37d3acbae301f3e.dae","collisionType":"Visible Mesh Final","materials":[{"name":"NSJT_MATERIAL_35a630c1b4abdf733ced4d6e24baa58b5b342e4df6834a1a55302bc6e954a8e8","mapTo":"NSJT_MATERIAL_35a630c1b4abdf733ced4d6e24baa58b5b342e4df6834a1a55302bc6e954a8e8","groundType":"ASPHALT_OLD","definitionFile":"/levels/japan_p23_roads/art/canonical/material/35a630c1b4abdf733ced4d6e24baa58b5b342e4df6834a1a55302bc6e954a8e8.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/7fdb2f490f4d190e524aa3cfe43bd3a19deb731f4fdbc66f7295df5248d2a9b8.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/7fdb2f490f4d190e524aa3cfe43bd3a19deb731f4fdbc66f7295df5248d2a9b8.normal.png"},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/c6e103300548706e3f8424c43831861902b2ea55dd8b8eedb631cbeb5b9f8ddf.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/c6e103300548706e3f8424c43831861902b2ea55dd8b8eedb631cbeb5b9f8ddf.data.png"},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/c8ba239e70ecd0a1e4c94a76208da9c6fbe10b811b58555b59aeec3824299fb1.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/c8ba239e70ecd0a1e4c94a76208da9c6fbe10b811b58555b59aeec3824299fb1.color.png"},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"2":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/c36c7823224023430fd5d8d4567432d6f22ad7ac3f82ef67c4febca41c00a92e.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/c36c7823224023430fd5d8d4567432d6f22ad7ac3f82ef67c4febca41c00a92e.normal.png"},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/032f1eca3926bb73fdfd420d13ad07027a7207ae801b26e74117c1a2808d66cc.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/032f1eca3926bb73fdfd420d13ad07027a7207ae801b26e74117c1a2808d66cc.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/b178e8bb5cb6e05c4d4a82a1c8d89d0bd73f799a860b99b722ad5fc6040ca1d8.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/b178e8bb5cb6e05c4d4a82a1c8d89d0bd73f799a860b99b722ad5fc6040ca1d8.data.png"}},"1":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/367ef78a16c799672214647e87fa107a1bb5a0de64930c837b497cdcd9369fe1.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/367ef78a16c799672214647e87fa107a1bb5a0de64930c837b497cdcd9369fe1.normal.png"},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/6a11b14a573f9c83dd6dab116d20d28c3880601805657bca1c84ea5da582e903.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/6a11b14a573f9c83dd6dab116d20d28c3880601805657bca1c84ea5da582e903.data.png"},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/b9e9f35a17ab3f4caecd10ba660ec0e893eb4c50465b7774dca03c558b8de104.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/b9e9f35a17ab3f4caecd10ba660ec0e893eb4c50465b7774dca03c558b8de104.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/224bf1189ae66c4359e2864d4946802102c167271b6d1ffc0dcc31da1d8cf79c.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/224bf1189ae66c4359e2864d4946802102c167271b6d1ffc0dcc31da1d8cf79c.data.png"}}}},{"name":"NSJT_MATERIAL_15536c05df912e193205dcb756a0cb6b2008bcce40d503adf4343f6a4d888a2a","mapTo":"NSJT_MATERIAL_15536c05df912e193205dcb756a0cb6b2008bcce40d503adf4343f6a4d888a2a","groundType":"ASPHALT_OLD","definitionFile":"/levels/japan_p23_roads/art/canonical/material/15536c05df912e193205dcb756a0cb6b2008bcce40d503adf4343f6a4d888a2a.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/5c44005fa62bf118a9de3830d0d4cd3651a4510c01462b2ee16af38ba3fd53b7.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/5c44005fa62bf118a9de3830d0d4cd3651a4510c01462b2ee16af38ba3fd53b7.normal.png"},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/ffedc03ca3ed421e7d3817bfe8beb945c3bddc5712a311dc94e80a2d1551f32d.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/ffedc03ca3ed421e7d3817bfe8beb945c3bddc5712a311dc94e80a2d1551f32d.color.png"},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"2":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/c36c7823224023430fd5d8d4567432d6f22ad7ac3f82ef67c4febca41c00a92e.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/c36c7823224023430fd5d8d4567432d6f22ad7ac3f82ef67c4febca41c00a92e.normal.png"},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/032f1eca3926bb73fdfd420d13ad07027a7207ae801b26e74117c1a2808d66cc.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/032f1eca3926bb73fdfd420d13ad07027a7207ae801b26e74117c1a2808d66cc.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/b178e8bb5cb6e05c4d4a82a1c8d89d0bd73f799a860b99b722ad5fc6040ca1d8.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/b178e8bb5cb6e05c4d4a82a1c8d89d0bd73f799a860b99b722ad5fc6040ca1d8.data.png"}},"1":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/367ef78a16c799672214647e87fa107a1bb5a0de64930c837b497cdcd9369fe1.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/367ef78a16c799672214647e87fa107a1bb5a0de64930c837b497cdcd9369fe1.normal.png"},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/6a11b14a573f9c83dd6dab116d20d28c3880601805657bca1c84ea5da582e903.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/6a11b14a573f9c83dd6dab116d20d28c3880601805657bca1c84ea5da582e903.data.png"},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/b9e9f35a17ab3f4caecd10ba660ec0e893eb4c50465b7774dca03c558b8de104.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/b9e9f35a17ab3f4caecd10ba660ec0e893eb4c50465b7774dca03c558b8de104.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/224bf1189ae66c4359e2864d4946802102c167271b6d1ffc0dcc31da1d8cf79c.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/224bf1189ae66c4359e2864d4946802102c167271b6d1ffc0dcc31da1d8cf79c.data.png"}}}},{"name":"NSJT_MATERIAL_09758fd08c1495717fa1c6d7c298ca69c215a4f906f9d32bec05caa3b283cb2d","mapTo":"NSJT_MATERIAL_09758fd08c1495717fa1c6d7c298ca69c215a4f906f9d32bec05caa3b283cb2d","groundType":"CONCRETE","definitionFile":"/levels/japan_p23_roads/art/canonical/material/09758fd08c1495717fa1c6d7c298ca69c215a4f906f9d32bec05caa3b283cb2d.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/e9526c533f32ce09cb9f0d19e7f172d27f227318d5ec27e5844dd7488c33e978.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/e9526c533f32ce09cb9f0d19e7f172d27f227318d5ec27e5844dd7488c33e978.normal.png"},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/08c9a1c496d09e37686a240d94085302352cc61c4a516678ce2c502445104e85.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/08c9a1c496d09e37686a240d94085302352cc61c4a516678ce2c502445104e85.color.png"},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}}}}],"status":"Observed"}
+105.54367|I|GELua.P23_ROADS_CONSUMER| {"skin":"","name":"p23_akagi_markings","targets":["NSJT_MATERIAL_60d9a813758089aaaa495b2f33342ee504940a4b219d2b188e194877b9f51530"],"renderEnabled":false,"shapeName":"/levels/japan_p23_roads/art/canonical/mesh/e07a27d4b70f7cee1caef2ed1eb6c27f4c065ba670f38fec5930535f4d35ba35.dae","collisionType":"Visible Mesh Final","materials":[{"name":"NSJT_MATERIAL_60d9a813758089aaaa495b2f33342ee504940a4b219d2b188e194877b9f51530","mapTo":"NSJT_MATERIAL_60d9a813758089aaaa495b2f33342ee504940a4b219d2b188e194877b9f51530","groundType":"","definitionFile":"/levels/japan_p23_roads/art/canonical/material/60d9a813758089aaaa495b2f33342ee504940a4b219d2b188e194877b9f51530.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/6c2c3cae9f4cb123fc6ebcbd1e677dc252e53e527219a427f9d24cde377745c8.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/6c2c3cae9f4cb123fc6ebcbd1e677dc252e53e527219a427f9d24cde377745c8.normal.png"},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/de762dea820d6cf5708557ed1a7a35b457c4bfbbe6988e183525e65dfca5a7a9.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/de762dea820d6cf5708557ed1a7a35b457c4bfbbe6988e183525e65dfca5a7a9.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/a7862314df952d7890e606ef407d37ddd3e1c9d6134196f5ebd89f2a6e29e5bb.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/a7862314df952d7890e606ef407d37ddd3e1c9d6134196f5ebd89f2a6e29e5bb.data.png"}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}}}}],"status":"Observed"}
+105.54386|I|GELua.P23_ROADS_DEFINITION| {"name":"NSJT_MATERIAL_f350fadb6d0a4a80119909f5d06976a8af8ae5ad4f3d0999a51efed72d2c8b8e","mapTo":"NSJT_MATERIAL_f350fadb6d0a4a80119909f5d06976a8af8ae5ad4f3d0999a51efed72d2c8b8e","groundType":"ASPHALT_OLD","definitionFile":"/levels/japan_p23_roads/art/canonical/material/f350fadb6d0a4a80119909f5d06976a8af8ae5ad4f3d0999a51efed72d2c8b8e.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/ecb0393e3a57dcb58cb658b86b77bcb790d82f06abaad57e9cf94ac4120551b3.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/ecb0393e3a57dcb58cb658b86b77bcb790d82f06abaad57e9cf94ac4120551b3.normal.png"},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/48cc3cf7ee81b204e9bf5e9a2258764bbf3f337f5b6eb8b6710a8f2e2fe22c8b.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/48cc3cf7ee81b204e9bf5e9a2258764bbf3f337f5b6eb8b6710a8f2e2fe22c8b.data.png"},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/181fa432a0956ddb617829b177581202e33662d802f1f7d06f0c7f6a8ab74544.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/181fa432a0956ddb617829b177581202e33662d802f1f7d06f0c7f6a8ab74544.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/5f84377a37c6307870dfe475c9d16dec54e093f1891048b2132f97c6a593dd74.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/5f84377a37c6307870dfe475c9d16dec54e093f1891048b2132f97c6a593dd74.data.png"}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"1":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/06d08184c1ce573244c72b92e79aeecc59b245bcaacd9983a10ac2fe227fd317.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/06d08184c1ce573244c72b92e79aeecc59b245bcaacd9983a10ac2fe227fd317.normal.png"},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/a56d7693d54cdca6b972dc42cc442a2a22bf1053856d694c43d64c3bc02c7c8c.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/a56d7693d54cdca6b972dc42cc442a2a22bf1053856d694c43d64c3bc02c7c8c.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/474d435b9909726f33a31947e8edfce36ba708d1ae7001a786ed0fef5f3e5f64.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/474d435b9909726f33a31947e8edfce36ba708d1ae7001a786ed0fef5f3e5f64.data.png"}}}}
+105.54406|I|GELua.P23_ROADS_DEFINITION| {"name":"NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f","mapTo":"NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f","groundType":"","definitionFile":"/levels/japan_p23_roads/art/canonical/material/dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/8298455026f22029a7825e186372df26c09faf2024d3228d36a8e0fc9a02ae16.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/8298455026f22029a7825e186372df26c09faf2024d3228d36a8e0fc9a02ae16.normal.png"},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/195e95daca3f2f761548d6bfc23e951f8e0ae62b4ca3121b67defa5d14776484.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/195e95daca3f2f761548d6bfc23e951f8e0ae62b4ca3121b67defa5d14776484.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/94fe6dfb5dd695b88e8664e24ab7d69dd6729f3c901b21dfc7c6d432cdd1db49.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/94fe6dfb5dd695b88e8664e24ab7d69dd6729f3c901b21dfc7c6d432cdd1db49.data.png"}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}}}}
+105.54419|I|GELua.P23_ROADS_DEFINITION| {"name":"NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558","mapTo":"NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558","groundType":"","definitionFile":"/levels/japan_p23_roads/art/canonical/material/50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/681404ad947bbff867ced7b2cad057f472a10f930001a52f5b2828f353dd9b9f.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/681404ad947bbff867ced7b2cad057f472a10f930001a52f5b2828f353dd9b9f.normal.png"},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/42d64fdd930ef195e59060a57eb4c160b87ff020751612eaa3df357486301641.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/42d64fdd930ef195e59060a57eb4c160b87ff020751612eaa3df357486301641.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/fd60ee4b566271454f75f3cbaa3a710ba55353d232839ad84a6e137098c46c28.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/fd60ee4b566271454f75f3cbaa3a710ba55353d232839ad84a6e137098c46c28.data.png"}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}}}}
+105.54440|I|GELua.P23_ROADS_DEFINITION| {"name":"NSJT_MATERIAL_35a630c1b4abdf733ced4d6e24baa58b5b342e4df6834a1a55302bc6e954a8e8","mapTo":"NSJT_MATERIAL_35a630c1b4abdf733ced4d6e24baa58b5b342e4df6834a1a55302bc6e954a8e8","groundType":"ASPHALT_OLD","definitionFile":"/levels/japan_p23_roads/art/canonical/material/35a630c1b4abdf733ced4d6e24baa58b5b342e4df6834a1a55302bc6e954a8e8.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/7fdb2f490f4d190e524aa3cfe43bd3a19deb731f4fdbc66f7295df5248d2a9b8.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/7fdb2f490f4d190e524aa3cfe43bd3a19deb731f4fdbc66f7295df5248d2a9b8.normal.png"},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/c6e103300548706e3f8424c43831861902b2ea55dd8b8eedb631cbeb5b9f8ddf.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/c6e103300548706e3f8424c43831861902b2ea55dd8b8eedb631cbeb5b9f8ddf.data.png"},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/c8ba239e70ecd0a1e4c94a76208da9c6fbe10b811b58555b59aeec3824299fb1.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/c8ba239e70ecd0a1e4c94a76208da9c6fbe10b811b58555b59aeec3824299fb1.color.png"},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"2":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/c36c7823224023430fd5d8d4567432d6f22ad7ac3f82ef67c4febca41c00a92e.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/c36c7823224023430fd5d8d4567432d6f22ad7ac3f82ef67c4febca41c00a92e.normal.png"},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/032f1eca3926bb73fdfd420d13ad07027a7207ae801b26e74117c1a2808d66cc.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/032f1eca3926bb73fdfd420d13ad07027a7207ae801b26e74117c1a2808d66cc.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/b178e8bb5cb6e05c4d4a82a1c8d89d0bd73f799a860b99b722ad5fc6040ca1d8.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/b178e8bb5cb6e05c4d4a82a1c8d89d0bd73f799a860b99b722ad5fc6040ca1d8.data.png"}},"1":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/367ef78a16c799672214647e87fa107a1bb5a0de64930c837b497cdcd9369fe1.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/367ef78a16c799672214647e87fa107a1bb5a0de64930c837b497cdcd9369fe1.normal.png"},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/6a11b14a573f9c83dd6dab116d20d28c3880601805657bca1c84ea5da582e903.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/6a11b14a573f9c83dd6dab116d20d28c3880601805657bca1c84ea5da582e903.data.png"},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/b9e9f35a17ab3f4caecd10ba660ec0e893eb4c50465b7774dca03c558b8de104.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/b9e9f35a17ab3f4caecd10ba660ec0e893eb4c50465b7774dca03c558b8de104.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/224bf1189ae66c4359e2864d4946802102c167271b6d1ffc0dcc31da1d8cf79c.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/224bf1189ae66c4359e2864d4946802102c167271b6d1ffc0dcc31da1d8cf79c.data.png"}}}}
+105.54453|I|GELua.P23_ROADS_DEFINITION| {"name":"NSJT_MATERIAL_09758fd08c1495717fa1c6d7c298ca69c215a4f906f9d32bec05caa3b283cb2d","mapTo":"NSJT_MATERIAL_09758fd08c1495717fa1c6d7c298ca69c215a4f906f9d32bec05caa3b283cb2d","groundType":"CONCRETE","definitionFile":"/levels/japan_p23_roads/art/canonical/material/09758fd08c1495717fa1c6d7c298ca69c215a4f906f9d32bec05caa3b283cb2d.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/e9526c533f32ce09cb9f0d19e7f172d27f227318d5ec27e5844dd7488c33e978.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/e9526c533f32ce09cb9f0d19e7f172d27f227318d5ec27e5844dd7488c33e978.normal.png"},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/08c9a1c496d09e37686a240d94085302352cc61c4a516678ce2c502445104e85.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/08c9a1c496d09e37686a240d94085302352cc61c4a516678ce2c502445104e85.color.png"},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}}}}
+105.54474|I|GELua.P23_ROADS_DEFINITION| {"name":"NSJT_MATERIAL_15536c05df912e193205dcb756a0cb6b2008bcce40d503adf4343f6a4d888a2a","mapTo":"NSJT_MATERIAL_15536c05df912e193205dcb756a0cb6b2008bcce40d503adf4343f6a4d888a2a","groundType":"ASPHALT_OLD","definitionFile":"/levels/japan_p23_roads/art/canonical/material/15536c05df912e193205dcb756a0cb6b2008bcce40d503adf4343f6a4d888a2a.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/5c44005fa62bf118a9de3830d0d4cd3651a4510c01462b2ee16af38ba3fd53b7.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/5c44005fa62bf118a9de3830d0d4cd3651a4510c01462b2ee16af38ba3fd53b7.normal.png"},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/ffedc03ca3ed421e7d3817bfe8beb945c3bddc5712a311dc94e80a2d1551f32d.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/ffedc03ca3ed421e7d3817bfe8beb945c3bddc5712a311dc94e80a2d1551f32d.color.png"},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"2":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/c36c7823224023430fd5d8d4567432d6f22ad7ac3f82ef67c4febca41c00a92e.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/c36c7823224023430fd5d8d4567432d6f22ad7ac3f82ef67c4febca41c00a92e.normal.png"},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/032f1eca3926bb73fdfd420d13ad07027a7207ae801b26e74117c1a2808d66cc.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/032f1eca3926bb73fdfd420d13ad07027a7207ae801b26e74117c1a2808d66cc.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/b178e8bb5cb6e05c4d4a82a1c8d89d0bd73f799a860b99b722ad5fc6040ca1d8.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/b178e8bb5cb6e05c4d4a82a1c8d89d0bd73f799a860b99b722ad5fc6040ca1d8.data.png"}},"1":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/367ef78a16c799672214647e87fa107a1bb5a0de64930c837b497cdcd9369fe1.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/367ef78a16c799672214647e87fa107a1bb5a0de64930c837b497cdcd9369fe1.normal.png"},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/6a11b14a573f9c83dd6dab116d20d28c3880601805657bca1c84ea5da582e903.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/6a11b14a573f9c83dd6dab116d20d28c3880601805657bca1c84ea5da582e903.data.png"},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/b9e9f35a17ab3f4caecd10ba660ec0e893eb4c50465b7774dca03c558b8de104.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/b9e9f35a17ab3f4caecd10ba660ec0e893eb4c50465b7774dca03c558b8de104.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/224bf1189ae66c4359e2864d4946802102c167271b6d1ffc0dcc31da1d8cf79c.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/224bf1189ae66c4359e2864d4946802102c167271b6d1ffc0dcc31da1d8cf79c.data.png"}}}}
+105.54494|I|GELua.P23_ROADS_DEFINITION| {"name":"NSJT_MATERIAL_60d9a813758089aaaa495b2f33342ee504940a4b219d2b188e194877b9f51530","mapTo":"NSJT_MATERIAL_60d9a813758089aaaa495b2f33342ee504940a4b219d2b188e194877b9f51530","groundType":"","definitionFile":"/levels/japan_p23_roads/art/canonical/material/60d9a813758089aaaa495b2f33342ee504940a4b219d2b188e194877b9f51530.materials.json","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/6c2c3cae9f4cb123fc6ebcbd1e677dc252e53e527219a427f9d24cde377745c8.normal.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/6c2c3cae9f4cb123fc6ebcbd1e677dc252e53e527219a427f9d24cde377745c8.normal.png"},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/de762dea820d6cf5708557ed1a7a35b457c4bfbbe6988e183525e65dfca5a7a9.color.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/de762dea820d6cf5708557ed1a7a35b457c4bfbbe6988e183525e65dfca5a7a9.color.png"},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/japan_p23_roads/art/canonical/texture/a7862314df952d7890e606ef407d37ddd3e1c9d6134196f5ebd89f2a6e29e5bb.data.dds","reference":"/levels/japan_p23_roads/art/canonical/texture/a7862314df952d7890e606ef407d37ddd3e1c9d6134196f5ebd89f2a6e29e5bb.data.png"}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":""},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":""}}}}
+134.43409|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-08_23-41-32.png'!
+142.74389|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-08_23-41-41.png'!
+169.54566|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-08_23-42-08.png'!
+195.18292|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-08_23-42-33.png'!
+202.42736|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-08_23-42-40.png'!
+213.58699|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-08_23-42-52.png'!
+221.80967|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-08_23-43-00.png'!
+224.84509|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+224.84512|D|GELua.simTimeAuthority| pushPauseRequest id: ui_pause_home_tab, pauseCounter: 1
+224.84520|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause (transition_5_f98ab642-5b0e-4904-9522-3a192c857373)
+224.88209|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause after 0.01s
+224.91420|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause after 0.00s
+224.94705|I|GELua.freeroam_vueBigMap.| Generating cache data for bigmap...
+224.94707|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 13
+224.94718|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/japan_p23_roads/crawls/
+224.94736|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 14
+224.94741|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/japan_p23_roads/crawls/
+224.94749|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+224.94755|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_5_f98ab642-5b0e-4904-9522-3a192c857373
+224.94799|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+224.94801|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 14
+226.93830|D|GELua.core_gamestate.gamestate| loading screen request from: serverConnection; value before was: nil; first = true; loadingActive = false
+226.93832|D|GELua.core_gamestate.gamestate| sending show loading screen
+226.93836|D|GELua.core_gamestate.gamestate| ui initialised (true)
+226.93837|D|GELua.core_gamestate.gamestate| waiting for ui (false)
+228.03792|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+228.03796|I|GELua.server.lua| *** Level ended: /levels/japan_p23_roads/main.level.json
+228.03895|I|GELua.gameplay_speedTrapLeaderboards.| Saving leaderboards to settings/cloud/speedTrapLeaderboards/
+228.03986|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+228.04565|D|GELua.util_richPresence.Rich Presence| Playing Freeroam on Japan P23 Roads
+228.04728|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+228.04964|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+228.04980|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+228.05038|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+228.06341|D|vfs| Empty path will be resolved to root but should not be used: '' -> ''
+228.06343|D|GELua.core_gamestate.gamestate| show main menu (true)
+228.06345|D|GELua.core_gamestate.gamestate| sending hide loading screen; showing main menu (true)
+228.06364|I|GELua.ui_photomode_shared.ui_pause_photomode| [Photomode] session end ignored (already inactive)
+228.06370|I|GELua.util_richPresence.Rich Presence| Setting activity to main_menu
+228.06404|D|GELua.util_richPresence.Rich Presence| Playing on Japan P23 Roads
+228.14858|D|GELua.simTimeAuthority| popPauseRequest id: ui_pause_home_tab, pauseCounter: 0
+228.14869|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu (transition_6_c1dce404-7f1e-469d-9e9a-9b4d6ad869de)
+228.20206|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: menu after 0.02s
+228.20288|I|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:51703| Loading Screen: deactivating (false)
+228.21857|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 1
+228.25317|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_6_c1dce404-7f1e-469d-9e9a-9b4d6ad869de
+229.48522|D|engine::MainLoop::shutdown| *** shutdown ***
+229.48529|I|GELua.|      136 bytes   0.0096 ms TOTAL onPreExit()
+229.48530|I|GELua.|      136 bytes   0.0096 ms[++++++++++] extensions.onPreExit
+229.48812|D|vfs| Empty path will be resolved to root but should not be used: '' -> ''
+229.48966|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+229.48995|I|GELua.|    17080 bytes   4.4968 ms TOTAL onExit()
+229.48996|I|GELua.|     1556 bytes   0.9615 ms[+++++     ] extensions.onExit
+229.48997|I|GELua.|        0 bytes   0.0009 ms[          ] disconnectWrapper.bool
+229.48998|I|GELua.|      160 bytes   0.0022 ms[          ] disconnectActual.physicsStopSimulation
+229.48998|I|GELua.|        0 bytes   0.0028 ms[          ] disconnectActual.findCanvas
+229.48999|I|GELua.|        0 bytes   0.0056 ms[          ] disconnectActual.hideMouse
+229.48999|I|GELua.|        0 bytes   0.0033 ms[          ] disconnectActual.setVars
+229.49000|I|GELua.|        0 bytes   0.0028 ms[          ] server.destroy.setvar (x2)
+229.49001|I|GELua.|        0 bytes   0.0041 ms[          ] endMission.clearLogs
+229.49001|I|GELua.|        0 bytes   0.0012 ms[          ] endMission.finalSet
+229.49002|I|GELua.|        0 bytes   0.0001 ms[          ] server.destroy.endMission
+229.49003|I|GELua.|        0 bytes   0.0030 ms[          ] server.destroy.physics
+229.49006|I|GELua.|        0 bytes   1.7983 ms[++++++++++] server.destroy.datablocks
+229.49006|I|GELua.|        0 bytes   0.0030 ms[          ] server.destroy.sessioncount
+229.49007|I|GELua.|        0 bytes   0.0007 ms[          ] server.destroy.rawsets
+229.49008|I|GELua.|        0 bytes   0.0004 ms[          ] disconnectActual.server
+229.49008|I|GELua.|        0 bytes   0.0190 ms[          ] disconnectActual.filename
+229.49009|I|GELua.|        0 bytes   0.0002 ms[          ] disconnectActual.requestExitLoadingScreen
+229.49011|I|GELua.|        0 bytes   0.0003 ms[          ] disconnectActual.callback
+229.49012|I|GELua.|        0 bytes   0.0146 ms[          ] disconnectWrapper.help
+229.49012|I|GELua.|        0 bytes   0.0004 ms[          ] noLoadingScreenDisconnect
+229.49013|I|GELua.|        0 bytes   0.0014 ms[          ] PhysicsPlugin
+229.49013|I|GELua.|        0 bytes   0.0002 ms[          ] ParentOnExit
+229.49014|I|GELua.|       64 bytes   0.0032 ms[          ] MainEventManager.find
+229.49015|I|GELua.|        0 bytes   0.0055 ms[          ] MainEventManager.onExit
+229.49015|I|GELua.|    15300 bytes   1.6621 ms[+++++++++ ] settings
+229.49016|I|PlayerActionLog| Last 5 player actions (oldest first, consecutive repeats merged):
+229.49016|I|PlayerActionLog|  -     3.027s (    1x) apply video mode \\.\DISPLAY1, Window, 1280 x 720 165 Hz
+229.49017|I|PlayerActionLog|  -     3.083s (    1x) change setting folderCleanupRequested
+229.49017|I|PlayerActionLog|  -   101.070s (    1x) load level /levels/japan_p23_roads/main.level.json
+229.49018|I|PlayerActionLog|  -   101.475s (    1x) spawn vehicle 'vivace' config 'vehicles/vivace/ardente_S_410Q_DCT.pc'
+229.49018|I|PlayerActionLog|  -   134.405s (    7x) take screenshot
+229.49022|D|input| Succesfully unacquired directinput device mouse0
+229.49026|D|input| Succesfully unacquired directinput device keyboard0
+229.49028|D|input| Succesfully unacquired directinput device joystick0
+229.52449|D|engine::DiscordIntegration::shutdown| Discord shutting down ...
+229.52487|D|fmod| main_preload: Closing project
+229.52931|D|fmod| vehicle_preload: Closing project
+229.53164|D|fmod| vehicle: Closing project
+229.57623|D|fmod| music: Closing project
+229.57632|D|fmod| ambient_maps: Closing project
+229.57705|D|fmod| ui: Closing project
+229.57751|D|fmod| speech: Closing project
+230.05645|I|engine::MainLoop::shutdown| This part of shutdown procedure took 0.57 seconds. These are the sub-stages that took more than 10ms to shutdown: ModuleManager.shutdown.GameEngineLua: 34ms, ModuleManager.shutdown.SFXModule: 210ms, ModuleManager.shutdown.ModuleCEF: 47ms, ModuleManager.shutdown.BBEF_SHUT:GFXModule: 11ms, ModuleManager.shutdown.BBEF_SHUT:GFXModule: 48ms, ModuleManager.shutdown.BBEF_SHUT:MaterialManagerModule: 97ms, ModuleManager.shutdown.GFXModule: 89ms, Platform: 19ms

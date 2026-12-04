@@ -1,0 +1,1249 @@
+{
+  "environment": {
+    "airplanes": {
+      "status": "Observed",
+      "value": {
+        "count": 3307,
+        "exactMatches": {},
+        "provesAudiblePlayback": false,
+        "provesEmitterBinding": false,
+        "status": "Unknown"
+      }
+    },
+    "airplanesEmitter": {
+      "class": {
+        "status": "Observed",
+        "value": "SFXEmitter"
+      },
+      "found": true,
+      "provesAudiblePlayback": false,
+      "trackField": {
+        "status": "Observed",
+        "value": ""
+      },
+      "useTrackDescriptionOnly": {
+        "status": "Observed",
+        "value": "0"
+      }
+    },
+    "clouds": [
+      {
+        "class": {
+          "status": "Observed",
+          "value": "CloudLayer"
+        },
+        "dynamicFields": {
+          "status": "Observed",
+          "value": [
+            "cloneOrigin",
+            "persistentId"
+          ]
+        },
+        "editorFields": {
+          "status": "Observed",
+          "value": [
+            {
+              "elementCount": 3,
+              "groupName": "CloudLayer",
+              "name": "Textures_beginarray",
+              "type": "beginArray"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "altitudeKm",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "ObjectAnnotation",
+              "name": "annotation",
+              "type": "annotation"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "baseColor",
+              "type": "ColorF"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Editing",
+              "name": "canFloatAboveGround",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Persistence",
+              "name": "canSave",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Persistence",
+              "name": "canSaveDynamicFields",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "cirrusAltitudeKm",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "cirrusCoverage",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "cirrusDensity",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "class",
+              "type": "string"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "className",
+              "type": "string"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "coverage",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "exposure",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "height",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Editing",
+              "name": "hidden",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "internalName",
+              "type": "string"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Editing",
+              "name": "isRenderEnabled",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Editing",
+              "name": "isSelectionEnabled",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Editing",
+              "name": "locked",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "name",
+              "type": "string"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "parentGroup",
+              "type": "SimObject"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Transform",
+              "name": "position",
+              "type": "MatrixPosition"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Transform",
+              "name": "rotation",
+              "type": "MatrixRotation"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Transform",
+              "name": "rotationEuler",
+              "type": "EulerRotation"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Transform",
+              "name": "rotationMatrix",
+              "type": "MatrixF"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Transform",
+              "name": "scale",
+              "type": "Point3F"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "superClass",
+              "type": "string"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "texture",
+              "type": "filename"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "windDirection",
+              "type": "Point2F"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "windSpeed",
+              "type": "float"
+            }
+          ]
+        },
+        "fields": {
+          "cloneOrigin": {
+            "status": "Observed",
+            "value": ""
+          },
+          "coverage": {
+            "status": "Observed",
+            "value": "0.370000005"
+          },
+          "cubemap0": {
+            "status": "Observed",
+            "value": ""
+          },
+          "height": {
+            "status": "Observed",
+            "value": "6"
+          },
+          "texture": {
+            "status": "Observed",
+            "value": "levels/Utah/art/skies/clouds_fluffy.dds"
+          },
+          "windSpeed": {
+            "status": "Observed",
+            "value": "1.10000002"
+          }
+        },
+        "found": true,
+        "sourceName": "clouds1",
+        "staticFields": {
+          "status": "Observed",
+          "value": [
+            {
+              "name": "altitudeKm",
+              "type": "float"
+            },
+            {
+              "name": "annotation",
+              "type": "annotation"
+            },
+            {
+              "name": "baseColor",
+              "type": "ColorF"
+            },
+            {
+              "name": "canFloatAboveGround",
+              "type": "bool"
+            },
+            {
+              "name": "canSave",
+              "type": "bool"
+            },
+            {
+              "name": "canSaveDynamicFields",
+              "type": "bool"
+            },
+            {
+              "name": "cirrusAltitudeKm",
+              "type": "float"
+            },
+            {
+              "name": "cirrusCoverage",
+              "type": "float"
+            },
+            {
+              "name": "cirrusDensity",
+              "type": "float"
+            },
+            {
+              "name": "class",
+              "type": "string"
+            },
+            {
+              "name": "className",
+              "type": "string"
+            },
+            {
+              "name": "coverage",
+              "type": "float"
+            },
+            {
+              "name": "exposure",
+              "type": "float"
+            },
+            {
+              "name": "height",
+              "type": "float"
+            },
+            {
+              "name": "hidden",
+              "type": "bool"
+            },
+            {
+              "name": "internalName",
+              "type": "string"
+            },
+            {
+              "name": "isRenderEnabled",
+              "type": "bool"
+            },
+            {
+              "name": "isSelectionEnabled",
+              "type": "bool"
+            },
+            {
+              "name": "locked",
+              "type": "bool"
+            },
+            {
+              "name": "name",
+              "type": "string"
+            },
+            {
+              "name": "parentGroup",
+              "type": "SimObject"
+            },
+            {
+              "name": "position",
+              "type": "MatrixPosition"
+            },
+            {
+              "name": "rotation",
+              "type": "MatrixRotation"
+            },
+            {
+              "name": "rotationEuler",
+              "type": "EulerRotation"
+            },
+            {
+              "name": "rotationMatrix",
+              "type": "MatrixF"
+            },
+            {
+              "name": "scale",
+              "type": "Point3F"
+            },
+            {
+              "name": "superClass",
+              "type": "string"
+            },
+            {
+              "name": "texDirection",
+              "type": "Point2F"
+            },
+            {
+              "name": "texScale",
+              "type": "float"
+            },
+            {
+              "name": "texSpeed",
+              "type": "float"
+            },
+            {
+              "name": "texture",
+              "type": "filename"
+            },
+            {
+              "name": "windDirection",
+              "type": "Point2F"
+            },
+            {
+              "name": "windSpeed",
+              "type": "float"
+            }
+          ]
+        }
+      },
+      {
+        "class": {
+          "status": "Observed",
+          "value": "CloudLayer"
+        },
+        "dynamicFields": {
+          "status": "Observed",
+          "value": [
+            "cloneOrigin",
+            "cubemap0",
+            "persistentId"
+          ]
+        },
+        "editorFields": {
+          "status": "Observed",
+          "value": [
+            {
+              "elementCount": 3,
+              "groupName": "CloudLayer",
+              "name": "Textures_beginarray",
+              "type": "beginArray"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "altitudeKm",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "ObjectAnnotation",
+              "name": "annotation",
+              "type": "annotation"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "baseColor",
+              "type": "ColorF"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Editing",
+              "name": "canFloatAboveGround",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Persistence",
+              "name": "canSave",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Persistence",
+              "name": "canSaveDynamicFields",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "cirrusAltitudeKm",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "cirrusCoverage",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "cirrusDensity",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "class",
+              "type": "string"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "className",
+              "type": "string"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "coverage",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "exposure",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "height",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Editing",
+              "name": "hidden",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "internalName",
+              "type": "string"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Editing",
+              "name": "isRenderEnabled",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Editing",
+              "name": "isSelectionEnabled",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Editing",
+              "name": "locked",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "name",
+              "type": "string"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "parentGroup",
+              "type": "SimObject"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Transform",
+              "name": "position",
+              "type": "MatrixPosition"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Transform",
+              "name": "rotation",
+              "type": "MatrixRotation"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Transform",
+              "name": "rotationEuler",
+              "type": "EulerRotation"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Transform",
+              "name": "rotationMatrix",
+              "type": "MatrixF"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Transform",
+              "name": "scale",
+              "type": "Point3F"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "superClass",
+              "type": "string"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "texture",
+              "type": "filename"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "windDirection",
+              "type": "Point2F"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "windSpeed",
+              "type": "float"
+            }
+          ]
+        },
+        "fields": {
+          "cloneOrigin": {
+            "status": "Observed",
+            "value": ""
+          },
+          "coverage": {
+            "status": "Observed",
+            "value": "0.300000012"
+          },
+          "cubemap0": {
+            "status": "Observed",
+            "value": ""
+          },
+          "height": {
+            "status": "Observed",
+            "value": "2.5"
+          },
+          "texture": {
+            "status": "Observed",
+            "value": "levels/Utah/art/skies/clouds_fluffy_horizon.dds"
+          },
+          "windSpeed": {
+            "status": "Observed",
+            "value": "1.10000002"
+          }
+        },
+        "found": true,
+        "sourceName": "testclouds1",
+        "staticFields": {
+          "status": "Observed",
+          "value": [
+            {
+              "name": "altitudeKm",
+              "type": "float"
+            },
+            {
+              "name": "annotation",
+              "type": "annotation"
+            },
+            {
+              "name": "baseColor",
+              "type": "ColorF"
+            },
+            {
+              "name": "canFloatAboveGround",
+              "type": "bool"
+            },
+            {
+              "name": "canSave",
+              "type": "bool"
+            },
+            {
+              "name": "canSaveDynamicFields",
+              "type": "bool"
+            },
+            {
+              "name": "cirrusAltitudeKm",
+              "type": "float"
+            },
+            {
+              "name": "cirrusCoverage",
+              "type": "float"
+            },
+            {
+              "name": "cirrusDensity",
+              "type": "float"
+            },
+            {
+              "name": "class",
+              "type": "string"
+            },
+            {
+              "name": "className",
+              "type": "string"
+            },
+            {
+              "name": "coverage",
+              "type": "float"
+            },
+            {
+              "name": "exposure",
+              "type": "float"
+            },
+            {
+              "name": "height",
+              "type": "float"
+            },
+            {
+              "name": "hidden",
+              "type": "bool"
+            },
+            {
+              "name": "internalName",
+              "type": "string"
+            },
+            {
+              "name": "isRenderEnabled",
+              "type": "bool"
+            },
+            {
+              "name": "isSelectionEnabled",
+              "type": "bool"
+            },
+            {
+              "name": "locked",
+              "type": "bool"
+            },
+            {
+              "name": "name",
+              "type": "string"
+            },
+            {
+              "name": "parentGroup",
+              "type": "SimObject"
+            },
+            {
+              "name": "position",
+              "type": "MatrixPosition"
+            },
+            {
+              "name": "rotation",
+              "type": "MatrixRotation"
+            },
+            {
+              "name": "rotationEuler",
+              "type": "EulerRotation"
+            },
+            {
+              "name": "rotationMatrix",
+              "type": "MatrixF"
+            },
+            {
+              "name": "scale",
+              "type": "Point3F"
+            },
+            {
+              "name": "superClass",
+              "type": "string"
+            },
+            {
+              "name": "texDirection",
+              "type": "Point2F"
+            },
+            {
+              "name": "texScale",
+              "type": "float"
+            },
+            {
+              "name": "texSpeed",
+              "type": "float"
+            },
+            {
+              "name": "texture",
+              "type": "filename"
+            },
+            {
+              "name": "windDirection",
+              "type": "Point2F"
+            },
+            {
+              "name": "windSpeed",
+              "type": "float"
+            }
+          ]
+        }
+      },
+      {
+        "class": {
+          "status": "Observed",
+          "value": "CloudLayer"
+        },
+        "dynamicFields": {
+          "status": "Observed",
+          "value": [
+            "persistentId"
+          ]
+        },
+        "editorFields": {
+          "status": "Observed",
+          "value": [
+            {
+              "elementCount": 3,
+              "groupName": "CloudLayer",
+              "name": "Textures_beginarray",
+              "type": "beginArray"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "altitudeKm",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "ObjectAnnotation",
+              "name": "annotation",
+              "type": "annotation"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "baseColor",
+              "type": "ColorF"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Editing",
+              "name": "canFloatAboveGround",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Persistence",
+              "name": "canSave",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Persistence",
+              "name": "canSaveDynamicFields",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "cirrusAltitudeKm",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "cirrusCoverage",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "cirrusDensity",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "class",
+              "type": "string"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "className",
+              "type": "string"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "coverage",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "exposure",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "height",
+              "type": "float"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Editing",
+              "name": "hidden",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "internalName",
+              "type": "string"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Editing",
+              "name": "isRenderEnabled",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Editing",
+              "name": "isSelectionEnabled",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Editing",
+              "name": "locked",
+              "type": "bool"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "name",
+              "type": "string"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "parentGroup",
+              "type": "SimObject"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Transform",
+              "name": "position",
+              "type": "MatrixPosition"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Transform",
+              "name": "rotation",
+              "type": "MatrixRotation"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Transform",
+              "name": "rotationEuler",
+              "type": "EulerRotation"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Transform",
+              "name": "rotationMatrix",
+              "type": "MatrixF"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Transform",
+              "name": "scale",
+              "type": "Point3F"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "Ungrouped",
+              "name": "superClass",
+              "type": "string"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "texture",
+              "type": "filename"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "windDirection",
+              "type": "Point2F"
+            },
+            {
+              "elementCount": 1,
+              "groupName": "CloudLayer",
+              "name": "windSpeed",
+              "type": "float"
+            }
+          ]
+        },
+        "fields": {
+          "cloneOrigin": {
+            "status": "Observed",
+            "value": ""
+          },
+          "coverage": {
+            "status": "Observed",
+            "value": "0.349999994"
+          },
+          "cubemap0": {
+            "status": "Observed",
+            "value": ""
+          },
+          "height": {
+            "status": "Observed",
+            "value": "15"
+          },
+          "texture": {
+            "status": "Observed",
+            "value": "/levels/automation_test_track/art/skies/SkyNormals_02.dds"
+          },
+          "windSpeed": {
+            "status": "Observed",
+            "value": "1.10000002"
+          }
+        },
+        "found": true,
+        "sourceName": "CloudLayer_1",
+        "staticFields": {
+          "status": "Observed",
+          "value": [
+            {
+              "name": "altitudeKm",
+              "type": "float"
+            },
+            {
+              "name": "annotation",
+              "type": "annotation"
+            },
+            {
+              "name": "baseColor",
+              "type": "ColorF"
+            },
+            {
+              "name": "canFloatAboveGround",
+              "type": "bool"
+            },
+            {
+              "name": "canSave",
+              "type": "bool"
+            },
+            {
+              "name": "canSaveDynamicFields",
+              "type": "bool"
+            },
+            {
+              "name": "cirrusAltitudeKm",
+              "type": "float"
+            },
+            {
+              "name": "cirrusCoverage",
+              "type": "float"
+            },
+            {
+              "name": "cirrusDensity",
+              "type": "float"
+            },
+            {
+              "name": "class",
+              "type": "string"
+            },
+            {
+              "name": "className",
+              "type": "string"
+            },
+            {
+              "name": "coverage",
+              "type": "float"
+            },
+            {
+              "name": "exposure",
+              "type": "float"
+            },
+            {
+              "name": "height",
+              "type": "float"
+            },
+            {
+              "name": "hidden",
+              "type": "bool"
+            },
+            {
+              "name": "internalName",
+              "type": "string"
+            },
+            {
+              "name": "isRenderEnabled",
+              "type": "bool"
+            },
+            {
+              "name": "isSelectionEnabled",
+              "type": "bool"
+            },
+            {
+              "name": "locked",
+              "type": "bool"
+            },
+            {
+              "name": "name",
+              "type": "string"
+            },
+            {
+              "name": "parentGroup",
+              "type": "SimObject"
+            },
+            {
+              "name": "position",
+              "type": "MatrixPosition"
+            },
+            {
+              "name": "rotation",
+              "type": "MatrixRotation"
+            },
+            {
+              "name": "rotationEuler",
+              "type": "EulerRotation"
+            },
+            {
+              "name": "rotationMatrix",
+              "type": "MatrixF"
+            },
+            {
+              "name": "scale",
+              "type": "Point3F"
+            },
+            {
+              "name": "superClass",
+              "type": "string"
+            },
+            {
+              "name": "texDirection",
+              "type": "Point2F"
+            },
+            {
+              "name": "texScale",
+              "type": "float"
+            },
+            {
+              "name": "texSpeed",
+              "type": "float"
+            },
+            {
+              "name": "texture",
+              "type": "filename"
+            },
+            {
+              "name": "windDirection",
+              "type": "Point2F"
+            },
+            {
+              "name": "windSpeed",
+              "type": "float"
+            }
+          ]
+        }
+      }
+    ],
+    "status": "Read-only observations, not effective-render proof"
+  },
+  "materialsVector": [
+    {
+      "luaOneBasedIndex": 1,
+      "material": {
+        "className": "TerrainMaterial",
+        "detailDistance": 50,
+        "detailMap": "",
+        "detailSize": 5,
+        "detailStrength": 1,
+        "diffuseMap": "/levels/gameproject_akina_day_dry/art/terrain/LookImTerrainLOL.dds",
+        "diffuseSize": 500,
+        "fileName": "/levels/gameproject_akina_day_dry/art/terrain/main.materials.json",
+        "groundmodelName": "ASPHALT",
+        "id": 18282,
+        "internalName": "ASPHALT",
+        "macroDistance": 500,
+        "macroMap": "",
+        "macroSize": 200,
+        "macroStrength": 0.69999998807907,
+        "name": "",
+        "normalMap": "",
+        "parallaxScale": 0,
+        "persistentId": "51011c0e-adbb-44f0-8f9e-6d4592296b43"
+      }
+    }
+  ],
+  "mission": "/levels/gameproject_akina_day_dry/main.level.json",
+  "observationOnly": true,
+  "registeredDefinitions": [
+    {
+      "className": "TerrainMaterial",
+      "detailDistance": 50,
+      "detailMap": "",
+      "detailSize": 5,
+      "detailStrength": 1,
+      "diffuseMap": "/levels/gameproject_akina_day_dry/art/terrain/LookImTerrainLOL.dds",
+      "diffuseSize": 500,
+      "fileName": "/levels/gameproject_akina_day_dry/art/terrain/main.materials.json",
+      "groundmodelName": "ASPHALT",
+      "id": 18282,
+      "internalName": "ASPHALT",
+      "macroDistance": 500,
+      "macroMap": "",
+      "macroSize": 200,
+      "macroStrength": 0.69999998807907,
+      "name": "",
+      "normalMap": "",
+      "parallaxScale": 0,
+      "persistentId": "51011c0e-adbb-44f0-8f9e-6d4592296b43"
+    },
+    {
+      "className": "TerrainMaterial",
+      "detailDistance": 50,
+      "detailMap": "",
+      "detailSize": 5,
+      "detailStrength": 1,
+      "diffuseMap": "levels/st_kamuro_judge/art/terrain/LookImTerrainLOL.dds",
+      "diffuseSize": 500,
+      "fileName": "/levels/gameproject_akina_day_dry/art/terrain/main.materials.json",
+      "groundmodelName": "ASPHALT",
+      "id": 18283,
+      "internalName": "ASPHALT",
+      "macroDistance": 500,
+      "macroMap": "",
+      "macroSize": 200,
+      "macroStrength": 0.69999998807907,
+      "name": "",
+      "normalMap": "",
+      "parallaxScale": 0,
+      "persistentId": ""
+    }
+  ],
+  "schema": "p24r-terrain-reference-1",
+  "selectedMaterials": [
+    {
+      "material": {
+        "className": "TerrainMaterial",
+        "detailDistance": 50,
+        "detailMap": "",
+        "detailSize": 5,
+        "detailStrength": 1,
+        "diffuseMap": "/levels/gameproject_akina_day_dry/art/terrain/LookImTerrainLOL.dds",
+        "diffuseSize": 500,
+        "fileName": "/levels/gameproject_akina_day_dry/art/terrain/main.materials.json",
+        "groundmodelName": "ASPHALT",
+        "id": 18282,
+        "internalName": "ASPHALT",
+        "macroDistance": 500,
+        "macroMap": "",
+        "macroSize": 200,
+        "macroStrength": 0.69999998807907,
+        "name": "",
+        "normalMap": "",
+        "parallaxScale": 0,
+        "persistentId": "51011c0e-adbb-44f0-8f9e-6d4592296b43"
+      },
+      "materialName": "ASPHALT",
+      "nativeZeroBasedIndex": 0
+    }
+  ],
+  "terrain": {
+    "id": 18320,
+    "materialCount": 1,
+    "maxHeight": "0",
+    "name": "theTerrain",
+    "squareSize": 14,
+    "terrainFile": "/levels/gameproject_akina_day_dry/terrain.ter"
+  },
+  "terrainContactVerified": false
+}

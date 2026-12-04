@@ -1,0 +1,57 @@
+{
+  "status": "Preliminary live-session review, not runtime acceptance",
+  "precheck_marker": true,
+  "mission": "/levels/not_so_japan_toge/main.level.json",
+  "forest_manager_count": 1,
+  "terrain_block_count": 2,
+  "forest_type_registrations": 35,
+  "material_object_registrations": 144,
+  "missing_scene_names": {},
+  "load_time_seconds_native_log": 33.419,
+  "error_disposition": {
+    "message": "Unable to deserialize .../p25_akagi_c311f6c0187efd790aa4/items.level.json: Path not found",
+    "identified_group": {
+      "active_record": true,
+      "blocker_codes": [],
+      "class": "SimGroup",
+      "collisionType": null,
+      "collisionType_serialized": false,
+      "disposition": "Canonically imported",
+      "generated": {
+        "__parent": "p25_akagi_cd97805fc6d980e003b0",
+        "class": "SimGroup",
+        "locked": true,
+        "name": "p25_akagi_c311f6c0187efd790aa4",
+        "numDrops": "0",
+        "persistentId": "0f3cbc4e-d585-5fa5-b56d-cd11d418815e",
+        "volume": "0"
+      },
+      "generated_name": "p25_akagi_c311f6c0187efd790aa4",
+      "generated_persistentId": "0f3cbc4e-d585-5fa5-b56d-cd11d418815e",
+      "identity_or_reference_changes": [
+        "__parent",
+        "name",
+        "persistentId"
+      ],
+      "omitted": false,
+      "output_file": "levels/not_so_japan_toge/main/MissionGroup/p25_akagi_a7c8120e32031b651d44/p25_akagi_cd97805fc6d980e003b0/items.level.json",
+      "output_line": 1,
+      "position_serialized": false,
+      "proposed_omitted_origin_translation": false,
+      "source": "levels/gameproject_akagi/main/missiongroup/level_objects/items.level.json:1",
+      "source_line": 1,
+      "source_member": "levels/gameproject_akagi/main/missiongroup/level_objects/items.level.json",
+      "source_name": "cloud",
+      "source_persistentId": null
+    },
+    "active_generated_children": 0,
+    "explanation": "The source cloud group is retained but its three source CloudLayer consumers are explicitly unified into accepted Akina world owners. The generated group therefore has no child records; absent child items file explains this native error. Retain as packaging defect; does not establish missing stage geometry. No running package changes."
+  },
+  "unknown": [
+    "Human visual and road-contact acceptance",
+    "Final exit and integrity",
+    "Full-stage effective per-consumer bindings",
+    "Exact friction and numerical physical equivalence"
+  ],
+  "no_runtime_changes": true
+}

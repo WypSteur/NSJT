@@ -1,0 +1,244 @@
+{
+  "scope": "Independent static revalidation; no game start or runtime staging",
+  "road_candidates": {
+    "control": {
+      "package_sha256": "6e90b4d5e17022ae3f1e68bf792369bccc3de6e426259bd56c7ffcafba2bb980",
+      "files": 25,
+      "mesh_checks": [
+        {
+          "pilot": "akina",
+          "role": "road",
+          "source_sha256": "9cfbcfb0f6163cfa48055fa5abb18e4b8adbe03f4969ca5a97b9bc4d690edad0",
+          "generated_sha256": "060103b4d638f308569258a83d5fcee495b90102f530a8445c5eb26cb16ab26b",
+          "elements": 81,
+          "authorized_attribute_spans": 7,
+          "attribute_change_counts": {
+            "effect/id": 1,
+            "material/id": 1,
+            "material/name": 1,
+            "instance_effect/url": 1,
+            "triangles/material": 1,
+            "instance_material/symbol": 1,
+            "instance_material/target": 1
+          },
+          "all_other_bytes_identical": true,
+          "local_references_resolve": 13,
+          "unique_ids": 17
+        },
+        {
+          "pilot": "akina",
+          "role": "markings",
+          "source_sha256": "7d31a5e13783e1d488e2b1a8c50cb2f3de30e746ceb49d665d94ab7d916287ac",
+          "generated_sha256": "31982d7651b8435d35a2e72dd4ec7a44822c50576147e84841d3c0bf6aedd4ab",
+          "elements": 104,
+          "authorized_attribute_spans": 14,
+          "attribute_change_counts": {
+            "effect/id": 2,
+            "material/id": 2,
+            "material/name": 2,
+            "instance_effect/url": 2,
+            "triangles/material": 2,
+            "instance_material/symbol": 2,
+            "instance_material/target": 2
+          },
+          "all_other_bytes_identical": true,
+          "local_references_resolve": 19,
+          "unique_ids": 19
+        }
+      ],
+      "material_checks": [
+        {
+          "pilot": "akina",
+          "source_name": "MI_akina_dry_road_00",
+          "canonical_name": "NSJT_MATERIAL_f350fadb6d0a4a80119909f5d06976a8af8ae5ad4f3d0999a51efed72d2c8b8e",
+          "groundType": "ASPHALT_OLD",
+          "all_other_properties_retained": true
+        },
+        {
+          "pilot": "akina",
+          "source_name": "MI_akina_dry_roadline_00",
+          "canonical_name": "NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f",
+          "groundType": "OMITTED",
+          "all_other_properties_retained": true
+        },
+        {
+          "pilot": "akina",
+          "source_name": "MI_akina_dry_roadline_01",
+          "canonical_name": "NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558",
+          "groundType": "OMITTED",
+          "all_other_properties_retained": true
+        }
+      ],
+      "unchanged_DDS_occurrences": 13,
+      "unique_DDS_payloads": 13,
+      "scene_objects": 9,
+      "road_TSStatics": 2,
+      "no_support_floor_or_terrain": true,
+      "original_runtime_zip_dependency": false,
+      "accepted_P21_positions_and_flags_equal": true,
+      "canonical_registry_identity_preserved": true,
+      "runtime_collision_and_bindings": "Unknown"
+    },
+    "pair": {
+      "package_sha256": "0072f835053fdb9c92b3eeaf57750b140c352ca81c56e6c5f227b72f735ba12a",
+      "files": 48,
+      "mesh_checks": [
+        {
+          "pilot": "akina",
+          "role": "road",
+          "source_sha256": "9cfbcfb0f6163cfa48055fa5abb18e4b8adbe03f4969ca5a97b9bc4d690edad0",
+          "generated_sha256": "060103b4d638f308569258a83d5fcee495b90102f530a8445c5eb26cb16ab26b",
+          "elements": 81,
+          "authorized_attribute_spans": 7,
+          "attribute_change_counts": {
+            "effect/id": 1,
+            "material/id": 1,
+            "material/name": 1,
+            "instance_effect/url": 1,
+            "triangles/material": 1,
+            "instance_material/symbol": 1,
+            "instance_material/target": 1
+          },
+          "all_other_bytes_identical": true,
+          "local_references_resolve": 13,
+          "unique_ids": 17
+        },
+        {
+          "pilot": "akina",
+          "role": "markings",
+          "source_sha256": "7d31a5e13783e1d488e2b1a8c50cb2f3de30e746ceb49d665d94ab7d916287ac",
+          "generated_sha256": "31982d7651b8435d35a2e72dd4ec7a44822c50576147e84841d3c0bf6aedd4ab",
+          "elements": 104,
+          "authorized_attribute_spans": 14,
+          "attribute_change_counts": {
+            "effect/id": 2,
+            "material/id": 2,
+            "material/name": 2,
+            "instance_effect/url": 2,
+            "triangles/material": 2,
+            "instance_material/symbol": 2,
+            "instance_material/target": 2
+          },
+          "all_other_bytes_identical": true,
+          "local_references_resolve": 19,
+          "unique_ids": 19
+        },
+        {
+          "pilot": "akagi",
+          "role": "road",
+          "source_sha256": "fef2f5391337aee7ffa3f02fd1e50e1828c7f9b16347f6396b65352955cc6349",
+          "generated_sha256": "7d0a5619222ecd29941df7ee804a2df7779687b3f37592aad9058f19016f098e",
+          "elements": 138,
+          "authorized_attribute_spans": 21,
+          "attribute_change_counts": {
+            "effect/id": 3,
+            "material/id": 3,
+            "material/name": 3,
+            "instance_effect/url": 3,
+            "triangles/material": 3,
+            "instance_material/symbol": 3,
+            "instance_material/target": 3
+          },
+          "all_other_bytes_identical": true,
+          "local_references_resolve": 29,
+          "unique_ids": 23
+        },
+        {
+          "pilot": "akagi",
+          "role": "markings",
+          "source_sha256": "73978def71b06dfa272bcb76302a55e655f678326566ba550a2c266d25693ca8",
+          "generated_sha256": "55c094eba515228513b012295bd1a4e44113c8aab62a1ecb9385feabc0bd4d27",
+          "elements": 90,
+          "authorized_attribute_spans": 7,
+          "attribute_change_counts": {
+            "effect/id": 1,
+            "material/id": 1,
+            "material/name": 1,
+            "instance_effect/url": 1,
+            "triangles/material": 1,
+            "instance_material/symbol": 1,
+            "instance_material/target": 1
+          },
+          "all_other_bytes_identical": true,
+          "local_references_resolve": 15,
+          "unique_ids": 19
+        }
+      ],
+      "material_checks": [
+        {
+          "pilot": "akina",
+          "source_name": "MI_akina_dry_road_00",
+          "canonical_name": "NSJT_MATERIAL_f350fadb6d0a4a80119909f5d06976a8af8ae5ad4f3d0999a51efed72d2c8b8e",
+          "groundType": "ASPHALT_OLD",
+          "all_other_properties_retained": true
+        },
+        {
+          "pilot": "akina",
+          "source_name": "MI_akina_dry_roadline_00",
+          "canonical_name": "NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f",
+          "groundType": "OMITTED",
+          "all_other_properties_retained": true
+        },
+        {
+          "pilot": "akina",
+          "source_name": "MI_akina_dry_roadline_01",
+          "canonical_name": "NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558",
+          "groundType": "OMITTED",
+          "all_other_properties_retained": true
+        },
+        {
+          "pilot": "akagi",
+          "source_name": "MI_akagi_dry_road_00",
+          "canonical_name": "NSJT_MATERIAL_35a630c1b4abdf733ced4d6e24baa58b5b342e4df6834a1a55302bc6e954a8e8",
+          "groundType": "ASPHALT_OLD",
+          "all_other_properties_retained": true
+        },
+        {
+          "pilot": "akagi",
+          "source_name": "MI_akagi_dry_road_01",
+          "canonical_name": "NSJT_MATERIAL_09758fd08c1495717fa1c6d7c298ca69c215a4f906f9d32bec05caa3b283cb2d",
+          "groundType": "CONCRETE",
+          "all_other_properties_retained": true
+        },
+        {
+          "pilot": "akagi",
+          "source_name": "MI_akagi_dry_road_02",
+          "canonical_name": "NSJT_MATERIAL_15536c05df912e193205dcb756a0cb6b2008bcce40d503adf4343f6a4d888a2a",
+          "groundType": "ASPHALT_OLD",
+          "all_other_properties_retained": true
+        },
+        {
+          "pilot": "akagi",
+          "source_name": "MI_akagi_dry_roadLine_00",
+          "canonical_name": "NSJT_MATERIAL_60d9a813758089aaaa495b2f33342ee504940a4b219d2b188e194877b9f51530",
+          "groundType": "OMITTED",
+          "all_other_properties_retained": true
+        }
+      ],
+      "unchanged_DDS_occurrences": 37,
+      "unique_DDS_payloads": 30,
+      "scene_objects": 12,
+      "road_TSStatics": 4,
+      "no_support_floor_or_terrain": true,
+      "original_runtime_zip_dependency": false,
+      "accepted_P21_positions_and_flags_equal": true,
+      "canonical_registry_identity_preserved": true,
+      "runtime_collision_and_bindings": "Unknown"
+    }
+  },
+  "release01_release02_identical_files": 89,
+  "installed_executable": {
+    "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+    "sha256": "43f546374d820e7249d0307cb44767f1253922c3334b4c03f59585ca93a53aea",
+    "size_bytes": 45918840
+  },
+  "installed_stock_vehicle_pin": {
+    "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\vehicles\\vivace.zip",
+    "archive_sha256": "6495efae3597925b0141caf050b329e646b889981f18255918148eac1e6c3498",
+    "configuration": "vehicles/vivace/ardente_S_410Q_DCT.pc",
+    "member": "vehicles/vivace/ardente_S_410Q_DCT.pc",
+    "model": "vivace",
+    "sha256": "a3ab0caa01acd64c1b6396eb43b659230a901a846a25af666441ffebdef176e6"
+  },
+  "runtime_import_material_contact_ground_acceptance": "Unknown"
+}

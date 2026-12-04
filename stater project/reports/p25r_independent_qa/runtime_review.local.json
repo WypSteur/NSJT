@@ -1,0 +1,43 @@
+{
+  "scope": "Independent static/read-only runtime safety review; no game/staging",
+  "checks": {
+    "fresh_root_absent": true,
+    "all_start_budgets_unapproved_zero": true,
+    "exact_suppression_flags_and_Bin64": true,
+    "visual_only_no_diagnostic_placement": true,
+    "actual_bootstrap_preflight_readonly_unapproved": true,
+    "preflight_plan_bytes_and_profile_unchanged": true,
+    "actual_observation_rejects_absent_reviewed_bootstrap": true,
+    "pure_approval_validator_accepts_exact_new_scope": true,
+    "rejects_old_or_different_approval_all6_cases": true,
+    "actual_wrapper_without_approval_rejects_before_mutation": true,
+    "native_PowerShell_parser_no_errors": true,
+    "one_StartProcess_and_budget_consume_before_staging": true,
+    "exit_evidence_before_optional_memory_reporting": true,
+    "helper_executable_code_no_scene_camera_material_or_profile_setters": true,
+    "helper_one_shot_ordered_view_gate_and_explicit_unknown": true,
+    "diagnostic_helper_not_autoloaded_by_production_controller": true,
+    "exact11_pinned_visual_candidates": true,
+    "manual_review_still_required_for_visual_and_native_error_acceptance": true
+  },
+  "details": {
+    "actual_observation_rejects_absent_reviewed_bootstrap": "Bootstrap coordinator evidence review required",
+    "native_PowerShell_parser_no_errors": ""
+  },
+  "passed": 18,
+  "total": 18,
+  "failures": [],
+  "pins": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p25r_runtime01\\plan.local.json": "15af768c60bafcf53f653b98079ef7d70537b533a6b07fc058a7f3ff7ccb42ea",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP25rVisual.lua": "d5bff399b51394d923289783e98927dc48701872d48a4aeb3b9adf35bbb2f05b",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p25r_runtime.py": "3d1d14ce4b5af06ff3fc6a32156a6d6e68aaf60a9b041c7c3a64f58d038ea918",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p25r_native.ps1": "0e16f28bc4182b6d8902ea77daab4514fb0e38ff0984afae855084cf00e461dc",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p25r_visual_template.lua": "ffb4a8312a6312f3eea5aad23842aa4763d43dcc525ddec8b2030b05bab0f594"
+  },
+  "limitations": [
+    "No engine launched, no runtime profile created and no package staged.",
+    "Read-only getter availability is observed in installed call sites, not newly runtime-verified.",
+    "No screenshot or circle causation claim, and no new physical contact acceptance.",
+    "Unknown or missing views remain Unknown even if native loading and integrity pass."
+  ]
+}

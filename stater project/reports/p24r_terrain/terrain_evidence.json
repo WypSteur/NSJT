@@ -1,0 +1,252 @@
+{
+  "schema": "p24r-terrain-readonly-evidence-1",
+  "runtime_launched": false,
+  "source_modified": false,
+  "installed_modified": false,
+  "source": {
+    "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_akina_day_dry.zip",
+    "sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e"
+  },
+  "terrain_definitions": {
+    "member": "levels/gameproject_akina_day_dry/art/terrain/main.materials.json",
+    "sha256": "71651b47959f2f7be37de3e373f134e62fe05cda9b4f92902abc324f6a36dfb4",
+    "source_text": "{\n  \"ASPHALT\": {\n    \"internalName\": \"ASPHALT\",\n    \"class\": \"TerrainMaterial\",\n    \"persistentId\": \"51011c0e-adbb-44f0-8f9e-6d4592296b43\",\n    \"diffuseMap\": \"/levels/gameproject_akina_day_dry/art/terrain/LookImTerrainLOL.dds\",\n    \"groundmodelName\": \"ASPHALT\"\n  },\n  \"ASPHALT-51011c0e-adbb-44f0-8f9e-6d4592296b43\": {\n    \"internalName\": \"ASPHALT\",\n    \"class\": \"TerrainMaterial\",\n    \"persistentId\": \"51011c0e-adbb-44f0-8f9e-6d4592296b43\",\n    \"diffuseMap\": \"levels/st_kamuro_judge/art/terrain/LookImTerrainLOL.dds\",\n    \"groundmodelName\": \"ASPHALT\"\n  }\n}",
+    "objects": {
+      "ASPHALT": {
+        "internalName": "ASPHALT",
+        "class": "TerrainMaterial",
+        "persistentId": "51011c0e-adbb-44f0-8f9e-6d4592296b43",
+        "diffuseMap": "/levels/gameproject_akina_day_dry/art/terrain/LookImTerrainLOL.dds",
+        "groundmodelName": "ASPHALT"
+      },
+      "ASPHALT-51011c0e-adbb-44f0-8f9e-6d4592296b43": {
+        "internalName": "ASPHALT",
+        "class": "TerrainMaterial",
+        "persistentId": "51011c0e-adbb-44f0-8f9e-6d4592296b43",
+        "diffuseMap": "levels/st_kamuro_judge/art/terrain/LookImTerrainLOL.dds",
+        "groundmodelName": "ASPHALT"
+      }
+    }
+  },
+  "terrain_binary": {
+    "member": "levels/gameproject_akina_day_dry/terrain.ter",
+    "version": 9,
+    "size": 256,
+    "height_sample_count": 65536,
+    "stored_height_u16_min": 16384,
+    "stored_height_u16_max": 16384,
+    "layer_histogram": {
+      "0": 65536
+    },
+    "material_count": 1,
+    "material_names": [
+      "ASPHALT"
+    ],
+    "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104",
+    "size_bytes": 196625
+  },
+  "terrain_metadata": {
+    "member": "levels/gameproject_akina_day_dry/terrain.terrain.json",
+    "sha256": "2451a12dce7ce7d73ebcaeb80f6b1803ec227dea4a2a9eef81601fb9b4d70e67",
+    "object": {
+      "binaryFormat": "version(char), size(unsigned int), heightMap(heightMapSize * heightMapItemSize), layerMap(layerMapSize * layerMapItemSize), layerTextureMap(layerMapSize * layerMapItemSize), materialNames",
+      "datafile": "/levels/gameproject_akina_day_dry/terrain.ter",
+      "heightMapItemSize": 2,
+      "heightMapSize": 65536,
+      "heightmapImage": "/levels/gameproject_akina_day_dry/terrain.terrainheightmap.png",
+      "layerMapItemSize": 1,
+      "layerMapSize": 65536,
+      "materials": [
+        "ASPHALT"
+      ],
+      "size": 256,
+      "version": 9
+    }
+  },
+  "terrain_scene": [
+    {
+      "member": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/items.level.json",
+      "line": 5,
+      "object": {
+        "name": "theTerrain",
+        "class": "TerrainBlock",
+        "__parent": "Level_objects",
+        "position": [
+          -752.116699,
+          3202.08301,
+          0
+        ],
+        "locked": true,
+        "maxHeight": 0,
+        "numDrops": "0",
+        "rotationMatrix": [
+          0.999999881,
+          0,
+          0,
+          0,
+          0.999999821,
+          0,
+          0,
+          0,
+          0.999999881
+        ],
+        "squareSize": 14,
+        "terrainFile": "/levels/gameproject_akina_day_dry/terrain.ter",
+        "volume": "0"
+      }
+    }
+  ],
+  "member_existence": {
+    "/levels/gameproject_akina_day_dry/art/terrain/LookImTerrainLOL.dds": true,
+    "levels/st_kamuro_judge/art/terrain/LookImTerrainLOL.dds": false
+  },
+  "historical_runtime": {
+    "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p2\\akina\\session01\\runtime\\beamng.log",
+    "sha256": "add4dddf5aaf2f40e21b5225b619a069a20155bb033845de15d8b3771c145323",
+    "size_bytes": 198559,
+    "spans": [
+      {
+        "start_line": 478,
+        "end_line": 483,
+        "text": "155.30978|I|GELua.levelLoading| Level loading: '/levels/gameproject_akina_day_dry/'...\n155.34717|W|engine::TerrainMaterial::onAdd| TerrainMaterial::onAdd() - Internal name collision; 'ASPHALT' already exists!\n155.34765|D|LoadingManager| Starting to load objects for /levels/gameproject_akina_day_dry/main/\n155.64833|D|LoadingManager| Loaded     1x engine.loading.stage.Terrain::TerrainBlock         in 0.292s (0.292s each; 0.292s total so far in this category)\n156.77343|D|LoadingManager| Loaded     3x engine.loading.stage.Environment::CloudLayer           in 1.125s (0.375s each; 1.125s total so far in this category)\n156.80795|I|ScatterSky| coordinate grid VB ready: 760 segments"
+      }
+    ],
+    "version_scope": "0.40.4 source-map session; not evidence of 0.40.5 effective material"
+  },
+  "installed_readonly_evidence": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\server\\server.lua",
+      "sha256": "bb55560cf98c2f81895fb505731de3bc9d617ad5931ec6edac806c7585b38d6f",
+      "size_bytes": 14232,
+      "spans": [
+        {
+          "start_line": 199,
+          "end_line": 224,
+          "text": "\n  local foundfiles = FS:findFiles(levelDir, \"*.cs\\t*materials.json\\t*data.json\\t*datablocks.json\", -1, true, false)\n  table.sort(foundfiles)\n\n  local tsFilesToExecute = {}\n  local jsonFilesToLoad = {}\n  for _, filename in ipairs(foundfiles) do\n    if string.find(filename, 'datablocks.json') then\n      table.insert(jsonFilesToLoad, filename)\n    elseif string.find(filename, 'materials.cs') then\n      loadingProgress:update(-1, '')\n      TorqueScriptLua.exec(filename)\n    elseif string.find(filename, 'materials.json') then\n      loadingProgress:update(-1, '')\n      loadJsonMaterialsFile(filename)\n    elseif string.match(filename, \"/%a+Data%.json$\") then\n      table.insert(jsonFilesToLoad, filename)\n    elseif string.find(filename, '.cs') then\n      table.insert(tsFilesToExecute, filename)\n    end\n  end\n\n  for  _, filename in pairs(jsonFilesToLoad) do\n    loadingProgress:update(-1, '')\n    loadJsonMaterialsFile(filename)\n  end"
+        }
+      ]
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\terrainEditor.lua",
+      "sha256": "ae6f745ee2221c371f1d316f01f9d4648b868bdc54249a9ac00422e666945250",
+      "size_bytes": 132184,
+      "spans": [
+        {
+          "start_line": 674,
+          "end_line": 702,
+          "text": "  if not pid or pid == \"\" then\n    pid = mtlObject:getOrCreatePersistentID()\n  end\n\n  local mtlProxy = {\n    index = index,\n    internalName = name or \"\",\n    groundmodelName = mtlObject:getGroundmodelName(),\n    fileName = mtlObject:getFileName(),\n    material = mtlObject,\n    diffuseMap = mtlObject:getDiffuseMap(),\n    diffuseMapObj = imUtils.texObj(mtlObject:getDiffuseMap()),\n    diffuseSize = mtlObject:getDiffuseSize(),\n    normalMap = mtlObject:getNormalMap(),\n    normalMapObj = imUtils.texObj(mtlObject:getNormalMap()),\n    detailMap = mtlObject:getDetailMap(),\n    detailMapObj = imUtils.texObj(mtlObject:getDetailMap()),\n    macroMap = mtlObject:getMacroMap(),\n    macroMapObj = imUtils.texObj(mtlObject:getMacroMap()),\n    detailSize = mtlObject:getDetailSize(),\n    detailStrength = mtlObject:getDetailStrength(),\n    detailDistance = mtlObject:getDetailDistance(),\n    macroSize = mtlObject:getMacroSize(),\n    macroDistance = mtlObject:getMacroDistance(),\n    macroStrength = mtlObject:getMacroStrength(),\n    useSideProjection = mtlObject:useSideProjection(),\n    parallaxScale = mtlObject:getParallaxScale(),\n    uniqueID = name .. \"-\" .. pid,\n    persistentId = pid"
+        },
+        {
+          "start_line": 908,
+          "end_line": 941,
+          "text": "\n  paintMaterialProxies = {}\n  var.paintMaterialNamesArray = {}\n  local paintMaterialIndices = {}\n  local mtls = terrainBlock:getMaterials()\n\n  for k, mtl in ipairs(mtls) do\n    local mtlName = mtl:getInternalName()\n    local mtlNameWidth = im.CalcTextSize(mtlName).x\n    paintMaterialProxies[k] = createMaterialProxy(k, mtl:getOrCreatePersistentID(), mtl, mtlName)\n    if mtlNameWidth > var.maxMaterialNameWidth then\n      var.maxMaterialNameWidth = mtlNameWidth\n    end\n    table.insert(var.paintMaterialNamesArray, mtlName)\n    local terrainBlockMtl = terrainBlock:getMaterial(k - 1)\n    if terrainBlockMtl then\n      paintMaterialIndices[terrainBlockMtl:getID()] = k\n    end\n  end\n\n  local count = 0\n  -- set indices\n  for k, mtlProxy in ipairs(paintMaterialProxies) do\n    if paintMaterialIndices[mtlProxy.material:getID()] ~= nil then\n      mtlProxy.inTerrainBlock = true\n      mtlProxy.index = paintMaterialIndices[mtlProxy.material:getID()]\n      count = count + 1\n    end\n  end\n\n  var.paintMaterialNamesArrayPtr = im.ArrayCharPtrByTbl(var.paintMaterialNamesArray)\n  paintMaterialCount = terrainBlock:getMaterialCount()\n\n  if paintMaterialCount ~= count then"
+        }
+      ]
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\rallyEditor\\drivelineTab.lua",
+      "sha256": "07750d3e4bca5dc208a34a817b4a15ecb27665c939a71f30726caf22cd19467c",
+      "size_bytes": 48845,
+      "spans": [
+        {
+          "start_line": 630,
+          "end_line": 641,
+          "text": "  -- Debug: dump every terrain material and how it maps, independent of sampling.\n  local matCount = terrain.getMaterialCount and terrain:getMaterialCount() or nil\n  log('I', logTag, string.format('[surfaceProbe] terrain material count=%s', tostring(matCount)))\n  if matCount then\n    for i = 0, matCount - 1 do\n      local mtl = terrain:getMaterial(i)\n      local gm = mtl and mtl.getGroundmodelName and mtl:getGroundmodelName() or nil\n      local internal = mtl and mtl.getInternalName and mtl:getInternalName() or nil\n      local matName = terrain.getMaterialName and terrain:getMaterialName(i) or nil\n      log('I', logTag, string.format('[surfaceProbe]   material[%d] gm=%q internal=%q matName=%q',\n        i, tostring(gm), tostring(internal), tostring(matName)))\n    end"
+        }
+      ]
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\terrain.lua",
+      "sha256": "39361d636d7414a3181e881766ea65868447cccdbfe692740dae21b3dc9f7f90",
+      "size_bytes": 1228,
+      "spans": [
+        {
+          "start_line": 9,
+          "end_line": 17,
+          "text": "local function getTerrain()\n  local terrain = terrainId and scenetree.findObjectById(terrainId)\n  if not terrain then\n    local terrains = scenetree.findClassObjects(\"TerrainBlock\")\n    if next(terrains) then\n      terrain = scenetree.findObject(terrains[1])\n      terrainId = terrain:getId()\n    end\n  end"
+        }
+      ]
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\resourceChecker\\resourceUtil.lua",
+      "sha256": "f6d8da838f414bc7eba74e98de2bb430025d04cf0def82d0418e1f16e42b2da5",
+      "size_bytes": 101913,
+      "spans": [
+        {
+          "start_line": 964,
+          "end_line": 970,
+          "text": "    job.yield()\n    local m = scenetree.findObject(v)\n    if not m then log(\"E\", \"\", \"TerrainBlock object broken \"..dumps(v))\n    else\n      shapeList[m:getField(\"terrainFile\",0)] = true\n    end\n  end"
+        }
+      ]
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\terrainMaterialsEditor.lua",
+      "sha256": "56b5ba38208a0d9f1bfea32d318c8685b243ae8650db3d3ece6962dc88757884",
+      "size_bytes": 87268,
+      "spans": [
+        {
+          "start_line": 95,
+          "end_line": 114,
+          "text": "end\n\nlocal function _internalNameTaken(name, currentMatId)\n  for _, mtl in pairs(editor_terrainEditor.getMaterialsInJson()) do\n    if mtl and mtl.internalName == name then\n      if currentMatId and mtl.material and mtl.material.getId and mtl.material:getId() == currentMatId then\n        -- ok\n      else\n        return true\n      end\n    end\n  end\n\n  -- Check live objects too\n  local existing = scenetree.findObject(name)\n  if existing and existing.getClassName and existing:getClassName() == \"TerrainMaterial\" then\n    if currentMatId and existing.getId and existing:getId() == currentMatId then\n      return false\n    end\n    return true"
+        },
+        {
+          "start_line": 122,
+          "end_line": 132,
+          "text": "  local x, y = string.match(s, \"(-?%d+)%s+(-?%d+)\")\n  if x and y then return tonumber(x), tonumber(y) end\n  return nil, nil\nend\n\nlocal function _readTexSetSizes(terrainBlock)\n  local name = terrainBlock:getField(\"materialTextureSet\", 0)\n  if not name or name == \"\" then\n    return nil, \"TerrainBlock.materialTextureSet is empty.\"\n  end\n"
+        },
+        {
+          "start_line": 344,
+          "end_line": 353,
+          "text": "\n    _validateTexSetSizes(errors, warnings, sizes)\n\n    local function validateSlot(groupTitle, groupId, slotTitle, slotKey, expectedSize)\n      local prop = string.format(\"%s%sTex\", groupId, slotKey)\n      local raw = proxy.material:getField(prop, 0) or \"\"\n\n      if raw == \"\" then\n        table.insert(errors, string.format(\"%s %s texture is empty.\", groupTitle, slotTitle))\n        return"
+        }
+      ]
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\main.lua",
+      "sha256": "6255dc3b80889437a6f8d06bb16aaeda694af74609a0ea31ead832c126e81d2a",
+      "size_bytes": 62624,
+      "spans": [
+        {
+          "start_line": 9,
+          "end_line": 12,
+          "text": "vmType = 'game'\n\npackage.path = 'lua/ge/?.lua;lua/gui/?.lua;lua/common/?.lua;lua/common/libs/?/init.lua;lua/common/libs/luasocket/?.lua;lua/?.lua;core/scripts/?.lua;scripts/?.lua;?.lua'\npackage.cpath = ''"
+        },
+        {
+          "start_line": 55,
+          "end_line": 59,
+          "text": "WinInput = Input -- retrocompatibility\nextensions = require(\"extensions\")\nextensions.addModulePath(\"lua/ge/extensions/\")\nextensions.addModulePath(\"lua/common/extensions/\")\nmap = require(\"map\")"
+        },
+        {
+          "start_line": 350,
+          "end_line": 358,
+          "text": "  'career_career', 'career_saveSystem', 'util_richPresence', 'freeroam_freeroam', 'gameplay_garageMode',\n  'gameplay_missions_missions', 'gameplay_missions_progress', 'gameplay_missions_unlocks', 'gameplay_missions_missionScreen',\n  'gameplay_statistic', 'render_hdr', 'scenario_quickRaceLoader', 'scenario_scenariosLoader', 'core_windowsConsole',\n  'core_devices', 'ui_gridSelector', 'ui_bindingsLegend', 'gameplay_util_crashDetection', 'core_audioRibbon', 'core_audioForest', 'freeroam_freeroamConfigurator', 'ui_uiStateManager', 'core_onScreenKeyboard', 'ui_tutorialHighlight', 'gameplay_discover',\n  -- DO NOT ADD MORE EXTENSIONS TO THIS LIST unless it's required by game startup procedure. Instead, try the following:\n  --   To load an extension on demand:               extensions.load(\"my_extension\")\n  --   To keep an extension loaded across levels:    M.onInit = function() setExtensionUnloadMode(M, \"manual\") end\n  --   To unload an extension when no longer needed: M.myFunction = function() extensions.unload(M) end\n  --   If you have already put your extension on this list, and it's not critical for game startup procedure, please remove it by following the instructions above."
+        }
+      ]
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\common\\extensions.lua",
+      "sha256": "e86a47eebe280ff0ab86a1f65935e010a0bd223aa5a12043fd53a04555d4b5a5",
+      "size_bytes": 41960,
+      "spans": [
+        {
+          "start_line": 699,
+          "end_line": 707,
+          "text": "end\n\nlocal function addModulePath(directory)\n  --local savedPath = package.path\n  local newPath = directory .. \"/?.lua;\"\n  newPath = newPath:gsub('//', '/') -- prevent having double slashes in the lookup path\n  package.path = newPath .. package.path\nend\n"
+        }
+      ]
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\api\\material.lua",
+      "sha256": "ee31875e1d42aa1c32bf026149cc8dc7d6ac39817abaa15caddb08c0ab5de613",
+      "size_bytes": 13197,
+      "spans": [
+        {
+          "start_line": 207,
+          "end_line": 214,
+          "text": "    editor.showNotification(\"Given directory '\" .. directory .. \"' does not exist!\")\n    return false\n  end\n\n  local materialName = material:getField(\"name\", 0)\n\n  material:setFilename(newFilename)\n  material.canSave = true"
+        }
+      ]
+    }
+  ],
+  "conclusion": "Native ASPHALT identity collision proven by original 0.40.4 log. Which definition the TerrainBlock selected, and whether fields merged, remains Unknown. Native reader getMaterial(index) and getter fields can establish effective selected material without editor initialization or mutation."
+}

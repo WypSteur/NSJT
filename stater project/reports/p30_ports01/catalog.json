@@ -1,0 +1,2704 @@
+{
+  "method": "Actual source triangle transverse boundary chain; P1 AI-associated seed is search hint only",
+  "native_verified": false,
+  "ports": [
+    {
+      "boundary_triangle_evidence": [
+        {
+          "geometry_id": "SM_akina_dry_road_00_0a4b6d79_01ad46b0-mesh",
+          "material_slot": "MI_akina_dry_road_00",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ],
+          "primitive_index": 0,
+          "triangle_index": 37
+        },
+        {
+          "geometry_id": "SM_akina_dry_road_00_0a4b6d79_01ad46b0-mesh",
+          "material_slot": "MI_akina_dry_road_00",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ],
+          "primitive_index": 0,
+          "triangle_index": 39
+        }
+      ],
+      "id": "nsjt.port.akina.start.v1",
+      "local": {
+        "bank_degrees": 0.0,
+        "boundary_plane_residual_m": 0.0,
+        "boundary_triangle_indices": [
+          37,
+          39
+        ],
+        "edge_lateral_fractions": [
+          0.0,
+          0.4997936562317445,
+          1.0
+        ],
+        "edge_polyline_m": [
+          [
+            34.90603,
+            33.06656,
+            1130.0
+          ],
+          [
+            36.7092,
+            30.92633,
+            1130.0
+          ],
+          [
+            38.51382,
+            28.7843,
+            1130.0
+          ]
+        ],
+        "horizontal_width_m": 5.599455276337157,
+        "incoming_cross_sections": [
+          {
+            "distance_inside_m": 0.0,
+            "same_lateral_breakpoint_positions_m": [
+              [
+                34.90603,
+                33.06656,
+                1130.0
+              ],
+              [
+                36.7092,
+                30.92633,
+                1130.0
+              ],
+              [
+                38.51382,
+                28.7843,
+                1130.0
+              ]
+            ],
+            "surface_normals_unit": [
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                -0.0,
+                1.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 1.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                37.473963675869776,
+                31.570640887747643,
+                1130.0
+              ],
+              [
+                39.27858367586977,
+                29.42861088774764,
+                1130.0
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 5.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                40.53301837934887,
+                34.1478844387382,
+                1130.0
+              ],
+              [
+                42.33763837934887,
+                32.005854438738204,
+                1130.0
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 10.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                44.35683675869774,
+                37.369438877476405,
+                1130.0
+              ],
+              [
+                46.16145675869774,
+                35.22740887747641,
+                1130.0
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                -0.0,
+                0.0,
+                1.0
+              ],
+              [
+                -0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          }
+        ],
+        "incoming_surface_samples": [
+          {
+            "distance_inside_m": 0.05,
+            "position_m": [
+              36.74816318379349,
+              30.957645544387383,
+              1130.0
+            ],
+            "supported": true,
+            "width_m": 5.59945533657951
+          },
+          {
+            "distance_inside_m": 1.0,
+            "position_m": [
+              37.47468867586977,
+              31.569740887747642,
+              1130.0
+            ],
+            "supported": true,
+            "width_m": 5.599456481184271
+          },
+          {
+            "distance_inside_m": 5.0,
+            "position_m": [
+              40.53374337934886,
+              34.146984438738194,
+              1130.0
+            ],
+            "supported": true,
+            "width_m": 5.599461300572765
+          },
+          {
+            "distance_inside_m": 10.0,
+            "position_m": [
+              44.357561758697734,
+              37.368538877476404,
+              1130.0
+            ],
+            "supported": true,
+            "width_m": 5.599463303720529
+          }
+        ],
+        "left_edge_m": [
+          38.51382,
+          28.7843,
+          1130.0
+        ],
+        "outward_grade_percent": 0.0,
+        "outward_tangent_unit": [
+          -0.7647636758697733,
+          -0.6443108877476403,
+          0.0
+        ],
+        "position_m": [
+          36.709925,
+          30.925430000000002,
+          1130.0
+        ],
+        "right_edge_m": [
+          34.90603,
+          33.06656,
+          1130.0
+        ],
+        "surface_center_m": null,
+        "surface_normal_unit": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "width_m": 5.599455276337157
+      },
+      "obstacle_evidence": {
+        "corridor_bounds_m": {
+          "max": [
+            30.0,
+            3.2997276381685783,
+            3.0
+          ],
+          "min": [
+            0.05,
+            -3.2997276381685783,
+            0.15
+          ]
+        },
+        "corridor_frame": "outward/left/up relative to source surface",
+        "intersections": [],
+        "limitations": [
+          "Forest instances and terrain not included in this bounded terminal triangle check",
+          "Native collision LOD selection and tire contact remain unverified",
+          "No-hit is bounded to 30m outward and does not certify complete route clearance"
+        ],
+        "status": "No TSStatic triangles found in tested corridor",
+        "tsstatic_instances_tested": 2,
+        "unsupported": []
+      },
+      "position_definition": "Midpoint of the two outer boundary vertices; crowned surface at the same XY is separately surface_center_m",
+      "qualification": {
+        "external_clearance": "Unknown pending forest/terrain and complete route checks",
+        "geometry": "Verified by actual source triangles",
+        "native_contact": "Unknown",
+        "required_backend": "Source-edge matching transition; native backend/contact not yet verified",
+        "single_planar_cross_section_within_1mm": true,
+        "source_intervention_authorized": false,
+        "static_attachable": true
+      },
+      "source_consumer": {
+        "canonical_name": "p24_akina_5ca0d5dd2184fa0f6309",
+        "canonical_shape": "/levels/not_so_japan_toge/art/canonical/mesh/cf0c9184b502cd4af50d035644d4f420cc90abc15a305c4c9122c65bfcefece5.dae",
+        "collisionType": "Visible Mesh Final",
+        "material_slots": [
+          "MI_akina_dry_road_00"
+        ],
+        "scene_line": 673,
+        "scene_member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+        "shape_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+        "shape_sha256": "9cfbcfb0f6163cfa48055fa5abb18e4b8adbe03f4969ca5a97b9bc4d690edad0"
+      },
+      "source_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "source_stage_id": "gameproject_akina_day_dry",
+      "stage_id": "akina",
+      "terminal_zone": "start",
+      "transform": {
+        "scale": 1,
+        "translation_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_degrees": 0
+      },
+      "world": {
+        "bank_degrees": 0.0,
+        "boundary_plane_residual_m": 0.0,
+        "boundary_triangle_indices": [
+          37,
+          39
+        ],
+        "edge_lateral_fractions": [
+          0.0,
+          0.4997936562317445,
+          1.0
+        ],
+        "edge_polyline_m": [
+          [
+            34.90603,
+            33.06656,
+            1130.0
+          ],
+          [
+            36.7092,
+            30.92633,
+            1130.0
+          ],
+          [
+            38.51382,
+            28.7843,
+            1130.0
+          ]
+        ],
+        "horizontal_width_m": 5.599455276337157,
+        "incoming_cross_sections": [
+          {
+            "distance_inside_m": 0.0,
+            "same_lateral_breakpoint_positions_m": [
+              [
+                34.90603,
+                33.06656,
+                1130.0
+              ],
+              [
+                36.7092,
+                30.92633,
+                1130.0
+              ],
+              [
+                38.51382,
+                28.7843,
+                1130.0
+              ]
+            ],
+            "surface_normals_unit": [
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                -0.0,
+                1.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 1.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                37.473963675869776,
+                31.570640887747643,
+                1130.0
+              ],
+              [
+                39.27858367586977,
+                29.42861088774764,
+                1130.0
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 5.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                40.53301837934887,
+                34.1478844387382,
+                1130.0
+              ],
+              [
+                42.33763837934887,
+                32.005854438738204,
+                1130.0
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                0.0,
+                0.0,
+                1.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 10.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                44.35683675869774,
+                37.369438877476405,
+                1130.0
+              ],
+              [
+                46.16145675869774,
+                35.22740887747641,
+                1130.0
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                -0.0,
+                0.0,
+                1.0
+              ],
+              [
+                -0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          }
+        ],
+        "left_edge_m": [
+          38.51382,
+          28.7843,
+          1130.0
+        ],
+        "outward_grade_percent": 0.0,
+        "outward_tangent_unit": [
+          -0.7647636758697733,
+          -0.6443108877476403,
+          0.0
+        ],
+        "position_m": [
+          36.709925,
+          30.925430000000002,
+          1130.0
+        ],
+        "right_edge_m": [
+          34.90603,
+          33.06656,
+          1130.0
+        ],
+        "surface_center_m": null,
+        "surface_normal_unit": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "width_m": 5.599455276337157
+      }
+    },
+    {
+      "boundary_triangle_evidence": [
+        {
+          "geometry_id": "SM_akina_dry_road_59_0a4b6e1d_01ad46b0-mesh",
+          "material_slot": "MI_akina_dry_road_00",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ],
+          "primitive_index": 0,
+          "triangle_index": 88
+        },
+        {
+          "geometry_id": "SM_akina_dry_road_59_0a4b6e1d_01ad46b0-mesh",
+          "material_slot": "MI_akina_dry_road_00",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ],
+          "primitive_index": 0,
+          "triangle_index": 90
+        }
+      ],
+      "id": "nsjt.port.akina.end.v1",
+      "local": {
+        "bank_degrees": 0.24922351857829642,
+        "boundary_plane_residual_m": 4.999952004001373e-05,
+        "boundary_triangle_indices": [
+          88,
+          90
+        ],
+        "edge_lateral_fractions": [
+          0.0,
+          0.5000000383003809,
+          1.0
+        ],
+        "edge_polyline_m": [
+          [
+            2073.92,
+            2123.205,
+            668.0045
+          ],
+          [
+            2074.29,
+            2126.02,
+            668.0169
+          ],
+          [
+            2074.66,
+            2128.835,
+            668.0292
+          ]
+        ],
+        "horizontal_width_m": 5.678424077153881,
+        "incoming_cross_sections": [
+          {
+            "distance_inside_m": 0.0,
+            "same_lateral_breakpoint_positions_m": [
+              [
+                2073.92,
+                2123.205,
+                668.0045
+              ],
+              [
+                2074.29,
+                2126.02,
+                668.0169
+              ],
+              [
+                2074.66,
+                2128.835,
+                668.0292
+              ]
+            ],
+            "surface_normals_unit": [
+              [
+                -0.0001686356339511917,
+                -0.004382765735334146,
+                0.9999903814170075
+              ],
+              [
+                7.893190607011142e-05,
+                -0.004379782164838688,
+                0.9999904055929449
+              ],
+              [
+                7.893190607011142e-05,
+                -0.004379782164838688,
+                0.9999904055929449
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 1.0,
+            "same_lateral_breakpoint_positions_m": [
+              [
+                2072.9285275706884,
+                2123.335315557389,
+                668.0046653304396
+              ],
+              [
+                2073.2985275706883,
+                2126.150315557389,
+                668.0173060173107
+              ],
+              null
+            ],
+            "surface_normals_unit": [
+              [
+                -0.00044944589113818536,
+                -0.004688172522532818,
+                0.9999889094568949
+              ],
+              [
+                -0.00020716454404439807,
+                -0.0046917711073106725,
+                0.9999889721225571
+              ],
+              null
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 5.0,
+            "same_lateral_breakpoint_positions_m": [
+              [
+                2068.9626378534417,
+                2123.8565777869467,
+                668.0053530444206
+              ],
+              [
+                2069.3326378534416,
+                2126.6715777869467,
+                668.0189051111579
+              ],
+              null
+            ],
+            "surface_normals_unit": [
+              [
+                -0.0004236042286033015,
+                -0.004691439314100527,
+                0.9999889054167649
+              ],
+              [
+                -0.0002319627139273835,
+                -0.0046886394912967885,
+                0.9999889813658049
+              ],
+              null
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 10.0,
+            "same_lateral_breakpoint_positions_m": [
+              [
+                2064.0052757068834,
+                2124.5081555738934,
+                668.0064416454982
+              ],
+              [
+                2064.3752757068833,
+                2127.3231555738935,
+                668.0210537407684
+              ],
+              null
+            ],
+            "surface_normals_unit": [
+              [
+                -0.0004596577950814853,
+                -0.005305349467791073,
+                0.9999858208903445
+              ],
+              [
+                -0.00021789886680052004,
+                -0.005377559707091304,
+                0.9999855170809627
+              ],
+              null
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          }
+        ],
+        "incoming_surface_samples": [
+          {
+            "distance_inside_m": 0.05,
+            "position_m": [
+              2074.2404263785343,
+              2126.0265157778695,
+              668.0169203008655
+            ],
+            "supported": true,
+            "width_m": 5.678543681558013
+          },
+          {
+            "distance_inside_m": 1.0,
+            "position_m": [
+              2073.2985275706883,
+              2126.150315557389,
+              668.0173060173107
+            ],
+            "supported": true,
+            "width_m": 5.68081796554975
+          },
+          {
+            "distance_inside_m": 5.0,
+            "position_m": [
+              2069.3326378534416,
+              2126.6715777869467,
+              668.0189051111579
+            ],
+            "supported": true,
+            "width_m": 5.692044555384111
+          },
+          {
+            "distance_inside_m": 10.0,
+            "position_m": [
+              2064.3752757068833,
+              2127.3231555738935,
+              668.0210537407684
+            ],
+            "supported": true,
+            "width_m": 5.704878875876815
+          }
+        ],
+        "left_edge_m": [
+          2074.66,
+          2128.835,
+          668.0292
+        ],
+        "outward_grade_percent": -0.05267040591613092,
+        "outward_tangent_unit": [
+          0.9914724293116868,
+          -0.13031555738933584,
+          -0.0005267039861029507
+        ],
+        "position_m": [
+          2074.29,
+          2126.02,
+          668.01685
+        ],
+        "right_edge_m": [
+          2073.92,
+          2123.205,
+          668.0045
+        ],
+        "surface_center_m": [
+          2074.29,
+          2126.02,
+          668.0169
+        ],
+        "surface_normal_unit": [
+          -4.463358576252147e-05,
+          -0.004381302673612981,
+          0.9999904010512928
+        ],
+        "width_m": 5.678477796910093
+      },
+      "obstacle_evidence": {
+        "corridor_bounds_m": {
+          "max": [
+            30.0,
+            3.3392388984550463,
+            3.0
+          ],
+          "min": [
+            0.05,
+            -3.3392388984550463,
+            0.15
+          ]
+        },
+        "corridor_frame": "outward/left/up relative to source surface",
+        "intersections": [],
+        "limitations": [
+          "Forest instances and terrain not included in this bounded terminal triangle check",
+          "Native collision LOD selection and tire contact remain unverified",
+          "No-hit is bounded to 30m outward and does not certify complete route clearance"
+        ],
+        "status": "No TSStatic triangles found in tested corridor",
+        "tsstatic_instances_tested": 1,
+        "unsupported": []
+      },
+      "position_definition": "Midpoint of the two outer boundary vertices; crowned surface at the same XY is separately surface_center_m",
+      "qualification": {
+        "external_clearance": "Unknown pending forest/terrain and complete route checks",
+        "geometry": "Verified by actual source triangles",
+        "native_contact": "Unknown",
+        "required_backend": "Source-edge matching transition; native backend/contact not yet verified",
+        "single_planar_cross_section_within_1mm": true,
+        "source_intervention_authorized": false,
+        "static_attachable": true
+      },
+      "source_consumer": {
+        "canonical_name": "p24_akina_7addbe3d38b4a39c1114",
+        "canonical_shape": "/levels/not_so_japan_toge/art/canonical/mesh/85f5ee03f6aaf5d2768c378c8484591cce2830ba86f391cc3834fc565a23d863.dae",
+        "collisionType": "Visible Mesh Final",
+        "material_slots": [
+          "MI_akina_dry_road_00"
+        ],
+        "scene_line": 732,
+        "scene_member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+        "shape_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_59_0a4b6e1d_01ad46b0.dae",
+        "shape_sha256": "5815487090f6f67a410c684762ad3b441a0a4543b67601e42e7ad126ce673396"
+      },
+      "source_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "source_stage_id": "gameproject_akina_day_dry",
+      "stage_id": "akina",
+      "terminal_zone": "end",
+      "transform": {
+        "scale": 1,
+        "translation_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_degrees": 0
+      },
+      "world": {
+        "bank_degrees": 0.24922351857829642,
+        "boundary_plane_residual_m": 4.999952004001373e-05,
+        "boundary_triangle_indices": [
+          88,
+          90
+        ],
+        "edge_lateral_fractions": [
+          0.0,
+          0.5000000383003809,
+          1.0
+        ],
+        "edge_polyline_m": [
+          [
+            2073.92,
+            2123.205,
+            668.0045
+          ],
+          [
+            2074.29,
+            2126.02,
+            668.0169
+          ],
+          [
+            2074.66,
+            2128.835,
+            668.0292
+          ]
+        ],
+        "horizontal_width_m": 5.678424077153881,
+        "incoming_cross_sections": [
+          {
+            "distance_inside_m": 0.0,
+            "same_lateral_breakpoint_positions_m": [
+              [
+                2073.92,
+                2123.205,
+                668.0045
+              ],
+              [
+                2074.29,
+                2126.02,
+                668.0169
+              ],
+              [
+                2074.66,
+                2128.835,
+                668.0292
+              ]
+            ],
+            "surface_normals_unit": [
+              [
+                -0.0001686356339511917,
+                -0.004382765735334146,
+                0.9999903814170075
+              ],
+              [
+                7.893190607011142e-05,
+                -0.004379782164838688,
+                0.9999904055929449
+              ],
+              [
+                7.893190607011142e-05,
+                -0.004379782164838688,
+                0.9999904055929449
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 1.0,
+            "same_lateral_breakpoint_positions_m": [
+              [
+                2072.9285275706884,
+                2123.335315557389,
+                668.0046653304396
+              ],
+              [
+                2073.2985275706883,
+                2126.150315557389,
+                668.0173060173107
+              ],
+              null
+            ],
+            "surface_normals_unit": [
+              [
+                -0.00044944589113818536,
+                -0.004688172522532818,
+                0.9999889094568949
+              ],
+              [
+                -0.00020716454404439807,
+                -0.0046917711073106725,
+                0.9999889721225571
+              ],
+              null
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 5.0,
+            "same_lateral_breakpoint_positions_m": [
+              [
+                2068.9626378534417,
+                2123.8565777869467,
+                668.0053530444206
+              ],
+              [
+                2069.3326378534416,
+                2126.6715777869467,
+                668.0189051111579
+              ],
+              null
+            ],
+            "surface_normals_unit": [
+              [
+                -0.0004236042286033015,
+                -0.004691439314100527,
+                0.9999889054167649
+              ],
+              [
+                -0.0002319627139273835,
+                -0.0046886394912967885,
+                0.9999889813658049
+              ],
+              null
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 10.0,
+            "same_lateral_breakpoint_positions_m": [
+              [
+                2064.0052757068834,
+                2124.5081555738934,
+                668.0064416454982
+              ],
+              [
+                2064.3752757068833,
+                2127.3231555738935,
+                668.0210537407684
+              ],
+              null
+            ],
+            "surface_normals_unit": [
+              [
+                -0.0004596577950814853,
+                -0.005305349467791073,
+                0.9999858208903445
+              ],
+              [
+                -0.00021789886680052004,
+                -0.005377559707091304,
+                0.9999855170809627
+              ],
+              null
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          }
+        ],
+        "left_edge_m": [
+          2074.66,
+          2128.835,
+          668.0292
+        ],
+        "outward_grade_percent": -0.05267040591613092,
+        "outward_tangent_unit": [
+          0.9914724293116868,
+          -0.13031555738933584,
+          -0.0005267039861029507
+        ],
+        "position_m": [
+          2074.29,
+          2126.02,
+          668.01685
+        ],
+        "right_edge_m": [
+          2073.92,
+          2123.205,
+          668.0045
+        ],
+        "surface_center_m": [
+          2074.29,
+          2126.02,
+          668.0169
+        ],
+        "surface_normal_unit": [
+          -4.463358576252147e-05,
+          -0.004381302673612981,
+          0.9999904010512928
+        ],
+        "width_m": 5.678477796910093
+      }
+    },
+    {
+      "boundary_triangle_evidence": [
+        {
+          "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+          "material_slot": "MI_akagi_dry_road_00",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ],
+          "primitive_index": 0,
+          "triangle_index": 19
+        },
+        {
+          "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+          "material_slot": "MI_akagi_dry_road_00",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ],
+          "primitive_index": 0,
+          "triangle_index": 20
+        },
+        {
+          "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+          "material_slot": "MI_akagi_dry_road_02",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ],
+          "primitive_index": 1,
+          "triangle_index": 61
+        },
+        {
+          "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+          "material_slot": "MI_akagi_dry_road_02",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ],
+          "primitive_index": 1,
+          "triangle_index": 164
+        },
+        {
+          "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+          "material_slot": "MI_akagi_dry_road_01",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ],
+          "primitive_index": 2,
+          "triangle_index": 70
+        },
+        {
+          "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+          "material_slot": "MI_akagi_dry_road_01",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ],
+          "primitive_index": 2,
+          "triangle_index": 267
+        }
+      ],
+      "id": "nsjt.port.akagi.start.v1",
+      "local": {
+        "bank_degrees": -0.6463265936517328,
+        "boundary_plane_residual_m": 0.0408835655119552,
+        "boundary_triangle_indices": [
+          19,
+          20,
+          333,
+          436,
+          614,
+          811
+        ],
+        "edge_lateral_fractions": [
+          0.0,
+          0.1427271506413708,
+          0.19006847608200433,
+          0.5211621653344559,
+          0.8546304346523439,
+          0.940675962946008,
+          0.9999999999999998
+        ],
+        "edge_polyline_m": [
+          [
+            1991.84,
+            1972.03,
+            470.046
+          ],
+          [
+            1990.661,
+            1971.796,
+            470.0376
+          ],
+          [
+            1990.27,
+            1971.718,
+            470.0359
+          ],
+          [
+            1987.535,
+            1971.175,
+            470.019
+          ],
+          [
+            1984.781,
+            1970.625,
+            470.0021
+          ],
+          [
+            1984.071,
+            1970.48,
+            469.997
+          ],
+          [
+            1983.58,
+            1970.39,
+            469.951
+          ]
+        ],
+        "horizontal_width_m": 8.42123506381335,
+        "incoming_cross_sections": [
+          {
+            "distance_inside_m": 0.0,
+            "same_lateral_breakpoint_positions_m": [
+              [
+                1991.84,
+                1972.03,
+                470.046
+              ],
+              [
+                1990.661,
+                1971.796,
+                470.0376
+              ],
+              [
+                1990.27,
+                1971.718,
+                470.0359
+              ],
+              [
+                1987.535,
+                1971.175,
+                470.019
+              ],
+              [
+                1984.781,
+                1970.625,
+                470.0021
+              ],
+              [
+                1984.071,
+                1970.48,
+                469.997
+              ],
+              [
+                1983.58,
+                1970.39,
+                469.951
+              ]
+            ],
+            "surface_normals_unit": [
+              [
+                0.013819852096763407,
+                -0.10532511458383931,
+                0.9943418083968534
+              ],
+              [
+                0.014091165645127638,
+                -0.09233607290740367,
+                0.9956281879752101
+              ],
+              [
+                0.012280068973284508,
+                -0.09283926252610457,
+                0.9956053792741482
+              ],
+              [
+                0.012499246534286303,
+                -0.09317831720908716,
+                0.9955709768962521
+              ],
+              [
+                0.012203162168857614,
+                -0.0938285191679977,
+                0.9955135819383989
+              ],
+              [
+                0.012018557664655852,
+                -0.09386406602307025,
+                0.9955124767582162
+              ],
+              [
+                -0.07269278124943736,
+                -0.11006575695127867,
+                0.9912624721540524
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 1.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                1990.855912343712,
+                1970.8198388500073,
+                469.94420483775195
+              ],
+              [
+                1990.4649123437118,
+                1970.7418388500073,
+                469.9424630941009
+              ],
+              [
+                1987.729912343712,
+                1970.1988388500072,
+                469.92519363442545
+              ],
+              [
+                1984.9759123437118,
+                1969.6488388500072,
+                469.9077062078739
+              ],
+              [
+                1984.2659123437118,
+                1969.5038388500072,
+                469.90256652422477
+              ],
+              [
+                1983.7749123437118,
+                1969.4138388500073,
+                469.8569046436879
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                0.032511563228634244,
+                -0.08875593553138705,
+                0.9955226678305115
+              ],
+              [
+                0.013369341722467785,
+                -0.092629126036288,
+                0.995610920847929
+              ],
+              [
+                0.012086243915036848,
+                -0.09325808004966761,
+                0.9955686079891611
+              ],
+              [
+                0.012203162168857614,
+                -0.0938285191679977,
+                0.9955135819383989
+              ],
+              [
+                0.011914796819362129,
+                -0.09392601660794106,
+                0.9955078809436508
+              ],
+              [
+                -0.07269278124943736,
+                -0.11006575695127867,
+                0.9912624721540524
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 5.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                1991.6355617185588,
+                1966.9151942500357,
+                469.57016734479106
+              ],
+              [
+                1991.2445617185588,
+                1966.8371942500357,
+                469.5689866137665
+              ],
+              [
+                1988.5095617185589,
+                1966.2941942500356,
+                469.5498272659713
+              ],
+              [
+                1985.7555617185587,
+                1965.7441942500357,
+                469.5303855101806
+              ],
+              [
+                1985.0455617185587,
+                1965.5991942500357,
+                469.52484943704223
+              ],
+              [
+                1984.5545617185587,
+                1965.5091942500358,
+                469.4807784279702
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                0.053915769752834276,
+                -0.08458090987424394,
+                0.9949568631135745
+              ],
+              [
+                0.012095197088024407,
+                -0.09283429336625165,
+                0.9956081057236279
+              ],
+              [
+                0.011726036387478987,
+                -0.09338072598232987,
+                0.9955614195445966
+              ],
+              [
+                0.011885945616436844,
+                -0.09383905987201208,
+                0.9955164263532471
+              ],
+              [
+                0.01154745324378696,
+                -0.093996845026173,
+                0.9955055245696571
+              ],
+              [
+                -0.07374917040831527,
+                -0.1102105912106008,
+                0.991168343647584
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 10.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                1992.6101234371179,
+                1962.0343885000716,
+                469.09753343288844
+              ],
+              [
+                1992.2191234371178,
+                1961.9563885000716,
+                469.10251406435356
+              ],
+              [
+                1989.484123437118,
+                1961.4133885000715,
+                469.08097570681747
+              ],
+              [
+                1986.7301234371178,
+                1960.8633885000716,
+                469.05876858234853
+              ],
+              [
+                1986.0201234371177,
+                1960.7183885000716,
+                469.05255698592924
+              ],
+              [
+                1985.5291234371177,
+                1960.6283885000717,
+                469.01381213962486
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                0.09647470739494365,
+                -0.07746905552801756,
+                0.992316066718995
+              ],
+              [
+                0.010628971765256701,
+                -0.09297307885166799,
+                0.9956118880206558
+              ],
+              [
+                0.010686452932984912,
+                -0.09338784978540539,
+                0.9955724530320079
+              ],
+              [
+                0.010631994039580652,
+                -0.09344971664794059,
+                0.9955672308594543
+              ],
+              [
+                0.010493799127383891,
+                -0.09414764451007875,
+                0.9955029388269419
+              ],
+              [
+                -0.07519305761935362,
+                -0.10886560719420232,
+                0.9912084965616922
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          }
+        ],
+        "incoming_surface_samples": [
+          {
+            "distance_inside_m": 0.05,
+            "position_m": [
+              1987.7197456171857,
+              1971.1611919425004,
+              470.01543370870564
+            ],
+            "supported": true,
+            "width_m": 8.421205706562844
+          },
+          {
+            "distance_inside_m": 1.0,
+            "position_m": [
+              1987.9049123437119,
+              1970.2338388500073,
+              469.9263476886086
+            ],
+            "supported": true,
+            "width_m": 8.419625738558736
+          },
+          {
+            "distance_inside_m": 5.0,
+            "position_m": [
+              1988.6845617185588,
+              1966.3291942500357,
+              469.5510489575894
+            ],
+            "supported": true,
+            "width_m": 8.414232246591666
+          },
+          {
+            "distance_inside_m": 10.0,
+            "position_m": [
+              1989.6591234371178,
+              1961.4483885000716,
+              469.0823803715157
+            ],
+            "supported": true,
+            "width_m": 8.414025239482319
+          }
+        ],
+        "left_edge_m": [
+          1983.58,
+          1970.39,
+          469.951
+        ],
+        "outward_grade_percent": 9.592966864907432,
+        "outward_tangent_unit": [
+          -0.19491234371177124,
+          0.9761611499928468,
+          0.09549129548512475
+        ],
+        "position_m": [
+          1987.71,
+          1971.21,
+          469.99850000000004
+        ],
+        "right_edge_m": [
+          1991.84,
+          1972.03,
+          470.046
+        ],
+        "surface_center_m": null,
+        "surface_normal_unit": [
+          0.007583964957745889,
+          -0.09585570344638637,
+          0.9953663484327356
+        ],
+        "width_m": 8.421770894532779
+      },
+      "obstacle_evidence": {
+        "corridor_bounds_m": {
+          "max": [
+            30.0,
+            4.7108854472663895,
+            3.0
+          ],
+          "min": [
+            0.05,
+            -4.7108854472663895,
+            0.15
+          ]
+        },
+        "corridor_frame": "outward/left/up relative to source surface",
+        "intersections": [],
+        "limitations": [
+          "Forest instances and terrain not included in this bounded terminal triangle check",
+          "Native collision LOD selection and tire contact remain unverified",
+          "No-hit is bounded to 30m outward and does not certify complete route clearance"
+        ],
+        "status": "No TSStatic triangles found in tested corridor",
+        "tsstatic_instances_tested": 2,
+        "unsupported": []
+      },
+      "position_definition": "Midpoint of the two outer boundary vertices; crowned surface at the same XY is separately surface_center_m",
+      "qualification": {
+        "external_clearance": "Unknown pending forest/terrain and complete route checks",
+        "geometry": "Verified by actual source triangles",
+        "native_contact": "Unknown",
+        "required_backend": "Exact source-edge polyline transition mesh; MeshRoad alone fails 1mm plane fit",
+        "single_planar_cross_section_within_1mm": false,
+        "source_intervention_authorized": false,
+        "static_attachable": true
+      },
+      "source_consumer": {
+        "canonical_name": "p25_akagi_36dd8ea7ec90896a769f",
+        "canonical_shape": "/levels/not_so_japan_toge/art/canonical/mesh/d96e0c49b872240627973715dbc7c40a4af962fd866b7503b37d3acbae301f3e.dae",
+        "collisionType": "Visible Mesh Final",
+        "material_slots": [
+          "MI_akagi_dry_road_00",
+          "MI_akagi_dry_road_01",
+          "MI_akagi_dry_road_02"
+        ],
+        "scene_line": 1084,
+        "scene_member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+        "shape_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+        "shape_sha256": "fef2f5391337aee7ffa3f02fd1e50e1828c7f9b16347f6396b65352955cc6349"
+      },
+      "source_sha256": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "source_stage_id": "gameproject_akagi",
+      "stage_id": "akagi",
+      "terminal_zone": "start",
+      "transform": {
+        "scale": 1,
+        "translation_m": [
+          4760.9279,
+          0.0,
+          0.0
+        ],
+        "yaw_degrees": 0
+      },
+      "world": {
+        "bank_degrees": -0.6463265936517328,
+        "boundary_plane_residual_m": 0.0408835655119552,
+        "boundary_triangle_indices": [
+          19,
+          20,
+          333,
+          436,
+          614,
+          811
+        ],
+        "edge_lateral_fractions": [
+          0.0,
+          0.1427271506413708,
+          0.19006847608200433,
+          0.5211621653344559,
+          0.8546304346523439,
+          0.940675962946008,
+          0.9999999999999998
+        ],
+        "edge_polyline_m": [
+          [
+            6752.7679,
+            1972.03,
+            470.046
+          ],
+          [
+            6751.5889,
+            1971.796,
+            470.0376
+          ],
+          [
+            6751.197899999999,
+            1971.718,
+            470.0359
+          ],
+          [
+            6748.4628999999995,
+            1971.175,
+            470.019
+          ],
+          [
+            6745.7089,
+            1970.625,
+            470.0021
+          ],
+          [
+            6744.9989,
+            1970.48,
+            469.997
+          ],
+          [
+            6744.5079,
+            1970.39,
+            469.951
+          ]
+        ],
+        "horizontal_width_m": 8.42123506381335,
+        "incoming_cross_sections": [
+          {
+            "distance_inside_m": 0.0,
+            "same_lateral_breakpoint_positions_m": [
+              [
+                6752.7679,
+                1972.03,
+                470.046
+              ],
+              [
+                6751.5889,
+                1971.796,
+                470.0376
+              ],
+              [
+                6751.197899999999,
+                1971.718,
+                470.0359
+              ],
+              [
+                6748.4628999999995,
+                1971.175,
+                470.019
+              ],
+              [
+                6745.7089,
+                1970.625,
+                470.0021
+              ],
+              [
+                6744.9989,
+                1970.48,
+                469.997
+              ],
+              [
+                6744.5079,
+                1970.39,
+                469.951
+              ]
+            ],
+            "surface_normals_unit": [
+              [
+                0.013819852096763407,
+                -0.10532511458383931,
+                0.9943418083968534
+              ],
+              [
+                0.014091165645127638,
+                -0.09233607290740367,
+                0.9956281879752101
+              ],
+              [
+                0.012280068973284508,
+                -0.09283926252610457,
+                0.9956053792741482
+              ],
+              [
+                0.012499246534286303,
+                -0.09317831720908716,
+                0.9955709768962521
+              ],
+              [
+                0.012203162168857614,
+                -0.0938285191679977,
+                0.9955135819383989
+              ],
+              [
+                0.012018557664655852,
+                -0.09386406602307025,
+                0.9955124767582162
+              ],
+              [
+                -0.07269278124943736,
+                -0.11006575695127867,
+                0.9912624721540524
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 1.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                6751.783812343711,
+                1970.8198388500073,
+                469.94420483775195
+              ],
+              [
+                6751.392812343712,
+                1970.7418388500073,
+                469.9424630941009
+              ],
+              [
+                6748.657812343712,
+                1970.1988388500072,
+                469.92519363442545
+              ],
+              [
+                6745.903812343711,
+                1969.6488388500072,
+                469.9077062078739
+              ],
+              [
+                6745.193812343711,
+                1969.5038388500072,
+                469.90256652422477
+              ],
+              [
+                6744.702812343711,
+                1969.4138388500073,
+                469.8569046436879
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                0.032511563228634244,
+                -0.08875593553138705,
+                0.9955226678305115
+              ],
+              [
+                0.013369341722467785,
+                -0.092629126036288,
+                0.995610920847929
+              ],
+              [
+                0.012086243915036848,
+                -0.09325808004966761,
+                0.9955686079891611
+              ],
+              [
+                0.012203162168857614,
+                -0.0938285191679977,
+                0.9955135819383989
+              ],
+              [
+                0.011914796819362129,
+                -0.09392601660794106,
+                0.9955078809436508
+              ],
+              [
+                -0.07269278124943736,
+                -0.11006575695127867,
+                0.9912624721540524
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 5.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                6752.563461718559,
+                1966.9151942500357,
+                469.57016734479106
+              ],
+              [
+                6752.172461718558,
+                1966.8371942500357,
+                469.5689866137665
+              ],
+              [
+                6749.437461718559,
+                1966.2941942500356,
+                469.5498272659713
+              ],
+              [
+                6746.683461718559,
+                1965.7441942500357,
+                469.5303855101806
+              ],
+              [
+                6745.973461718559,
+                1965.5991942500357,
+                469.52484943704223
+              ],
+              [
+                6745.482461718559,
+                1965.5091942500358,
+                469.4807784279702
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                0.053915769752834276,
+                -0.08458090987424394,
+                0.9949568631135745
+              ],
+              [
+                0.012095197088024407,
+                -0.09283429336625165,
+                0.9956081057236279
+              ],
+              [
+                0.011726036387478987,
+                -0.09338072598232987,
+                0.9955614195445966
+              ],
+              [
+                0.011885945616436844,
+                -0.09383905987201208,
+                0.9955164263532471
+              ],
+              [
+                0.01154745324378696,
+                -0.093996845026173,
+                0.9955055245696571
+              ],
+              [
+                -0.07374917040831527,
+                -0.1102105912106008,
+                0.991168343647584
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 10.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                6753.538023437118,
+                1962.0343885000716,
+                469.09753343288844
+              ],
+              [
+                6753.147023437117,
+                1961.9563885000716,
+                469.10251406435356
+              ],
+              [
+                6750.412023437118,
+                1961.4133885000715,
+                469.08097570681747
+              ],
+              [
+                6747.658023437118,
+                1960.8633885000716,
+                469.05876858234853
+              ],
+              [
+                6746.948023437118,
+                1960.7183885000716,
+                469.05255698592924
+              ],
+              [
+                6746.457023437118,
+                1960.6283885000717,
+                469.01381213962486
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                0.09647470739494365,
+                -0.07746905552801756,
+                0.992316066718995
+              ],
+              [
+                0.010628971765256701,
+                -0.09297307885166799,
+                0.9956118880206558
+              ],
+              [
+                0.010686452932984912,
+                -0.09338784978540539,
+                0.9955724530320079
+              ],
+              [
+                0.010631994039580652,
+                -0.09344971664794059,
+                0.9955672308594543
+              ],
+              [
+                0.010493799127383891,
+                -0.09414764451007875,
+                0.9955029388269419
+              ],
+              [
+                -0.07519305761935362,
+                -0.10886560719420232,
+                0.9912084965616922
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          }
+        ],
+        "left_edge_m": [
+          6744.5079,
+          1970.39,
+          469.951
+        ],
+        "outward_grade_percent": 9.592966864907432,
+        "outward_tangent_unit": [
+          -0.19491234371177124,
+          0.9761611499928468,
+          0.09549129548512475
+        ],
+        "position_m": [
+          6748.6379,
+          1971.21,
+          469.99850000000004
+        ],
+        "right_edge_m": [
+          6752.7679,
+          1972.03,
+          470.046
+        ],
+        "surface_center_m": null,
+        "surface_normal_unit": [
+          0.007583964957745889,
+          -0.09585570344638637,
+          0.9953663484327356
+        ],
+        "width_m": 8.421770894532779
+      }
+    },
+    {
+      "boundary_triangle_evidence": [
+        {
+          "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+          "material_slot": "MI_akagi_dry_road_00",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ],
+          "primitive_index": 0,
+          "triangle_index": 119
+        },
+        {
+          "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+          "material_slot": "MI_akagi_dry_road_00",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ],
+          "primitive_index": 0,
+          "triangle_index": 120
+        },
+        {
+          "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+          "material_slot": "MI_akagi_dry_road_02",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ],
+          "primitive_index": 1,
+          "triangle_index": 51
+        },
+        {
+          "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+          "material_slot": "MI_akagi_dry_road_02",
+          "node_path": [
+            "base00",
+            "start01",
+            "node_a400"
+          ],
+          "primitive_index": 1,
+          "triangle_index": 103
+        }
+      ],
+      "id": "nsjt.port.akagi.end.v1",
+      "local": {
+        "bank_degrees": -0.144267049841944,
+        "boundary_plane_residual_m": 0.00036550150018954723,
+        "boundary_triangle_indices": [
+          119,
+          120,
+          303,
+          355
+        ],
+        "edge_lateral_fractions": [
+          0.0,
+          0.10738558680590003,
+          0.5185118166318469,
+          0.9260006040070542,
+          1.0000000000000002
+        ],
+        "edge_polyline_m": [
+          [
+            -2.654877,
+            2.282059,
+            0.01699995
+          ],
+          [
+            -2.104996,
+            1.809532,
+            0.0155
+          ],
+          [
+            -5.62668e-05,
+            0.000136375,
+            0.008553504
+          ],
+          [
+            2.086212,
+            -1.793304,
+            0.001035332
+          ],
+          [
+            2.465118,
+            -2.118942,
+            0.0
+          ]
+        ],
+        "horizontal_width_m": 6.751530093395569,
+        "incoming_cross_sections": [
+          {
+            "distance_inside_m": 0.0,
+            "same_lateral_breakpoint_positions_m": [
+              [
+                -2.654877,
+                2.282059,
+                0.016999949999999986
+              ],
+              [
+                -2.104996,
+                1.809532,
+                0.0155
+              ],
+              [
+                -5.626680000014872e-05,
+                0.0001363750000000774,
+                0.008553504
+              ],
+              [
+                2.086212,
+                -1.7933039999999998,
+                0.001035332
+              ],
+              [
+                2.465118,
+                -2.118942,
+                0.0
+              ]
+            ],
+            "surface_normals_unit": [
+              [
+                -0.023511288412772356,
+                -0.030532110681953398,
+                0.9992572289127942
+              ],
+              [
+                -0.023099528107560288,
+                -0.030708861673827175,
+                0.9992614160548309
+              ],
+              [
+                -0.022610298314868316,
+                -0.030491061819163164,
+                0.9992792750574049
+              ],
+              [
+                -0.02175743535980257,
+                -0.030587514257128284,
+                0.9992952606602986
+              ],
+              [
+                -0.02184973855510129,
+                -0.03032009118977432,
+                0.9993013964742157
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 1.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                -1.4535439527350857,
+                2.567264996910356,
+                0.05384701550951394
+              ],
+              [
+                0.6513957804649143,
+                0.7578693719103559,
+                0.046417473772992206
+              ],
+              [
+                2.7376640472649134,
+                -1.0355710030896446,
+                0.03841276800403866
+              ],
+              [
+                3.116570047264914,
+                -1.3612090030896442,
+                0.03723460270247596
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                -0.02285048273350195,
+                -0.030924697335124585,
+                0.9992604858261819
+              ],
+              [
+                -0.022253652129598105,
+                -0.03080166177870486,
+                0.9992777554807097
+              ],
+              [
+                -0.02175743535980257,
+                -0.030587514257128284,
+                0.9992952606602986
+              ],
+              [
+                -0.02184973855510129,
+                -0.03032009118977432,
+                0.9993013964742157
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 5.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                1.1522642363245719,
+                5.5981969845517785,
+                0.20724146780809877
+              ],
+              [
+                3.2572039695245723,
+                3.788801359551779,
+                0.19787576998095296
+              ],
+              [
+                5.343472236324573,
+                1.9953609845517795,
+                0.18793043051961658
+              ],
+              [
+                5.7223782363245705,
+                1.6697229845517774,
+                0.18616373121051394
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                -0.02285478206143654,
+                -0.03092962110608852,
+                0.9992602351115338
+              ],
+              [
+                -0.02225524401624065,
+                -0.030803485049657204,
+                0.9992776638265128
+              ],
+              [
+                -0.02176254525927345,
+                -0.03059336843305763,
+                0.9992949701823567
+              ],
+              [
+                -0.02184377001199028,
+                -0.030313255316466305,
+                0.999301734344428
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 10.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                4.409524472649144,
+                9.386861969103558,
+                0.4227883115953013
+              ],
+              [
+                6.514464205849144,
+                7.577466344103558,
+                0.41186346682637237
+              ],
+              [
+                8.600732472649144,
+                5.784025969103558,
+                0.4006291514964483
+              ],
+              [
+                8.979638472649144,
+                5.458387969103558,
+                0.39842923480374554
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                -0.029655565216535743,
+                -0.041075779965793514,
+                0.9987158393416465
+              ],
+              [
+                -0.02955733593400948,
+                -0.04075731967990416,
+                0.9987317982246255
+              ],
+              [
+                -0.029392353804544986,
+                -0.04065779783615536,
+                0.9987407236179683
+              ],
+              [
+                -0.028868952003079956,
+                -0.041030159487444796,
+                0.9987407619711326
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          }
+        ],
+        "incoming_surface_samples": [
+          {
+            "distance_inside_m": 0.05,
+            "position_m": [
+              -0.06230689763675425,
+              0.1194451498455175,
+              0.010781025678226882
+            ],
+            "supported": true,
+            "width_m": 6.75176550028322
+          },
+          {
+            "distance_inside_m": 1.0,
+            "position_m": [
+              0.5565725472649145,
+              0.8392914969103558,
+              0.046815534780490095
+            ],
+            "supported": true,
+            "width_m": 6.756318556749623
+          },
+          {
+            "distance_inside_m": 5.0,
+            "position_m": [
+              3.1623807363245717,
+              3.870223484551779,
+              0.19827382852991599
+            ],
+            "supported": true,
+            "width_m": 6.775486725074902
+          },
+          {
+            "distance_inside_m": 10.0,
+            "position_m": [
+              6.419640972649145,
+              7.658888469103559,
+              0.41237994724736005
+            ],
+            "supported": true,
+            "width_m": 6.800231693384479
+          }
+        ],
+        "left_edge_m": [
+          2.465118,
+          -2.118942,
+          0.0
+        ],
+        "outward_grade_percent": -3.8118811372048405,
+        "outward_tangent_unit": [
+          -0.6514520472649143,
+          -0.7577329969103558,
+          -0.038091147365269765
+        ],
+        "position_m": [
+          -0.0948795,
+          0.08155849999999987,
+          0.008499975
+        ],
+        "right_edge_m": [
+          -2.654877,
+          2.282059,
+          0.01699995
+        ],
+        "surface_center_m": null,
+        "surface_normal_unit": [
+          -0.0229218061480146,
+          -0.030526485121799448,
+          0.9992710966044308
+        ],
+        "width_m": 6.751551495791615
+      },
+      "obstacle_evidence": {
+        "corridor_bounds_m": {
+          "max": [
+            30.0,
+            3.8757757478958075,
+            3.0
+          ],
+          "min": [
+            0.05,
+            -3.8757757478958075,
+            0.15
+          ]
+        },
+        "corridor_frame": "outward/left/up relative to source surface",
+        "intersections": [],
+        "limitations": [
+          "Forest instances and terrain not included in this bounded terminal triangle check",
+          "Native collision LOD selection and tire contact remain unverified",
+          "No-hit is bounded to 30m outward and does not certify complete route clearance"
+        ],
+        "status": "No TSStatic triangles found in tested corridor",
+        "tsstatic_instances_tested": 4,
+        "unsupported": []
+      },
+      "position_definition": "Midpoint of the two outer boundary vertices; crowned surface at the same XY is separately surface_center_m",
+      "qualification": {
+        "external_clearance": "Unknown pending forest/terrain and complete route checks",
+        "geometry": "Verified by actual source triangles",
+        "native_contact": "Unknown",
+        "required_backend": "Source-edge matching transition; native backend/contact not yet verified",
+        "single_planar_cross_section_within_1mm": true,
+        "source_intervention_authorized": false,
+        "static_attachable": true
+      },
+      "source_consumer": {
+        "canonical_name": "p25_akagi_0ff40a8a8096f59cedfd",
+        "canonical_shape": "/levels/not_so_japan_toge/art/canonical/mesh/1dc4ca6cc1e6549b1bb14f48ba1fbe147565502bf516942127fdfbf58d93e966.dae",
+        "collisionType": "Visible Mesh Final",
+        "material_slots": [
+          "MI_akagi_dry_road_00",
+          "MI_akagi_dry_road_02"
+        ],
+        "scene_line": 1143,
+        "scene_member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+        "shape_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+        "shape_sha256": "1b6cfe481204adc3563215adfe034136de765d33359dd9e4f248c99eea16834e"
+      },
+      "source_sha256": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "source_stage_id": "gameproject_akagi",
+      "stage_id": "akagi",
+      "terminal_zone": "end",
+      "transform": {
+        "scale": 1,
+        "translation_m": [
+          4760.9279,
+          0.0,
+          0.0
+        ],
+        "yaw_degrees": 0
+      },
+      "world": {
+        "bank_degrees": -0.144267049841944,
+        "boundary_plane_residual_m": 0.00036550150018954723,
+        "boundary_triangle_indices": [
+          119,
+          120,
+          303,
+          355
+        ],
+        "edge_lateral_fractions": [
+          0.0,
+          0.10738558680590003,
+          0.5185118166318469,
+          0.9260006040070542,
+          1.0000000000000002
+        ],
+        "edge_polyline_m": [
+          [
+            4758.273023,
+            2.282059,
+            0.01699995
+          ],
+          [
+            4758.822904,
+            1.809532,
+            0.0155
+          ],
+          [
+            4760.9278437332,
+            0.000136375,
+            0.008553504
+          ],
+          [
+            4763.014112,
+            -1.793304,
+            0.001035332
+          ],
+          [
+            4763.393018,
+            -2.118942,
+            0.0
+          ]
+        ],
+        "horizontal_width_m": 6.751530093395569,
+        "incoming_cross_sections": [
+          {
+            "distance_inside_m": 0.0,
+            "same_lateral_breakpoint_positions_m": [
+              [
+                4758.273023,
+                2.282059,
+                0.016999949999999986
+              ],
+              [
+                4758.822904,
+                1.809532,
+                0.0155
+              ],
+              [
+                4760.9278437332,
+                0.0001363750000000774,
+                0.008553504
+              ],
+              [
+                4763.014112,
+                -1.7933039999999998,
+                0.001035332
+              ],
+              [
+                4763.393018,
+                -2.118942,
+                0.0
+              ]
+            ],
+            "surface_normals_unit": [
+              [
+                -0.023511288412772356,
+                -0.030532110681953398,
+                0.9992572289127942
+              ],
+              [
+                -0.023099528107560288,
+                -0.030708861673827175,
+                0.9992614160548309
+              ],
+              [
+                -0.022610298314868316,
+                -0.030491061819163164,
+                0.9992792750574049
+              ],
+              [
+                -0.02175743535980257,
+                -0.030587514257128284,
+                0.9992952606602986
+              ],
+              [
+                -0.02184973855510129,
+                -0.03032009118977432,
+                0.9993013964742157
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 1.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                4759.474356047264,
+                2.567264996910356,
+                0.05384701550951394
+              ],
+              [
+                4761.579295780464,
+                0.7578693719103559,
+                0.046417473772992206
+              ],
+              [
+                4763.6655640472645,
+                -1.0355710030896446,
+                0.03841276800403866
+              ],
+              [
+                4764.044470047264,
+                -1.3612090030896442,
+                0.03723460270247596
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                -0.02285048273350195,
+                -0.030924697335124585,
+                0.9992604858261819
+              ],
+              [
+                -0.022253652129598105,
+                -0.03080166177870486,
+                0.9992777554807097
+              ],
+              [
+                -0.02175743535980257,
+                -0.030587514257128284,
+                0.9992952606602986
+              ],
+              [
+                -0.02184973855510129,
+                -0.03032009118977432,
+                0.9993013964742157
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 5.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                4762.080164236324,
+                5.5981969845517785,
+                0.20724146780809877
+              ],
+              [
+                4764.185103969524,
+                3.788801359551779,
+                0.19787576998095296
+              ],
+              [
+                4766.271372236324,
+                1.9953609845517795,
+                0.18793043051961658
+              ],
+              [
+                4766.650278236324,
+                1.6697229845517774,
+                0.18616373121051394
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                -0.02285478206143654,
+                -0.03092962110608852,
+                0.9992602351115338
+              ],
+              [
+                -0.02225524401624065,
+                -0.030803485049657204,
+                0.9992776638265128
+              ],
+              [
+                -0.02176254525927345,
+                -0.03059336843305763,
+                0.9992949701823567
+              ],
+              [
+                -0.02184377001199028,
+                -0.030313255316466305,
+                0.999301734344428
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          },
+          {
+            "distance_inside_m": 10.0,
+            "same_lateral_breakpoint_positions_m": [
+              null,
+              [
+                4765.337424472649,
+                9.386861969103558,
+                0.4227883115953013
+              ],
+              [
+                4767.442364205849,
+                7.577466344103558,
+                0.41186346682637237
+              ],
+              [
+                4769.5286324726485,
+                5.784025969103558,
+                0.4006291514964483
+              ],
+              [
+                4769.907538472648,
+                5.458387969103558,
+                0.39842923480374554
+              ]
+            ],
+            "surface_normals_unit": [
+              null,
+              [
+                -0.029655565216535743,
+                -0.041075779965793514,
+                0.9987158393416465
+              ],
+              [
+                -0.02955733593400948,
+                -0.04075731967990416,
+                0.9987317982246255
+              ],
+              [
+                -0.029392353804544986,
+                -0.04065779783615536,
+                0.9987407236179683
+              ],
+              [
+                -0.028868952003079956,
+                -0.041030159487444796,
+                0.9987407619711326
+              ]
+            ],
+            "unknown_means": "Direct inward XY probe falls outside selected source surface; no extrapolation performed"
+          }
+        ],
+        "left_edge_m": [
+          4763.393018,
+          -2.118942,
+          0.0
+        ],
+        "outward_grade_percent": -3.8118811372048405,
+        "outward_tangent_unit": [
+          -0.6514520472649143,
+          -0.7577329969103558,
+          -0.038091147365269765
+        ],
+        "position_m": [
+          4760.833020499999,
+          0.08155849999999987,
+          0.008499975
+        ],
+        "right_edge_m": [
+          4758.273023,
+          2.282059,
+          0.01699995
+        ],
+        "surface_center_m": null,
+        "surface_normal_unit": [
+          -0.0229218061480146,
+          -0.030526485121799448,
+          0.9992710966044308
+        ],
+        "width_m": 6.751551495791615
+      }
+    }
+  ],
+  "schema_version": "nsjt-road-ports/1",
+  "stages": [
+    {
+      "id": "akina",
+      "source_hash_after": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "source_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "source_stage_id": "gameproject_akina_day_dry",
+      "world_transform": {
+        "scale": 1,
+        "translation_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "yaw_degrees": 0
+      }
+    },
+    {
+      "id": "akagi",
+      "source_hash_after": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "source_sha256": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "source_stage_id": "gameproject_akagi",
+      "world_transform": {
+        "scale": 1,
+        "translation_m": [
+          4760.9279,
+          0.0,
+          0.0
+        ],
+        "yaw_degrees": 0
+      }
+    }
+  ]
+}

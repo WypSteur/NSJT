@@ -1,0 +1,259 @@
+{
+  "status": "Verified by independent static checks",
+  "checks_passed": 104,
+  "checks": [
+    "Package hash/length match actual bytes",
+    "No duplicate/escaping ZIP members",
+    "Manifest exact member set+hashes",
+    "Contract actual ZIP copy equals sidecar",
+    "Every accepted copied resource exact bytes",
+    "Scene unique names+IDs",
+    "Exact scene class cardinality",
+    "No original controller/audio files",
+    "No active audio resource bindings",
+    "No autoplay emitter",
+    "Scene file path closure",
+    "Terrain internalNames unique",
+    "Terrain material attachments resolve uniquely",
+    "p34_akina_reference exact independently composed source pose",
+    "p34_akina_reference source size/maxHeight/omitted scale preserved",
+    "p34_akina_reference original height/layer prefix exact",
+    "Akina full terrain original bytes",
+    "p34_akina_reference/interior independent hit prediction",
+    "p34_akina_reference/interior no other-terrain ray contamination p34_akina_yaw",
+    "p34_akina_reference/interior no other-terrain ray contamination p34_akagi_reference",
+    "p34_akina_reference/interior no other-terrain ray contamination p34_akagi_yaw",
+    "p34_akina_reference/rotated_only independent hit prediction",
+    "p34_akina_reference/rotated_only no other-terrain ray contamination p34_akina_yaw",
+    "p34_akina_reference/rotated_only no other-terrain ray contamination p34_akagi_reference",
+    "p34_akina_reference/rotated_only no other-terrain ray contamination p34_akagi_yaw",
+    "p34_akina_reference/unrotated_only independent hit prediction",
+    "p34_akina_reference/unrotated_only no other-terrain ray contamination p34_akina_yaw",
+    "p34_akina_reference/unrotated_only no other-terrain ray contamination p34_akagi_reference",
+    "p34_akina_reference/unrotated_only no other-terrain ray contamination p34_akagi_yaw",
+    "p34_akina_reference/outside_both independent hit prediction",
+    "p34_akina_reference/outside_both no other-terrain ray contamination p34_akina_yaw",
+    "p34_akina_reference/outside_both no other-terrain ray contamination p34_akagi_reference",
+    "p34_akina_reference/outside_both no other-terrain ray contamination p34_akagi_yaw",
+    "p34_akina_yaw exact independently composed source pose",
+    "p34_akina_yaw source size/maxHeight/omitted scale preserved",
+    "p34_akina_yaw original height/layer prefix exact",
+    "Akina full terrain original bytes",
+    "p34_akina_yaw/interior independent hit prediction",
+    "p34_akina_yaw/interior no other-terrain ray contamination p34_akina_reference",
+    "p34_akina_yaw/interior no other-terrain ray contamination p34_akagi_reference",
+    "p34_akina_yaw/interior no other-terrain ray contamination p34_akagi_yaw",
+    "p34_akina_yaw/rotated_only independent hit prediction",
+    "p34_akina_yaw/rotated_only no other-terrain ray contamination p34_akina_reference",
+    "p34_akina_yaw/rotated_only no other-terrain ray contamination p34_akagi_reference",
+    "p34_akina_yaw/rotated_only no other-terrain ray contamination p34_akagi_yaw",
+    "p34_akina_yaw/unrotated_only independent hit prediction",
+    "p34_akina_yaw/unrotated_only no other-terrain ray contamination p34_akina_reference",
+    "p34_akina_yaw/unrotated_only no other-terrain ray contamination p34_akagi_reference",
+    "p34_akina_yaw/unrotated_only no other-terrain ray contamination p34_akagi_yaw",
+    "p34_akina_yaw/outside_both independent hit prediction",
+    "p34_akina_yaw/outside_both no other-terrain ray contamination p34_akina_reference",
+    "p34_akina_yaw/outside_both no other-terrain ray contamination p34_akagi_reference",
+    "p34_akina_yaw/outside_both no other-terrain ray contamination p34_akagi_yaw",
+    "p34_akina_TSStatic_omitted omitted source fields retained",
+    "p34_akina_TSStatic_omitted other source fields preserved",
+    "p34_akina_SFXEmitter_omitted omitted source fields retained",
+    "p34_akina_SFXEmitter_omitted other source fields preserved",
+    "p34_akagi_reference exact independently composed source pose",
+    "p34_akagi_reference source size/maxHeight/omitted scale preserved",
+    "p34_akagi_reference original height/layer prefix exact",
+    "p34_akagi_reference/interior independent hit prediction",
+    "p34_akagi_reference/interior no other-terrain ray contamination p34_akina_reference",
+    "p34_akagi_reference/interior no other-terrain ray contamination p34_akina_yaw",
+    "p34_akagi_reference/interior no other-terrain ray contamination p34_akagi_yaw",
+    "p34_akagi_reference/rotated_only independent hit prediction",
+    "p34_akagi_reference/rotated_only no other-terrain ray contamination p34_akina_reference",
+    "p34_akagi_reference/rotated_only no other-terrain ray contamination p34_akina_yaw",
+    "p34_akagi_reference/rotated_only no other-terrain ray contamination p34_akagi_yaw",
+    "p34_akagi_reference/unrotated_only independent hit prediction",
+    "p34_akagi_reference/unrotated_only no other-terrain ray contamination p34_akina_reference",
+    "p34_akagi_reference/unrotated_only no other-terrain ray contamination p34_akina_yaw",
+    "p34_akagi_reference/unrotated_only no other-terrain ray contamination p34_akagi_yaw",
+    "p34_akagi_reference/outside_both independent hit prediction",
+    "p34_akagi_reference/outside_both no other-terrain ray contamination p34_akina_reference",
+    "p34_akagi_reference/outside_both no other-terrain ray contamination p34_akina_yaw",
+    "p34_akagi_reference/outside_both no other-terrain ray contamination p34_akagi_yaw",
+    "p34_akagi_yaw exact independently composed source pose",
+    "p34_akagi_yaw source size/maxHeight/omitted scale preserved",
+    "p34_akagi_yaw original height/layer prefix exact",
+    "p34_akagi_yaw/interior independent hit prediction",
+    "p34_akagi_yaw/interior no other-terrain ray contamination p34_akina_reference",
+    "p34_akagi_yaw/interior no other-terrain ray contamination p34_akina_yaw",
+    "p34_akagi_yaw/interior no other-terrain ray contamination p34_akagi_reference",
+    "p34_akagi_yaw/rotated_only independent hit prediction",
+    "p34_akagi_yaw/rotated_only no other-terrain ray contamination p34_akina_reference",
+    "p34_akagi_yaw/rotated_only no other-terrain ray contamination p34_akina_yaw",
+    "p34_akagi_yaw/rotated_only no other-terrain ray contamination p34_akagi_reference",
+    "p34_akagi_yaw/unrotated_only independent hit prediction",
+    "p34_akagi_yaw/unrotated_only no other-terrain ray contamination p34_akina_reference",
+    "p34_akagi_yaw/unrotated_only no other-terrain ray contamination p34_akina_yaw",
+    "p34_akagi_yaw/unrotated_only no other-terrain ray contamination p34_akagi_reference",
+    "p34_akagi_yaw/outside_both independent hit prediction",
+    "p34_akagi_yaw/outside_both no other-terrain ray contamination p34_akina_reference",
+    "p34_akagi_yaw/outside_both no other-terrain ray contamination p34_akina_yaw",
+    "p34_akagi_yaw/outside_both no other-terrain ray contamination p34_akagi_reference",
+    "p34_akagi_TSStatic_omitted omitted source fields retained",
+    "p34_akagi_TSStatic_omitted other source fields preserved",
+    "p34_akagi_SFXEmitter_omitted omitted source fields retained",
+    "p34_akagi_SFXEmitter_omitted other source fields preserved",
+    "p34_akagi_SFXSpace_omitted omitted source fields retained",
+    "p34_akagi_SFXSpace_omitted other source fields preserved",
+    "Fresh deterministic repeat directory",
+    "Package rebuilt byte identical",
+    "All three generated files rebuilt byte identical"
+  ],
+  "probes": [
+    {
+      "terrain": "p34_akina_reference",
+      "probe": "interior",
+      "local_xy_m": [
+        1505.6106603231262,
+        1494.3682737189442
+      ],
+      "inside": true
+    },
+    {
+      "terrain": "p34_akina_reference",
+      "probe": "rotated_only",
+      "local_xy_m": [
+        3199.999999919764,
+        -5.995982343797335
+      ],
+      "inside": false
+    },
+    {
+      "terrain": "p34_akina_reference",
+      "probe": "unrotated_only",
+      "local_xy_m": [
+        5.995939522230421,
+        3199.9999999999986
+      ],
+      "inside": true
+    },
+    {
+      "terrain": "p34_akina_reference",
+      "probe": "outside_both",
+      "local_xy_m": [
+        -100.00001190000141,
+        -100.00001790000321
+      ],
+      "inside": false
+    },
+    {
+      "terrain": "p34_akina_yaw",
+      "probe": "interior",
+      "local_xy_m": [
+        1499.9999999999998,
+        1499.9999999999998
+      ],
+      "inside": true
+    },
+    {
+      "terrain": "p34_akina_yaw",
+      "probe": "rotated_only",
+      "local_xy_m": [
+        3200.0000000000005,
+        5.995939522229787
+      ],
+      "inside": true
+    },
+    {
+      "terrain": "p34_akina_yaw",
+      "probe": "unrotated_only",
+      "local_xy_m": [
+        -5.995980904770999,
+        3199.9999999224597
+      ],
+      "inside": false
+    },
+    {
+      "terrain": "p34_akina_yaw",
+      "probe": "outside_both",
+      "local_xy_m": [
+        -99.6245634590709,
+        -100.37406201098365
+      ],
+      "inside": false
+    },
+    {
+      "terrain": "p34_akagi_reference",
+      "probe": "interior",
+      "local_xy_m": [
+        1518.754706558839,
+        1481.0078104154184
+      ],
+      "inside": true
+    },
+    {
+      "terrain": "p34_akagi_reference",
+      "probe": "rotated_only",
+      "local_xy_m": [
+        3199.9999899586487,
+        -20.13327398769036
+      ],
+      "inside": false
+    },
+    {
+      "terrain": "p34_akagi_reference",
+      "probe": "unrotated_only",
+      "local_xy_m": [
+        20.131677943157833,
+        3200.0000000000005
+      ],
+      "inside": true
+    },
+    {
+      "terrain": "p34_akagi_reference",
+      "probe": "outside_both",
+      "local_xy_m": [
+        -100.00001190000141,
+        -100.00001790000321
+      ],
+      "inside": false
+    },
+    {
+      "terrain": "p34_akagi_yaw",
+      "probe": "interior",
+      "local_xy_m": [
+        1500.0,
+        1500.0000000000002
+      ],
+      "inside": true
+    },
+    {
+      "terrain": "p34_akagi_yaw",
+      "probe": "rotated_only",
+      "local_xy_m": [
+        3200.0,
+        20.13167794315725
+      ],
+      "inside": true
+    },
+    {
+      "terrain": "p34_akagi_yaw",
+      "probe": "unrotated_only",
+      "local_xy_m": [
+        -20.13326915608816,
+        3199.999989989045
+      ],
+      "inside": false
+    },
+    {
+      "terrain": "p34_akagi_yaw",
+      "probe": "outside_both",
+      "local_xy_m": [
+        -98.73386585251838,
+        -101.25033196989247
+      ],
+      "inside": false
+    }
+  ],
+  "package_sha256": "d2384ae2f1974171f5ec111a0cba23e0a2b40797dcadcf0f90bbb34ff4425885",
+  "package_bytes": 119637,
+  "native_acceptance": "Unknown"
+}

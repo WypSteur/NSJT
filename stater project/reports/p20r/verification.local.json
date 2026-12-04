@@ -1,0 +1,35 @@
+{
+  "status": "Verified by test",
+  "checks": {
+    "six_existing_runtime_tests_pass": true,
+    "all_prior_runtime_evidence_retained": true,
+    "protected_snapshot_unchanged": true,
+    "executable_hash_unchanged": true,
+    "all_13_source_archives_unchanged": true,
+    "historical_normal_logs_preserved_stably": true,
+    "historical_normal_control_supported": true,
+    "three_launch_statements_recovered": true
+  },
+  "all_checks_passed": true,
+  "test_command": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_p2_runtime.py",
+    "-v"
+  ],
+  "test_exit_code": 0,
+  "test_stdout": "",
+  "test_stderr": "test_collection_copies_existing_log_without_mutating_source (test_p2_runtime.RuntimeTests.test_collection_copies_existing_log_without_mutating_source) ... ok\ntest_log_comparison_ignores_timestamp_only (test_p2_runtime.RuntimeTests.test_log_comparison_ignores_timestamp_only) ... ok\ntest_missing_logs_never_count_as_runtime_success (test_p2_runtime.RuntimeTests.test_missing_logs_never_count_as_runtime_success) ... ok\ntest_new_plans_omit_installed_startup_failure_flags (test_p2_runtime.RuntimeTests.test_new_plans_omit_installed_startup_failure_flags) ... ok\ntest_profile_and_installation_paths_are_rejected (test_p2_runtime.RuntimeTests.test_profile_and_installation_paths_are_rejected) ... ok\ntest_protected_diff_catches_added_removed_and_changed (test_p2_runtime.RuntimeTests.test_protected_diff_catches_added_removed_and_changed) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.014s\n\nOK\n",
+  "beamng_starts_this_phase": 0,
+  "runtime_baseline_completed": false,
+  "limitations": [
+    "Present token access is not a historical game-token measurement",
+    "No test proves the cause of user-directory initialization failure",
+    "No new runtime control was performed"
+  ]
+}

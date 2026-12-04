@@ -1,0 +1,232 @@
+{
+  "status": "Session completed; load/exit verified and user-reported driving/crash test OK; exact sample coverage Unknown",
+  "game_load": "Observed pass: original Akina loaded and ended normally",
+  "rendering": "User overall report: everything is ok; no screenshots or itemized visual notes",
+  "vehicle_model": "bx",
+  "vehicle_configuration": "vehicles/bx/200bx_gtz_M.pc",
+  "graphics": {
+    "renderer": "D3D12",
+    "window": "1280x720",
+    "reported_refresh_hz": 165,
+    "lighting": "High (saved setting)",
+    "mesh": "Normal (saved setting)",
+    "shadows": "Normal (saved setting)",
+    "terrain": "Normal (saved setting)",
+    "textures": "Normal (saved setting)",
+    "fps_or_frametimes": "Not measured"
+  },
+  "controller": "Keyboard/mouse/joystick detected in log; actual driving input device not established",
+  "time_weather": {
+    "environment_date_from_log": "2026-06-20",
+    "weather": "Unknown",
+    "time_of_day": "Unknown"
+  },
+  "samples": [
+    {
+      "sample_id": "gameproject_akina_day_dry:ai-start",
+      "source_position_m": [
+        39.65856448086687,
+        33.40953658945087,
+        1130.0
+      ],
+      "support_origin": {
+        "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+        "scene": {
+          "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+          "line": 673,
+          "name": null,
+          "persistentId": null
+        },
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a400"
+        ],
+        "geometry_id": "SM_akina_dry_road_00_0a4b6d79_01ad46b0-mesh",
+        "primitive_index": 0,
+        "material_slot": "MI_akina_dry_road_00",
+        "collisionType": "Visible Mesh Final",
+        "isRenderEnabled": false,
+        "triangle_index": 37
+      },
+      "position_match": "Unknown",
+      "runtime_vehicle_position_m": null,
+      "rendering": "Unknown: no position-linked observation",
+      "wheel_contact": "Unknown: no position-linked observation",
+      "steering_braking": "Unknown: no position-linked observation",
+      "barrier_contact": "Unknown: no position-linked observation",
+      "discontinuities": "Unknown: no position-linked observation",
+      "effective_ground_model": "Unknown",
+      "evidence": [],
+      "human_notes": "User reported driving and crashing, overall OK; no exact sample correspondence was provided."
+    },
+    {
+      "sample_id": "gameproject_akina_day_dry:mid-0.25",
+      "source_position_m": [
+        425.88916,
+        1042.01086,
+        1046.4902072062002
+      ],
+      "support_origin": {
+        "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_15_0a4b6d9d_01ad46b0.dae",
+        "geometry_id": "SM_akina_dry_road_15_0a4b6d9d_01ad46b0-mesh",
+        "primitive_index": 0,
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a400"
+        ],
+        "triangle_index": 78,
+        "scene": {
+          "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+          "line": 688,
+          "name": null,
+          "persistentId": null
+        },
+        "material_slot": "MI_akina_dry_road_00",
+        "declared_groundType": [
+          "ASPHALT_OLD"
+        ],
+        "surface_classification": "primary road slot"
+      },
+      "position_match": "Unknown",
+      "runtime_vehicle_position_m": null,
+      "rendering": "Unknown: no position-linked observation",
+      "wheel_contact": "Unknown: no position-linked observation",
+      "steering_braking": "Unknown: no position-linked observation",
+      "barrier_contact": "Unknown: no position-linked observation",
+      "discontinuities": "Unknown: no position-linked observation",
+      "effective_ground_model": "Unknown",
+      "evidence": [],
+      "human_notes": "User reported driving and crashing, overall OK; no exact sample correspondence was provided."
+    },
+    {
+      "sample_id": "gameproject_akina_day_dry:mid-0.5",
+      "source_position_m": [
+        707.577087,
+        1537.84619,
+        906.3567796630634
+      ],
+      "support_origin": {
+        "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_31_0a4b6dd7_25f6e9bf.dae",
+        "geometry_id": "SM_akina_dry_road_31_0a4b6dd7_25f6e9bf-mesh",
+        "primitive_index": 0,
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a400"
+        ],
+        "triangle_index": 105,
+        "scene": {
+          "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+          "line": 704,
+          "name": null,
+          "persistentId": null
+        },
+        "material_slot": "MI_akina_dry_roadother_00",
+        "declared_groundType": [
+          "ASPHALT_OLD"
+        ],
+        "surface_classification": "additional asphalt-labelled source triangle"
+      },
+      "position_match": "Unknown",
+      "runtime_vehicle_position_m": null,
+      "rendering": "Unknown: no position-linked observation",
+      "wheel_contact": "Unknown: no position-linked observation",
+      "steering_braking": "Unknown: no position-linked observation",
+      "barrier_contact": "Unknown: no position-linked observation",
+      "discontinuities": "Unknown: no position-linked observation",
+      "effective_ground_model": "Unknown",
+      "evidence": [],
+      "human_notes": "User reported driving and crashing, overall OK; no exact sample correspondence was provided."
+    },
+    {
+      "sample_id": "gameproject_akina_day_dry:mid-0.75",
+      "source_position_m": [
+        1099.64722,
+        2182.36841,
+        783.5037739733067
+      ],
+      "support_origin": {
+        "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_43_0a4b6df8_071d47be.dae",
+        "geometry_id": "SM_akina_dry_road_43_0a4b6df8_071d47be-mesh",
+        "primitive_index": 0,
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a400"
+        ],
+        "triangle_index": 6,
+        "scene": {
+          "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+          "line": 716,
+          "name": null,
+          "persistentId": null
+        },
+        "material_slot": "MI_akina_dry_road_00",
+        "declared_groundType": [
+          "ASPHALT_OLD"
+        ],
+        "surface_classification": "primary road slot"
+      },
+      "position_match": "Unknown",
+      "runtime_vehicle_position_m": null,
+      "rendering": "Unknown: no position-linked observation",
+      "wheel_contact": "Unknown: no position-linked observation",
+      "steering_braking": "Unknown: no position-linked observation",
+      "barrier_contact": "Unknown: no position-linked observation",
+      "discontinuities": "Unknown: no position-linked observation",
+      "effective_ground_model": "Unknown",
+      "evidence": [],
+      "human_notes": "User reported driving and crashing, overall OK; no exact sample correspondence was provided."
+    },
+    {
+      "sample_id": "gameproject_akina_day_dry:ai-end",
+      "source_position_m": [
+        2073.3252116092117,
+        2126.1397069755785,
+        668.0172619534104
+      ],
+      "support_origin": {
+        "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_59_0a4b6e1d_01ad46b0.dae",
+        "scene": {
+          "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+          "line": 732,
+          "name": null,
+          "persistentId": null
+        },
+        "node_path": [
+          "base00",
+          "start01",
+          "node_a400"
+        ],
+        "geometry_id": "SM_akina_dry_road_59_0a4b6e1d_01ad46b0-mesh",
+        "primitive_index": 0,
+        "material_slot": "MI_akina_dry_road_00",
+        "collisionType": "Visible Mesh Final",
+        "isRenderEnabled": false,
+        "triangle_index": 90
+      },
+      "position_match": "Unknown",
+      "runtime_vehicle_position_m": null,
+      "rendering": "Unknown: no position-linked observation",
+      "wheel_contact": "Unknown: no position-linked observation",
+      "steering_braking": "Unknown: no position-linked observation",
+      "barrier_contact": "Unknown: no position-linked observation",
+      "discontinuities": "Unknown: no position-linked observation",
+      "effective_ground_model": "Unknown",
+      "evidence": [],
+      "human_notes": "User reported driving and crashing, overall OK; no exact sample correspondence was provided."
+    }
+  ],
+  "human_report": [
+    "everything is ok",
+    "driving and crashing"
+  ],
+  "human_report_scope": "Driving and crash testing reported; speed, target, exact locations and separate steering/braking checks not specified",
+  "screenshots": "None found in profile or evidence; no screenshot action logged",
+  "driving": "Observed by user: reported driving, overall OK",
+  "crash_test": "Observed by user: reported crashing; target/speed/location not specified",
+  "steering_braking": "Not separately itemized beyond driving",
+  "barrier_contact": "Unknown: crash target and speed unspecified"
+}

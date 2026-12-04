@@ -1,0 +1,595 @@
+{
+  "schema": "p24r-independent-reference-review-1",
+  "passed": 34,
+  "total": 34,
+  "checks": [
+    {
+      "name": "Exactly one actual native observation, no refusal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Independent raw parse matches coordinator extraction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Raw log pinned by frozen evidence manifest",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Normal exit, no wrapper collection failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Exact fresh isolated effective path",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "D3D12 actual device, listener disabled, Steam backend inactive",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Consumed authorization, no remaining starts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Bootstrap gate actually reviewed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Original Akina mission and terrain, one material",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Direct zero-based terrain binding agrees with native vector",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Native terrain dimensions retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Direct selected material has exact source identity and physical fields",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Selected diffuse payload exists in original archive",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Stale foreign diffuse absent from original archive",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Native definition provenance matches source file",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Foreign definition registered but not terrain-bound",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Source identity collision documented rather than ignored",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Terrain contact explicitly not verified",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Three source CloudLayers observed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Cubemap and clone provenance are dynamic, not native static fields",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Observed dynamic values empty; no effective-render claim",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "FMOD remains Unknown, no audible/binding claim",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Source-only active mod and staged ZIP hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Read-only logger remains pinned",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Protected file set and registry equal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Protected content same before/after",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Protected timestamps unchanged except approved identical-byte global INI",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Current protected content still matches session closure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "All thirteen source archives unchanged",
+      "passed": true,
+      "detail": 13
+    },
+    {
+      "name": "All retained prior evidence hash-identical",
+      "passed": true,
+      "detail": 6514
+    },
+    {
+      "name": "Frozen logger/toolchain records intact",
+      "passed": true,
+      "detail": 49
+    },
+    {
+      "name": "Installed executable and observed engine references intact",
+      "passed": true,
+      "detail": 27
+    },
+    {
+      "name": "Severity counts independently match collected summary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "No native logger/import error found",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "log_sha256": "a8231d791226568cec491e1a49ac1e9f9d4174d463a8f704313c4c8c3d597ae5",
+  "direct_terrain_material": {
+    "fileName": "/levels/gameproject_akina_day_dry/art/terrain/main.materials.json",
+    "diffuseMap": "/levels/gameproject_akina_day_dry/art/terrain/LookImTerrainLOL.dds",
+    "persistentId": "51011c0e-adbb-44f0-8f9e-6d4592296b43",
+    "name": "",
+    "id": 18282,
+    "detailMap": "",
+    "detailSize": 5,
+    "diffuseSize": 500,
+    "groundmodelName": "ASPHALT",
+    "parallaxScale": 0,
+    "macroStrength": 0.69999998807907,
+    "macroDistance": 500,
+    "internalName": "ASPHALT",
+    "macroSize": 200,
+    "normalMap": "",
+    "detailDistance": 50,
+    "macroMap": "",
+    "detailStrength": 1,
+    "className": "TerrainMaterial"
+  },
+  "severity_counts": {
+    "D": 431,
+    "I": 1158,
+    "W": 18,
+    "E": 29
+  },
+  "issue_groups": {
+    "Other warning": 17,
+    "Source TerrainMaterial identity collision": 1,
+    "Source controller deprecated TorqueScriptLua calls and traces": 4,
+    "D3D12 shutdown allocations": 25
+  },
+  "issues": [
+    {
+      "line": 114,
+      "time_seconds": 0.85053,
+      "severity": "W",
+      "origin": "d3d12",
+      "group": "Other warning",
+      "message": "swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent"
+    },
+    {
+      "line": 278,
+      "time_seconds": 19.0201,
+      "severity": "W",
+      "origin": "CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796",
+      "group": "Other warning",
+      "message": "Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments."
+    },
+    {
+      "line": 297,
+      "time_seconds": 27.516,
+      "severity": "W",
+      "origin": "engine::TerrainMaterial::onAdd",
+      "group": "Source TerrainMaterial identity collision",
+      "message": "TerrainMaterial::onAdd() - Internal name collision; 'ASPHALT' already exists!"
+    },
+    {
+      "line": 1154,
+      "time_seconds": 45.68055,
+      "severity": "E",
+      "origin": "GELua.lua",
+      "group": "Source controller deprecated TorqueScriptLua calls and traces",
+      "message": "TorqueScriptLua.getVar is deprecated. Switch to VariableRegistry.get. Call was: TorqueScriptLua.getVar($pref::lightManager)"
+    },
+    {
+      "line": 1155,
+      "time_seconds": 45.6806,
+      "severity": "E",
+      "origin": "GELua.lua",
+      "group": "Source controller deprecated TorqueScriptLua calls and traces",
+      "message": "Simple Stack Trace:"
+    },
+    {
+      "line": 1175,
+      "time_seconds": 45.68063,
+      "severity": "E",
+      "origin": "GELua.lua",
+      "group": "Source controller deprecated TorqueScriptLua calls and traces",
+      "message": "TorqueScriptLua.getVar is deprecated. Switch to VariableRegistry.get. Call was: TorqueScriptLua.getVar($pref::Shadows::disable)"
+    },
+    {
+      "line": 1176,
+      "time_seconds": 45.68066,
+      "severity": "E",
+      "origin": "GELua.lua",
+      "group": "Source controller deprecated TorqueScriptLua calls and traces",
+      "message": "Simple Stack Trace:"
+    },
+    {
+      "line": 1197,
+      "time_seconds": 45.68813,
+      "severity": "W",
+      "origin": "GELua.gameplay_achievement.startup",
+      "group": "Other warning",
+      "message": "no online platform mapped; achievements inactive"
+    },
+    {
+      "line": 1223,
+      "time_seconds": 46.06513,
+      "severity": "W",
+      "origin": "clouds",
+      "group": "Other warning",
+      "message": "VRT compressed noise requested but files are missing. Expected '/temp/art/clouds/volCloudNoise_BC5_mips.dds' and '/temp/art/clouds/volCloudDetail_BC4_mips.dds'. Falling back to procedural generation."
+    },
+    {
+      "line": 1245,
+      "time_seconds": 50.29988,
+      "severity": "W",
+      "origin": "transientPool",
+      "group": "Other warning",
+      "message": "'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope"
+    },
+    {
+      "line": 1246,
+      "time_seconds": 50.29989,
+      "severity": "W",
+      "origin": "transientPool",
+      "group": "Other warning",
+      "message": "'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope"
+    },
+    {
+      "line": 1273,
+      "time_seconds": 51.02128,
+      "severity": "W",
+      "origin": "transientPool",
+      "group": "Other warning",
+      "message": "'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope"
+    },
+    {
+      "line": 1274,
+      "time_seconds": 51.0213,
+      "severity": "W",
+      "origin": "transientPool",
+      "group": "Other warning",
+      "message": "'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope"
+    },
+    {
+      "line": 1285,
+      "time_seconds": 51.22568,
+      "severity": "W",
+      "origin": "transientPool",
+      "group": "Other warning",
+      "message": "'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope"
+    },
+    {
+      "line": 1286,
+      "time_seconds": 51.22569,
+      "severity": "W",
+      "origin": "transientPool",
+      "group": "Other warning",
+      "message": "'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope"
+    },
+    {
+      "line": 1445,
+      "time_seconds": 51.5228,
+      "severity": "W",
+      "origin": "transientPool",
+      "group": "Other warning",
+      "message": "'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope"
+    },
+    {
+      "line": 1446,
+      "time_seconds": 51.52281,
+      "severity": "W",
+      "origin": "transientPool",
+      "group": "Other warning",
+      "message": "'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope"
+    },
+    {
+      "line": 1457,
+      "time_seconds": 51.62742,
+      "severity": "W",
+      "origin": "transientPool",
+      "group": "Other warning",
+      "message": "'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope"
+    },
+    {
+      "line": 1458,
+      "time_seconds": 51.62743,
+      "severity": "W",
+      "origin": "transientPool",
+      "group": "Other warning",
+      "message": "'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope"
+    },
+    {
+      "line": 1489,
+      "time_seconds": 138.8907,
+      "severity": "W",
+      "origin": "d3d12",
+      "group": "Other warning",
+      "message": "swap chain init: hwnd client extent 800x600 differs from target extent 1280x720, using client extent"
+    },
+    {
+      "line": 1492,
+      "time_seconds": 139.70975,
+      "severity": "W",
+      "origin": "d3d12",
+      "group": "Other warning",
+      "message": "swap chain init: hwnd client extent 106x39 differs from target extent 1280x720, using client extent"
+    },
+    {
+      "line": 1526,
+      "time_seconds": 148.75563,
+      "severity": "W",
+      "origin": "d3d12",
+      "group": "Other warning",
+      "message": "swap chain init: hwnd client extent 800x600 differs from target extent 1280x720, using client extent"
+    },
+    {
+      "line": 1650,
+      "time_seconds": 282.56519,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 33550336; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1651,
+      "time_seconds": 282.56525,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 32681984; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1652,
+      "time_seconds": 282.56525,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 32661504; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1653,
+      "time_seconds": 282.56527,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 32612352; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1654,
+      "time_seconds": 282.56528,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 32591872; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1655,
+      "time_seconds": 282.56528,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 32571392; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1656,
+      "time_seconds": 282.56568,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 23121920; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1657,
+      "time_seconds": 282.5657,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 23101440; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1658,
+      "time_seconds": 282.56571,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 23080960; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1659,
+      "time_seconds": 282.56571,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 16875520; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1660,
+      "time_seconds": 282.56572,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 16855040; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1661,
+      "time_seconds": 282.56573,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 16805888; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1662,
+      "time_seconds": 282.56573,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 16785408; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1663,
+      "time_seconds": 282.56574,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 27127808; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1664,
+      "time_seconds": 282.56574,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 27107328; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1665,
+      "time_seconds": 282.56575,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 27086848; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1666,
+      "time_seconds": 282.56576,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 27066368; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1667,
+      "time_seconds": 282.56576,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 27045888; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1668,
+      "time_seconds": 282.56577,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 26984448; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1669,
+      "time_seconds": 282.56577,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 22659072; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1670,
+      "time_seconds": 282.56578,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 20500480; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1671,
+      "time_seconds": 282.56578,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 18341888; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1672,
+      "time_seconds": 282.56585,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 3923968; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1673,
+      "time_seconds": 282.56586,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 3903488; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    },
+    {
+      "line": 1674,
+      "time_seconds": 282.56586,
+      "severity": "E",
+      "origin": "d3d12ma",
+      "group": "D3D12 shutdown allocations",
+      "message": "UNFREED ALLOCATION; Offset: 3883008; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+    }
+  ],
+  "unknowns": [
+    "Terrain contact/friction and generated canonical terrain behavior are untested.",
+    "FMOD event availability and audible source behavior remain Unknown.",
+    "Dynamic field reflection does not prove universal harmlessness to arbitrary scripts or effective cloud rendering.",
+    "Source material selection shown for this actual 0.40.5 source session; not an endorsed permanent load-order strategy."
+  ]
+}

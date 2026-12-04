@@ -1,0 +1,5 @@
+{
+  "case": "capacity CLI under zero C:/D: free bytes",
+  "result": "Exception reaches CLI; native wrapper rejects nonzero process exit",
+  "error": "Capacity reserve failed: {\"passed\": false, \"observed_free_bytes\": {\"C:\": 0, \"D:\": 0}, \"required_free_bytes\": {\"C:\": 2147483648, \"D:\": 1342296917}, \"deficits_bytes\": {\"C:\": 2147483648, \"D:\": 1342296917}, \"package_already_staged\": false, \"policy\": {\"system_reserve_bytes\": 2147483648, \"cache_budget_bytes\": 1073741824, \"evidence_budget_bytes\": 268435456}, \"policy_status\": \"Declared engineering headroom, not measured official minimum\", \"staged_or_launched\": false}"
+}

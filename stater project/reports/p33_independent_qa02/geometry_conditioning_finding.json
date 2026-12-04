@@ -1,0 +1,54 @@
+{
+  "cause": "Two almost identical 0.5 lattice fractions create submicrometre strips across the generated road",
+  "checks": [
+    {
+      "candidate": "haruna_akagi_1_5000_3301",
+      "float32_collapsed_triangle_count": 9438,
+      "lateral_breakpoints": [
+        0.0,
+        0.10738559555321828,
+        0.49999996169961913,
+        0.5,
+        0.5185118134002884,
+        0.9260005985360749,
+        1.0
+      ],
+      "source_geometry_sha256": "30f42b506419576f9f051a824f55d600a65de3779fddd32482a2567a68c50c93",
+      "triangles": 70024
+    },
+    {
+      "candidate": "haruna_akagi_2_5000_3301",
+      "float32_collapsed_triangle_count": 9690,
+      "lateral_breakpoints": [
+        0.0,
+        0.10738559555322913,
+        0.49999996169961913,
+        0.5,
+        0.5185118134003408,
+        0.9260005985361178,
+        1.0
+      ],
+      "source_geometry_sha256": "0c4c678dca34fdcebaae7c4dda2989e0965c1448c70274a9ff2ad93cabd3d4ff",
+      "triangles": 70024
+    },
+    {
+      "candidate": "haruna_akagi_3_5000_3301",
+      "float32_collapsed_triangle_count": 9600,
+      "lateral_breakpoints": [
+        0.0,
+        0.10738559555321828,
+        0.49999996169961913,
+        0.5,
+        0.5185118134002884,
+        0.9260005985360749,
+        1.0
+      ],
+      "source_geometry_sha256": "63ad7823b18000e23ac666c87a5686020edd8d65825b207ad24038107dde99aa",
+      "triangles": 70052
+    }
+  ],
+  "method": "Subtract DAE scene origin, cast new generated vertices to IEEE float32, recompute indexed triangle doubled areas",
+  "schema": "nsjt-p33-conditioning-qa-1",
+  "source_preservation": "No original source mesh was altered or tested as a derivative here",
+  "status": "Observed numeric stress failure; native float precision/contact remain Unknown"
+}

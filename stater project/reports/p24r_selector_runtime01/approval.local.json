@@ -1,0 +1,40 @@
+{
+  "answer": "Approuver bootstrap + Akina corrig\u00e9 conditionnel",
+  "approved_phases": [
+    "Bootstrap",
+    "Candidate"
+  ],
+  "argv": [
+    "-userpath",
+    "C:\\Users\\WypSteur\\BeamNG_P24R\\akina02",
+    "-nosteam",
+    "-notelemetry",
+    "-nosubmitcrashreport",
+    "-nocmdlistener"
+  ],
+  "automatic_game_launch_authorized": false,
+  "automatic_transition_authorized": false,
+  "conditions": {
+    "Bootstrap": "One empty-menu human-operated native start",
+    "Candidate": "Only after coordinator review of actual Bootstrap exit0/isolation/D3D12/empty mods/integrity; verify canonical card selection persists before Play"
+  },
+  "executable": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+  "executable_sha256": "43f546374d820e7249d0307cb44767f1253922c3334b4c03f59585ca93a53aea",
+  "logger": {
+    "destination": "C:\\Users\\WypSteur\\BeamNG_P24R\\akina02\\current\\lua\\ge\\extensions\\nsjtP24rCandidateReference.lua",
+    "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP24rCandidateReference.lua",
+    "sha256": "5ed86d4fddd4f311547c1cd596ea72f77290b03db028a3f13370b7d4b69879f7"
+  },
+  "package": {
+    "destination": "C:\\Users\\WypSteur\\BeamNG_P24R\\akina02\\current\\mods\\not_so_japan_toge.zip",
+    "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p24r_akina\\release03\\not_so_japan_toge.zip",
+    "sha256": "a8402b7912d5ec2693232860a190185865837bb1c38ff1f95a447fe6f8452130",
+    "size_bytes": 308943922
+  },
+  "profile": "C:\\Users\\WypSteur\\BeamNG_P24R\\akina02",
+  "question_call_id": "call_2218ad7737e24be7afe9c9fbfc41fced",
+  "recorded_utc": "2026-11-13T14:38:57.015234+00:00",
+  "retries_authorized": false,
+  "scope_document": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\P2_4R_SELECTOR_RUNTIME_PROPOSAL.md",
+  "scope_document_sha256": "67c95ae16c7a3b39b0742523e415b6ac3c4c2b4f95d80f5e9ee50f3db3f09dbb"
+}

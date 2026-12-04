@@ -1,0 +1,40 @@
+{
+  "schema": "nsjt-p25r-approval-1",
+  "approved": true,
+  "phases": [
+    "Bootstrap",
+    "Observation"
+  ],
+  "profile": "C:\\Users\\WypSteur\\BeamNG_P25R\\visual01",
+  "package_sha256": "af2d3ce8992a2ffcb6f0a77af75b6f8c5fb238be5dc310ba27d8106c334e1e9d",
+  "diagnostic_sha256": "d5bff399b51394d923289783e98927dc48701872d48a4aeb3b9adf35bbb2f05b",
+  "diagnostic_placement_scope": [],
+  "recorded_utc": "2026-11-14T12:03:29.975659+00:00",
+  "user_answer_verbatim": "Approuver bootstrap + observation conditionnelle",
+  "question_item_id": "[\"request_user_input_async\",\"call_aec97652e1da4f09b3338340965ffca1\",0]",
+  "maximum_starts": 2,
+  "maximum_starts_each_phase": 1,
+  "operator": "Human in ordinary non-elevated native PowerShell outside Codex",
+  "review_required_between_starts": true,
+  "no_automatic_transition_or_retry": true,
+  "scope_document": "P2_5R_RUNTIME_PROPOSAL.md",
+  "scope_document_sha256": "9b14aca0221bb05351c1b3b28582e25f8332e7048afeccbe470b8518867327ce",
+  "allowed": [
+    "Empty-menu Bootstrap",
+    "Conditional combined-level map-overview/map-close and corresponding F8 free-camera views",
+    "Local Ctrl+P screenshots without publishing",
+    "Pinned read-only GE visual logger and optional raw supported camera/object/metrics snapshots",
+    "Isolated game-created settings/caches/logs and local process-memory/evidence collection",
+    "Only global version-INI timestamp rewrite with identical bytes"
+  ],
+  "excluded": [
+    "Original ZIP staging",
+    "Vehicle placement or F7",
+    "Driving-baseline repeat",
+    "Editor/F11",
+    "Source geometry/material/LOD/visibility changes",
+    "Completed/normal-profile/install/Steam/security changes",
+    "Additional stage/connector/terrain generation",
+    "Automatic next start, reload, repair or retry"
+  ]
+}

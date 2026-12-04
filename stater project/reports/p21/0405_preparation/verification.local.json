@@ -1,0 +1,49 @@
+{
+  "all_authorization_false": true,
+  "archives_match_p0": 13,
+  "captured_utc": "2026-11-06T21:26:40.507673+00:00",
+  "engine_fingerprints": 17,
+  "independent_engineering_qa": "Passed targeted installed-source review",
+  "independent_final_qa": "Passed helper/wrapper/plan/packages/document review",
+  "native_parser": "PASS",
+  "packages": {
+    "control": {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p21\\runtime0405\\japan_p21_probe_control.zip",
+      "sha256": "a7f368af6c5c5056f5e80be71457ffaf069f9fde30d80440d8d86023e6dca471"
+    },
+    "pair": {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p21\\runtime0405\\japan_p21_probe_pair.zip",
+      "sha256": "bafa5080326c210b62332e709160ce9dee31f84713f14fb1dc497227497aaab8"
+    }
+  },
+  "powershell7_validateonly": "PASS",
+  "preflights": {
+    "Bootstrap": {
+      "archives": 13,
+      "phase": "Bootstrap",
+      "prior_control": "0.40.4 cross-version reference",
+      "status": "Read-only0.40.5 preflight passed; no staging/launch"
+    },
+    "Control": {
+      "expected_block": "Prior phase evidence review required"
+    },
+    "Pair": {
+      "expected_block": "Prior phase evidence review required"
+    }
+  },
+  "profile_absent": true,
+  "protected_snapshot_stable": true,
+  "retained_fingerprints": 191,
+  "sessions_absent": true,
+  "status": "Verified static preparation only; no runtime on0.40.5 yet",
+  "tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "duration_s": 11.535,
+    "new_version_guard_tests": 6,
+    "passed": 77,
+    "skipped": 0
+  },
+  "toolchain_fingerprints": 6,
+  "unapproved_invocation_refused": true,
+  "windows_powershell5_validateonly": "PASS"
+}

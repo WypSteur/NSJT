@@ -1,0 +1,241 @@
+{
+  "status": "Verified by independent static test; native import/rendering Unknown",
+  "package": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p22r\\release01\\japan_p22_canonical.zip",
+  "package_sha256": "8f1a27321d2585d6f9b5fb97cb6b091ba7fea93932d1d7cb2ce3db10a5043aa0",
+  "package_bytes": 2923039,
+  "runtime_file_count": 18,
+  "TSStatic_count": 6,
+  "Material_count_including_floor_and_control": 4,
+  "DDS_count": 4,
+  "meshes": [
+    {
+      "source_sha256": "fdad7aa0945b1f4d1faa442a1b185baa03dbb66178746b565dcff1b2c07216cc",
+      "generated_sha256": "935c86c805d8a80346949dee245ae060779e4400a86956c5a4dd628b94939230",
+      "source_bytes": 124354,
+      "generated_bytes": 124788,
+      "changed_attribute_values": [
+        {
+          "path": "/COLLADA/library_effects[1]/effect[0]",
+          "attribute": "id",
+          "old": "MI_Comn_car_A_00-effect",
+          "new": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-effect"
+        },
+        {
+          "path": "/COLLADA/library_materials[3]/material[0]",
+          "attribute": "id",
+          "old": "MI_Comn_car_A_00-material",
+          "new": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-material"
+        },
+        {
+          "path": "/COLLADA/library_materials[3]/material[0]",
+          "attribute": "name",
+          "old": "MI_Comn_car_A_00",
+          "new": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab"
+        },
+        {
+          "path": "/COLLADA/library_materials[3]/material[0]/instance_effect[0]",
+          "attribute": "url",
+          "old": "#MI_Comn_car_A_00-effect",
+          "new": "#NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-effect"
+        },
+        {
+          "path": "/COLLADA/library_geometries[4]/geometry[0]/mesh[0]/triangles[6]",
+          "attribute": "material",
+          "old": "MI_Comn_car_A_00-material",
+          "new": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-material"
+        },
+        {
+          "path": "/COLLADA/library_visual_scenes[5]/visual_scene[0]/node[0]/node[1]/node[1]/instance_geometry[1]/bind_material[0]/technique_common[0]/instance_material[0]",
+          "attribute": "symbol",
+          "old": "MI_Comn_car_A_00-material",
+          "new": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-material"
+        },
+        {
+          "path": "/COLLADA/library_visual_scenes[5]/visual_scene[0]/node[0]/node[1]/node[1]/instance_geometry[1]/bind_material[0]/technique_common[0]/instance_material[0]",
+          "attribute": "target",
+          "old": "#MI_Comn_car_A_00-material",
+          "new": "#NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-material"
+        }
+      ],
+      "source_byte_spans": [
+        {
+          "start": 568,
+          "end": 591,
+          "source": "MI_Comn_car_A_00-effect",
+          "generated": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-effect",
+          "quote": "\""
+        },
+        {
+          "start": 1245,
+          "end": 1270,
+          "source": "MI_Comn_car_A_00-material",
+          "generated": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-material",
+          "quote": "\""
+        },
+        {
+          "start": 1278,
+          "end": 1294,
+          "source": "MI_Comn_car_A_00",
+          "generated": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab",
+          "quote": "\""
+        },
+        {
+          "start": 1325,
+          "end": 1349,
+          "source": "#MI_Comn_car_A_00-effect",
+          "generated": "#NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-effect",
+          "quote": "\""
+        },
+        {
+          "start": 99154,
+          "end": 99179,
+          "source": "MI_Comn_car_A_00-material",
+          "generated": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-material",
+          "quote": "\""
+        },
+        {
+          "start": 123615,
+          "end": 123640,
+          "source": "MI_Comn_car_A_00-material",
+          "generated": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-material",
+          "quote": "\""
+        },
+        {
+          "start": 123650,
+          "end": 123676,
+          "source": "#MI_Comn_car_A_00-material",
+          "generated": "#NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-material",
+          "quote": "\""
+        }
+      ],
+      "full_byte_complement_preserved": true,
+      "all_local_references_resolved": true,
+      "no_duplicate_IDs": true,
+      "pilot": "akina",
+      "shape": "levels/japan_p22_canonical/art/canonical/mesh/7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.dae",
+      "source_archive_hash_verified": true,
+      "canonical_material_payload_unchanged": true
+    },
+    {
+      "source_sha256": "9f18fd23e13dcff00258ad47c60bf81192802b554c68d78b4d1c2dc494037ce9",
+      "generated_sha256": "c2b95f311ba2e7ac170ad2d9f138935019ebe63197e787ccf76f04f42554ed42",
+      "source_bytes": 124354,
+      "generated_bytes": 124788,
+      "changed_attribute_values": [
+        {
+          "path": "/COLLADA/library_effects[1]/effect[0]",
+          "attribute": "id",
+          "old": "MI_Comn_car_A_00-effect",
+          "new": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-effect"
+        },
+        {
+          "path": "/COLLADA/library_materials[3]/material[0]",
+          "attribute": "id",
+          "old": "MI_Comn_car_A_00-material",
+          "new": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-material"
+        },
+        {
+          "path": "/COLLADA/library_materials[3]/material[0]",
+          "attribute": "name",
+          "old": "MI_Comn_car_A_00",
+          "new": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9"
+        },
+        {
+          "path": "/COLLADA/library_materials[3]/material[0]/instance_effect[0]",
+          "attribute": "url",
+          "old": "#MI_Comn_car_A_00-effect",
+          "new": "#NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-effect"
+        },
+        {
+          "path": "/COLLADA/library_geometries[4]/geometry[0]/mesh[0]/triangles[6]",
+          "attribute": "material",
+          "old": "MI_Comn_car_A_00-material",
+          "new": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-material"
+        },
+        {
+          "path": "/COLLADA/library_visual_scenes[5]/visual_scene[0]/node[0]/node[1]/node[1]/instance_geometry[1]/bind_material[0]/technique_common[0]/instance_material[0]",
+          "attribute": "symbol",
+          "old": "MI_Comn_car_A_00-material",
+          "new": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-material"
+        },
+        {
+          "path": "/COLLADA/library_visual_scenes[5]/visual_scene[0]/node[0]/node[1]/node[1]/instance_geometry[1]/bind_material[0]/technique_common[0]/instance_material[0]",
+          "attribute": "target",
+          "old": "#MI_Comn_car_A_00-material",
+          "new": "#NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-material"
+        }
+      ],
+      "source_byte_spans": [
+        {
+          "start": 568,
+          "end": 591,
+          "source": "MI_Comn_car_A_00-effect",
+          "generated": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-effect",
+          "quote": "\""
+        },
+        {
+          "start": 1245,
+          "end": 1270,
+          "source": "MI_Comn_car_A_00-material",
+          "generated": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-material",
+          "quote": "\""
+        },
+        {
+          "start": 1278,
+          "end": 1294,
+          "source": "MI_Comn_car_A_00",
+          "generated": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9",
+          "quote": "\""
+        },
+        {
+          "start": 1325,
+          "end": 1349,
+          "source": "#MI_Comn_car_A_00-effect",
+          "generated": "#NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-effect",
+          "quote": "\""
+        },
+        {
+          "start": 99154,
+          "end": 99179,
+          "source": "MI_Comn_car_A_00-material",
+          "generated": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-material",
+          "quote": "\""
+        },
+        {
+          "start": 123615,
+          "end": 123640,
+          "source": "MI_Comn_car_A_00-material",
+          "generated": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-material",
+          "quote": "\""
+        },
+        {
+          "start": 123650,
+          "end": 123676,
+          "source": "#MI_Comn_car_A_00-material",
+          "generated": "#NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-material",
+          "quote": "\""
+        }
+      ],
+      "full_byte_complement_preserved": true,
+      "all_local_references_resolved": true,
+      "no_duplicate_IDs": true,
+      "pilot": "akagi",
+      "shape": "levels/japan_p22_canonical/art/canonical/mesh/2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.dae",
+      "source_archive_hash_verified": true,
+      "canonical_material_payload_unchanged": true
+    }
+  ],
+  "source_control": {
+    "path": "levels/japan_p22_canonical/art/diagnostic_source_control/akina_UNMODIFIED_SOURCE.dae",
+    "sha256": "fdad7aa0945b1f4d1faa442a1b185baa03dbb66178746b565dcff1b2c07216cc",
+    "byte_identical": true,
+    "instance_count": 2,
+    "material_preservation_with_relocated_textures": true
+  },
+  "retained_history_files_verified": 126,
+  "coordinator_retained_history_files_verified": 1375,
+  "source_archive_pins_verified": 13,
+  "deterministic_repeat_verified": true,
+  "no_original_stage_runtime_dependency": true,
+  "no_staging_or_launch": true
+}

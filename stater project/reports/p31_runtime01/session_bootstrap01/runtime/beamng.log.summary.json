@@ -1,0 +1,59 @@
+{
+  "line_count": 548,
+  "severity_counts": {
+    "D": 430,
+    "I": 100,
+    "W": 15,
+    "unparsed": 3
+  },
+  "issue_counts": {
+    "D|engine::ShaderGen::initShaderGen| Failed to remove file /temp/shaders/procedural/autogenConditioners.h": 1,
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments.": 1,
+    "W|GELua.ui_apps.| getUIAppsData() took too long: 439 ms. This probably needs optimization.": 1,
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal career_career: 73.33 ms": 1,
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_camera: 200.76 ms": 1,
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_manager: 166.59 ms": 1,
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_markerInteraction: 63.19 ms": 1,
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_missions_missionScreen: 69.82 ms": 1,
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_traffic: 51.29 ms": 1,
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_general: 66.98 ms": 1,
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_tiles: 59.89 ms": 1,
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gridSelector: 196.37 ms": 1,
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_router: 189.96 ms": 1,
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_uiStateManager: 225.78 ms": 1,
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_vehicleSelector_general: 72.26 ms": 1,
+    "W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent": 1
+  },
+  "context_events": [
+    "  0.00143|D|logging| -- Log started - v 0.40.5.0 - x64 - build 302427 - 2026-11-19 10:40:30 +0100 -----",
+    "  0.00145|D|logging| -- buildbot 302427 on GitLab",
+    "  0.00145|D|logging| -- Log Format: Time since startup | Message level: D(ebug), I(nfo), W(arning), E(rror), A(lways) | Message",
+    "  0.01738|D|bng::Version::saveStoredVersion| Saving version '0.40.5.0' to ini file 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini'",
+    "  1.06260|I|engine| Virtual Filesystem: user path: C:\\Users\\WypSteur\\BeamNG_P31\\connector01\\current\\ (Command line argument (-userpath))",
+    "  1.70013|D|platform| Microsoft Windows 11 23H2 Pro (v10.0) (build 22631), 64-bit",
+    "  1.71077|D|fmod| FMOD API version: 2.03.14",
+    "  1.76521|I|HTTP| curl version: 8.22.0-DEV, SSL: LibreSSL/4.3.1 (Schannel)",
+    "  4.29079|D|GELua.core_versionUpdate.| Current version: '\"0.40.5.0.302427\"' ('\"0.40\"'), last version: '' (''), newInstall: 'true'",
+    "  4.29080|D|GELua.core_versionUpdate.| Folder cleanup skipped",
+    "  4.48321|D|GELua.core_modmanager.getModsDisabledAfterUpdate| Checking if mods should be disabled after update. updatedFromVersion: ''",
+    "  4.48322|D|GELua.core_modmanager.getModsDisabledAfterUpdate| No need to disable mods: no version update detected",
+    "  6.16337|I|d3d12| runtime D3D12SDKVersion 619 (requested 619) from D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\D3D12\\D3D12Core.dll",
+    "  6.23364|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'autoMipMapLevel' to 1.",
+    "  6.23401|I|d3d12| Driver version: 32.0.15.9636",
+    "  7.75938|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false",
+    "  7.78134|I|imgui| Copied imgui.ini to user folder",
+    "  9.34102|D|input| Successfully set device 'mouse0' cooperative level scope=background, access=non-exclusive",
+    "  9.34500|D|input| Successfully acquired device 'mouse0' with requested cooperative level scope=background, access=non-exclusive",
+    "  9.34503|D|input| Successfully set device 'keyboard0' cooperative level scope=background, access=non-exclusive",
+    "  9.34513|D|input| Successfully acquired device 'keyboard0' with requested cooperative level scope=background, access=non-exclusive",
+    "  9.34518|D|input| Successfully set device 'joystick0' cooperative level scope=background, access=exclusive",
+    "  9.34527|D|input| Successfully acquired device 'joystick0' with requested cooperative level scope=background, access=exclusive",
+    " 11.00004|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false",
+    " 11.66674|D|GELua.core_versionUpdate.| Saving lastVersion to disk: \"0.40.5.0.302427\"",
+    "108.55809|I|PlayerActionLog|  -    11.762s (    1x) change setting lastVersion"
+  ],
+  "limitations": [
+    "Warnings and keyword matches are leads, not pass/fail decisions",
+    "No physical or visual acceptance derived from a clean log"
+  ]
+}

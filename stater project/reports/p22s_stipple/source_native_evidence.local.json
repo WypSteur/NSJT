@@ -1,0 +1,705 @@
+{
+  "schema": "nsjt-p22s-stipple-source-1",
+  "runtime_launched": false,
+  "status": "Observed static/source/cache evidence; active native detail and cause Unknown",
+  "accepted_package": {
+    "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p22r\\release01\\japan_p22_canonical.zip",
+    "bytes": 2923039,
+    "sha256": "8f1a27321d2585d6f9b5fb97cb6b091ba7fea93932d1d7cb2ce3db10a5043aa0"
+  },
+  "pilots": [
+    {
+      "pilot": "akagi",
+      "source_archive": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_akagi.zip",
+      "source_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_comn_carg_00_47539089_31c6f84c.dae",
+      "source_DAE_sha256": "9f18fd23e13dcff00258ad47c60bf81192802b554c68d78b4d1c2dc494037ce9",
+      "derivative_DAE_sha256": "c2b95f311ba2e7ac170ad2d9f138935019ebe63197e787ccf76f04f42554ed42",
+      "source_detail_nodes": [
+        {
+          "name": "base00",
+          "id": "base00",
+          "child_node_count": 2,
+          "geometry_instances": [],
+          "matrix_text": [
+            "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1"
+          ]
+        },
+        {
+          "name": "start01",
+          "id": "start01",
+          "child_node_count": 1,
+          "geometry_instances": [],
+          "matrix_text": [
+            "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1"
+          ]
+        },
+        {
+          "name": "node_a200",
+          "id": "node_a200",
+          "child_node_count": 0,
+          "geometry_instances": [
+            {
+              "url": "#SM_comn_carG_00_47539089_31c6f84c-mesh",
+              "name": "node_a200"
+            }
+          ],
+          "matrix_text": [
+            "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1"
+          ]
+        },
+        {
+          "name": "bb_autobillboard25",
+          "id": "bb_autobillboard25",
+          "child_node_count": 0,
+          "geometry_instances": [],
+          "matrix_text": [
+            "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1"
+          ]
+        }
+      ],
+      "original_material": {
+        "Stages": [
+          {
+            "baseColorMap": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.png",
+            "normalMap": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.png",
+            "roughnessMap": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.png"
+          },
+          {},
+          {},
+          {}
+        ],
+        "class": "Material",
+        "mapTo": "MI_Comn_car_A_00",
+        "materialTag0": "unrealEngine",
+        "materialTag1": "car_killer",
+        "materialTag2": "unrealConv",
+        "name": "MI_Comn_car_A_00",
+        "translucentBlendOp": "None",
+        "version": 1.5
+      },
+      "generated_material": {
+        "Stages": [
+          {
+            "baseColorMap": "/levels/japan_p22_canonical/art/canonical/texture/d98f66e16322cf1f3b72358c16cabb7d70dd626ce82d76faa2bfb5e82939850b.color.png",
+            "normalMap": "/levels/japan_p22_canonical/art/canonical/texture/0f6823be61cbb71fb2527f270c3470bc25b1d823db841de2d0cf04974429b8f4.normal.png",
+            "roughnessMap": "/levels/japan_p22_canonical/art/canonical/texture/c09bbe5f55eab91c557c23bf4d29dc5f95eda088c1e05b070b3c7f61812ec21f.data.png"
+          },
+          {},
+          {},
+          {}
+        ],
+        "class": "Material",
+        "mapTo": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9",
+        "materialTag0": "unrealEngine",
+        "materialTag1": "car_killer",
+        "materialTag2": "unrealConv",
+        "name": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9",
+        "translucentBlendOp": "None",
+        "version": 1.5
+      },
+      "generated_instances": [
+        {
+          "__parent": "nsjt_props",
+          "class": "TSStatic",
+          "collisionType": "None",
+          "decalType": "None",
+          "isRenderEnabled": false,
+          "locked": true,
+          "name": "nsjt_akagi_original_flags",
+          "persistentId": "343af08b-f666-5f85-b3ae-605722691570",
+          "playAmbient": false,
+          "position": [
+            4.0,
+            0.0,
+            2.0
+          ],
+          "rotationMatrix": [
+            0.0804956257,
+            0.996593475,
+            -0.017941827,
+            -0.986610889,
+            0.0771019757,
+            -0.143716201,
+            -0.141843274,
+            0.0292701311,
+            0.989456296
+          ],
+          "shapeName": "/levels/japan_p22_canonical/art/canonical/mesh/2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.dae",
+          "useInstanceRenderData": true
+        },
+        {
+          "__parent": "nsjt_props",
+          "class": "TSStatic",
+          "collisionType": "None",
+          "decalType": "None",
+          "isRenderEnabled": true,
+          "locked": true,
+          "name": "nsjt_akagi_visibility_diagnostic",
+          "persistentId": "89a6fa49-f741-5ff1-a9f0-1234fbfcfcd3",
+          "playAmbient": false,
+          "position": [
+            4.0,
+            8.0,
+            2.0
+          ],
+          "rotationMatrix": [
+            0.0804956257,
+            0.996593475,
+            -0.017941827,
+            -0.986610889,
+            0.0771019757,
+            -0.143716201,
+            -0.141843274,
+            0.0292701311,
+            0.989456296
+          ],
+          "shapeName": "/levels/japan_p22_canonical/art/canonical/mesh/2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.dae",
+          "useInstanceRenderData": true
+        }
+      ],
+      "native_detail_threshold_units": "Unknown from static suffixes alone"
+    },
+    {
+      "pilot": "akina",
+      "source_archive": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_akina_day_dry.zip",
+      "source_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_comn_carg_00_47539089_31c6f84c.dae",
+      "source_DAE_sha256": "fdad7aa0945b1f4d1faa442a1b185baa03dbb66178746b565dcff1b2c07216cc",
+      "derivative_DAE_sha256": "935c86c805d8a80346949dee245ae060779e4400a86956c5a4dd628b94939230",
+      "source_detail_nodes": [
+        {
+          "name": "base00",
+          "id": "base00",
+          "child_node_count": 2,
+          "geometry_instances": [],
+          "matrix_text": [
+            "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1"
+          ]
+        },
+        {
+          "name": "start01",
+          "id": "start01",
+          "child_node_count": 1,
+          "geometry_instances": [],
+          "matrix_text": [
+            "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1"
+          ]
+        },
+        {
+          "name": "node_a200",
+          "id": "node_a200",
+          "child_node_count": 0,
+          "geometry_instances": [
+            {
+              "url": "#SM_comn_carG_00_47539089_31c6f84c-mesh",
+              "name": "node_a200"
+            }
+          ],
+          "matrix_text": [
+            "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1"
+          ]
+        },
+        {
+          "name": "bb_autobillboard25",
+          "id": "bb_autobillboard25",
+          "child_node_count": 0,
+          "geometry_instances": [],
+          "matrix_text": [
+            "1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1"
+          ]
+        }
+      ],
+      "original_material": {
+        "Stages": [
+          {
+            "baseColorMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.png",
+            "normalMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.png",
+            "opacityMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_o.data.png",
+            "roughnessMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.png"
+          },
+          {},
+          {},
+          {}
+        ],
+        "class": "Material",
+        "mapTo": "MI_Comn_car_A_00",
+        "materialTag0": "unrealEngine",
+        "materialTag1": "car_killer",
+        "materialTag2": "unrealConv",
+        "name": "MI_Comn_car_A_00",
+        "translucentBlendOp": "None",
+        "version": 1.5
+      },
+      "generated_material": {
+        "Stages": [
+          {
+            "baseColorMap": "/levels/japan_p22_canonical/art/canonical/texture/d98f66e16322cf1f3b72358c16cabb7d70dd626ce82d76faa2bfb5e82939850b.color.png",
+            "normalMap": "/levels/japan_p22_canonical/art/canonical/texture/0f6823be61cbb71fb2527f270c3470bc25b1d823db841de2d0cf04974429b8f4.normal.png",
+            "opacityMap": "/levels/japan_p22_canonical/art/canonical/texture/5f84377a37c6307870dfe475c9d16dec54e093f1891048b2132f97c6a593dd74.data.png",
+            "roughnessMap": "/levels/japan_p22_canonical/art/canonical/texture/c09bbe5f55eab91c557c23bf4d29dc5f95eda088c1e05b070b3c7f61812ec21f.data.png"
+          },
+          {},
+          {},
+          {}
+        ],
+        "class": "Material",
+        "mapTo": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab",
+        "materialTag0": "unrealEngine",
+        "materialTag1": "car_killer",
+        "materialTag2": "unrealConv",
+        "name": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab",
+        "translucentBlendOp": "None",
+        "version": 1.5
+      },
+      "generated_instances": [
+        {
+          "__parent": "nsjt_props",
+          "class": "TSStatic",
+          "collisionType": "None",
+          "decalType": "None",
+          "isRenderEnabled": false,
+          "name": "nsjt_akina_original_flags",
+          "persistentId": "1fa0d16c-d25b-55ea-bfb9-142a97ac64a2",
+          "playAmbient": false,
+          "position": [
+            -4.0,
+            0.0,
+            2.0
+          ],
+          "rotationMatrix": [
+            -0.996549547,
+            -0.0307269972,
+            -0.0771025643,
+            0.0302888621,
+            -0.999517739,
+            0.00684577087,
+            -0.0772757307,
+            0.0044868011,
+            0.996999681
+          ],
+          "shapeName": "/levels/japan_p22_canonical/art/canonical/mesh/7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.dae",
+          "useInstanceRenderData": true
+        },
+        {
+          "__parent": "nsjt_props",
+          "class": "TSStatic",
+          "collisionType": "None",
+          "decalType": "None",
+          "isRenderEnabled": true,
+          "name": "nsjt_akina_visibility_diagnostic",
+          "persistentId": "46544790-643d-504d-8d80-e9331b26cdac",
+          "playAmbient": false,
+          "position": [
+            -4.0,
+            8.0,
+            2.0
+          ],
+          "rotationMatrix": [
+            -0.996549547,
+            -0.0307269972,
+            -0.0771025643,
+            0.0302888621,
+            -0.999517739,
+            0.00684577087,
+            -0.0772757307,
+            0.0044868011,
+            0.996999681
+          ],
+          "shapeName": "/levels/japan_p22_canonical/art/canonical/mesh/7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.dae",
+          "useInstanceRenderData": true
+        }
+      ],
+      "native_detail_threshold_units": "Unknown from static suffixes alone"
+    }
+  ],
+  "installed_API_evidence": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\mcp\\tools\\camera.lua",
+      "bytes": 4657,
+      "sha256": "fd416f5e5455b7a4db254df4c02f96c6b2cfc8153e94b290145b7284fed64f3b",
+      "excerpts": [
+        {
+          "first_line": 46,
+          "last_line": 56,
+          "text": "function M.get_camera_state()\n  if not core_camera then return \"core_camera unavailable\", true end\n  local p = core_camera.getPosition()\n  local q = core_camera.getQuat()\n  return jsonEncode({\n    mode = core_camera.getActiveCamName and core_camera.getActiveCamName(0),\n    pos = { x = p.x, y = p.y, z = p.z },\n    rot = { x = q.x, y = q.y, z = q.z, w = q.w },\n    fov = core_camera.getFovDeg and core_camera.getFovDeg(),\n  }), false\nend"
+        }
+      ]
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\camera.lua",
+      "bytes": 77266,
+      "sha256": "a95a24a1d95c98235d7dfa58978c413778e83f129a3abce1f0bc5a0039c168d0",
+      "excerpts": [
+        {
+          "first_line": 1811,
+          "last_line": 1817,
+          "text": "-- getters default to the main (player) context; pass a context id to read another\nlocal function getPosition(ctxId)\n  return vec3(getContext(ctxId).finalCameraData.pos)\nend\n\nlocal function getPositionXYZ(ctxId)\n  local pos = getContext(ctxId).finalCameraData.pos"
+        },
+        {
+          "first_line": 1846,
+          "last_line": 1848,
+          "text": "local function getQuat(ctxId)\n  return quat(getContext(ctxId).finalCameraData.rot)\nend"
+        },
+        {
+          "first_line": 1871,
+          "last_line": 1877,
+          "text": "local function getFovDeg(ctxId)\n  return getContext(ctxId).finalCameraData.fovDeg\nend\n\nlocal function getFovRad(ctxId)\n  return (getContext(ctxId).finalCameraData.fovDeg * math.pi) / 180\nend"
+        },
+        {
+          "first_line": 2139,
+          "last_line": 2150,
+          "text": "M.getPosition = getPosition\nM.getPositionXYZ = getPositionXYZ\nM.getUp = getUp\nM.getRight = getRight\nM.getForward = getForward\nM.getForwardXYZ = getForwardXYZ\nM.getQuat = getQuat\nM.getQuatXYZW = getQuatXYZW\nM.getYawPitchRoll = getYawPitchRoll\nM.setFreeCameraYawPitchRollDeg = setFreeCameraYawPitchRollDeg\nM.getFovDeg = getFovDeg\nM.getFovRad = getFovRad"
+        }
+      ]
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\objectScreenSizeViz.lua",
+      "bytes": 10236,
+      "sha256": "78d255d31df3067fc163ba48e9a27d5e6a178936c2da7122a9e8f63b04fcd074",
+      "excerpts": [
+        {
+          "first_line": 40,
+          "last_line": 46,
+          "text": "-- compute distance and screen-space pixel size from a world bounding box, returns a result table or nil\nlocal function computeBoxMetrics(box, cam)\n  if not box or not box.minExtents or not box.maxExtents then return nil end\n  if box.minExtents.x > box.maxExtents.x then return nil end\n\n  local center = box:getCenter()\n  local distance = (cam.pos - center):length()"
+        },
+        {
+          "first_line": 83,
+          "last_line": 86,
+          "text": "local function computeForObject(obj, cam)\n  if not obj or not obj.getWorldBox then return nil end\n  local res = computeBoxMetrics(obj:getWorldBox(), cam)\n  if not res then return nil end"
+        },
+        {
+          "first_line": 109,
+          "last_line": 122,
+          "text": "local function getCameraContext()\n  if not core_camera then return nil end\n  local camPos = core_camera.getPosition()\n  local camRot = core_camera.getQuat()\n  if not camPos or not camRot then return nil end\n\n  local canvas = scenetree.findObject(\"Canvas\")\n  if not canvas or not canvas.getWindowClientSizeXY then return nil end\n  local clientW, clientH = canvas:getWindowClientSizeXY()\n  if not clientW or not clientH or clientW <= 0 or clientH <= 0 then return nil end\n\n  local fovRad = core_camera.getFovRad and core_camera.getFovRad() or nil\n  if not fovRad or fovRad <= 0 then return nil end\n"
+        }
+      ]
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\shapeEditor.lua",
+      "bytes": 34151,
+      "sha256": "94aa499044562af22e8139e14533bbf5acb87f3921eba306ff7033fa6b034392",
+      "excerpts": [
+        {
+          "first_line": 477,
+          "last_line": 499,
+          "text": "        if im.Checkbox(\"Force detail\", forceDetail) then\n          shapePrev.mFixedDetail = forceDetail[0]\n          dirtyRdr = true\n        end\n        im.SameLine()\n        if not forceDetail[0] then\n          im.BeginDisabled()\n          detailLevel[0] = shapePrev.mCurrentDL\n        end\n        im.PushItemWidth(im.GetContentRegionAvailWidth())\n        if im.SliderInt(\"##detailLevel\", detailLevel, 0, shapePrev:getDetailLevelCount()-1) then\n          shapePrev:setCurrentDetail(detailLevel[0])\n          dirtyRdr = true\n        end\n        im.PopItemWidth()\n        if not forceDetail[0] then\n          im.EndDisabled()\n        end\n\n        if im.Button(\"Export to Collada\") then\n          editor_fileDialog.saveFile(\n            function(data)\n              shapePrev:exportToCollada(data.filepath)"
+        }
+      ]
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\materialEditor.lua",
+      "bytes": 146963,
+      "sha256": "694253b25d660ca81abedfe2d25fcf8a7e657b9848366934dc0c81101ae329fc",
+      "excerpts": [
+        {
+          "first_line": 1419,
+          "last_line": 1424,
+          "text": "  getOrSetMaterialFieldIntoTable(get, \"specularPower\", layerIndex, data)\n  getOrSetMaterialFieldIntoTable(get, \"baseColorMap\", layerIndex, data)\n  getOrSetMaterialFieldIntoTable(get, \"baseColorFactor\", layerIndex, data)\n  getOrSetMaterialFieldIntoTable(get, \"opacityFactor\", layerIndex, data)\n  getOrSetMaterialFieldIntoTable(get, \"metallicMap\", layerIndex, data)\n  getOrSetMaterialFieldIntoTable(get, \"metallicFactor\", layerIndex, data)"
+        },
+        {
+          "first_line": 2518,
+          "last_line": 2525,
+          "text": "  local translucent = currentMaterial:getField(\"translucent\", 0)\n  local translucentBlendOp = currentMaterial:getField(\"translucentBlendOp\", 0)\n\n  local index = -1\n  if translucent == \"0\" or translucentBlendOp == \"None\" then\n    index = 0\n  else\n    for k, v in pairs(items) do"
+        }
+      ]
+    }
+  ],
+  "engine_created_cache": [
+    {
+      "path": "C:\\Users\\WypSteur\\BeamNG_P22R\\carg01\\current\\temp\\levels\\japan_p22_canonical\\art\\canonical\\mesh\\2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.cdae",
+      "bytes": 34062,
+      "sha256": "a604bd4625f0772b4158e7028c3b9cd9d0e6d636d6b3fd7dd38431cd58dab48e"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\BeamNG_P22R\\carg01\\current\\temp\\levels\\japan_p22_canonical\\art\\canonical\\mesh\\2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.dae.imposter.dds",
+      "bytes": 43840,
+      "sha256": "806d10bfb9760a24e867771beb9bbcd0bd3696f7d941871ff23f4f033e2d8932",
+      "size": [
+        256,
+        128
+      ],
+      "mode": "RGBA",
+      "rgba_extrema": [
+        [
+          0,
+          228
+        ],
+        [
+          0,
+          231
+        ],
+        [
+          0,
+          228
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\BeamNG_P22R\\carg01\\current\\temp\\levels\\japan_p22_canonical\\art\\canonical\\mesh\\2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.dae.imposter_normals.dds",
+      "bytes": 43840,
+      "sha256": "15a395cc94bd99349dce860d7867129de0ffe3133aad863ad91ecfe75e8fd6fd",
+      "size": [
+        256,
+        128
+      ],
+      "mode": "RGBA",
+      "rgba_extrema": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\BeamNG_P22R\\carg01\\current\\temp\\levels\\japan_p22_canonical\\art\\canonical\\mesh\\7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.cdae",
+      "bytes": 34062,
+      "sha256": "71fa89b8c664597b92cfd114609b4fdfe73fd9d14d6f44041385232e3db499df"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\BeamNG_P22R\\carg01\\current\\temp\\levels\\japan_p22_canonical\\art\\canonical\\mesh\\7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.dae.imposter.dds",
+      "bytes": 43840,
+      "sha256": "806d10bfb9760a24e867771beb9bbcd0bd3696f7d941871ff23f4f033e2d8932",
+      "size": [
+        256,
+        128
+      ],
+      "mode": "RGBA",
+      "rgba_extrema": [
+        [
+          0,
+          228
+        ],
+        [
+          0,
+          231
+        ],
+        [
+          0,
+          228
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\BeamNG_P22R\\carg01\\current\\temp\\levels\\japan_p22_canonical\\art\\canonical\\mesh\\7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.dae.imposter_normals.dds",
+      "bytes": 43840,
+      "sha256": "15a395cc94bd99349dce860d7867129de0ffe3133aad863ad91ecfe75e8fd6fd",
+      "size": [
+        256,
+        128
+      ],
+      "mode": "RGBA",
+      "rgba_extrema": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\BeamNG_P22R\\carg01\\current\\temp\\levels\\japan_p22_canonical\\art\\diagnostic_source_control\\akina_UNMODIFIED_SOURCE.cdae",
+      "bytes": 33999,
+      "sha256": "bd046b7b7145e0819490ac531e9b90aa41f5b6d783755a9eec9e7d917076f7a3"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\BeamNG_P22R\\carg01\\current\\temp\\levels\\japan_p22_canonical\\art\\diagnostic_source_control\\akina_UNMODIFIED_SOURCE.dae.imposter.dds",
+      "bytes": 43840,
+      "sha256": "806d10bfb9760a24e867771beb9bbcd0bd3696f7d941871ff23f4f033e2d8932",
+      "size": [
+        256,
+        128
+      ],
+      "mode": "RGBA",
+      "rgba_extrema": [
+        [
+          0,
+          228
+        ],
+        [
+          0,
+          231
+        ],
+        [
+          0,
+          228
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\BeamNG_P22R\\carg01\\current\\temp\\levels\\japan_p22_canonical\\art\\diagnostic_source_control\\akina_UNMODIFIED_SOURCE.dae.imposter_normals.dds",
+      "bytes": 43840,
+      "sha256": "15a395cc94bd99349dce860d7867129de0ffe3133aad863ad91ecfe75e8fd6fd",
+      "size": [
+        256,
+        128
+      ],
+      "mode": "RGBA",
+      "rgba_extrema": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    }
+  ],
+  "DDS_payloads": [
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p22r\\release01\\levels\\japan_p22_canonical\\art\\canonical\\texture\\0f6823be61cbb71fb2527f270c3470bc25b1d823db841de2d0cf04974429b8f4.normal.dds",
+      "bytes": 5592580,
+      "sha256": "fda1e52cc003c7dd3882c79e279472327bf6f255a549e1c037b216b7ca8f129e",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGB",
+      "rgba_extrema": [
+        [
+          12,
+          239
+        ],
+        [
+          12,
+          241
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          255,
+          255
+        ]
+      ]
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p22r\\release01\\levels\\japan_p22_canonical\\art\\canonical\\texture\\5f84377a37c6307870dfe475c9d16dec54e093f1891048b2132f97c6a593dd74.data.dds",
+      "bytes": 2796364,
+      "sha256": "de64bbd2e537cda1fdcb2f3a7e75fd9970129507442077007646b9fa6d87ad07",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "L",
+      "rgba_extrema": [
+        [
+          255,
+          255
+        ],
+        [
+          255,
+          255
+        ],
+        [
+          255,
+          255
+        ],
+        [
+          255,
+          255
+        ]
+      ]
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p22r\\release01\\levels\\japan_p22_canonical\\art\\canonical\\texture\\c09bbe5f55eab91c557c23bf4d29dc5f95eda088c1e05b070b3c7f61812ec21f.data.dds",
+      "bytes": 2796364,
+      "sha256": "832457ed355cf1ec479f00084b737bc703449d3429386b1263f1548001c18d4c",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "L",
+      "rgba_extrema": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          255,
+          255
+        ]
+      ]
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p22r\\release01\\levels\\japan_p22_canonical\\art\\canonical\\texture\\d98f66e16322cf1f3b72358c16cabb7d70dd626ce82d76faa2bfb5e82939850b.color.dds",
+      "bytes": 5592580,
+      "sha256": "2aa7ab97616bfe80af908342906f6c076f75b9019fe9dd4670895d3f7e3df4c3",
+      "size": [
+        2048,
+        2048
+      ],
+      "mode": "RGBA",
+      "rgba_extrema": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          254,
+          255
+        ]
+      ]
+    }
+  ]
+}

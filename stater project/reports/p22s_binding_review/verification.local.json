@@ -1,0 +1,110 @@
+{
+  "active_native_detail": "Unknown",
+  "camera_distance_consistent": true,
+  "checks": {
+    "68_camera_samples_consistent": true,
+    "all11_texture_occurrences_resolve_opacity_absence_retained": true,
+    "all_error_records_classified": true,
+    "approved_scope": true,
+    "bootstrap_log_preserved": true,
+    "both_starts_consumed_disabled": true,
+    "camera_match_screenshot_2026-11-08_19-25-26.png": true,
+    "camera_match_screenshot_2026-11-08_19-25-40.png": true,
+    "camera_match_screenshot_2026-11-08_19-25-50.png": true,
+    "camera_match_screenshot_2026-11-08_19-26-06.png": true,
+    "camera_match_screenshot_2026-11-08_19-26-12.png": true,
+    "complete_observations": true,
+    "consumer_nsjt_SOURCE_CONTROL_akina_original_flags": true,
+    "consumer_nsjt_SOURCE_CONTROL_akina_visibility_diagnostic": true,
+    "consumer_nsjt_akagi_original_flags": true,
+    "consumer_nsjt_akagi_visibility_diagnostic": true,
+    "consumer_nsjt_akina_original_flags": true,
+    "consumer_nsjt_akina_visibility_diagnostic": true,
+    "definition_MI_Comn_car_A_00": true,
+    "definition_NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab": true,
+    "definition_NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9": true,
+    "deterministic_build_and_registry": true,
+    "exact_native_context": true,
+    "exit0_clean_collection": true,
+    "five_hash_verified_captures": true,
+    "integrity_closure_pass": true,
+    "no_game_running": true,
+    "no_native_shape_or_material_fallback_error": true,
+    "one_pinned_package_only": true,
+    "only_allowed_identical_byte_timestamp": true,
+    "only_canonical_mod_active": true,
+    "protected35_contents_registry_match": true,
+    "raw_log_frozen_and_current": true,
+    "retained1758_engine21_match": true,
+    "single_level_loaded_ended": true,
+    "source13_unchanged": true,
+    "suppression_context": true,
+    "toolchain104_match": true,
+    "version_renderer_isolation": true
+  },
+  "classified_error_counts": {
+    "known_selector_preview": 7,
+    "late_shutdown_d3d12ma": 8
+  },
+  "errors": [],
+  "exit": {
+    "EndUtc": "2026-11-08T18:26:19.7527154Z",
+    "ExitCode": 0,
+    "Pid": 1916
+  },
+  "launch": {
+    "Args": [
+      "-userpath",
+      "C:\\Users\\WypSteur\\BeamNG_P22S\\binding01",
+      "-nosteam",
+      "-notelemetry",
+      "-nosubmitcrashreport",
+      "-nocmdlistener"
+    ],
+    "Executable": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+    "Phase": "Binding",
+    "StartUtc": "2026-11-08T18:24:33.6893155Z",
+    "WorkingDirectory": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64"
+  },
+  "log_bytes": 369822,
+  "log_sha256": "7067cda95fe6c73c9ceac73f02fb3c448de1195bb1bc1f6ee824e57208f9e617",
+  "no_further_start_authorized": true,
+  "no_launch_staging_or_profile_write_by_coordinator": true,
+  "protected_mtime_changes": [
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini"
+  ],
+  "record_counts": {
+    "P22S_BINDING_CONSUMER": 6,
+    "P22S_BINDING_DEFINITION": 3,
+    "P22S_VIEW": 68
+  },
+  "renderEnabled_getter_limitation": "All6 query false despite6 visible objects. Not a verified draw-state measure; do not infer visibility from this field.",
+  "severity_errors": [
+    " 26.25063|E|cef_local| request_fail | reason=NOT_FOUND url=levels/japan_p22_canonical/_preview.png",
+    " 26.25070|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/japan_p22_canonical/_preview.png | response: 404 - Not Found",
+    " 26.42443|E|cef_local| request_fail | reason=NOT_FOUND url=levels/japan_p22_canonical/_preview.png",
+    " 26.42450|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/japan_p22_canonical/_preview.png | response: 404 - Not Found",
+    " 26.43026|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image",
+    " 27.46389|E|cef_local| request_fail | reason=NOT_FOUND url=levels/japan_p22_canonical/_preview.png",
+    " 27.46396|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/japan_p22_canonical/_preview.png | response: 404 - Not Found",
+    "105.81840|E|d3d12ma| UNFREED ALLOCATION; Offset: 22220800; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "105.81842|E|d3d12ma| UNFREED ALLOCATION; Offset: 22200320; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "105.81843|E|d3d12ma| UNFREED ALLOCATION; Offset: 22151168; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "105.81845|E|d3d12ma| UNFREED ALLOCATION; Offset: 22130688; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "105.81846|E|d3d12ma| UNFREED ALLOCATION; Offset: 22110208; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "105.81846|E|d3d12ma| UNFREED ALLOCATION; Offset: 22089728; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "105.81847|E|d3d12ma| UNFREED ALLOCATION; Offset: 22069248; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "105.81847|E|d3d12ma| UNFREED ALLOCATION; Offset: 22020096; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty"
+  ],
+  "source_equivalent_visual_acceptance": "Unknown; diagnostic tints are not source-equivalent",
+  "status": "Verified runtime integrity/provenance; rendered verdict requires visual review",
+  "warnings": [
+    "  0.82209|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent",
+    " 26.16343|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.",
+    " 27.38033|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.",
+    " 30.82549|W|GELua.core_licensePlateDesign.licensePlateDesign| could not find vehicles/common/licenseplates/japan_p22_canonical/licensePlate-default.sktemplate.json",
+    " 31.76734|W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive",
+    " 34.39912|W|transientPool| 'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope",
+    " 34.39914|W|transientPool| 'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope"
+  ]
+}

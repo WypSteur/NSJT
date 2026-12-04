@@ -1,0 +1,35 @@
+{
+  "status": "Observed independent read-only DDS analysis",
+  "field": "Akina opacityMap",
+  "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/comn/texture/t_car_a_00_d_o.data.dds",
+  "sha256": "de64bbd2e537cda1fdcb2f3a7e75fd9970129507442077007646b9fa6d87ad07",
+  "DX10_header": [
+    80,
+    3,
+    0,
+    1,
+    0
+  ],
+  "Pillow_top_mip_mode": "L",
+  "Pillow_top_mip_size": [
+    2048,
+    2048
+  ],
+  "Pillow_top_mip_extrema": [
+    255,
+    255
+  ],
+  "Pillow_top_mip_unique_values": [
+    [
+      4194304,
+      255
+    ]
+  ],
+  "compressed_payload_bytes": 2796216,
+  "block_count": 349527,
+  "block_remainder": 0,
+  "unique_8byte_blocks": [
+    "ff00000000000000"
+  ],
+  "binding_implication": "Top mip all255: sourceequivalent opacity distinction is not a visual materialidentity discriminator. Entire payload has only FF00000000000000 BC4 blocks; all mips uniformly encode endpoint0=255,index0."
+}

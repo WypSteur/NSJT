@@ -1,0 +1,47 @@
+{
+  "status": "Independent static candidate review; actual six rendered circles still unidentified",
+  "checks": {
+    "akina_four_source_instances_not_invented_three": true,
+    "akina_distant_scene_flags_and_source_names_exact": true,
+    "akina_source_controller_map_swap_exact_quoted_lines": true,
+    "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_myogi_distantview_00_1f84bfeb_543357cd.dae_source_Z_up_metre": true,
+    "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_myogi_distantview_00_1f84bfeb_543357cd.dae_authored_positions_cylindrical_shell": true,
+    "akagi_four_source_instances_not_invented_three": true,
+    "akagi_distant_scene_flags_and_source_names_exact": true,
+    "akagi_source_controller_map_swap_exact_quoted_lines": true,
+    "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_myogi_distantview_00_1f84bfeb_261d883a.dae_source_Z_up_metre": true,
+    "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_myogi_distantview_00_1f84bfeb_261d883a.dae_authored_positions_cylindrical_shell": true,
+    "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_myogi_distantview_00_1f84bfeb_7951951b.dae_source_Z_up_metre": true,
+    "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_myogi_distantview_00_1f84bfeb_7951951b.dae_authored_positions_cylindrical_shell": true,
+    "report_causation_remains_Unknown": true
+  },
+  "passed": 13,
+  "total": 13,
+  "failures": [],
+  "source_radial_positions": [
+    {
+      "source": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_myogi_distantview_00_1f84bfeb_543357cd.dae",
+      "source_position_count": 210,
+      "source_min_radius": 3997.417749660134,
+      "source_max_radius": 3997.727537248755
+    },
+    {
+      "source": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_myogi_distantview_00_1f84bfeb_261d883a.dae",
+      "source_position_count": 210,
+      "source_min_radius": 3997.417749660134,
+      "source_max_radius": 3997.727537248755
+    },
+    {
+      "source": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_myogi_distantview_00_1f84bfeb_7951951b.dae",
+      "source_position_count": 210,
+      "source_min_radius": 3997.417749660134,
+      "source_max_radius": 3997.727537248755
+    }
+  ],
+  "limits": [
+    "Raw original POSITION accessors independently establish cylindrical geometry candidates; they do not establish native rendering visibility.",
+    "Four source distant-view instances per stage do not prove three rendered circles.",
+    "Source map-view controller swap exists behind conditions; its execution in original sessions is unverified.",
+    "No source/controller/scene or runtime changes performed."
+  ]
+}

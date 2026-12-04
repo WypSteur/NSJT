@@ -1,0 +1,21 @@
+{
+  "status": "Verified static generated geometry clearance",
+  "native_contact": "Unknown",
+  "tests": {
+    "command": "python -m unittest discover -s tests -p test_p30_clearance.py -v",
+    "passed": 18
+  },
+  "counts": {
+    "source_scene_records": 2448,
+    "source_forest_placements": 69337,
+    "closed_piers": 78,
+    "closed_girder_cells": 4828,
+    "full_footprint_foundation_overrides": 28
+  },
+  "evidence_policy": "Raw reports retain Blocked for exact/bounded source junction contacts. Acceptance is separate explicit source-qualified geometric policy. Earlier deck_surface_qualified.json is superseded by v2, retained unchanged.",
+  "reproduce": "python tools/p30_clearance.py --candidate reports/p30_planning02/conn_5e0e1e56d7608c906504.json --output reports/p30_clearance_repeat01 --complete",
+  "code_sha256": {
+    "tools/p30_clearance.py": "f0e2e435396c3eeb6e6ec7f91e5352770de6167f1f820f3d9b78fa9c6c07fe99",
+    "tests/test_p30_clearance.py": "1314b6da4d8f84aa014f9efd35b94fa3400dc94ffd6ca13764e60bcdd24a00e6"
+  }
+}

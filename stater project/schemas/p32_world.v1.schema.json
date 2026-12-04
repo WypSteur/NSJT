@@ -1,0 +1,164 @@
+{
+  "$id": "urn:nsjt:p32:world-config:1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "accepted_package_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "authored_level": {
+      "const": "not_so_japan_toge"
+    },
+    "compression_candidates": {
+      "type": "string"
+    },
+    "design": {
+      "type": "object"
+    },
+    "forest_example_type": {
+      "type": "string"
+    },
+    "geographic_frame": {
+      "additionalProperties": false,
+      "properties": {
+        "epsg": {
+          "const": 6677
+        },
+        "origin_lonlat": {
+          "items": {
+            "type": "number"
+          },
+          "maxItems": 2,
+          "minItems": 2,
+          "type": "array"
+        },
+        "vertical_stage_translation": {
+          "const": false
+        },
+        "world_axes": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3,
+          "minItems": 3,
+          "type": "array"
+        }
+      },
+      "required": [
+        "epsg",
+        "origin_lonlat",
+        "world_axes",
+        "vertical_stage_translation"
+      ],
+      "type": "object"
+    },
+    "geographic_stage_proposals": {
+      "type": "string"
+    },
+    "partial_route": {
+      "type": "string"
+    },
+    "road_profile": {
+      "type": "object"
+    },
+    "route_bundle": {
+      "type": "string"
+    },
+    "runtime_ready": {
+      "const": false
+    },
+    "scenery_species_claim": {
+      "type": "string"
+    },
+    "schema": {
+      "const": "nsjt-p32-world-config-1"
+    },
+    "seed": {
+      "type": "integer"
+    },
+    "source_policy": {
+      "additionalProperties": false,
+      "properties": {
+        "TerrainBlock_yaw": {
+          "type": "string"
+        },
+        "original_Z": {
+          "const": "immutable"
+        },
+        "scale": {
+          "const": 1
+        },
+        "translation_axes": {
+          "const": [
+            "X",
+            "Y"
+          ]
+        },
+        "yaw_only": {
+          "const": true
+        }
+      },
+      "required": [
+        "scale",
+        "yaw_only",
+        "translation_axes",
+        "original_Z",
+        "TerrainBlock_yaw"
+      ],
+      "type": "object"
+    },
+    "stages": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "accepted_translation_xy_m": {
+            "items": {
+              "type": "number"
+            },
+            "maxItems": 2,
+            "minItems": 2,
+            "type": "array"
+          },
+          "accepted_yaw_degrees": {
+            "type": "number"
+          },
+          "archive": {
+            "pattern": "^gameproject_[a-z0-9_]+\\.zip$",
+            "type": "string"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "archive",
+          "accepted_yaw_degrees",
+          "accepted_translation_xy_m"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema",
+    "seed",
+    "authored_level",
+    "accepted_package_sha256",
+    "geographic_frame",
+    "source_policy",
+    "stages",
+    "geographic_stage_proposals",
+    "route_bundle",
+    "partial_route",
+    "compression_candidates",
+    "forest_example_type",
+    "runtime_ready"
+  ],
+  "title": "P3.2 private geographic component configuration",
+  "type": "object"
+}

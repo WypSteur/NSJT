@@ -1,0 +1,46 @@
+{
+  "source_transcript": "C:\\Users\\WypSteur\\.codex\\sessions\\2026\\11\\05\\rollout-2026-11-05T21-19-15-01a1ad5d-9d31-7753-9044-8de83120acc7.jsonl",
+  "launches": [
+    {
+      "transcript_line": 1034,
+      "timestamp_utc": "2026-11-05T21:52:37.595Z",
+      "calling_shell": "C:\\Users\\WypSteur\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe",
+      "calling_cwd": "file:///C:/Users/WypSteur/Desktop/Not%20so%20Japan%20Toge/beamng-japan-codex-starter",
+      "launch_statement_lines": [
+        "$testRoot = 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG_P2\\akina'; New-Item -ItemType Directory -Path $testRoot | Out-Null; $launchArgs = @('-userpath',$testRoot,'-windowed','-gfx','dx11','-notelemetry','-nosubmitcrashreport','-nocmdlistener','-nosteam'); $launched = Start-Process -FilePath 'D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe' -ArgumentList $launchArgs -WindowStyle Normal -PassThru; [pscustomobject]@{pid=$launched.Id;isolation=$testRoot;stage='akina-bootstrap'} | ConvertTo-Json | Set-Content -LiteralPath 'reports/p2/runtime/akina_bootstrap_process.local.json'; Write-Output ('Approved bootstrap started; PID '+$launched.Id)"
+      ],
+      "environment_overrides_in_launch": false,
+      "credential_or_runas_in_launch": false,
+      "shell_exit_code": 0,
+      "note": "Shell exit code is not game exit code"
+    },
+    {
+      "transcript_line": 1223,
+      "timestamp_utc": "2026-11-05T22:04:13.086Z",
+      "calling_shell": "C:\\Users\\WypSteur\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe",
+      "calling_cwd": "file:///C:/Users/WypSteur/Desktop/Not%20so%20Japan%20Toge/beamng-japan-codex-starter",
+      "launch_statement_lines": [
+        "$retryArgList = @('-userpath', ('\"' + $retryStage.isolation_root + '\"'), '-notelemetry', '-nosubmitcrashreport', '-nocmdlistener', '-nosteam')",
+        "$retryProcess = Start-Process -FilePath $retryStage.bootstrap_argv[0] -ArgumentList $retryArgList -WorkingDirectory 'D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive' -WindowStyle Normal -PassThru"
+      ],
+      "environment_overrides_in_launch": false,
+      "credential_or_runas_in_launch": false,
+      "shell_exit_code": 0,
+      "note": "Shell exit code is not game exit code"
+    },
+    {
+      "transcript_line": 1257,
+      "timestamp_utc": "2026-11-05T22:04:57.770Z",
+      "calling_shell": "C:\\Users\\WypSteur\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell\\pwsh.exe",
+      "calling_cwd": "file:///C:/Users/WypSteur/Desktop/Not%20so%20Japan%20Toge/beamng-japan-codex-starter",
+      "launch_statement_lines": [
+        "$retryArgList = @('-userpath', ('\"' + $retryStage.isolation_root + '\"'), '-notelemetry', '-nosubmitcrashreport', '-nocmdlistener', '-nosteam')",
+        "$retryAttached = Start-Process -FilePath $retryStage.bootstrap_argv[0] -ArgumentList $retryArgList -WorkingDirectory 'D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive' -WindowStyle Normal -PassThru"
+      ],
+      "environment_overrides_in_launch": false,
+      "credential_or_runas_in_launch": false,
+      "shell_exit_code": 0,
+      "note": "Shell exit code is not game exit code"
+    }
+  ]
+}

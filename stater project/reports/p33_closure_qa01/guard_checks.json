@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-25",
+  "generator_sha256": "254a24f363d17dbb166d881fea8c91a6934cbecbf2bfa7502b11b20d64ddc964",
+  "guard_cases": [
+    {
+      "case": "stale_geometry",
+      "result": "Rejected before output",
+      "message": "Landscape geometry differs from accepted source review"
+    },
+    {
+      "case": "stale_plan",
+      "result": "Rejected before output",
+      "message": "Landscape plan differs from accepted source review"
+    },
+    {
+      "case": "stale_profile",
+      "result": "Rejected before output",
+      "message": "Landscape profile differs from accepted source review"
+    },
+    {
+      "case": "stale_qualified_evidence",
+      "result": "Rejected before output",
+      "message": "Landscape qualified source evidence changed"
+    },
+    {
+      "case": "different_qualified_geometry",
+      "result": "Rejected before output",
+      "message": "Landscape source evidence has different geometry or placements"
+    },
+    {
+      "case": "stale_placements",
+      "result": "Rejected before output",
+      "message": "Landscape source evidence has different geometry or placements"
+    },
+    {
+      "case": "review_unqualified",
+      "result": "Rejected before output",
+      "message": "Generated landscape source protection is not qualified"
+    },
+    {
+      "case": "evidence_unqualified",
+      "result": "Rejected before output",
+      "message": "Generated landscape source protection is not qualified"
+    },
+    {
+      "case": "excess_boundary_distance",
+      "result": "Rejected before output",
+      "message": "Generated landscape source protection is not qualified"
+    },
+    {
+      "case": "shifted_origin",
+      "result": "Rejected before output",
+      "message": "Landscape DAE origin differs from the verified mesh origin"
+    }
+  ],
+  "all_ten_cases_rejected_before_output": true,
+  "protected_trees_unchanged": true,
+  "method": "In-memory mocked SHA/read perturbations; actual source artifacts not modified",
+  "temporary_parent": "D:\\NotSoJapanToge_Geodata\\p33\\p33_guard_qa_l3_z5iee",
+  "native": "Unknown"
+}

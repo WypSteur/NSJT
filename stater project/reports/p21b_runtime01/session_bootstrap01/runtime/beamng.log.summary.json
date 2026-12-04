@@ -1,0 +1,46 @@
+{
+  "line_count": 436,
+  "severity_counts": {
+    "D": 330,
+    "I": 101,
+    "W": 2,
+    "unparsed": 3
+  },
+  "issue_counts": {
+    "D|engine::ShaderGen::initShaderGen| Failed to remove file /temp/shaders/procedural/autogenConditioners.h": 1,
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments.": 1,
+    "W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent": 1
+  },
+  "context_events": [
+    "  0.00049|D|logging| -- Log started - v 0.40.5.0 - x64 - build 302427 - 2026-11-07 22:22:00 +0100 -----",
+    "  0.00050|D|logging| -- buildbot 302427 on GitLab",
+    "  0.00050|D|logging| -- Log Format: Time since startup | Message level: D(ebug), I(nfo), W(arning), E(rror), A(lways) | Message",
+    "  0.00154|D|bng::Version::saveStoredVersion| Saving version '0.40.5.0' to ini file 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini'",
+    "  0.08660|I|engine| Virtual Filesystem: user path: C:\\Users\\WypSteur\\BeamNG_P21B\\conflict01\\current\\ (Command line argument (-userpath))",
+    "  0.56509|D|platform| Microsoft Windows 11 23H2 Pro (v10.0) (build 22631), 64-bit",
+    "  0.57149|D|fmod| FMOD API version: 2.03.14",
+    "  0.60174|I|HTTP| curl version: 8.22.0-DEV, SSL: LibreSSL/4.3.1 (Schannel)",
+    "  0.83299|D|GELua.core_versionUpdate.| Current version: '\"0.40.5.0.302427\"' ('\"0.40\"'), last version: '' (''), newInstall: 'true'",
+    "  0.83300|D|GELua.core_versionUpdate.| Folder cleanup skipped",
+    "  0.85627|D|GELua.core_modmanager.getModsDisabledAfterUpdate| Checking if mods should be disabled after update. updatedFromVersion: ''",
+    "  0.85628|D|GELua.core_modmanager.getModsDisabledAfterUpdate| No need to disable mods: no version update detected",
+    "  1.10790|I|d3d12| runtime D3D12SDKVersion 619 (requested 619) from D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\D3D12\\D3D12Core.dll",
+    "  1.16481|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'autoMipMapLevel' to 1.",
+    "  1.16518|I|d3d12| Driver version: 32.0.15.9636",
+    "  2.00555|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false",
+    "  2.01872|I|imgui| Copied imgui.ini to user folder",
+    "  2.95655|D|input| Successfully set device 'mouse0' cooperative level scope=background, access=non-exclusive",
+    "  2.95784|D|input| Successfully acquired device 'mouse0' with requested cooperative level scope=background, access=non-exclusive",
+    "  2.95788|D|input| Successfully set device 'keyboard0' cooperative level scope=background, access=non-exclusive",
+    "  2.95794|D|input| Successfully acquired device 'keyboard0' with requested cooperative level scope=background, access=non-exclusive",
+    "  2.95798|D|input| Successfully set device 'joystick0' cooperative level scope=background, access=exclusive",
+    "  2.95805|D|input| Successfully acquired device 'joystick0' with requested cooperative level scope=background, access=exclusive",
+    "  4.41659|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false",
+    "  4.91245|D|GELua.core_versionUpdate.| Saving lastVersion to disk: \"0.40.5.0.302427\"",
+    " 32.05293|I|PlayerActionLog|  -     4.925s (    1x) change setting lastVersion"
+  ],
+  "limitations": [
+    "Warnings and keyword matches are leads, not pass/fail decisions",
+    "No physical or visual acceptance derived from a clean log"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "status": "Verified by independent static test only",
+  "runtime": "Unknown; no staging or launch",
+  "build": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p22_canonical\\prototype02",
+  "package_sha256": "7e3f996d550e11464442b6435253f247f9cdf61068ea0eb55ae15222bed02964",
+  "repeat_package_sha256": "7e3f996d550e11464442b6435253f247f9cdf61068ea0eb55ae15222bed02964",
+  "runtime_files": 16,
+  "scene_objects": 12,
+  "materials": 3,
+  "meshes": 2,
+  "unique_source_DDS_payloads": 4,
+  "source_texture_bytes": 16777888,
+  "source_stage_ZIP_runtime_dependencies": 0,
+  "source_preservation": [
+    {
+      "pilot": "akina",
+      "archive_hash_verified": true,
+      "source_shape": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_comn_carg_00_47539089_31c6f84c.dae",
+      "material": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab",
+      "identity_changes_per_mesh": 7,
+      "textures": [
+        {
+          "field": "baseColorMap",
+          "source": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/comn/texture/t_car_a_00_d_d.color.dds",
+          "target": "levels/japan_p22_canonical/art/canonical/texture/d98f66e16322cf1f3b72358c16cabb7d70dd626ce82d76faa2bfb5e82939850b.color.dds",
+          "sha256": "2aa7ab97616bfe80af908342906f6c076f75b9019fe9dd4670895d3f7e3df4c3"
+        },
+        {
+          "field": "normalMap",
+          "source": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/comn/texture/t_car_a_00_n_n.normal.dds",
+          "target": "levels/japan_p22_canonical/art/canonical/texture/0f6823be61cbb71fb2527f270c3470bc25b1d823db841de2d0cf04974429b8f4.normal.dds",
+          "sha256": "fda1e52cc003c7dd3882c79e279472327bf6f255a549e1c037b216b7ca8f129e"
+        },
+        {
+          "field": "opacityMap",
+          "source": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/comn/texture/t_car_a_00_d_o.data.dds",
+          "target": "levels/japan_p22_canonical/art/canonical/texture/5f84377a37c6307870dfe475c9d16dec54e093f1891048b2132f97c6a593dd74.data.dds",
+          "sha256": "de64bbd2e537cda1fdcb2f3a7e75fd9970129507442077007646b9fa6d87ad07"
+        },
+        {
+          "field": "roughnessMap",
+          "source": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/comn/texture/t_car_a_00_c_r.data.dds",
+          "target": "levels/japan_p22_canonical/art/canonical/texture/c09bbe5f55eab91c557c23bf4d29dc5f95eda088c1e05b070b3c7f61812ec21f.data.dds",
+          "sha256": "832457ed355cf1ec479f00084b737bc703449d3429386b1263f1548001c18d4c"
+        }
+      ],
+      "all_other_XML_attributes_text_arrays_topology_transforms_LOD_and_bindings": "exactly preserved",
+      "source_equivalent_material_fields": "exact after reversing approved references"
+    },
+    {
+      "pilot": "akagi",
+      "archive_hash_verified": true,
+      "source_shape": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_comn_carg_00_47539089_31c6f84c.dae",
+      "material": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9",
+      "identity_changes_per_mesh": 7,
+      "textures": [
+        {
+          "field": "baseColorMap",
+          "source": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/comn/texture/t_car_a_00_d_d.color.dds",
+          "target": "levels/japan_p22_canonical/art/canonical/texture/d98f66e16322cf1f3b72358c16cabb7d70dd626ce82d76faa2bfb5e82939850b.color.dds",
+          "sha256": "2aa7ab97616bfe80af908342906f6c076f75b9019fe9dd4670895d3f7e3df4c3"
+        },
+        {
+          "field": "normalMap",
+          "source": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/comn/texture/t_car_a_00_n_n.normal.dds",
+          "target": "levels/japan_p22_canonical/art/canonical/texture/0f6823be61cbb71fb2527f270c3470bc25b1d823db841de2d0cf04974429b8f4.normal.dds",
+          "sha256": "fda1e52cc003c7dd3882c79e279472327bf6f255a549e1c037b216b7ca8f129e"
+        },
+        {
+          "field": "roughnessMap",
+          "source": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/comn/texture/t_car_a_00_c_r.data.dds",
+          "target": "levels/japan_p22_canonical/art/canonical/texture/c09bbe5f55eab91c557c23bf4d29dc5f95eda088c1e05b070b3c7f61812ec21f.data.dds",
+          "sha256": "832457ed355cf1ec479f00084b737bc703449d3429386b1263f1548001c18d4c"
+        }
+      ],
+      "all_other_XML_attributes_text_arrays_topology_transforms_LOD_and_bindings": "exactly preserved",
+      "source_equivalent_material_fields": "exact after reversing approved references"
+    }
+  ],
+  "base_game_scope": "Declared installed dependencies reviewed separately in basegame_closure.local.json; native registry/shader/default behavior Unknown"
+}

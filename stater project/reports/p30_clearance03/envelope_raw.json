@@ -1,0 +1,75 @@
+{
+  "schema": "nsjt-clearance-1",
+  "status": "Blocked",
+  "method": "Closed triangle/tetrahedron SAT; exceptions only for nominated source triangles touching the exact shared deck edge",
+  "segments": 2436,
+  "broadphase_candidates": 13,
+  "refined_intersections": [
+    {
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:792",
+      "kind": "source_scenery",
+      "segment": 0,
+      "triangle_indices": [
+        54,
+        55,
+        56,
+        78,
+        79,
+        80,
+        209
+      ],
+      "triangle_count": 7
+    },
+    {
+      "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:856",
+      "kind": "source_collision",
+      "segment": 2435,
+      "triangle_indices": [
+        96,
+        97,
+        145,
+        146
+      ],
+      "triangle_count": 4
+    },
+    {
+      "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:1144",
+      "kind": "source_collision",
+      "segment": 2435,
+      "triangle_indices": [
+        99,
+        109,
+        110,
+        113,
+        114,
+        117,
+        118,
+        121
+      ],
+      "triangle_count": 8
+    }
+  ],
+  "unresolved": [],
+  "design_clearances": {
+    "depth_m": 0.35,
+    "vehicle_height_m": 4.5,
+    "lateral_margin_m": 0.0,
+    "numerical_tolerance_m": 1e-07
+  },
+  "limitations": [
+    "Piecewise-linear sampled envelope; caller must bound backend interpolation between samples",
+    "Source triangles across all authored details are conservative scenery protection, not native collision selection",
+    "Static evidence does not establish tire forces, surface friction or native contacts"
+  ],
+  "cross_section_strips": 7,
+  "lateral_margin_m": {
+    "minimum": 0.0,
+    "maximum": 0.5
+  },
+  "candidate_id": "conn_5e0e1e56d7608c906504",
+  "candidate_fingerprint": "67a65339203547ba35227de9f08aebb1697b22647311a5c13573f7e0027ec8cf",
+  "input_profile_fingerprint": "85d525113473a6b47256261179c25942f198601d4c834ed31b36b3a0ab2679e5",
+  "qualified_profile_fingerprint": "0d3b19d25ff4fb23fc18f07eab2e1961fa15cc6557cb5099cee4da62b66ad15a",
+  "profile_fingerprint": "0d3b19d25ff4fb23fc18f07eab2e1961fa15cc6557cb5099cee4da62b66ad15a",
+  "geometry_fingerprint": "747c0624ddac03bb4c7e570953e45ac8fb582c7f6f4d7ab572790025fa5f8dea"
+}

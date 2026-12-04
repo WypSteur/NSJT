@@ -1,0 +1,30 @@
+{
+  "schema": "nsjt-p33-rural-search-1",
+  "level": "not_so_japan_toge",
+  "reference_routes": "reports/p32_routes01/final02/real_routes.json",
+  "placement_hypotheses": "reports/p32_stages01/road_matching.local.json",
+  "source_ports": "reports/p30_ports01/catalog.json",
+  "source_port": "nsjt.port.akina.end.v1",
+  "destination_port": "nsjt.port.akagi.end.v1",
+  "target_length_bands_m": [5000, 6000, 7500, 10000],
+  "seeds": [3301, 3302],
+  "geographic_yaw_deviation_degrees": 0,
+  "yaw_policy": "No independently justified nonzero uncertainty interval; retain proposed best-fit geographic headings, never optimize arbitrary yaw",
+  "coordinate_gauge": "Akina proposed geographic XY and original Z offset0; common world shifts are not optimization improvements",
+  "valley_drop_choices_m": [60, 100, 160, 220],
+  "destination_climb_choices_m": [80, 140, 220],
+  "profile": {
+    "width_m": 6,
+    "generated_crown_fraction": 0.02,
+    "max_crossfall": 0.04,
+    "max_bank_rate_radians_per_m": 0.002,
+    "sample_spacing_m": 2,
+    "deck_depth_m": 0.35,
+    "transition_length_m": 80,
+    "cross_section_transition_m": 20,
+    "max_seam_normal_discontinuity_degrees": 3
+  },
+  "contexts_from": "configs/p32_gameplay_relief.json",
+  "design_constraint_status": "Explicit engineering screening, not road law, safe-speed or native tire-contact proof",
+  "runtime_ready": false
+}

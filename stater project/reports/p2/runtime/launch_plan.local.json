@@ -1,0 +1,527 @@
+{
+  "schema_version": "p2-runtime-plan-1",
+  "status": "Proposed",
+  "authorization_received": true,
+  "version": "0.40.4.0.296339",
+  "executable_sha256": "fff6bde231d4d676c3e7d94ef0341e66c91d608b8a83104562fefb44ad12e19f",
+  "normal_profile": "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\current",
+  "stages": [
+    {
+      "stage_id": "gameproject_akina_day_dry",
+      "source_archive": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_akina_day_dry.zip",
+      "source_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "isolation_root": "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG_P2\\akina",
+      "profile_exists": false,
+      "bootstrap_argv": [
+        "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+        "-userpath",
+        "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG_P2\\akina",
+        "-windowed",
+        "-gfx",
+        "dx11",
+        "-notelemetry",
+        "-nosubmitcrashreport",
+        "-nocmdlistener",
+        "-nosteam"
+      ],
+      "baseline_argv": [
+        "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+        "-userpath",
+        "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG_P2\\akina",
+        "-windowed",
+        "-gfx",
+        "dx11",
+        "-notelemetry",
+        "-nosubmitcrashreport",
+        "-nocmdlistener",
+        "-nosteam",
+        "-level",
+        "gameproject_akina_day_dry",
+        "-vehicle",
+        "pickup",
+        "-useDefaultPc"
+      ],
+      "mod_destination": "<observed-effective-userpath>/mods/gameproject_akina_day_dry.zip",
+      "samples": [
+        {
+          "sample_id": "gameproject_akina_day_dry:ai-start",
+          "status": "Observed",
+          "position_m": [
+            39.65856448086687,
+            33.40953658945087,
+            1130.0
+          ],
+          "support_origin": {
+            "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+            "scene": {
+              "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+              "line": 673,
+              "name": null,
+              "persistentId": null
+            },
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "geometry_id": "SM_akina_dry_road_00_0a4b6d79_01ad46b0-mesh",
+            "primitive_index": 0,
+            "material_slot": "MI_akina_dry_road_00",
+            "collisionType": "Visible Mesh Final",
+            "isRenderEnabled": false,
+            "triangle_index": 37
+          },
+          "runtime_verified": false,
+          "role": "terminal zone; external clearance unknown"
+        },
+        {
+          "sample_id": "gameproject_akina_day_dry:ai-end",
+          "status": "Observed",
+          "position_m": [
+            2073.3252116092117,
+            2126.1397069755785,
+            668.0172619534104
+          ],
+          "support_origin": {
+            "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_59_0a4b6e1d_01ad46b0.dae",
+            "scene": {
+              "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+              "line": 732,
+              "name": null,
+              "persistentId": null
+            },
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "geometry_id": "SM_akina_dry_road_59_0a4b6e1d_01ad46b0-mesh",
+            "primitive_index": 0,
+            "material_slot": "MI_akina_dry_road_00",
+            "collisionType": "Visible Mesh Final",
+            "isRenderEnabled": false,
+            "triangle_index": 90
+          },
+          "runtime_verified": false,
+          "role": "terminal zone; external clearance unknown"
+        },
+        {
+          "sample_id": "gameproject_akina_day_dry:mid-0.25",
+          "status": "Observed",
+          "position_m": [
+            425.88916,
+            1042.01086,
+            1046.4902072062002
+          ],
+          "surface_normal_unit": [
+            0.030693088663686034,
+            0.06155503070499649,
+            0.997631651714795
+          ],
+          "support_origin": {
+            "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_15_0a4b6d9d_01ad46b0.dae",
+            "geometry_id": "SM_akina_dry_road_15_0a4b6d9d_01ad46b0-mesh",
+            "primitive_index": 0,
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "triangle_index": 78,
+            "scene": {
+              "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+              "line": 688,
+              "name": null,
+              "persistentId": null
+            },
+            "material_slot": "MI_akina_dry_road_00",
+            "declared_groundType": [
+              "ASPHALT_OLD"
+            ],
+            "surface_classification": "primary road slot"
+          },
+          "barycentric": [
+            0.6851978782227266,
+            0.30957845400595957,
+            0.005223667771313815
+          ],
+          "ai_seed_index": 114,
+          "ai_fraction_nomination": 0.25,
+          "actual_ai_fraction": 0.24903935170876554,
+          "requested_ai_index": 114,
+          "nomination_shift_along_ai_m": 0.0,
+          "ai_vertical_offset_m": -0.010032793799837236,
+          "runtime_verified": false
+        },
+        {
+          "sample_id": "gameproject_akina_day_dry:mid-0.5",
+          "status": "Observed",
+          "position_m": [
+            707.577087,
+            1537.84619,
+            906.3567796630634
+          ],
+          "surface_normal_unit": [
+            0.06538478058453197,
+            -0.00035561655820106,
+            0.9978600623357847
+          ],
+          "support_origin": {
+            "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_31_0a4b6dd7_25f6e9bf.dae",
+            "geometry_id": "SM_akina_dry_road_31_0a4b6dd7_25f6e9bf-mesh",
+            "primitive_index": 0,
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "triangle_index": 105,
+            "scene": {
+              "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+              "line": 704,
+              "name": null,
+              "persistentId": null
+            },
+            "material_slot": "MI_akina_dry_roadother_00",
+            "declared_groundType": [
+              "ASPHALT_OLD"
+            ],
+            "surface_classification": "additional asphalt-labelled source triangle"
+          },
+          "barycentric": [
+            0.023588738417678168,
+            0.21272824999999781,
+            0.763683011582324
+          ],
+          "ai_seed_index": 252,
+          "ai_fraction_nomination": 0.5,
+          "actual_ai_fraction": 0.4980000135198464,
+          "requested_ai_index": 252,
+          "nomination_shift_along_ai_m": 0.0,
+          "ai_vertical_offset_m": -0.00991933693660485,
+          "runtime_verified": false
+        },
+        {
+          "sample_id": "gameproject_akina_day_dry:mid-0.75",
+          "status": "Observed",
+          "position_m": [
+            1099.64722,
+            2182.36841,
+            783.5037739733067
+          ],
+          "surface_normal_unit": [
+            0.05316025058764863,
+            0.03409868772677661,
+            0.9980036409015601
+          ],
+          "support_origin": {
+            "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_43_0a4b6df8_071d47be.dae",
+            "geometry_id": "SM_akina_dry_road_43_0a4b6df8_071d47be-mesh",
+            "primitive_index": 0,
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "triangle_index": 6,
+            "scene": {
+              "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+              "line": 716,
+              "name": null,
+              "persistentId": null
+            },
+            "material_slot": "MI_akina_dry_road_00",
+            "declared_groundType": [
+              "ASPHALT_OLD"
+            ],
+            "surface_classification": "primary road slot"
+          },
+          "barycentric": [
+            0.30045883826111675,
+            0.698162333234258,
+            0.0013788285046252295
+          ],
+          "ai_seed_index": 381,
+          "ai_fraction_nomination": 0.75,
+          "actual_ai_fraction": 0.750327011145254,
+          "requested_ai_index": 381,
+          "nomination_shift_along_ai_m": 0.0,
+          "ai_vertical_offset_m": -0.010264026693334927,
+          "runtime_verified": false
+        }
+      ],
+      "run_status": "Not run; authorization required"
+    },
+    {
+      "stage_id": "gameproject_akagi",
+      "source_archive": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_akagi.zip",
+      "source_sha256": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "isolation_root": "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG_P2\\akagi",
+      "profile_exists": false,
+      "bootstrap_argv": [
+        "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+        "-userpath",
+        "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG_P2\\akagi",
+        "-windowed",
+        "-gfx",
+        "dx11",
+        "-notelemetry",
+        "-nosubmitcrashreport",
+        "-nocmdlistener",
+        "-nosteam"
+      ],
+      "baseline_argv": [
+        "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+        "-userpath",
+        "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG_P2\\akagi",
+        "-windowed",
+        "-gfx",
+        "dx11",
+        "-notelemetry",
+        "-nosubmitcrashreport",
+        "-nocmdlistener",
+        "-nosteam",
+        "-level",
+        "gameproject_akagi",
+        "-vehicle",
+        "pickup",
+        "-useDefaultPc"
+      ],
+      "mod_destination": "<observed-effective-userpath>/mods/gameproject_akagi.zip",
+      "samples": [
+        {
+          "sample_id": "gameproject_akagi:ai-start",
+          "status": "Observed",
+          "position_m": [
+            1987.970253493123,
+            1969.861182178291,
+            469.89064650789015
+          ],
+          "support_origin": {
+            "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+            "scene": {
+              "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+              "line": 1084,
+              "name": null,
+              "persistentId": null
+            },
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+            "primitive_index": 0,
+            "material_slot": "MI_akagi_dry_road_00",
+            "collisionType": "Visible Mesh Final",
+            "isRenderEnabled": false,
+            "triangle_index": 21
+          },
+          "runtime_verified": false,
+          "role": "terminal zone; external clearance unknown"
+        },
+        {
+          "sample_id": "gameproject_akagi:ai-end",
+          "status": "Observed",
+          "position_m": [
+            1.1759013840885186,
+            1.540585015569031,
+            0.08222444292815727
+          ],
+          "support_origin": {
+            "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+            "scene": {
+              "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+              "line": 1143,
+              "name": null,
+              "persistentId": null
+            },
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+            "primitive_index": 0,
+            "material_slot": "MI_akagi_dry_road_00",
+            "collisionType": "Visible Mesh Final",
+            "isRenderEnabled": false,
+            "triangle_index": 121
+          },
+          "runtime_verified": false,
+          "role": "terminal zone; external clearance unknown"
+        },
+        {
+          "sample_id": "gameproject_akagi:mid-0.25",
+          "status": "Observed",
+          "position_m": [
+            1982.15759,
+            1356.21643,
+            368.53591710586267
+          ],
+          "surface_normal_unit": [
+            0.06706043387150423,
+            -0.024802292070746655,
+            0.9974405969866089
+          ],
+          "support_origin": {
+            "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_13_6a15863b_61066039.dae",
+            "geometry_id": "SM_akagi_dry_road_13_6a15863b_61066039-mesh",
+            "primitive_index": 0,
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "triangle_index": 213,
+            "scene": {
+              "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+              "line": 1097,
+              "name": null,
+              "persistentId": null
+            },
+            "material_slot": "MI_akagi_dry_road_00",
+            "declared_groundType": [
+              "ASPHALT_OLD"
+            ],
+            "surface_classification": "primary road slot"
+          },
+          "barycentric": [
+            0.9056637068951796,
+            0.06108110928170467,
+            0.03325518382311574
+          ],
+          "ai_seed_index": 105,
+          "ai_fraction_nomination": 0.25,
+          "actual_ai_fraction": 0.24948104342997054,
+          "requested_ai_index": 105,
+          "nomination_shift_along_ai_m": 0.0,
+          "ai_vertical_offset_m": -0.010225894137306568,
+          "runtime_verified": false
+        },
+        {
+          "sample_id": "gameproject_akagi:mid-0.5",
+          "status": "Observed",
+          "position_m": [
+            1637.13757,
+            489.243164,
+            241.11706418646386
+          ],
+          "surface_normal_unit": [
+            -0.09713680817441929,
+            0.004955217610296351,
+            0.995258703210437
+          ],
+          "support_origin": {
+            "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_28_6a15865f_55867ab9.dae",
+            "geometry_id": "SM_akagi_dry_road_28_6a15865f_55867ab9-mesh",
+            "primitive_index": 2,
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "triangle_index": 81,
+            "scene": {
+              "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+              "line": 1112,
+              "name": null,
+              "persistentId": null
+            },
+            "material_slot": "MI_akagi_dry_road_00",
+            "declared_groundType": [
+              "ASPHALT_OLD"
+            ],
+            "surface_classification": "primary road slot"
+          },
+          "barycentric": [
+            0.20806783624140457,
+            0.010080752569594887,
+            0.7818514111890006
+          ],
+          "ai_seed_index": 225,
+          "ai_fraction_nomination": 0.5,
+          "actual_ai_fraction": 0.5000459099113073,
+          "requested_ai_index": 225,
+          "nomination_shift_along_ai_m": 0.0,
+          "ai_vertical_offset_m": -0.011414813536134716,
+          "runtime_verified": false
+        },
+        {
+          "sample_id": "gameproject_akagi:mid-0.75",
+          "status": "Observed",
+          "position_m": [
+            905.345032,
+            188.639847,
+            115.85324391341848
+          ],
+          "surface_normal_unit": [
+            -0.08940593939246738,
+            -0.05198728005425143,
+            0.994637572542839
+          ],
+          "support_origin": {
+            "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_43_6a158698_431d2fc7.dae",
+            "geometry_id": "SM_akagi_dry_road_43_6a158698_431d2fc7-mesh",
+            "primitive_index": 1,
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "triangle_index": 28,
+            "scene": {
+              "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+              "line": 1127,
+              "name": null,
+              "persistentId": null
+            },
+            "material_slot": "MI_akagi_dry_road_00",
+            "declared_groundType": [
+              "ASPHALT_OLD"
+            ],
+            "surface_classification": "primary road slot"
+          },
+          "barycentric": [
+            0.4980134395870981,
+            0.47354405427797985,
+            0.02844250613492204
+          ],
+          "ai_seed_index": 325,
+          "ai_fraction_nomination": 0.75,
+          "actual_ai_fraction": 0.7504212352168782,
+          "requested_ai_index": 325,
+          "nomination_shift_along_ai_m": 0.0,
+          "ai_vertical_offset_m": -0.01015908658152398,
+          "runtime_verified": false
+        }
+      ],
+      "run_status": "Not run; authorization required"
+    }
+  ],
+  "authorization_actions": [
+    "Create two fresh isolation roots",
+    "Launch each root once to main menu and confirm effective userpath from local log, then close normally",
+    "Copy one hash-verified original source ZIP to each observed isolated userpath mods directory",
+    "Launch each source stage separately with baseline_argv; allow game-authored settings/caches/logs within isolation",
+    "Interactively inspect local rendering/contact/barriers and collect local screenshots/logs; source map Lua runs as part of normal loading",
+    "Compare protected controls before/after; stop on isolation mismatch or unexpected normal-profile change"
+  ],
+  "launch_budget": "up to four starts: bootstrap plus baseline for each stage; no connector/coexistence map",
+  "baseline_controls": {
+    "vehicle": "stock pickup default configuration; record exact resolved config at runtime",
+    "renderer": "dx11",
+    "traffic": 0,
+    "VR": false,
+    "graphics_preset": "record observed fresh-profile setting; use same setting for both; not yet measured"
+  },
+  "unknowns": [
+    "Actual userpath/current layout until first log",
+    "Render-disabled field behavior",
+    "Material load and physical contact",
+    "OS/global bookkeeping isolation beyond documented per-session userpath"
+  ],
+  "game_launched": true,
+  "authorization_evidence": "User approved isolated runtime baseline via explicit approval reply in this chat on2026-11-05",
+  "runtime_status": "Stopped after authorized bootstrap startup crash; no maps loaded"
+}

@@ -1,0 +1,31 @@
+{
+  "approval_plan": "reports/p21c_runtime01/plan.local.json",
+  "checks": {
+    "all13_source_archives": true,
+    "all14_tool_config_fingerprints": true,
+    "all21_installed_fingerprints": true,
+    "all657_retained_files": true,
+    "fresh_profile_absent": true,
+    "no_authorization": true,
+    "no_game_running": true,
+    "no_sessions_created": true,
+    "protected_contents_registry_timestamps_match": true,
+    "skin_gate_blocks_unreviewed_bootstrap": true,
+    "unchanged_prepared_skin_package": true
+  },
+  "checks_passed": 11,
+  "independent_guard_QA": "reports/p21c_research/engineering_qa.local.json",
+  "independent_source_QA": "reports/p21c_qa/static_preparation.local.json",
+  "native_validation": "PowerShell7/WindowsPowerShell5 ValidateOnly passed; unapproved invocation refused; no launch",
+  "proposed_scope": "One fresh bootstrap then conditional Skin with human F8 screenshots and F11read-onlyMaterialEditor focus; requires newapproval",
+  "reviewed_utc": "2026-11-07T22:01:02.127159+00:00",
+  "status": "Prepared only; overall isolation Unknown; no staging/launch",
+  "unit_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "count": 112,
+    "duration_s": 53.195,
+    "log": "reports/p21c_preparation/full_tests.txt",
+    "passed": 112,
+    "sha256": "cee21290b490824c025a87be10fa8e6ba400780abe29eb00259a9591f6bb515e"
+  }
+}

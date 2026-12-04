@@ -1,0 +1,45 @@
+  0.00221|D|logging| -- Log started - v 0.40.4.0 - x86 - build 296339 - 2026-11-05 22:08:36 +0100 -----
+  0.00228|D|logging| -- buildbot 296339 on GitLab
+  0.00230|D|logging| -- Log Format: Time since startup | Message level: D(ebug), I(nfo), W(arning), E(rror), A(lways) | Message
+  0.01734|I|launcher| launcher command line [1]: D:\SteamLibrary\steamapps\common\BeamNG.drive\BeamNG.drive.exe
+  0.02101|I|launcher| parent process: 'C:\Program Files (x86)\Steam\steam.exe'
+  0.02103|D|baseFS| gameroot = 'D:\SteamLibrary\steamapps\common\BeamNG.drive\'
+  0.02104|D|baseFS| userpath = 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\current\' , origin = Default behaviour
+  0.02118|I|bng_platform_version| Microsoft Windows 11 23H2 Pro (v10.0) (build 22631), 64-bit
+  0.02172|D|bng::Version::loadStoredVersion| Loading stored version post-v0.37 from ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'. userPathWithouVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersionPre0_37: 'C:\Users\WypSteur\AppData\Local\BeamNG.drive\'
+  0.02177|D|bng::Version::loadStoredVersionPre0_37| Loading stored version pre-v0.37. userPathWithoutVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersionPre0_37: 'C:\Users\WypSteur\AppData\Local\BeamNG.drive\'
+  0.02182|D|bng::Version::loadStoredVersionPre0_37|  - Registry version: 0.0.0.0
+  0.02186|D|bng::Version::loadStoredVersionPre0_37|  - File 'C:\Users\WypSteur\AppData\Local\BeamNG.drive\version.txt' version: 0.0.0.0
+  0.02273|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/de_DE'
+  0.06839|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/en-US'
+  0.14435|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/es_419'
+  0.18835|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/es_ES'
+  0.23996|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/fr_FR'
+  0.27693|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/ja_JP'
+  0.31217|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/ko_KR'
+  0.34505|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/pl_PL'
+  0.37831|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/pt_BR'
+  0.41524|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/pt_PT'
+  0.45752|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/ru_RU'
+  0.50206|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/zh_Hans'
+  0.53320|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/zh_Hant'
+  0.59765|D|bng::i18n::tryLoadLanguage| Attempted to load language 'fr-FR' from directory '/locales/translations/fr', without success
+  0.62658|D|bng::i18n::tryLoadLanguage| Loaded language 'fr-FR' (short fallback 'fr_FR') from directory '/locales/translations/fr_FR'
+  0.62673|D|bng::Version::loadStoredVersion| Loading stored version post-v0.37 from ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'. userPathWithouVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersionPre0_37: 'C:\Users\WypSteur\AppData\Local\BeamNG.drive\'
+  0.62676|D|bng::Version::loadStoredVersionPre0_37| Loading stored version pre-v0.37. userPathWithoutVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersionPre0_37: 'C:\Users\WypSteur\AppData\Local\BeamNG.drive\'
+  0.62683|D|bng::Version::loadStoredVersionPre0_37|  - Registry version: 0.0.0.0
+  0.62686|D|bng::Version::loadStoredVersionPre0_37|  - File 'C:\Users\WypSteur\AppData\Local\BeamNG.drive\version.txt' version: 0.0.0.0
+  0.62687|D|bng::Version::loadStoredVersion| Loading stored version post-v0.37 from ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'. userPathWithouVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersionPre0_37: 'C:\Users\WypSteur\AppData\Local\BeamNG.drive\'
+  0.62689|D|bng::Version::loadStoredVersionPre0_37| Loading stored version pre-v0.37. userPathWithoutVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersionPre0_37: 'C:\Users\WypSteur\AppData\Local\BeamNG.drive\'
+  0.62691|D|bng::Version::loadStoredVersionPre0_37|  - Registry version: 0.0.0.0
+  0.62693|D|bng::Version::loadStoredVersionPre0_37|  - File 'C:\Users\WypSteur\AppData\Local\BeamNG.drive\version.txt' version: 0.0.0.0
+  0.62706|I|migrateUserFolderPre0_37| No update detected, since old userfolder path is not available
+  0.62707|I|launcher| Migration sucessfully skipped: Skipped
+  0.62708|D|bng::Version::saveStoredVersion| Saving version '0.40.4.0' to ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'
+  0.62784|D|bng::Version::saveStoredVersion| Saving version '0.40.4.0' to ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'
+  0.64168|D|folder_cleanup| 128 out of 128 TESTS PASSED ✅ in 5.0ms
+  0.68727|I|gpu_driver| Nvidia Driver version = 596.36 (59636), branch = 'r596_25'
+  7.44799|I|launchGame|  --supportLaunchTokenId=bf05f223-72da-4b3e-af68-4f672431ceed
+  7.51830|D|launchGame| launched, waiting for it now ...
+925.65908|D|launchGame| process finished successfully with exit code 0
+925.65912|D|launchGame| everything done - bye! :)

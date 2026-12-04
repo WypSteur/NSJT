@@ -1,0 +1,37 @@
+{
+  "verdict": "Passed",
+  "checks": {
+    "closure_exit0_clean": true,
+    "exit_record0": true,
+    "isolation": true,
+    "build_d3d12": true,
+    "no_level": true,
+    "suppression": true,
+    "frozen_matches_active": true,
+    "exact_launch_context": true,
+    "exe_hash": true,
+    "empty_mods": true,
+    "closure_integrity": true,
+    "protected_preserved": true,
+    "sources13": true,
+    "retained_and_engine": true,
+    "toolchain": true,
+    "bootstrap_consumed": true,
+    "downstream_unarmed": true,
+    "no_errors": true
+  },
+  "severity_counts": {
+    "D": 330,
+    "I": 101,
+    "W": 2
+  },
+  "log_sha256": "952ba31bfba37d3f52e495305b77311fba825b1ea6eed6ae69c9d98ae428be56",
+  "log_bytes": 57161,
+  "launch_utc": "2026-11-08T22:26:32.1644550Z",
+  "exit_utc": "2026-11-08T22:27:26.0618133Z",
+  "retention_files": 2441,
+  "engine_records": 21,
+  "toolchain_files": 173,
+  "protected_records": 35,
+  "limitations": "Bootstrap only. No road mesh/material/collision/contact acceptance; no launch/staging performed by QA."
+}

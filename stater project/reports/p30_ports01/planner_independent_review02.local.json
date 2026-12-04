@@ -1,0 +1,130 @@
+{
+  "date": "2026-11-18",
+  "independent_checks": [
+    {
+      "check": "transition_length_m rejects 0",
+      "pass": true
+    },
+    {
+      "check": "transition_length_m rejects -1",
+      "pass": true
+    },
+    {
+      "check": "transition_length_m rejects nan",
+      "pass": true
+    },
+    {
+      "check": "transition_length_m rejects inf",
+      "pass": true
+    },
+    {
+      "check": "max_bank_rate_radians_per_m rejects 0",
+      "pass": true
+    },
+    {
+      "check": "max_bank_rate_radians_per_m rejects -1",
+      "pass": true
+    },
+    {
+      "check": "max_bank_rate_radians_per_m rejects nan",
+      "pass": true
+    },
+    {
+      "check": "max_bank_rate_radians_per_m rejects inf",
+      "pass": true
+    },
+    {
+      "check": "lateral_clearance_m rejects 0",
+      "pass": true
+    },
+    {
+      "check": "lateral_clearance_m rejects -1",
+      "pass": true
+    },
+    {
+      "check": "lateral_clearance_m rejects nan",
+      "pass": true
+    },
+    {
+      "check": "lateral_clearance_m rejects inf",
+      "pass": true
+    },
+    {
+      "check": "cross_section_transition_m rejects 0",
+      "pass": true
+    },
+    {
+      "check": "cross_section_transition_m rejects -1",
+      "pass": true
+    },
+    {
+      "check": "cross_section_transition_m rejects nan",
+      "pass": true
+    },
+    {
+      "check": "cross_section_transition_m rejects inf",
+      "pass": true
+    },
+    {
+      "check": "inconsistent port frame rejected",
+      "pass": true
+    },
+    {
+      "check": "actual source-profile fullwidth gate passes declared limits",
+      "pass": true
+    },
+    {
+      "check": "interior fullwidth crown spike rejected despite unchanged centerline/frame-bank",
+      "pass": true
+    }
+  ],
+  "passed": 19,
+  "failed": 0,
+  "root_findings_closed": [
+    "Used profile fields finite positive",
+    "Port tangent/normal consistency",
+    "Full generated strip grade/transverse crossfall enforcement"
+  ],
+  "surface_gate": {
+    "schema": "nsjt-connector-surface-verification-1",
+    "metrics": {
+      "max_strip_abs_grade": 0.10659224814459342,
+      "max_transverse_abs_crossfall": 0.09257064214142453,
+      "cross_section_count": 2430,
+      "lateral_breakpoints": 8
+    },
+    "joints": [
+      {
+        "port_id": "nsjt.port.akina.end.v1",
+        "source_vertices": 3,
+        "max_source_vertex_gap_m": 0.0,
+        "source_breakpoints_preserved": true,
+        "max_incident_source_normal_discontinuity_degrees": 5.1311725110251855e-05,
+        "normal_samples_unknown": 0,
+        "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+        "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+        "native_contact": "Unknown",
+        "source_geometry_modified": false
+      },
+      {
+        "port_id": "nsjt.port.akagi.start.v1",
+        "source_vertices": 7,
+        "max_source_vertex_gap_m": 0.0,
+        "source_breakpoints_preserved": true,
+        "max_incident_source_normal_discontinuity_degrees": 0.010770867796631948,
+        "normal_samples_unknown": 0,
+        "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+        "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+        "native_contact": "Unknown",
+        "source_geometry_modified": false
+      }
+    ],
+    "violations": [],
+    "status": "Verified static sampled surface",
+    "native_contact": "Unknown"
+  },
+  "seam_direction_report": "reports/p30_ports01/junction_direction_review02.local.json",
+  "original_surface_contact_report": "reports/p30_ports01/original_seam_surfaces.local.json",
+  "native_acceptance": "Unknown",
+  "scope": "Static planner/contracts/surface gate; full collision route clearance independently owned"
+}

@@ -1,0 +1,69 @@
+{
+  "verdict": "Passed bounded static UI correction QA; native selection and complete-stage loading remain Unknown",
+  "checks_passed": 1136,
+  "checks_total": 1136,
+  "summary_checks": {
+    "frozen_original_zip_pin": true,
+    "frozen_original_manifest_pin": true,
+    "failed_selector_log_pin": true,
+    "installed_levels_pin": true,
+    "installed_freeroamConfigurator_pin": true,
+    "same_exact1104_member_set": true,
+    "no_duplicate_zip_members": true,
+    "only_info_json_payload_changed": true,
+    "same_existing_image_('previews', 0)": true,
+    "same_existing_image_('previews', 1)": true,
+    "same_existing_image_('previews', 2)": true,
+    "same_existing_image_('previews', 3)": true,
+    "same_existing_image_('spawnPoints', 0, 'preview')": true,
+    "same_existing_image_('spawnPoints', 1, 'preview')": true,
+    "same_existing_image_('minimap', 0, 'file')": true,
+    "exactly7_authorized_image_values_changed": true,
+    "default_spawn_and_spawn_ids_unchanged": true,
+    "no_fabricated_default_preview": true,
+    "all_required_native_validation_paths_exist": true,
+    "complete_source_geometry_counts": true,
+    "registry_identical": true,
+    "source_metadata_identical": true,
+    "release03_release04_entire_trees_identical": true,
+    "revised_zip_pin_matches_manifest": true,
+    "failed_profile_keeps_original_package": true,
+    "failed_profile_log_unchanged": true,
+    "historical_retention_unchanged": true,
+    "previous_tools_engine_unchanged": true,
+    "all13_originals_unchanged": true,
+    "all66_protected_files_unchanged": true,
+    "all_consumed_candidate_gates_stay_closed": true,
+    "seven_actual_source_selector_tests_pass": true
+  },
+  "unchanged_runtime_payload_count": 1103,
+  "runtime_payload_count": 1104,
+  "changed_runtime_payloads": [
+    "levels/not_so_japan_toge/info.json"
+  ],
+  "source_counts_verified": {
+    "DAE": 744,
+    "forest_types": 20,
+    "forest_placements": 44024,
+    "scene": 1047,
+    "TSStatic": 1008
+  },
+  "authorized_info_image_value_edits": 7,
+  "new_package": {
+    "path": "not_so_japan_toge.zip",
+    "sha256": "a8402b7912d5ec2693232860a190185865837bb1c38ff1f95a447fe6f8452130",
+    "size_bytes": 308943922
+  },
+  "whole_release_repeat_identical": true,
+  "reviewed_code_sha256": {
+    "tools/p24r_selector_fix.py": "a197e200461cfab6efe8540b1725ec5c210c24a4b4836083a63864e878d99538",
+    "tests/test_p24r_selector_fix.py": "356c794388bc84c2dfa8d5a400b87074e138431e9c4b0cd5b8bd80030d5e7ee4"
+  },
+  "tests_exit_code": 0,
+  "limitations": [
+    "Installed Lua/path model and exact payload preservation checks are static evidence, not native UI execution or stage acceptance.",
+    "No original geometry, scenes, forests, materials, terrain, images, source metadata or canonical registry changed; all1103 non-info runtime payloads are byte-identical.",
+    "Failed session/profile retains original package/log; its launch budgets remain consumed. No retry or new runtime authorization granted.",
+    "No source/profile/plan/installation edit, staging or game launch performed by this reviewer."
+  ]
+}

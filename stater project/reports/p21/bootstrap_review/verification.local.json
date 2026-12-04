@@ -1,0 +1,43 @@
+{
+  "checks": {
+    "all_122_completed_baseline_fingerprints_rechecked": true,
+    "all_13_source_archives_rehashed": true,
+    "d3d12_initialized": true,
+    "exact_effective_isolated_path": true,
+    "executable_hash_unchanged": true,
+    "exit_zero": true,
+    "launch_executable_cwd_arguments_match": true,
+    "main_menu_reached": true,
+    "mods_empty_no_level_overrides": true,
+    "native_wrapper_closure_clean": true,
+    "no_control_or_pair_session_yet": true,
+    "no_game_process_now": true,
+    "no_level_loaded": true,
+    "no_staged_packages_at_closure": true,
+    "only_permitted_ini_timestamp_changed": true,
+    "protected_content_equal": true,
+    "registry_observation_unchanged": true,
+    "runtime_log_stable_and_source_copy_match": true,
+    "steam_cloud_listener_inactive": true,
+    "version_build_correct": true
+  },
+  "checks_passed": 20,
+  "end_utc": "2026-11-06T12:15:03.3532043Z",
+  "evidence_reader_fix": "Tolerate non-UTF8 log text, preserve raw bytes; 14 P2.1 regression tests passed",
+  "exit_code": 0,
+  "observed_selector_browsing": "menu.freeroamLevels opened; no level load observed",
+  "pair_authorized": false,
+  "pid": 23356,
+  "remaining_control_starts": 1,
+  "reviewed_utc": "2026-11-06T12:17:45.116012+00:00",
+  "runtime_log_sha256": "da6769f334f8543029c398d4cf158efd810fd60e73d89e958dff93370cd3494c",
+  "severity_counts": {
+    "D": 491,
+    "I": 109,
+    "W": 2,
+    "unparsed": 3
+  },
+  "start_utc": "2026-11-06T12:13:54.9087461Z",
+  "status": "Verified by evidence review; bootstrap only, no road runtime test",
+  "user_report": "done"
+}

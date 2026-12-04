@@ -1,0 +1,32 @@
+{
+  "rows": [
+    {
+      "archive": "gameproject_akina_day_dry.zip",
+      "collisionType": "None",
+      "isRenderEnabled": false,
+      "material_member": "levels/gameproject_akina_day_dry/art/gameproject/unrealengine.materials.json",
+      "material_name": "MI_Comn_car_A_00",
+      "scene_line": 998,
+      "scene_member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+      "shape_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_comn_carg_00_47539089_31c6f84c.dae",
+      "shape_sha256": "fdad7aa0945b1f4d1faa442a1b185baa03dbb66178746b565dcff1b2c07216cc",
+      "stage0_opacityMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_o.data.png",
+      "triangles": 486
+    },
+    {
+      "archive": "gameproject_akagi.zip",
+      "collisionType": "None",
+      "isRenderEnabled": false,
+      "material_member": "levels/gameproject_akagi/art/gameproject/unrealengine.materials.json",
+      "material_name": "MI_Comn_car_A_00",
+      "scene_line": 1347,
+      "scene_member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+      "shape_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_comn_carg_00_47539089_31c6f84c.dae",
+      "shape_sha256": "9f18fd23e13dcff00258ad47c60bf81192802b554c68d78b4d1c2dc494037ce9",
+      "stage0_opacityMap": null,
+      "triangles": 486
+    }
+  ],
+  "runtime_conflict_test": "Not performed; separate approval gate",
+  "status": "Observed static source references, not runtime visibility/isolation"
+}

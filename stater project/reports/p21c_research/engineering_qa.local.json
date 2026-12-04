@@ -1,0 +1,68 @@
+{
+  "status": "Verified by static tests and independent code review only; runtime Unknown",
+  "client_date": "2026-11-07",
+  "scope": "Read-only QA, no launch/staging, no source/game/profile edits",
+  "findings": [],
+  "checked": [
+    {
+      "path": "tools/p21c_runtime.py",
+      "sha256": "02fb977b4671db46b5d71b9df4a9cacff92c600923eb513b01219a38bc14e3ba"
+    },
+    {
+      "path": "tools/p21c_native_skin.ps1",
+      "sha256": "9c439eb351215ee84f5b0c65b188037b326841115580ed22e01b31eb1dca1f37"
+    },
+    {
+      "path": "tests/test_p21c_runtime.py",
+      "sha256": "96ea7111a774e9404893c0bde94db1934620d740e999d7d09e7d01baaba5b112"
+    },
+    {
+      "path": "configs/p21c_visual_checks.json",
+      "sha256": "73f256e806492150799c7aea977d6a4d7352816b038fd50cd80767caa6d8a65c"
+    },
+    {
+      "path": "P2_1C_SKIN_RESULT.md",
+      "sha256": "159d5a3d4096fc13d63517e5dfdc8596664f1adf4d70a8d769b1f8cde442f371"
+    }
+  ],
+  "commands": [
+    {
+      "command": "python -m unittest discover -s tests -p test_p21c_runtime.py -v",
+      "result": "4 passed in 0.023s"
+    },
+    {
+      "command": "PowerShell Parser.ParseFile of tools/p21c_native_skin.ps1",
+      "result": "No AST errors; no execution"
+    },
+    {
+      "command": "python reports/p21c_visual/inspect_visual_sources.py",
+      "result": "2 source archives preserved; exact candidate SHA verified; deterministic derived report refreshed"
+    },
+    {
+      "command": "python tools/p21b_material.py verify build/p21b/release02",
+      "result": "All three prepared variants verified statically; no order variant runtime run"
+    },
+    {
+      "command": "check_retention(prior_p21b_plan.toolchain)",
+      "result": "11 unchanged prior toolchain pins"
+    }
+  ],
+  "review_conclusions": [
+    "Fresh fixed P21C skin01 profile only; no completed phase name reuse or existing session retry",
+    "Byte-identical preexisting source-equivalent skin package, no DAE/texture embedded",
+    "Bootstrap evidence/hash/isolation/version/defaultD3D12/suppression and coordinator review required before Skin",
+    "Empty bootstrap mods required; exact hash-pinned package staging without overwrite",
+    "New native script never executed by reviewer; Start-Process remains human-operated only",
+    "Protected-content/registry comparison permits only identical-byte version INI timestamp",
+    "No automatic runtime isolation pass; result rubric requires source fields plus positive exclusive per-namespace renderer-facing focus",
+    "Read-only F11 inspection uses selection/highlight/isolate only and restores Off; no Save/Apply/material edits/reload",
+    "Near/medium/far outward-return visual comparison does not force LOD, change graphics or infer metre precision",
+    "Separate TSStatic/forest/terrain/controller/environment consumer limits are explicit"
+  ],
+  "limitations": [
+    "No P2.1C runtime evidence exists yet",
+    "Native C++ focus implementation unavailable; ambiguous or unavailable focus must retain Unknown",
+    "Four focused guard tests are not a complete OS authorization model or renderer test",
+    "Final generated runtime plan and final approval document must still be checked by coordinator"
+  ]
+}

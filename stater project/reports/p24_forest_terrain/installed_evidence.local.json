@@ -1,0 +1,89 @@
+{
+  "status": "Observed read-only installed source inspection",
+  "game_started": false,
+  "installation_modified": false,
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\forest.lua",
+      "sha256": "69ea8796ea3dd44b482de7ef463d960a6679eb4fed70e15419eb65c163ee9ed6",
+      "size_bytes": 634,
+      "spans": [
+        {
+          "start_line": 9,
+          "end_line": 16,
+          "text": "local function getForestObject()\n  local forest = forestId and scenetree.findObjectById(forestId)\n  if not forest then\n    local forests = scenetree.findClassObjects(\"Forest\")\n    if next(forests) then\n      forest = scenetree.findObject(forests[1])\n      forestId = forest:getId()\n    end"
+        }
+      ],
+      "conclusion": "Observed first-Forest cache lookup; one current-level manager retained"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\server\\server.lua",
+      "sha256": "bb55560cf98c2f81895fb505731de3bc9d617ad5931ec6edac806c7585b38d6f",
+      "size_bytes": 14232,
+      "spans": [
+        {
+          "start_line": 199,
+          "end_line": 224,
+          "text": "\n  local foundfiles = FS:findFiles(levelDir, \"*.cs\\t*materials.json\\t*data.json\\t*datablocks.json\", -1, true, false)\n  table.sort(foundfiles)\n\n  local tsFilesToExecute = {}\n  local jsonFilesToLoad = {}\n  for _, filename in ipairs(foundfiles) do\n    if string.find(filename, 'datablocks.json') then\n      table.insert(jsonFilesToLoad, filename)\n    elseif string.find(filename, 'materials.cs') then\n      loadingProgress:update(-1, '')\n      TorqueScriptLua.exec(filename)\n    elseif string.find(filename, 'materials.json') then\n      loadingProgress:update(-1, '')\n      loadJsonMaterialsFile(filename)\n    elseif string.match(filename, \"/%a+Data%.json$\") then\n      table.insert(jsonFilesToLoad, filename)\n    elseif string.find(filename, '.cs') then\n      table.insert(tsFilesToExecute, filename)\n    end\n  end\n\n  for  _, filename in pairs(jsonFilesToLoad) do\n    loadingProgress:update(-1, '')\n    loadJsonMaterialsFile(filename)\n  end"
+        }
+      ],
+      "conclusion": "Observed recursive level materials/data JSON discovery and loadJsonMaterialsFile calls"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\resourceChecker\\resourceUtil.lua",
+      "sha256": "f6d8da838f414bc7eba74e98de2bb430025d04cf0def82d0418e1f16e42b2da5",
+      "size_bytes": 101913,
+      "spans": [
+        {
+          "start_line": 1832,
+          "end_line": 1837,
+          "text": "    local forestFiles = FS:findFiles(\"/levels/\"..levelname..\"/forest/\", \"*forest4.json\", -1, true, false)\n    for _,v in pairs(forestFiles) do\n      job.yield()\n      if FS:fileSize(v) > 0 then\n        local dir, basefilename = path.splitWithoutExt(v)\n        forestInternals[basefilename:gsub('.forest4', '')] = true"
+        }
+      ],
+      "conclusion": "Observed current-level forest/*.forest4.json discovery and filename-stem internal-name convention"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\terrainEditor.lua",
+      "sha256": "ae6f745ee2221c371f1d316f01f9d4648b868bdc54249a9ac00422e666945250",
+      "size_bytes": 132184,
+      "spans": [
+        {
+          "start_line": 97,
+          "end_line": 97,
+          "text": "terrainImpExp.heightScale = im.FloatPtr(50) -- maxHeight"
+        },
+        {
+          "start_line": 733,
+          "end_line": 774,
+          "text": "local function updateMaterialLibrary()\n  local content = readFile(var.levelPath .. matFilePath)\n  local jsonMaterials = json.decode(content)\n\n  -- no main.materials.json file present, this shouldn't be the case unless you're in main menu.\n  if not jsonMaterials then materialsInJson = {} return end\n  if not materialsInJson then materialsInJson = {} end\n\n  -- Detect and store TerrainMaterialTextureSet from JSON (for V2 PBR materials)\n  var.detectedTextureSetName = nil\n  for uniqueID, jsonMtl in pairs(jsonMaterials) do\n    if jsonMtl.class == \"TerrainMaterialTextureSet\" then\n      -- Found a TextureSet definition - store its name for later use\n      var.detectedTextureSetName = jsonMtl.name or uniqueID\n      -- Find or create the TextureSet object\n      local textureSet = scenetree.findObject(var.detectedTextureSetName)\n      if not textureSet then\n        textureSet = createObject('TerrainMaterialTextureSet')\n        textureSet:setField('name', 0, var.detectedTextureSetName)\n        textureSet:setFileName(var.levelPath .. matFilePath)\n        textureSet.canSave = true\n        textureSet:registerObject(var.detectedTextureSetName)\n      end\n    end\n  end\n\n  for uniqueID, jsonMtl in pairs(jsonMaterials) do\n    if jsonMtl.class ~= \"TerrainMaterialTextureSet\" then\n      local cachedMtlProxy = materialsInJson[uniqueID] or {}\n\n      -- Get or create the material object\n      local terrainMtl\n      if not cachedMtlProxy.material then\n        -- Get an unique name if there is already one named the same\n        local newName = getUniqueMtlName(jsonMtl.internalName)\n        terrainMtl = TerrainMaterial.findOrCreate(newName)\n        terrainMtl:setInternalName(newName)\n        cachedMtlProxy.material = terrainMtl\n        cachedMtlProxy.persistentId = getPersistentIdFromJsonMaterial(uniqueID, jsonMtl)\n      else\n        terrainMtl = cachedMtlProxy.material\n      end"
+        },
+        {
+          "start_line": 836,
+          "end_line": 854,
+          "text": "        if jsonMtl.macroStrength then terrainMtl:setMacroStrength(jsonMtl.macroStrength) end\n      end\n\n      -- groundmodel\n      if jsonMtl.groundmodelName then terrainMtl:setGroundmodelName(jsonMtl.groundmodelName) end\n\n      -- annotation\n      if jsonMtl.annotation then terrainMtl:setField('annotation', 0, jsonMtl.annotation) end\n\n      terrainMtl:setFileName(fullPath)\n      if cachedMtlProxy.persistentId and cachedMtlProxy.persistentId ~= \"\" then\n        terrainMtl:setField(\"persistentId\", 0, cachedMtlProxy.persistentId)\n      end\n      terrainMtl:setField(\"name\", 0, uniqueID)\n\n      materialsInJson[uniqueID] = createMaterialProxy(-1, cachedMtlProxy.persistentId, cachedMtlProxy.material, cachedMtlProxy.material.internalName)\n      materialsInJson[uniqueID].fileName = var.levelPath .. matFilePath\n      materialsInJson[uniqueID].uniqueID = uniqueID\n      materialsInJson[uniqueID].material:setFileName(materialsInJson[uniqueID].fileName)"
+        },
+        {
+          "start_line": 1277,
+          "end_line": 1277,
+          "text": "  success = terrBlock:importMaps(heightMapTexturePath, terrainImpExp.metersPerPixel[0], terrainImpExp.heightScale[0], ffi.string(terrainImpExp.holeMapTexture), materials, terrainImpExp.textureMaps, terrainImpExp.flipYAxis[0])"
+        },
+        {
+          "start_line": 1458,
+          "end_line": 1459,
+          "text": "        data.squareSize = tb:getSquareSize()\n        data.heightScale = tb:getHeightScaleUser()"
+        },
+        {
+          "start_line": 1896,
+          "end_line": 1896,
+          "text": "    im.InputFloat('##MaxHeight', terrainImpExp.heightScale, 1, 5, \"%.1f\")"
+        }
+      ],
+      "conclusion": "Observed distinct TerrainMaterial library/class and height-scale wrapper calls; native maxHeight=0 clamp remains Unknown"
+    }
+  ],
+  "official_references": [
+    "https://documentation.beamng.com/modding/levels/level_formats/forest/",
+    "https://documentation.beamng.com/modding/levels/level_formats/terrain/",
+    "https://documentation.beamng.com/modding/levels/level_classes/terrainblock/"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "nsjt-p40r2-world-integration/1",
+  "seed": 4001,
+  "terrain": "D:/NotSoJapanToge_Geodata/p40r/terrain_seed05",
+  "collars": "D:/NotSoJapanToge_Geodata/p40r/boundary_road_collars10",
+  "environment": "D:/NotSoJapanToge_Geodata/p40r/environment_qualified06",
+  "baseline": "D:/NotSoJapanToge_Geodata/p35r/integrated01/not_so_japan_toge.zip",
+  "baseline_sha256": "73e756d2a44d77745a150cc94b70bf42230dce06f4d5555413a33e6cdb7f3b0d",
+  "maximum_triangles": 600000,
+  "near_error_m": 0.1,
+  "middle_error_m": 0.5,
+  "far_error_m": 2.0,
+  "coordinate_identity_policy": "Retain actual double XYZ; keys never replace coordinates",
+  "runtime_staging_authorized": false,
+  "runtime_launch_authorized": false
+}

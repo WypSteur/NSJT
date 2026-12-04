@@ -1,0 +1,800 @@
+{
+  "status": "Observed independent read-only runtime failure analysis; no conversion/staging/launch",
+  "runtime_log": {
+    "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p22_canonical_runtime01\\session_prototype01\\runtime\\beamng.log",
+    "sha256": "97389a77e6f31ee7d0095ab76721b569ba81f3ea68adc28c606759f9d415a050",
+    "bytes": 69680
+  },
+  "package_build_sha256": "7e3f996d550e11464442b6435253f247f9cdf61068ea0eb55ae15222bed02964",
+  "package_staged_sha256": "7e3f996d550e11464442b6435253f247f9cdf61068ea0eb55ae15222bed02964",
+  "source_generated_serialization": [
+    {
+      "pilot": "akina",
+      "source_archive": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_akina_day_dry.zip",
+      "source_archive_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "source_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_comn_carg_00_47539089_31c6f84c.dae",
+      "generated_member": "levels/japan_p22_canonical/art/canonical/mesh/7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.dae",
+      "generated_and_active_zip_member_identical": true,
+      "source_serialization": {
+        "bytes": 124354,
+        "sha256": "fdad7aa0945b1f4d1faa442a1b185baa03dbb66178746b565dcff1b2c07216cc",
+        "first_384_bytes_repr": "b'<?xml version=\"1.0\" encoding=\"utf-8\"?>\\n<COLLADA xmlns=\"http://www.collada.org/2005/11/COLLADASchema\" version=\"1.4.1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">\\n  <asset>\\n    <contributor>\\n      <author>Blender User</author>\\n      <authoring_tool>Blender 3.6.14 commit date:2024-07-15, commit time:09:00, hash:e480a2c4465b</authoring_tool>\\n    </contributor>\\n    <created>2'",
+        "first_32_bytes_hex": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574",
+        "utf8_bom": false,
+        "xml_declaration": "<?xml version=\"1.0\" encoding=\"utf-8\"?>",
+        "lexical_root_line": "<COLLADA xmlns=\"http://www.collada.org/2005/11/COLLADASchema\" version=\"1.4.1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">",
+        "namespace_prefix_tag_occurrences": 0,
+        "unused_xsi_declaration": true,
+        "line_endings_CRLF": 0,
+        "line_endings_LF": 135,
+        "empty_library_images_forms": [
+          "<library_images/>"
+        ]
+      },
+      "generated_serialization": {
+        "bytes": 125380,
+        "sha256": "321924b3dd72833c33d97c33fbe2254733ee7b368cbafabb12c39be8d5186d06",
+        "first_384_bytes_repr": "b'<?xml version=\\'1.0\\' encoding=\\'utf-8\\'?>\\n<ns0:COLLADA xmlns:ns0=\"http://www.collada.org/2005/11/COLLADASchema\" version=\"1.4.1\">\\n  <ns0:asset>\\n    <ns0:contributor>\\n      <ns0:author>Blender User</ns0:author>\\n      <ns0:authoring_tool>Blender 3.6.14 commit date:2024-07-15, commit time:09:00, hash:e480a2c4465b</ns0:authoring_tool>\\n    </ns0:contributor>\\n    <ns0:created>2024-08-16T15:4'",
+        "first_32_bytes_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d277574",
+        "utf8_bom": false,
+        "xml_declaration": "<?xml version='1.0' encoding='utf-8'?>",
+        "lexical_root_line": "<ns0:COLLADA xmlns:ns0=\"http://www.collada.org/2005/11/COLLADASchema\" version=\"1.4.1\">",
+        "namespace_prefix_tag_occurrences": 154,
+        "unused_xsi_declaration": false,
+        "line_endings_CRLF": 0,
+        "line_endings_LF": 135,
+        "empty_library_images_forms": [
+          "<ns0:library_images />"
+        ]
+      },
+      "expanded_root_tag_equal": true,
+      "expanded_root_tag": "{http://www.collada.org/2005/11/COLLADASchema}COLLADA",
+      "element_count_source": 90,
+      "element_count_generated": 90,
+      "canonical_material_identifier": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab",
+      "material_name_length": 78,
+      "source_member_bytes_unchanged_in_archive": true
+    },
+    {
+      "pilot": "akagi",
+      "source_archive": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_akagi.zip",
+      "source_archive_sha256": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "source_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_comn_carg_00_47539089_31c6f84c.dae",
+      "generated_member": "levels/japan_p22_canonical/art/canonical/mesh/2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.dae",
+      "generated_and_active_zip_member_identical": true,
+      "source_serialization": {
+        "bytes": 124354,
+        "sha256": "9f18fd23e13dcff00258ad47c60bf81192802b554c68d78b4d1c2dc494037ce9",
+        "first_384_bytes_repr": "b'<?xml version=\"1.0\" encoding=\"utf-8\"?>\\n<COLLADA xmlns=\"http://www.collada.org/2005/11/COLLADASchema\" version=\"1.4.1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">\\n  <asset>\\n    <contributor>\\n      <author>Blender User</author>\\n      <authoring_tool>Blender 3.6.14 commit date:2024-07-15, commit time:09:00, hash:e480a2c4465b</authoring_tool>\\n    </contributor>\\n    <created>2'",
+        "first_32_bytes_hex": "3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d227574",
+        "utf8_bom": false,
+        "xml_declaration": "<?xml version=\"1.0\" encoding=\"utf-8\"?>",
+        "lexical_root_line": "<COLLADA xmlns=\"http://www.collada.org/2005/11/COLLADASchema\" version=\"1.4.1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">",
+        "namespace_prefix_tag_occurrences": 0,
+        "unused_xsi_declaration": true,
+        "line_endings_CRLF": 0,
+        "line_endings_LF": 135,
+        "empty_library_images_forms": [
+          "<library_images/>"
+        ]
+      },
+      "generated_serialization": {
+        "bytes": 125380,
+        "sha256": "bae3933c1c701db7a9a26d8031bfcc0be2510997929c838cea57a71c57945ad1",
+        "first_384_bytes_repr": "b'<?xml version=\\'1.0\\' encoding=\\'utf-8\\'?>\\n<ns0:COLLADA xmlns:ns0=\"http://www.collada.org/2005/11/COLLADASchema\" version=\"1.4.1\">\\n  <ns0:asset>\\n    <ns0:contributor>\\n      <ns0:author>Blender User</ns0:author>\\n      <ns0:authoring_tool>Blender 3.6.14 commit date:2024-07-15, commit time:09:00, hash:e480a2c4465b</ns0:authoring_tool>\\n    </ns0:contributor>\\n    <ns0:created>2024-08-15T14:3'",
+        "first_32_bytes_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d277574",
+        "utf8_bom": false,
+        "xml_declaration": "<?xml version='1.0' encoding='utf-8'?>",
+        "lexical_root_line": "<ns0:COLLADA xmlns:ns0=\"http://www.collada.org/2005/11/COLLADASchema\" version=\"1.4.1\">",
+        "namespace_prefix_tag_occurrences": 154,
+        "unused_xsi_declaration": false,
+        "line_endings_CRLF": 0,
+        "line_endings_LF": 135,
+        "empty_library_images_forms": [
+          "<ns0:library_images />"
+        ]
+      },
+      "expanded_root_tag_equal": true,
+      "expanded_root_tag": "{http://www.collada.org/2005/11/COLLADASchema}COLLADA",
+      "element_count_source": 90,
+      "element_count_generated": 90,
+      "canonical_material_identifier": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9",
+      "material_name_length": 78,
+      "source_member_bytes_unchanged_in_archive": true
+    }
+  ],
+  "installed_DAE_serialization_examples": [
+    {
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "core/art/shapes/camera.DAE",
+      "sha256": "2465c23ba3df3e1ee005107d9afdc4f76b86244a9559813b93d7e2f512b91b5a",
+      "bytes": 21529,
+      "xml_declaration": "<?xml version=\"1.0\" encoding=\"utf-8\"?>",
+      "root": "<COLLADA xmlns=\"http://www.collada.org/2005/11/COLLADASchema\" version=\"1.4.1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">",
+      "cdae_member_also_present": true
+    },
+    {
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "core/art/shapes/no_mesh.dae",
+      "sha256": "e02b3d9c47e79ce90849edd7966f9585e2284bd98773841a36ce3d47a4c2a377",
+      "bytes": 57496,
+      "xml_declaration": "<?xml version=\"1.0\" encoding=\"utf-8\"?>",
+      "root": "<COLLADA xmlns=\"http://www.collada.org/2005/11/COLLADASchema\" version=\"1.4.1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">",
+      "cdae_member_also_present": true
+    },
+    {
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "core/art/shapes/spawn_arrow.DAE",
+      "sha256": "d7a11f3df81cb8170a5e1ca62e6077f3cca46ab48acbe527c52d7adb8fee8524",
+      "bytes": 49449,
+      "xml_declaration": "<?xml version='1.0' encoding='utf-8'?>",
+      "root": "<COLLADA xmlns=\"http://www.collada.org/2005/11/COLLADASchema\" version=\"1.4.1\">",
+      "cdae_member_also_present": true
+    }
+  ],
+  "XML_document_memory_failure_count": 4,
+  "could_not_parse_count": 4,
+  "consumers": [
+    {
+      "log_line": 454,
+      "skin": "",
+      "name": "nsjt_akina_original_flags",
+      "targets": [
+        "NoMesh"
+      ],
+      "renderEnabled": false,
+      "shapeName": "/levels/japan_p22_canonical/art/canonical/mesh/7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.dae",
+      "collisionType": "None",
+      "materials": [
+        {
+          "name": "NoMesh",
+          "mapTo": "NoMesh",
+          "groundType": "",
+          "definitionFile": "/core/art/shapes/main.materials.json",
+          "autoGenerated": false,
+          "layers": {
+            "3": {
+              "normalMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "roughnessMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "baseColorMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "opacityMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              }
+            },
+            "0": {
+              "normalMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "roughnessMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "baseColorMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "opacityMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              }
+            },
+            "2": {
+              "normalMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "roughnessMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "baseColorMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "opacityMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              }
+            },
+            "1": {
+              "normalMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "roughnessMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "baseColorMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "opacityMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              }
+            }
+          }
+        }
+      ],
+      "status": "Observed"
+    },
+    {
+      "log_line": 455,
+      "skin": "",
+      "name": "nsjt_akina_visibility_diagnostic",
+      "targets": [
+        "NoMesh"
+      ],
+      "renderEnabled": false,
+      "shapeName": "/levels/japan_p22_canonical/art/canonical/mesh/7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.dae",
+      "collisionType": "None",
+      "materials": [
+        {
+          "name": "NoMesh",
+          "mapTo": "NoMesh",
+          "groundType": "",
+          "definitionFile": "/core/art/shapes/main.materials.json",
+          "autoGenerated": false,
+          "layers": {
+            "3": {
+              "normalMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "roughnessMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "baseColorMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "opacityMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              }
+            },
+            "0": {
+              "normalMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "roughnessMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "baseColorMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "opacityMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              }
+            },
+            "2": {
+              "normalMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "roughnessMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "baseColorMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "opacityMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              }
+            },
+            "1": {
+              "normalMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "roughnessMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "baseColorMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "opacityMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              }
+            }
+          }
+        }
+      ],
+      "status": "Observed"
+    },
+    {
+      "log_line": 456,
+      "skin": "",
+      "name": "nsjt_akagi_original_flags",
+      "targets": [
+        "NoMesh"
+      ],
+      "renderEnabled": false,
+      "shapeName": "/levels/japan_p22_canonical/art/canonical/mesh/2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.dae",
+      "collisionType": "None",
+      "materials": [
+        {
+          "name": "NoMesh",
+          "mapTo": "NoMesh",
+          "groundType": "",
+          "definitionFile": "/core/art/shapes/main.materials.json",
+          "autoGenerated": false,
+          "layers": {
+            "3": {
+              "normalMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "roughnessMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "baseColorMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "opacityMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              }
+            },
+            "0": {
+              "normalMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "roughnessMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "baseColorMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "opacityMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              }
+            },
+            "2": {
+              "normalMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "roughnessMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "baseColorMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "opacityMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              }
+            },
+            "1": {
+              "normalMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "roughnessMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "baseColorMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "opacityMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              }
+            }
+          }
+        }
+      ],
+      "status": "Observed"
+    },
+    {
+      "log_line": 457,
+      "skin": "",
+      "name": "nsjt_akagi_visibility_diagnostic",
+      "targets": [
+        "NoMesh"
+      ],
+      "renderEnabled": false,
+      "shapeName": "/levels/japan_p22_canonical/art/canonical/mesh/2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.dae",
+      "collisionType": "None",
+      "materials": [
+        {
+          "name": "NoMesh",
+          "mapTo": "NoMesh",
+          "groundType": "",
+          "definitionFile": "/core/art/shapes/main.materials.json",
+          "autoGenerated": false,
+          "layers": {
+            "3": {
+              "normalMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "roughnessMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "baseColorMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "opacityMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              }
+            },
+            "0": {
+              "normalMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "roughnessMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "baseColorMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "opacityMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              }
+            },
+            "2": {
+              "normalMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "roughnessMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "baseColorMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "opacityMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              }
+            },
+            "1": {
+              "normalMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "roughnessMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "baseColorMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              },
+              "opacityMap": {
+                "compiledExists": false,
+                "compiledCandidate": "",
+                "reference": ""
+              }
+            }
+          }
+        }
+      ],
+      "status": "Observed"
+    }
+  ],
+  "definitions": [
+    {
+      "log_line": 458,
+      "name": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab",
+      "mapTo": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab",
+      "groundType": "",
+      "definitionFile": "/levels/japan_p22_canonical/art/canonical/material/03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab.materials.json",
+      "autoGenerated": false,
+      "layers": {
+        "3": {
+          "normalMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "roughnessMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "baseColorMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "opacityMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          }
+        },
+        "0": {
+          "normalMap": {
+            "compiledExists": true,
+            "compiledCandidate": "/levels/japan_p22_canonical/art/canonical/texture/0f6823be61cbb71fb2527f270c3470bc25b1d823db841de2d0cf04974429b8f4.normal.dds",
+            "reference": "/levels/japan_p22_canonical/art/canonical/texture/0f6823be61cbb71fb2527f270c3470bc25b1d823db841de2d0cf04974429b8f4.normal.png"
+          },
+          "roughnessMap": {
+            "compiledExists": true,
+            "compiledCandidate": "/levels/japan_p22_canonical/art/canonical/texture/c09bbe5f55eab91c557c23bf4d29dc5f95eda088c1e05b070b3c7f61812ec21f.data.dds",
+            "reference": "/levels/japan_p22_canonical/art/canonical/texture/c09bbe5f55eab91c557c23bf4d29dc5f95eda088c1e05b070b3c7f61812ec21f.data.png"
+          },
+          "baseColorMap": {
+            "compiledExists": true,
+            "compiledCandidate": "/levels/japan_p22_canonical/art/canonical/texture/d98f66e16322cf1f3b72358c16cabb7d70dd626ce82d76faa2bfb5e82939850b.color.dds",
+            "reference": "/levels/japan_p22_canonical/art/canonical/texture/d98f66e16322cf1f3b72358c16cabb7d70dd626ce82d76faa2bfb5e82939850b.color.png"
+          },
+          "opacityMap": {
+            "compiledExists": true,
+            "compiledCandidate": "/levels/japan_p22_canonical/art/canonical/texture/5f84377a37c6307870dfe475c9d16dec54e093f1891048b2132f97c6a593dd74.data.dds",
+            "reference": "/levels/japan_p22_canonical/art/canonical/texture/5f84377a37c6307870dfe475c9d16dec54e093f1891048b2132f97c6a593dd74.data.png"
+          }
+        },
+        "2": {
+          "normalMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "roughnessMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "baseColorMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "opacityMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          }
+        },
+        "1": {
+          "normalMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "roughnessMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "baseColorMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "opacityMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          }
+        }
+      }
+    },
+    {
+      "log_line": 459,
+      "name": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9",
+      "mapTo": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9",
+      "groundType": "",
+      "definitionFile": "/levels/japan_p22_canonical/art/canonical/material/9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9.materials.json",
+      "autoGenerated": false,
+      "layers": {
+        "3": {
+          "normalMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "roughnessMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "baseColorMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "opacityMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          }
+        },
+        "0": {
+          "normalMap": {
+            "compiledExists": true,
+            "compiledCandidate": "/levels/japan_p22_canonical/art/canonical/texture/0f6823be61cbb71fb2527f270c3470bc25b1d823db841de2d0cf04974429b8f4.normal.dds",
+            "reference": "/levels/japan_p22_canonical/art/canonical/texture/0f6823be61cbb71fb2527f270c3470bc25b1d823db841de2d0cf04974429b8f4.normal.png"
+          },
+          "roughnessMap": {
+            "compiledExists": true,
+            "compiledCandidate": "/levels/japan_p22_canonical/art/canonical/texture/c09bbe5f55eab91c557c23bf4d29dc5f95eda088c1e05b070b3c7f61812ec21f.data.dds",
+            "reference": "/levels/japan_p22_canonical/art/canonical/texture/c09bbe5f55eab91c557c23bf4d29dc5f95eda088c1e05b070b3c7f61812ec21f.data.png"
+          },
+          "baseColorMap": {
+            "compiledExists": true,
+            "compiledCandidate": "/levels/japan_p22_canonical/art/canonical/texture/d98f66e16322cf1f3b72358c16cabb7d70dd626ce82d76faa2bfb5e82939850b.color.dds",
+            "reference": "/levels/japan_p22_canonical/art/canonical/texture/d98f66e16322cf1f3b72358c16cabb7d70dd626ce82d76faa2bfb5e82939850b.color.png"
+          },
+          "opacityMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          }
+        },
+        "2": {
+          "normalMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "roughnessMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "baseColorMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "opacityMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          }
+        },
+        "1": {
+          "normalMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "roughnessMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "baseColorMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          },
+          "opacityMap": {
+            "compiledExists": false,
+            "compiledCandidate": "",
+            "reference": ""
+          }
+        }
+      }
+    }
+  ],
+  "normal_exit": {
+    "Phase": "Prototype",
+    "ExitCode": 0,
+    "Launched": true,
+    "Failure": null,
+    "CollectionErrors": [],
+    "Acceptance": "Unknown; coordinator review, human captures and effective binding evidence required",
+    "FurtherStartAuthorized": false
+  },
+  "authorization": {
+    "Bootstrap": false,
+    "Prototype": false
+  },
+  "conclusions": {
+    "runtime_fixture": "Failed: both shapes rejected; NoMesh fallback",
+    "effective_material_isolation": "Unknown: intended mesh never existed natively",
+    "leading_hypothesis": "native importer incompatibility with ns0-prefixed COLLADA serialization; unverified",
+    "static_preservation": "XML expanded tree/numerical preservation remains valid but did not prove native parser compatibility"
+  }
+}

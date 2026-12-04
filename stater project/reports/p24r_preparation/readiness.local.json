@@ -1,0 +1,60 @@
+{
+  "schema": "nsjt-p24r-readiness-1",
+  "engineering_assembly": {
+    "status": "Verified by accepted P2.4 static scope",
+    "source_geometry_scene_forest_accounted": true
+  },
+  "dry_freeroam_technical_candidate": {
+    "status": "Blocked pending native source terrain selection and supported disposition",
+    "mandatory": [
+      "TerrainMaterial binding/duplicate identity resolution without invented texture",
+      "Preserve complete canonical geometry, collision, scenery, forest, terrain, spawns and world ownership"
+    ],
+    "not_native_verified": [
+      "Full-stage import/rendering/contact",
+      "Forest discovery",
+      "Terrain contact",
+      "Environment appearance"
+    ]
+  },
+  "full_source_behavior_acceptance": {
+    "status": "Unknown / incomplete",
+    "requires": [
+      "Native mandatory-resource acceptance",
+      "Scoped wet/weather/time/emission/gameplay equivalents",
+      "Optional source audio/bigmap/editor contracts separately accepted"
+    ]
+  },
+  "environment": {
+    "cubemap_ckmorning": {
+      "status": "Unknown native effect; retain exact CloudLayer field",
+      "next_evidence": "Native field reflection; legacy volumetric documentation alone does not name cubemap0"
+    },
+    "cloneOrigin=clouds": {
+      "status": "Unknown native effect; retain exact source provenance",
+      "next_evidence": "Static/dynamic field metadata; dynamic storage alone is not proof no consumer uses it"
+    },
+    "Airplanes": {
+      "status": "Optional local ambience declaration pending bounded native track observation",
+      "blocks_geometry_physics_by_itself": false,
+      "native_playback_verified": false
+    },
+    "satellite_authoring_uri": {
+      "status": "Scoped disabled-bigmap limitation for dry freeroam",
+      "source_flags_preserved": {
+        "hidden": true,
+        "isRenderEnabled": false,
+        "collisionType": "None"
+      },
+      "geometry_and_cooked_texture_retained": true,
+      "fabricated_image": false,
+      "full_bigmap_equivalent": false,
+      "native_import_warning_status": "Unknown; must inspect first complete-stage log"
+    }
+  },
+  "canonical_package_released": false,
+  "production_original_zip_runtime_dependencies": false,
+  "reference_experiment_is_production_candidate": false,
+  "accepted_engineering_manifest_sha256": "b92978c6b25ffa493a72da0604e013dbf79db246ea10bdbabfe3ecd9c684c6d1",
+  "accepted_registry_sha256": "305513c988f3e6ef21943f78f1f4fdf08c9c8caa596b6c02239f5ac8b114edd9"
+}

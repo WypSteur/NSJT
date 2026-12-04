@@ -1,0 +1,39 @@
+{
+  "checks": {
+    "D3D12": true,
+    "bootstrap_attempt_consumed": true,
+    "build_302427": true,
+    "current_log_matches_saved": true,
+    "empty_mods": true,
+    "exact_single_userpath": true,
+    "exit0": true,
+    "native_launch_recorded": true,
+    "no_bootstrap_staging": true,
+    "no_failure": true,
+    "no_loose_level_or_lua": true,
+    "no_map_load": true,
+    "postrun_integrity_clean": true,
+    "protected_before_after_verified": true,
+    "reference_remaining_approval": true,
+    "steam_cloud_listener_suppressed": true
+  },
+  "human_menu_visual_verification": "Not separately reported; no screenshot claim",
+  "human_statement": "ferm\u00e9",
+  "log_E_lines": [],
+  "log_W_lines": [
+    "  1.90851|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_router: 56.52 ms",
+    "  1.91191|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_uiStateManager: 60.58 ms",
+    "  3.52552|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent",
+    " 21.51665|W|GELua.ui_apps.| getUIAppsData() took too long: 426 ms. This probably needs optimization.",
+    " 33.32862|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments."
+  ],
+  "log_sha256": "915376e3b702908c03c5aad910749f8f4ddc9cca04e17af4de1bcee252810b2d",
+  "native_exit": {
+    "EndUtc": "2026-11-13T09:13:10.4291115Z",
+    "ExitCode": 0,
+    "Pid": 24100
+  },
+  "protected_files": 66,
+  "runtime_material_selection": "Unknown; source reference not yet performed",
+  "status": "Verified by mechanical evidence review"
+}

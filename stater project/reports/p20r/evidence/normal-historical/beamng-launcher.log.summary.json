@@ -1,0 +1,34 @@
+{
+  "line_count": 45,
+  "severity_counts": {
+    "D": 38,
+    "I": 7
+  },
+  "issue_counts": {},
+  "context_events": [
+    "  0.00221|D|logging| -- Log started - v 0.40.4.0 - x86 - build 296339 - 2026-11-05 22:08:36 +0100 -----",
+    "  0.00228|D|logging| -- buildbot 296339 on GitLab",
+    "  0.00230|D|logging| -- Log Format: Time since startup | Message level: D(ebug), I(nfo), W(arning), E(rror), A(lways) | Message",
+    "  0.02104|D|baseFS| userpath = 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\current\\' , origin = Default behaviour",
+    "  0.02118|I|bng_platform_version| Microsoft Windows 11 23H2 Pro (v10.0) (build 22631), 64-bit",
+    "  0.02172|D|bng::Version::loadStoredVersion| Loading stored version post-v0.37 from ini file 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini'. userPathWithouVersion: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\', defaultUserPathWithoutVersion: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\', defaultUserPathWithoutVersionPre0_37: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG.drive\\'",
+    "  0.02177|D|bng::Version::loadStoredVersionPre0_37| Loading stored version pre-v0.37. userPathWithoutVersion: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\', defaultUserPathWithoutVersion: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\', defaultUserPathWithoutVersionPre0_37: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG.drive\\'",
+    "  0.02182|D|bng::Version::loadStoredVersionPre0_37|  - Registry version: 0.0.0.0",
+    "  0.02186|D|bng::Version::loadStoredVersionPre0_37|  - File 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG.drive\\version.txt' version: 0.0.0.0",
+    "  0.62673|D|bng::Version::loadStoredVersion| Loading stored version post-v0.37 from ini file 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini'. userPathWithouVersion: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\', defaultUserPathWithoutVersion: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\', defaultUserPathWithoutVersionPre0_37: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG.drive\\'",
+    "  0.62676|D|bng::Version::loadStoredVersionPre0_37| Loading stored version pre-v0.37. userPathWithoutVersion: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\', defaultUserPathWithoutVersion: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\', defaultUserPathWithoutVersionPre0_37: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG.drive\\'",
+    "  0.62683|D|bng::Version::loadStoredVersionPre0_37|  - Registry version: 0.0.0.0",
+    "  0.62686|D|bng::Version::loadStoredVersionPre0_37|  - File 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG.drive\\version.txt' version: 0.0.0.0",
+    "  0.62687|D|bng::Version::loadStoredVersion| Loading stored version post-v0.37 from ini file 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini'. userPathWithouVersion: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\', defaultUserPathWithoutVersion: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\', defaultUserPathWithoutVersionPre0_37: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG.drive\\'",
+    "  0.62689|D|bng::Version::loadStoredVersionPre0_37| Loading stored version pre-v0.37. userPathWithoutVersion: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\', defaultUserPathWithoutVersion: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\', defaultUserPathWithoutVersionPre0_37: 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG.drive\\'",
+    "  0.62691|D|bng::Version::loadStoredVersionPre0_37|  - Registry version: 0.0.0.0",
+    "  0.62693|D|bng::Version::loadStoredVersionPre0_37|  - File 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG.drive\\version.txt' version: 0.0.0.0",
+    "  0.62708|D|bng::Version::saveStoredVersion| Saving version '0.40.4.0' to ini file 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini'",
+    "  0.62784|D|bng::Version::saveStoredVersion| Saving version '0.40.4.0' to ini file 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini'",
+    "  0.68727|I|gpu_driver| Nvidia Driver version = 596.36 (59636), branch = 'r596_25'"
+  ],
+  "limitations": [
+    "Warnings and keyword matches are leads, not pass/fail decisions",
+    "No physical or visual acceptance derived from a clean log"
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "$pref": {
+    "BeamNGVehicle": {
+      "dynamicMirrors": {
+        "detail": 0.5,
+        "enabled": true,
+        "textureSize": 256,
+        "distance": 100
+      },
+      "dynamicReflection": {
+        "textureSize": 128,
+        "detail": 0,
+        "enabled": false,
+        "facesPerUpdate": 1,
+        "distance": 50,
+        "debugEnabled": false
+      }
+    },
+    "Terrain": {
+      "lodScale": 1,
+      "detailScale": 1
+    },
+    "Reflect": {
+      "maxLights": 4,
+      "deferredLighting": false,
+      "frameLimitMS": 0,
+      "refractTexScale": 1,
+      "depthPrepass": true
+    },
+    "GroundCover": {
+      "densityScale": 0.5
+    },
+    "Water": {
+      "disableTrueReflections": false
+    },
+    "TS": {
+      "maxDecalCount": 4000,
+      "detailAdjust": 1,
+      "skipRenderDLs": 0
+    },
+    "Shadows": {
+      "textureScalar": 1,
+      "filterMode": 1,
+      "disable": 0
+    },
+    "Video": {
+      "missingTexturePath": "core/art/missingTexture.dds",
+      "defaultAnisotropy": 4,
+      "textureReductionLevel": 0,
+      "unavailableTexturePath": "core/art/unavailable.dds",
+      "disableParallaxMapping": false,
+      "disableNormalMapping": false,
+      "disableCubemapping": false,
+      "disablePixSpecular": false,
+      "disableNormalmapping": false,
+      "displayDevice": "D3D12",
+      "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+      "ShaderQualityGroup": "High"
+    },
+    "ProjectedShadow": {
+      "fadeStartPixelSize": 200,
+      "fadeEndPixelSize": 35
+    },
+    "SFX": {
+      "AudioChannelMessages": 1,
+      "AudioChannelAmbience": 1,
+      "AudioChannelEffects": 1,
+      "AudioChannelGui": 1,
+      "AudioChannelMaster": 1,
+      "AudioChannelMusic": 0.800000012,
+      "providerName": "FMOD",
+      "AudioChannelOther": 0.800000012,
+      "AudioChannelAero": 0.800000012,
+      "AudioChannelCollision": 0.800000012,
+      "AudioChannelEnvironment": 0.800000012,
+      "AudioChannelForcedInduction": 0.800000012,
+      "AudioChannelIntercom": 0.800000012,
+      "AudioChannelLfe": 0.5,
+      "AudioChannelSuspension": 0.800000012,
+      "AudioChannelPower": 0.800000012,
+      "AudioChannelSurface": 0.800000012,
+      "AudioChannelTransmission": 0.800000012,
+      "AudioChannelUi": 0.800000012
+    },
+    "Decals": {
+      "enabled": true
+    },
+    "Directories": {
+      "Terrain": "levels/"
+    },
+    "lightManager": "Advanced Lighting 1.5"
+  }
+}

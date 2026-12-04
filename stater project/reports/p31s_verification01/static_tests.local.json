@@ -1,0 +1,21 @@
+{
+  "status": "Passed",
+  "commands": [
+    {
+      "command": "$env:NSJT_VERIFY_ACTUAL_ARCHIVE_RETENTION='1'; python -B -m unittest discover -s tests -p test_p31s*.py -v",
+      "tests": 32,
+      "skipped": 0,
+      "exit_code": 0
+    },
+    {
+      "command": "python -B -m unittest discover -s tests -p test_p31_storage_gate.py -v",
+      "tests": 3,
+      "skipped": 0,
+      "exit_code": 0
+    }
+  ],
+  "powershell_syntax": "Passed",
+  "game_started": false,
+  "profile_created": false,
+  "staged": false
+}

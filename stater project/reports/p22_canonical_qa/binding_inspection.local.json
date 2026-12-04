@@ -1,0 +1,60 @@
+{
+  "status": "Observed installed calls/shaders; not runtime tested",
+  "files": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\util\\materialDebugViz.lua",
+      "sha256": "9c2b233216a83ceb304dd431d5b74e13bbaa263d4b21b0e6ed0c4cb4d6782174",
+      "excerpts": [
+        {
+          "first_line": 240,
+          "last_line": 255,
+          "text": "\n  if def.bullets then\n    for _, b in ipairs(def.bullets) do _bullet(b) end\n  end\n\n  return true\nend\n\nlocal function materialDebugSetter(flag)\n  materialDebugSetFlag(flag)\n  local enabled = flag ~= renderDebugFlags.FlagsDebugNone\n  if materialDebugEnabled == enabled then return end\n\n  materialDebugEnabled = enabled\n  enableMaterialDebug(enabled)\nend"
+        },
+        {
+          "first_line": 273,
+          "last_line": 283,
+          "text": "      getter=function() return materialDebugGetFlag()==renderDebugFlags.FlagsDebugMipBaseColor end},\n\n    {type=\"Custom\", name=\"Material_BaseColor\", displayName=\"Base Color\",\n      setter=function() materialDebugSetter(renderDebugFlags.FlagsDebugBaseColor) end,\n      getter=function() return materialDebugGetFlag()==renderDebugFlags.FlagsDebugBaseColor end},\n\n    {type=\"Custom\", name=\"Material_Opacity\", displayName=\"Opacity\",\n      setter=function() materialDebugSetter(renderDebugFlags.FlagsDebugOpacity) end,\n      getter=function() return materialDebugGetFlag()==renderDebugFlags.FlagsDebugOpacity end},\n\n    {type=\"Custom\", name=\"Material_Metallic\", displayName=\"Metallic\","
+        },
+        {
+          "first_line": 405,
+          "last_line": 433,
+          "text": "    end\n  end\n  return nil\nend\n\nfunction M.set(mode)\n  if not materialDebugVisualizationTypes then M.onExtensionLoaded() end\n\n  if not mode or mode == \"Material_None\" then\n    materialDebugVisualizationType[0] = 0\n    materialDebugSetter(renderDebugFlags.FlagsDebugNone)\n    return\n  end\n\n  local idx = _findTypeIndexByName(mode)\n  if not idx then\n    log(\"E\", \"materialDebugViz\", \"Unknown mode: \" .. tostring(mode))\n    return\n  end\n\n  materialDebugVisualizationType[0] = idx\n  materialDebugVisualizationTypes[idx + 1].setter()\nend\n\nM.onUpdate = M.drawLegendWindow\n\nreturn M"
+        }
+      ]
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\shaders\\common\\postFx\\materialdebug\\materialDebug.h.hlsl",
+      "sha256": "4f0e598e2b122cbc99b48a420157e104a4149da5bcc7a05a971221c406c01307",
+      "excerpts": [
+        {
+          "first_line": 162,
+          "last_line": 172,
+          "text": "            return 1;\n        #endif\n    }\n    if(renderPassCustomFlags & FlagsDebugBaseColor) {\n        return float4(material.baseColor, 1);\n    }\n    else if(renderPassCustomFlags & FlagsDebugOpacity) {\n        return float4(material.opacity.xxx, 1);\n    }\n    else if(renderPassCustomFlags & FlagsDebugMetallic) {\n        return float4(material.metallic.xxx, 1);"
+        }
+      ]
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\shaders\\common\\material\\shadergen\\v0\\defaultMatV0.hlsl",
+      "sha256": "02d535927b9710e305094e5f247596afa95005c81f7b9ec7570ddc2a8b33cc5a",
+      "excerpts": [
+        {
+          "first_line": 269,
+          "last_line": 278,
+          "text": "        {\n            half opacityMapSample = 1;\n            [branch] if(ld.usedTextures & BIT(MATERIAL_V0_TEXTURE_OPACITY_IDX)) {\n                const uint texIdx = getMaterialTexIdx(layerIdx, MATERIAL_V0_TEXTURE_OPACITY_IDX, ld.opacityMapIdx);\n                const float2 uv = getTexCoord(layerFlags, MATERIAL_LAYER_FLAG_opacityMapUV1, texCoords);\n                opacityMapSample = (half)sampleMaterialTex(texIdx, defaultSampler2D, uv).r;\n            }\n            inLayer.diffuseColor.a *= opacityMapSample;\n        }\n"
+        }
+      ]
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\materialEditor.lua",
+      "sha256": "694253b25d660ca81abedfe2d25fcf8a7e657b9848366934dc0c81101ae329fc",
+      "excerpts": [
+        {
+          "first_line": 1153,
+          "last_line": 1160,
+          "text": "\n            worldEditorCppApi.setHoveredObjectId(hoveredId)\n\n            if im.IsMouseReleased(0) then\n              if rayCastInfo.object.___type == \"class<TSStatic>\" then\n                pickingFromObjectMaterials = rayCastInfo.object:getMeshMaterialNames()\n                if pickingFromObjectMode ~= pickingFromObjectMode_enum.from_object_selection then\n                  _openPickMapToFromObjectPopup()"
+        }
+      ]
+    }
+  ],
+  "conclusion": "Channel debug views are renderer-facing, but no direct effective perdraw identity getter established. Constantwhite sourceopacity cannot distinguish correctbindings. Keep firsttest identityUnknown absent stronger evidence."
+}

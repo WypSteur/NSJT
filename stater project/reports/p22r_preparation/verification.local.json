@@ -1,0 +1,63 @@
+{
+  "candidate": {
+    "TSStatic_instances": 6,
+    "derivative_meshes": 2,
+    "known_optional_UI_issue": "Missing selector preview remains separate",
+    "materials": 4,
+    "original_source_zip_runtime_dependencies": 0,
+    "package_bytes": 2923039,
+    "package_sha256": "8f1a27321d2585d6f9b5fb97cb6b091ba7fea93932d1d7cb2ce3db10a5043aa0",
+    "registry_unchanged": true,
+    "required_unresolved_references": 0,
+    "runtime_files": 18,
+    "runtime_status": "Unknown; no launch/staging",
+    "source_control_instances": 2,
+    "source_controls": 1,
+    "status": "Verified by static test only",
+    "unique_DDS_payloads": 4
+  },
+  "checks": {
+    "174_tests_pass_no_skips": true,
+    "21_installed_fingerprints_match": true,
+    "35_protected_contents_sizes_registry_match": true,
+    "90_current_tool_test_config_build_pins_match": true,
+    "all_1375_history_profile_build_fingerprints_match": true,
+    "all_13_source_hashes_sizes_mtimes_unchanged": true,
+    "all_authorization_false": true,
+    "both_one_start_budgets_unspent": true,
+    "failed_zip_retained_and_distinct": true,
+    "fresh_runtime_root_absent": true,
+    "independent_actual_package_review_exists": true,
+    "legacy_converter_archived_exactly": true,
+    "no_game_process": true,
+    "no_sessions_staging": true,
+    "original_stage_runtime_dependencies_absent": true,
+    "protected_snapshot_exactly_unchanged": true,
+    "read_only_bootstrap_preflight": true,
+    "registry_byte_identical_to_failed_prototype": true,
+    "two_packages_identical": true
+  },
+  "commands": [
+    "python tools/p22r_import.py verify build/p22r/release01",
+    "python reports/p22r_qa/verify_candidate.py build/p22r/release01 --repeat build/p22r/release02",
+    "python tools/p22r_runtime.py preflight reports/p22r_runtime01/plan.local.json Bootstrap"
+  ],
+  "date": "2026-11-08 Europe/Paris",
+  "engine_fingerprints": 21,
+  "independent_qa": "reports/p22r_qa/QA.md",
+  "protected_files": 35,
+  "retained_files": 1375,
+  "runtime_status": "Not started; fresh root absent; all authorization false",
+  "schema_status": "All6 original/failed/corrected DAEs share one pre-existing empty library_images XSD error; well-formed but not strict-XSD-valid",
+  "source_archives": 13,
+  "status": "Verified by static checks only; native import/material binding Unknown",
+  "toolchain_records": 90,
+  "unit_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "log": "reports/p22r_preparation/full_tests.txt",
+    "passed": 174,
+    "seconds": 74.643,
+    "sha256": "a662a6aa1459e57a7b5c6415f68c8f6de3420921cb5218e1ab79eb79a11d266a",
+    "skipped": 0
+  }
+}

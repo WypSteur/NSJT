@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nsjt:p33:rural-search:1",
+  "title": "Bounded offline P3.3 rural alignment search",
+  "type": "object",
+  "required": ["schema", "level", "reference_routes", "placement_hypotheses", "source_ports", "source_port", "destination_port", "target_length_bands_m", "seeds", "geographic_yaw_deviation_degrees", "profile", "contexts_from", "runtime_ready"],
+  "properties": {
+    "schema": {"const": "nsjt-p33-rural-search-1"},
+    "level": {"const": "not_so_japan_toge"},
+    "reference_routes": {"type": "string", "minLength": 1},
+    "placement_hypotheses": {"type": "string", "minLength": 1},
+    "source_ports": {"type": "string", "minLength": 1},
+    "source_port": {"type": "string", "pattern": "^nsjt\\.port\\."},
+    "destination_port": {"type": "string", "pattern": "^nsjt\\.port\\."},
+    "target_length_bands_m": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "number", "exclusiveMinimum": 0}},
+    "seeds": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "integer"}},
+    "geographic_yaw_deviation_degrees": {"const": 0},
+    "valley_drop_choices_m": {"type": "array", "minItems": 1, "items": {"type": "number", "exclusiveMinimum": 0}},
+    "destination_climb_choices_m": {"type": "array", "minItems": 1, "items": {"type": "number", "exclusiveMinimum": 0}},
+    "contexts_from": {"type": "string", "minLength": 1},
+    "profile": {"type": "object", "required": ["width_m", "deck_depth_m", "sample_spacing_m", "max_crossfall", "max_bank_rate_radians_per_m"], "properties": {
+      "width_m": {"type": "number", "exclusiveMinimum": 0},
+      "deck_depth_m": {"type": "number", "exclusiveMinimum": 0},
+      "sample_spacing_m": {"type": "number", "exclusiveMinimum": 0},
+      "max_crossfall": {"type": "number", "exclusiveMinimum": 0},
+      "max_bank_rate_radians_per_m": {"type": "number", "exclusiveMinimum": 0}
+    }},
+    "runtime_ready": {"const": false}
+  }
+}

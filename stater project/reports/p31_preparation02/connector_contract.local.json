@@ -1,0 +1,58 @@
+{
+  "diagnostic_placement_scope": [],
+  "instances": [
+    {
+      "__parent": "p30_connections_conn_5e0e1e56d7608c906504",
+      "canSave": true,
+      "class": "TSStatic",
+      "collisionType": "Visible Mesh Final",
+      "decalType": "None",
+      "isRenderEnabled": true,
+      "name": "p30_conn_5e0e1e56d7608c906504_deck",
+      "persistentId": "518e71d9-7b3c-51aa-adc9-d2eaf6ab967f",
+      "position": [
+        2074.29,
+        2126.02,
+        668.01685
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "shapeName": "/levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/deck.dae",
+      "useInstanceRenderData": true
+    },
+    {
+      "__parent": "p30_connections_conn_5e0e1e56d7608c906504",
+      "canSave": true,
+      "class": "TSStatic",
+      "collisionType": "None",
+      "decalType": "None",
+      "isRenderEnabled": true,
+      "name": "p30_conn_5e0e1e56d7608c906504_viaduct_support",
+      "persistentId": "1a6979e1-53b4-5853-b27b-677a3f5038d9",
+      "position": [
+        2074.29,
+        2126.02,
+        668.01685
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "shapeName": "/levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/viaduct_support.dae",
+      "useInstanceRenderData": true
+    }
+  ],
+  "materials": [
+    "NSJT_P30_ASPHALT_V1",
+    "NSJT_P30_EARTH_V1",
+    "NSJT_P30_CONCRETE_V1"
+  ],
+  "mission": "/levels/not_so_japan_toge/main.level.json",
+  "native_contact": "Unknown",
+  "parking_spawn": "p24_akina_27288423006793eedb93",
+  "vehicle": "stock Cherrier Ardente S 410Q Frisson (DCT)"
+}

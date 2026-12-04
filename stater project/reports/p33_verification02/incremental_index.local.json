@@ -1,0 +1,76 @@
+{
+  "checks": [
+    {
+      "id": "haruna_akagi_1_5000_3301",
+      "planning_geometry_passed": true,
+      "topology": {
+        "all_edges_valence2": true,
+        "minimum_double_area_m2": 0.036791698601627426,
+        "triangles": 60020,
+        "vertices": 30012
+      }
+    },
+    {
+      "id": "haruna_akagi_2_5000_3301",
+      "planning_geometry_passed": true,
+      "topology": {
+        "all_edges_valence2": true,
+        "minimum_double_area_m2": 0.03679169860178515,
+        "triangles": 60020,
+        "vertices": 30012
+      }
+    },
+    {
+      "id": "haruna_akagi_3_7500_3301",
+      "planning_geometry_passed": true,
+      "topology": {
+        "all_edges_valence2": true,
+        "minimum_double_area_m2": 0.036791698601627426,
+        "triangles": 90044,
+        "vertices": 45024
+      }
+    }
+  ],
+  "code": {
+    "tools\\p33_alignment.py": "288c508382df43d48d20bf54494c9f89384f6b8b0509bac534fecccac3e44d76",
+    "tools\\p33_geometry.py": "b9cffe2ee05a3aefa92375aeaf44bad3498d716bfeb51781c585399c81f231ca",
+    "tools\\p33_pipeline.py": "8f5301cedfee0717ee52c6fc8886acefb950bb0d8fb590a3c4d50124119b7d9d",
+    "tools\\p33_vertical.py": "c2effc1ecf4e5c542efca2710043a07d618618ced623ca0ee555f243f7968b91"
+  },
+  "directory": "D:\\NotSoJapanToge_Geodata\\p33\\engineering03",
+  "files": {
+    "candidate_comparison.png": "c45369a022195097837646d3e552487c581108cd6d50b50729a8c01d043fa787",
+    "haruna_akagi_1_5000_3301\\candidate.json": "f6a021dbb39c734547ce8198e506e7235d3528ce22e32c04f2ba6097ab71a94f",
+    "haruna_akagi_1_5000_3301\\conditioning.json": "3e61f37d7eeaed5d0d2c991df3d93325014cd35d298dffba954533d6dd9231b7",
+    "haruna_akagi_1_5000_3301\\geometry.npz": "19cea297aa517bea38bc1d9236912e9ecf85bb0547b2e5bd299c1d3a9bba642e",
+    "haruna_akagi_1_5000_3301\\placements.json": "3f244a42d90f83446d8833e3f681792aeb50d4544e15064a4727f00838f0aab6",
+    "haruna_akagi_1_5000_3301\\road.dae": "42a05ed6a0473b80261e52b5b83042188ae7ee8e44f72408aff38f3e95f855aa",
+    "haruna_akagi_1_5000_3301\\scene_patch.json": "616e42caafe4487fdcfc9b424550fc66059057ddaf0497cf38e23ecb30a3a3e2",
+    "haruna_akagi_2_5000_3301\\candidate.json": "8aa0535e4198d99bcf298e740a1fdd9991bf7d5781462e3481cd5a4463e50e8e",
+    "haruna_akagi_2_5000_3301\\conditioning.json": "65d60d1d0c7d19db76bd3ae7ba483087f2aff8054216374c4359acb934b7024f",
+    "haruna_akagi_2_5000_3301\\geometry.npz": "8703dc2323f3573998ba6f9b6e1110ba6c5cf9973f23836c299432f5dc861d9d",
+    "haruna_akagi_2_5000_3301\\placements.json": "aad9454d6b029dcbfb01dcf57410ec9d63839f7de84d416232bc94fedc747d0a",
+    "haruna_akagi_2_5000_3301\\road.dae": "bd4c21d4d54844dcf6df3f0a94f9b65ecd8fc186f7b0629e78c3a419c7dfd1a1",
+    "haruna_akagi_2_5000_3301\\scene_patch.json": "f38202e3b18b71c86974126331f0e6cb4b374ecf069614f7bccf0347ce385dc6",
+    "haruna_akagi_3_7500_3301\\candidate.json": "b65191d1196b2cdcf2418ead46e4a4b2aa6d438d04f38226564420a63a10d93f",
+    "haruna_akagi_3_7500_3301\\conditioning.json": "c7a61ac8b86dd5345a741007d6a3ac9a440d49b90a170ff90178ce4d46133a2e",
+    "haruna_akagi_3_7500_3301\\geometry.npz": "eb967921872381d12de7649b41ee7f84d1e960ad1851454863737b03305eebed",
+    "haruna_akagi_3_7500_3301\\placements.json": "4835309d293a870dc3e357afc3601124d628d9529e2d6dd7e1907f7148a6002e",
+    "haruna_akagi_3_7500_3301\\road.dae": "1ef3702a2222bcd6f8c0e79ea4226308059ff7edeb78b4691f128f57def469ca",
+    "haruna_akagi_3_7500_3301\\scene_patch.json": "624e4b83915eb927af4757c3797331f4ccab367274522c9d2a47a12f16711505",
+    "manifest.json": "00f98b86eb4f48f301cc46284a77807a67221e90ef10df01cb6047093150876b"
+  },
+  "inputs": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\configs\\p32_gameplay_relief.json": "6f0f761ee2c72e81e8579f972388f6d104131598ed4ab5f0cdd8e1356370e263",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\configs\\p33_rural.json": "91d2fc9388d238bea76502d518b3686fe01b257502628bf3700621f3f26a5b7c",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p30_ports01\\catalog.json": "7a7999e724f932a48e40e288243fb239f510192f3a7d8431bf001cd72ccebe82",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p32_routes01\\final02\\real_routes.json": "5da4abd6f31c67f8e4bd1082c4e642f0810b7d728d1fdd8322104363ed051b77",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p32_stages01\\road_matching.local.json": "147e43f4f24f8b08ef24dbc302e5fa52e3c9af752b639b16a9f66755499af8e1",
+    "D:\\NotSoJapanToge_Geodata\\p33\\engineering02\\haruna_akagi_1_5000_3301\\candidate.json": "be872080e30f3517f3cad9eefe5000cb509a99b802330aeac4c234686d2c50ea",
+    "D:\\NotSoJapanToge_Geodata\\p33\\engineering02\\haruna_akagi_2_5000_3301\\candidate.json": "dbd299eb826b1933f872347be248a00225c4ba57ea712bf372bccabb127727c9",
+    "D:\\NotSoJapanToge_Geodata\\p33\\engineering02\\haruna_akagi_3_7500_3301\\candidate.json": "12a950e17531df2316abff03e9014745deb648b1002ca702dd781e676a961419",
+    "D:\\NotSoJapanToge_Geodata\\p33\\engineering02\\manifest.json": "23cb1436707e602ddee327cc07af24b2299c5133b5bef49e8b0548b378a0a847"
+  },
+  "runtime_ready": false,
+  "schema": "nsjt-p33-static-index-1"
+}

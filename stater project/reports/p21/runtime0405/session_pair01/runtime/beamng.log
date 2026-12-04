@@ -1,0 +1,709 @@
+  0.00144|D|logging| -- Log started - v 0.40.5.0 - x64 - build 302427 - 2026-11-07 18:04:23 +0100 -----
+  0.00145|D|logging| -- buildbot 302427 on GitLab
+  0.00145|D|logging| -- Log Format: Time since startup | Message level: D(ebug), I(nfo), W(arning), E(rror), A(lways) | Message
+  0.01324|D|bng::Version::saveStoredVersion| Saving version '0.40.5.0' to ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'
+  0.01601|D|crashrpt| Installing crash reporter on path: C:\Users\WypSteur\BeamNG_P21\probe0405_01\current\temp\crashReports
+  0.91756|I|engine| Virtual Filesystem: user path: C:\Users\WypSteur\BeamNG_P21\probe0405_01\current\ (Command line argument (-userpath))
+  0.91768|I|engine| AMD Ryzen 7 7800X3D 8-Core Processor            ~4.20 GHz [HT,] 1 physical, 8 cores, 16 logical
+  0.91769|D|hookProtector| ALLOWED module 'shcore.dll' (fullPath: 'C:\Windows\System32\SHCore.dll')
+  0.91769|D|hookProtector| ALLOWED module 'kernel.appcore.dll' (fullPath: 'C:\Windows\System32\kernel.appcore.dll')
+  0.91769|D|hookProtector| ALLOWED module 'uxtheme.dll' (fullPath: 'C:\Windows\System32\uxtheme.dll')
+  0.91769|D|hookProtector| ALLOWED module 'windows.storage.dll' (fullPath: 'C:\Windows\System32\windows.storage.dll')
+  0.91769|D|hookProtector| ALLOWED module 'tzres.dll' (fullPath: 'C:\Windows\System32\tzres.dll')
+  0.91769|D|hookProtector| ALLOWED module 'nsi.dll' (fullPath: 'C:\Windows\System32\nsi.dll')
+  0.91769|D|hookProtector| ALLOWED module 'dhcpcsvc.dll' (fullPath: 'C:\Windows\System32\dhcpcsvc.dll')
+  0.91769|D|hookProtector| ALLOWED module 'crashrpt.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\crashrpt.dll')
+  0.91778|D|main| H2 6D081720EA623659E4097C7B12DD6A1E9E66
+  0.92163|D|ScePadInputDeviceSystem| init sce device system
+  0.92250|D|hookProtector| ALLOWED module 'xinput1_4.dll' (fullPath: 'C:\Windows\System32\XInput1_4.dll')
+  0.92333|D|hookProtector| ALLOWED module 'devobj.dll' (fullPath: 'C:\Windows\System32\devobj.dll')
+  0.92752|D|hookProtector| ALLOWED module 'inputhost.dll' (fullPath: 'C:\Windows\System32\InputHost.dll')
+  0.92989|D|hookProtector| ALLOWED module 'coremessaging.dll' (fullPath: 'C:\Windows\System32\CoreMessaging.dll')
+  0.93170|D|hookProtector| ALLOWED module 'clbcatq.dll' (fullPath: 'C:\Windows\System32\clbcatq.dll')
+  0.93295|D|hookProtector| ALLOWED module 'deviceaccess.dll' (fullPath: 'C:\Windows\System32\deviceaccess.dll')
+  0.93354|D|input| Initializing DirectInput...
+  0.93437|D|hookProtector| ALLOWED module 'dinput8.dll' (fullPath: 'C:\Windows\System32\dinput8.dll')
+  0.96387|D|input| *** DirectInput device enumeration about to begin
+  0.97399|D|input| ** Souris [instance: Souris] detected, created as mouse0 (asynchronous)
+  0.97400|D|input|  - devtype 0x112
+  0.97401|D|input|  - A mouse or mouse-like device (such as a trackball)
+  0.97402|D|input|  + 3 axes
+  0.97402|D|input|  + 8 buttons
+  0.97411|D|input| ** Clavier [instance: Clavier] detected, created as keyboard0 (asynchronous)
+  0.97412|D|input|  - devtype 0x413
+  0.97412|D|input|  - Keyboard or keyboard-like:
+  0.97413|D|input|   - IBM PC Enhanced 101/102-key or Microsoft Natural keyboard.
+  0.97413|D|input|  + 128 buttons
+  1.02572|D|input| ** T500 RS Gear Shift [instance: T500 RS Gear Shift] detected, created as joystick0 (asynchronous)
+  1.02573|D|input|  - devtype 0x10114
+  1.02574|D|input|  - Joystick:
+  1.02574|D|input|   - limited (Joystick that does not provide the minimum number of device objects for action mapping.)
+  1.02575|D|input|  + 2 axes
+  1.02575|D|input|  + 10 buttons
+  1.02581|D|input| devName: joystick0, index:   0: New control: inst: 256, type: 2, wUsagePage: 0x9, wUsage: 0x0001, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 0', input control name: 'button0'
+  1.02581|D|input| devName: joystick0, index:   1: New control: inst: 257, type: 2, wUsagePage: 0x9, wUsage: 0x0002, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 1', input control name: 'button1'
+  1.02582|D|input| devName: joystick0, index:   2: New control: inst: 258, type: 2, wUsagePage: 0x9, wUsage: 0x0003, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 2', input control name: 'button2'
+  1.02582|D|input| devName: joystick0, index:   3: New control: inst: 259, type: 2, wUsagePage: 0x9, wUsage: 0x0004, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 3', input control name: 'button3'
+  1.02651|D|input| devName: joystick0, index:   4: New control: inst: 260, type: 2, wUsagePage: 0x9, wUsage: 0x0005, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 4', input control name: 'button4'
+  1.02651|D|input| devName: joystick0, index:   5: New control: inst: 261, type: 2, wUsagePage: 0x9, wUsage: 0x0006, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 5', input control name: 'button5'
+  1.02652|D|input| devName: joystick0, index:   6: New control: inst: 262, type: 2, wUsagePage: 0x9, wUsage: 0x0007, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 6', input control name: 'button6'
+  1.02652|D|input| devName: joystick0, index:   7: New control: inst: 263, type: 2, wUsagePage: 0x9, wUsage: 0x0008, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 7', input control name: 'button7'
+  1.02653|D|input| devName: joystick0, index:   8: New control: inst: 264, type: 2, wUsagePage: 0x9, wUsage: 0x0009, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 8', input control name: 'button8'
+  1.02653|D|input| devName: joystick0, index:   9: New control: inst: 265, type: 2, wUsagePage: 0x9, wUsage: 0x000A, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 9', input control name: 'button9'
+  1.02654|D|input| devName: joystick0, index:  10: New control: inst: 513, type: 4, wUsagePage: 0x1, wUsage: 0x0031, guid data1: 0xA36D02E1, flags:  256, tszName: 'Axe Y', input control name: 'yaxis'
+  1.02654|D|input| devName: joystick0, index:  11: New control: inst: 512, type: 4, wUsagePage: 0x1, wUsage: 0x0030, guid data1: 0xA36D02E0, flags:  256, tszName: 'Axe X', input control name: 'xaxis'
+  1.02655|D|input| devName: joystick0, 12 controls present:
+  1.02655|D|input|  - 2 axes
+  1.02656|D|input|  - 10 buttons
+  1.10235|D|input| * DirectInput device enumeration log messages:
+  1.10236|D|input|   >                Arctis Nova Pro - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.10237|D|input|   > Controller (Wooting Two HE (ARM)) - Direct Input device not registering, since its an XInput compatible device: 'Controller (Wooting Two HE (ARM))'
+  1.10237|D|input|   >                HyperX Quadcast - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.10238|D|input|   >         G502 HERO Gaming Mouse - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.10238|D|input|   >                      USB Audio - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.10239|D|input|   >           Wooting Two HE (ARM) - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.10271|D|input| *** DirectInput device enumeration finished after 0.139s: DirectInput code: 133ms, BeamNG code: 6ms
+  1.10272|D|ScePadInputDeviceSystem| reset sce device system
+  1.10276|D|platform| AMD Ryzen 7 7800X3D 8-Core Processor AuthenticAMD x64
+  1.10281|D|platform| Microsoft Windows 11 23H2 Pro (v10.0) (build 22631), 64-bit
+  1.10315|D|hookProtector| ALLOWED module 'psapi.dll' (fullPath: 'C:\Windows\System32\psapi.dll')
+  1.10324|D|platform| Physical memory: 31.10 GB
+  1.10324|D|platform| Battery: online
+  1.10325|D|platform| Process Priority: Normal (0x20)
+  1.10357|D|engine| initializing 136 modules (only displaying anything above 0.1 s)...
+  1.10359|D|gfx| GFX Init:
+  1.10360|D|gfx|    Null device found
+  1.11625|D|hookProtector| ALLOWED module 'mmdevapi.dll' (fullPath: 'C:\Windows\System32\MMDevAPI.dll')
+  1.11957|D|fmod| FMOD API version: 2.03.14
+  1.12536|D|hookProtector| ALLOWED module 'audioses.dll' (fullPath: 'C:\Windows\System32\AudioSes.dll')
+  1.12672|D|hookProtector| ALLOWED module 'resourcepolicyclient.dll' (fullPath: 'C:\Windows\System32\ResourcePolicyClient.dll')
+  1.17472|D|hookProtector| ALLOWED module 'libbeamng.x64.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\libbeamng.x64.dll')
+  1.17538|D|hookProtector| ALLOWED module 'msvcp140_atomic_wait.dll' (fullPath: 'C:\Windows\System32\msvcp140_atomic_wait.dll')
+  1.17582|I|HTTP| curl version: 8.22.0-DEV, SSL: LibreSSL/4.3.1 (Schannel)
+  1.17599|D|sfx| Using default audio device: G27FC (NVIDIA High Definition Audio)
+  1.18456|D|engine::SFXFMODDevice::_init| SFXFMODDevice FMOD Driver info:
+  1.18457|D|engine::SFXFMODDevice::_init|  - id: 0
+  1.18458|D|engine::SFXFMODDevice::_init|  - name: G27FC (NVIDIA High Definition Audio)
+  1.18458|D|engine::SFXFMODDevice::_init|  - systemrate: 48000
+  1.18459|D|engine::SFXFMODDevice::_init|  - speakermode: 'Stereo' (internal id=3)
+  1.18460|D|engine::SFXFMODDevice::_init|  - speakermodechannels: 2
+  1.18654|D|hookProtector| ALLOWED module 'powrprof.dll' (fullPath: 'C:\Windows\System32\powrprof.dll')
+  1.18708|D|hookProtector| ALLOWED module 'umpdc.dll' (fullPath: 'C:\Windows\System32\umpdc.dll')
+  1.21473|D|hookProtector| ALLOWED module 'beamngblendlayerdsp.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\BeamNGBlendLayerDSP.dll')
+  1.22586|D|hookProtector| ALLOWED module 'fmoddistancefilter.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\fmodDistanceFilter.dll')
+  1.23669|D|hookProtector| ALLOWED module 'fmodgain.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\fmodGain.dll')
+  1.25307|D|hookProtector| ALLOWED module 'logi_fmod.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\logi_fmod.dll')
+  1.26663|D|sfx| Created FMOD device 'G27FC (NVIDIA High Definition Audio)'
+  1.26664|D|sfx|   CAPS_VoiceManagement
+  1.26665|D|sfx|   CAPS_MultiListener
+  1.26689|D|sfx|    Provider: FMOD
+  1.26690|D|sfx|    Hardware: false
+  1.26691|D|sfx|    Buffers: 16
+  1.30907|I|GELua.| ============== GELUA VM loading ===============
+  1.43001|D|GELua.| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+  1.70158|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_manager: 149.12 ms
+  1.71023|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_camera: 181.47 ms
+  2.09274|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal career_career: 66.26 ms
+  2.21367|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_markerInteraction: 68.60 ms
+  2.21370|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_missions_missionScreen: 74.68 ms
+  2.32762|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_vehicleSelector_general: 68.21 ms
+  2.39957|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_tiles: 58.35 ms
+  2.39958|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_general: 65.57 ms
+  2.43970|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gridSelector: 186.88 ms
+  2.55418|I|GELua.lua.utils| {
+  args = {},
+  defaultParseArgs = <function 1>
+}
+  2.58443|I|GELua.core_locales.core_locales| Locale files loaded from: /locales/translations/en-US/
+  2.58450|D|GELua.core_versionUpdate.| Current version: '"0.40.5.0.302427"' ('"0.40"'), last version: '"0.40.5.0.302427"' ('"0.40"'), newInstall: 'false'
+  2.58450|D|GELua.core_versionUpdate.| Folder cleanup skipped
+  2.58461|D|GELua.util_richPresence.Rich Presence| Rich Presence is enabled. internal=false settings=true
+  2.58469|D|GELua.gameplay_missions_progress.| Loaded 0 condition types from 0 files.
+  2.58597|D|hookProtector| ALLOWED module 'dhcpcsvc6.dll' (fullPath: 'C:\Windows\System32\dhcpcsvc6.dll')
+  2.58720|D|hookProtector| ALLOWED module 'ondemandconnroutehelper.dll' (fullPath: 'C:\Windows\System32\OnDemandConnRouteHelper.dll')
+  2.59060|D|hookProtector| ALLOWED module 'dnsapi.dll' (fullPath: 'C:\Windows\System32\dnsapi.dll')
+  2.59489|D|hookProtector| ALLOWED module 'fwpuclnt.dll' (fullPath: 'C:\Windows\System32\FWPUCLNT.DLL')
+  2.59586|D|hookProtector| ALLOWED module 'rasadhlp.dll' (fullPath: 'C:\Windows\System32\rasadhlp.dll')
+  2.59696|D|GELua.gameplay_missions_missions.| Loaded 2 procedural Mission Generators from 2 files.
+  2.61994|D|GELua.gameplay_missions_unlocks.| Loaded 10 condition types from 4 files.
+  2.61996|I|GELua.gameplay_statistic.onExtensionLoaded| loading data
+  2.63415|I|GELua.ui_multiseat_assignmentCache.multiseatAssignmentCache| initialized with manual unload mode
+  2.67854|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_router: 177.07 ms
+  2.70665|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_uiStateManager: 211.56 ms
+  2.76645|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=false, setting=
+  2.76655|D|GELua.core_modmanager.getModsDisabledAfterUpdate| Checking if mods should be disabled after update. updatedFromVersion: ''
+  2.76656|D|GELua.core_modmanager.getModsDisabledAfterUpdate| No need to disable mods: no version update detected
+  2.76691|D|engine|  - GameEngineLua in 1.50 seconds
+  2.76695|D|engine| ... all modules loaded in 1.663 seconds
+  2.76702|D|CommandListener| Command listener disabled
+  2.76704|D|engine::Platform::SteamSaveData::initSteamSDK| Steam not in use, Steam SaveData backend unavailable
+  2.76705|D|engine::Platform::EosSaveData::initPlatform| EOS not in use, EOS SaveData backend unavailable
+  2.76706|D|engine::MainLoop::init| SaveData cloud sync status: inactive
+  2.76928|D|hookProtector| ALLOWED module 'directxdatabasehelper.dll' (fullPath: 'C:\Windows\System32\directxdatabasehelper.dll')
+  2.79972|D|hookProtector| ALLOWED module 'd3d12core.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\D3D12\D3D12Core.dll')
+  2.80243|D|hookProtector| ALLOWED module 'nvldumdx.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvldumdx.dll')
+  2.80664|D|hookProtector| ALLOWED module 'cryptnet.dll' (fullPath: 'C:\Windows\System32\cryptnet.dll')
+  2.80768|D|hookProtector| ALLOWED module 'wldp.dll' (fullPath: 'C:\Windows\System32\wldp.dll')
+  2.81037|D|hookProtector| ALLOWED module 'drvstore.dll' (fullPath: 'C:\Windows\System32\drvstore.dll')
+  2.81152|D|hookProtector| ALLOWED module 'imagehlp.dll' (fullPath: 'C:\Windows\System32\imagehlp.dll')
+  2.82611|D|hookProtector| ALLOWED module 'cryptsp.dll' (fullPath: 'C:\Windows\System32\cryptsp.dll')
+  2.82712|D|hookProtector| ALLOWED module 'rsaenh.dll' (fullPath: 'C:\Windows\System32\rsaenh.dll')
+  2.95515|D|hookProtector| ALLOWED module 'nvgpucomp64.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvgpucomp64.dll')
+  2.96292|D|hookProtector| ALLOWED module 'nvmessagebus.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\Display.NvContainer\NvMessageBus.dll')
+  2.97875|D|hookProtector| ALLOWED module 'nvmemmapstoragex.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\NvMemMapStoragex.dll')
+  3.12773|D|hookProtector| ALLOWED module 'nvwgf2umx.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvwgf2umx.dll')
+  3.13631|D|hookProtector| ALLOWED module 'nvspcap64.dll' (fullPath: 'C:\Windows\System32\nvspcap64.dll')
+  3.13740|D|hookProtector| ALLOWED module 'profapi.dll' (fullPath: 'C:\Windows\System32\profapi.dll')
+  3.13902|D|hookProtector| ALLOWED module 'ntmarta.dll' (fullPath: 'C:\Windows\System32\ntmarta.dll')
+  3.19443|D|hookProtector| ALLOWED module 'nvppex.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvppex.dll')
+  3.20440|D|hookProtector| ALLOWED module 'dxilconv.dll' (fullPath: 'C:\Windows\System32\dxilconv.dll')
+  3.20558|D|hookProtector| ALLOWED module 'd3dscache.dll' (fullPath: 'C:\Windows\System32\D3DSCache.dll')
+  3.20633|D|hookProtector| ALLOWED module 'userenv.dll' (fullPath: 'C:\Windows\System32\userenv.dll')
+  3.21803|D|hookProtector| ALLOWED module 'twinapi.appcore.dll' (fullPath: 'C:\Windows\System32\twinapi.appcore.dll')
+  3.36203|D|hookProtector| ALLOWED module 'amdxc64.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\u0401611.inf_amd64_fdc4605155615ab7\B399690\amdxc64.dll')
+  3.36824|D|hookProtector| ALLOWED module 'amdihk64.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\u0401611.inf_amd64_fdc4605155615ab7\B399690\amdihk64.dll')
+  3.40890|D|gfx| Available adapters: 2
+  3.40891|D|gfx|  - name:NVIDIA GeForce RTX 4080 SUPER (D3D12), outputName:\\.\DISPLAY1, gfx:D3D12, gpu:NVIDIA GeForce RTX 4080 SUPER
+  3.40892|D|gfx|  - name:GFX Null Device, outputName:, gfx:, gpu:
+  3.40892|D|gfx| Attempting to create GFX device 0: NVIDIA GeForce RTX 4080 SUPER (D3D12) [with output \\.\DISPLAY1]
+  3.40893|D|gfx| shader model: 6.6 , available video modes: 206
+  3.40897|D|gfx| Device created, setting adapter and enumerating modes
+  3.42865|D|hookProtector| ALLOWED module 'msctf.dll' (fullPath: 'C:\Windows\System32\msctf.dll')
+  3.50752|I|d3d12| runtime D3D12SDKVersion 619 (requested 619) from D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\D3D12\D3D12Core.dll
+  3.50754|I|d3d12| bindless enabled (resourceBindingTier2=true sm60=true)
+  3.50755|I|d3d12| GPU-driven multi-draw enabled (-nogfxgpudriven=false)
+  3.50755|I|d3d12| bindless cbv array enabled (resourceBindingTier3=true)
+  3.50756|I|d3d12| bindless primitive cbv array enabled (materialCbvArray=true)
+  3.50757|I|d3d12| indirect draw constants: enabled=true commandStride=52 prefixBytes=20 requiredRootDwords=5
+  3.50757|I|d3d12| shaderFloat16 enabled (native16BitOps=true sm62=true)
+  3.50759|I|d3d12| memory segments: local budget 15277 MB, non local budget 15156 MB
+  3.50759|I|d3d12| GPU upload heap (ReBAR) not supported: volatile ring budget 128 MB
+  3.56282|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent
+  3.56285|D|d3d12| GFXd3d12WindowTarget::init begin: size=1264x681 vsync=false usesSwapChain=true
+  3.56925|D|hookProtector| ALLOWED module 'dcomp.dll' (fullPath: 'C:\Windows\System32\dcomp.dll')
+  3.57030|D|d3d12| GFXd3d12WindowTarget::init done
+  3.57032|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureWidth' to 8192.
+  3.57033|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureHeight' to 8192.
+  3.57033|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureSize' to 8192.
+  3.57034|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'autoMipMapLevel' to 1.
+  3.57034|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'lerpDetailBlend' to 1.
+  3.57035|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'fourStageDetailBlend' to 1.
+  3.57060|I|d3d12| D3D12 device: NVIDIA GeForce RTX 4080 SUPER
+  3.57061|I|d3d12| Vendor: NVIDIA (0x10de)
+  3.57062|I|d3d12| Device id: 0x2702, subsys id: 0x51101462, revision: 161
+  3.57062|I|d3d12| Driver version: 32.0.15.9636
+  3.57063|I|d3d12| Dedicated video memory: 16045 MB
+  3.57063|I|d3d12| Dedicated system memory: 0 MB
+  3.57063|I|d3d12| Shared system memory: 15924 MB
+  3.58655|I|DLSS| upscaler created
+  3.59480|D|hookProtector| ALLOWED module 'gpapi.dll' (fullPath: 'C:\Windows\System32\gpapi.dll')
+  3.63308|D|hookProtector| ALLOWED module '_nvngx.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\_nvngx.dll')
+  3.64198|D|hookProtector| ALLOWED module 'nvapi64.dll' (fullPath: 'C:\Windows\System32\nvapi64.dll')
+  4.07329|D|hookProtector| ALLOWED module 'nvngx_dlss.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\nvngx_dlss.dll')
+  4.37811|D|hookProtector| ALLOWED module 'nvcuda64.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvcuda64.dll')
+  4.38046|D|hookProtector| ALLOWED module 'nvdxgdmal64.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvdxgdmal64.dll')
+  4.50751|I|DLSS| upscaler destroyed
+  4.50753|I|FSR| upscaler created (FSR 3)
+  4.56658|D|hookProtector| ALLOWED module 'amd_fidelityfx_upscaler_dx12.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\amd_fidelityfx_upscaler_dx12.dll')
+  4.56715|I|FSR| provider 0: '3.1.5' (FSR 3)
+  4.56716|I|FSR| provider 1: '2.3.4' (FSR 2)
+  4.56717|I|FSR| upscaler destroyed (FSR 3)
+  4.56717|I|FSR| upscaler created (FSR 4)
+  4.56718|I|FSR| upscaler destroyed (FSR 4)
+  4.56718|I|XeSS| upscaler created
+  4.59926|I|XeSS| context destroyed
+  4.59928|I|XeSS| upscaler destroyed
+  4.59929|I|fsrCustom| upscaler created
+  4.59930|I|fsrCustom| upscaler destroyed
+  4.59945|D|engine::ShaderGen::initShaderGen| Failed to remove file /temp/shaders/procedural/autogenConditioners.h
+  4.61103|I|bindless| descriptor ring: 5 sets x 65808 srv descriptors plus 8192 material cbvs and 8192 primitive cbvs
+  4.61456|I|bindless| arenas resident 320 MiB of at most 5120 MiB, page sizes byte 256 MiB / index 64 MiB, 16 pages each, 65536 texture and 256 cubemap slots
+  4.61640|D|engine::GFXd3d12Device::init| d3d12 render initialized
+  4.61701|I|d3d12| Crash diagnostics v2 enabled=false: buffer lifetime history (32768 events), draw/dispatch bindings and indirect snapshots; capture gaps are reported explicitly
+  4.61773|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false
+  4.62157|D|hookProtector| ALLOWED module 'textinputframework.dll' (fullPath: 'C:\Windows\System32\TextInputFramework.dll')
+  4.62287|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+  4.62289|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+  4.62290|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1280 720: Passed.
+  4.63654|D|imgui| Loading 12 imgui fonts...
+  4.63661|D|imgui| Adding fonts to imgui:
+  4.63965|D|imgui| 	'cairo_bold'->'ui/common/Cairo-Bold.ttf' Scale: 1.3  RangeCount: 3
+  4.64315|D|imgui| 	'cairo_regular'->'ui/common/Cairo-Regular.ttf' Scale: 1.3  RangeCount: 3
+  4.64330|D|imgui| 	'cairo_regular_medium'->'ui/common/Cairo-Regular.ttf' Scale: 1.8  RangeCount: 3
+  4.64642|D|imgui| 	'cairo_semibold_large'->'ui/common/Cairo-SemiBold.ttf' Scale: 2  RangeCount: 3
+  4.64961|D|imgui| 	'icons'->'ui/common/fa-solid-900.ttf' Scale: 3  RangeCount: 1
+  4.65362|D|imgui| 	'notosans_jp_regular'->'ui/common/Noto_Sans_JP/static/NotoSansJP-Regular.ttf' Scale: 1  RangeCount: 3004
+  4.65778|D|imgui| 	'notosans_kr_regular'->'ui/common/Noto_Sans_KR/static/NotoSansKR-Regular.ttf' Scale: 1  RangeCount: 3
+  4.66274|D|imgui| 	'notosans_sc_regular'->'ui/common/Noto_Sans_SC/static/NotoSansSC-Regular.ttf' Scale: 1  RangeCount: 2506
+  4.66746|D|imgui| 	'notosans_tc_regular'->'ui/common/Noto_Sans_TC/static/NotoSansTC-Regular.ttf' Scale: 1  RangeCount: 7
+  4.67048|D|imgui| 	'opensans_regular'->'ui/common/Open_Sans/static/OpenSans-Regular.ttf' Scale: 1  RangeCount: 4
+  4.67362|D|imgui| 	'prompt_regular'->'ui/common/Prompt-Regular.ttf' Scale: 1  RangeCount: 3
+  4.67682|D|imgui| 	'robotomono_regular'->'ui/common/Roboto_Mono/static/RobotoMono-Regular.ttf' Scale: 1  RangeCount: 4
+  4.67684|D|imgui| font atlas contains 12 fonts
+  4.67685|D|imgui|  - cairo_bold           [24.3 px]
+  4.67685|D|imgui|  - cairo_regular        [24.3 px]
+  4.67686|D|imgui|  - cairo_regular_medium [33.7 px]
+  4.67687|D|imgui|  - cairo_semibold_large [37.4 px]
+  4.67687|D|imgui|  - icons                [56.1 px]
+  4.67688|D|imgui|  - notosans_jp_regular  [18.7 px]
+  4.67689|D|imgui|  - notosans_kr_regular  [18.7 px]
+  4.67690|D|imgui|  - notosans_sc_regular  [18.7 px]
+  4.67691|D|imgui|  - notosans_tc_regular  [18.7 px]
+  4.67691|D|imgui|  - opensans_regular     [18.7 px]
+  4.67692|D|imgui|  - prompt_regular       [18.7 px]
+  4.67693|D|imgui|  - robotomono_regular   [18.7 px]
+  4.74920|D|engine::Material::_mapMaterial| [Material::mapMaterial] - Cannot map unnamed Material - 
+  5.02433|I|GELua.| ============== GELUA VM loaded ================
+  5.05365|D|hookProtector| ALLOWED module 'wkscli.dll' (fullPath: 'C:\Windows\System32\wkscli.dll')
+  5.05448|D|hookProtector| ALLOWED module 'netutils.dll' (fullPath: 'C:\Windows\System32\netutils.dll')
+  5.05919|D|hookProtector| ALLOWED module 'comctl32.dll' (fullPath: 'C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.22621.4830_none_270fe7d773858e80\comctl32.dll')
+  5.06075|D|hookProtector| ALLOWED module 'nlansp_c.dll' (fullPath: 'C:\Windows\System32\nlansp_c.dll')
+  5.06816|D|hookProtector| ALLOWED module 'wtsapi32.dll' (fullPath: 'C:\Windows\System32\wtsapi32.dll')
+  5.06926|D|hookProtector| ALLOWED module 'winsta.dll' (fullPath: 'C:\Windows\System32\winsta.dll')
+  5.07341|D|hookProtector| ALLOWED module 'windows.ui.dll' (fullPath: 'C:\Windows\System32\Windows.UI.dll')
+  5.07756|D|hookProtector| ALLOWED module 'mdmregistration.dll' (fullPath: 'C:\Windows\System32\mdmregistration.dll')
+  5.07897|D|hookProtector| ALLOWED module 'msvcp110_win.dll' (fullPath: 'C:\Windows\System32\msvcp110_win.dll')
+  5.07995|D|hookProtector| ALLOWED module 'netapi32.dll' (fullPath: 'C:\Windows\System32\netapi32.dll')
+  5.08199|D|hookProtector| ALLOWED module 'mscms.dll' (fullPath: 'C:\Windows\System32\mscms.dll')
+  5.08340|D|hookProtector| ALLOWED module 'omadmapi.dll' (fullPath: 'C:\Windows\System32\omadmapi.dll')
+  5.08627|D|hookProtector| ALLOWED module 'dsreg.dll' (fullPath: 'C:\Windows\System32\dsreg.dll')
+  5.13326|D|hookProtector| ALLOWED module 'windows.media.dll' (fullPath: 'C:\Windows\System32\Windows.Media.dll')
+  5.13695|D|hookProtector| ALLOWED module 'windows.ui.immersive.dll' (fullPath: 'C:\Windows\System32\Windows.UI.Immersive.dll')
+  5.14279|D|hookProtector| ALLOWED module 'wpnapps.dll' (fullPath: 'C:\Windows\System32\wpnapps.dll')
+  5.14512|D|hookProtector| ALLOWED module 'cryptowinrt.dll' (fullPath: 'C:\Windows\System32\CryptoWinRT.dll')
+  5.15406|D|engine::run| Started up in 5.18 seconds: fs: 33ms, crashrpt: 50ms, fs: 853ms, platform: 185ms, modules: 1664ms, TScmdline: 2259ms, cef2: 128ms
+  5.15432|I|input| Trying to acquire device 'mouse0' (attempt 1)
+  5.15434|D|input| Successfully set device 'mouse0' cooperative level scope=background, access=non-exclusive
+  5.15847|D|hookProtector| ALLOWED module 'onecoreuapcommonproxystub.dll' (fullPath: 'C:\Windows\System32\OneCoreUAPCommonProxyStub.dll')
+  5.16085|D|hookProtector| ALLOWED module 'cryptngc.dll' (fullPath: 'C:\Windows\System32\cryptngc.dll')
+  5.16220|D|hookProtector| ALLOWED module 'ncrypt.dll' (fullPath: 'C:\Windows\System32\ncrypt.dll')
+  5.16252|D|input| Successfully acquired device 'mouse0' with requested cooperative level scope=background, access=non-exclusive
+  5.16254|I|input| Trying to acquire device 'keyboard0' (attempt 1)
+  5.16255|D|input| Successfully set device 'keyboard0' cooperative level scope=background, access=non-exclusive
+  5.16265|D|input| Successfully acquired device 'keyboard0' with requested cooperative level scope=background, access=non-exclusive
+  5.16266|I|input| Trying to acquire device 'joystick0' (attempt 1)
+  5.16270|D|input| Successfully set device 'joystick0' cooperative level scope=background, access=exclusive
+  5.16278|D|input| Successfully acquired device 'joystick0' with requested cooperative level scope=background, access=exclusive
+  5.16357|D|hookProtector| ALLOWED module 'ntasn1.dll' (fullPath: 'C:\Windows\System32\ntasn1.dll')
+  5.16450|D|hookProtector| ALLOWED module 'ngcksp.dll' (fullPath: 'C:\Windows\System32\ngcksp.dll')
+  5.38273|D|fmod| Opened project 'main_preload' in 0.041 seconds. [Preload sample data]
+  5.80803|D|fmod| Opened project 'vehicle_preload' in 0.040 seconds. [Preload sample data]
+  5.97379|D|fmod| Opened project 'vehicle' in 0.122 seconds. 
+  6.08379|D|fmod| Opened project 'music' in 0.041 seconds. 
+  6.18505|D|fmod| Opened project 'ambient_maps' in 0.061 seconds. 
+  6.25338|D|fmod| Opened project 'ui' in 0.041 seconds. 
+  6.35504|D|fmod| Opened project 'speech' in 0.062 seconds. 
+  6.39582|I|GELua.core_input_bindings.bindings| Device connected: XBox Controller 1 (xinput0/0xXIDevice)
+  6.39586|I|GELua.core_input_bindings.bindings| Device connected: T500 RS Gear Shift (joystick0/0xB660044F)
+  6.49519|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 36 in file /settings/inputmaps/keyboard.json: { action = "launch_optick", control = "ctrl alt o" }
+  6.49525|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 37 in file /settings/inputmaps/keyboard.json: { action = "optick_rolling_capture", control = "ctrl alt shift o" }
+  6.51643|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 36 in file /settings/inputmaps/keyboard.json: { action = "launch_optick", control = "ctrl alt o" }
+  6.51650|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 37 in file /settings/inputmaps/keyboard.json: { action = "optick_rolling_capture", control = "ctrl alt shift o" }
+  6.53707|D|GELua.core_input_actions.bindings| Ignoring deprecated action: cui_advanced
+  6.53712|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 14 in file /settings/inputmaps/xidevice.json: { action = "cui_advanced", control = "btn_start" }
+  6.53864|D|GELua.core_input_actions.bindings| Ignoring deprecated action: cui_advanced
+  6.53868|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 14 in file /settings/inputmaps/xidevice.json: { action = "cui_advanced", control = "btn_start" }
+  6.54018|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+  6.54259|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+  6.54272|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+  6.54324|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+  6.54541|D|sfx| Using default audio device: G27FC (NVIDIA High Definition Audio)
+  6.54548|I|GELua.core_settings_graphic.settings_graphic| GraphicUpscalingSharpness 0.25
+  6.54553|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 1
+  6.54554|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 2
+  6.54554|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 3
+  6.54556|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 4
+  6.54557|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 5
+  6.54557|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 6
+  6.54558|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 7
+  6.54558|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 8
+  6.54572|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 9
+  6.54573|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 10
+  6.54635|D|GELua.core_settings_settings.| refreshLanguages(): oldLanguage = ""  appliedLanguage = "" userLanguage = ""
+  6.54636|D|GELua.core_settings_settings.|        switching language.
+  6.58907|D|engine::tryLoadLanguage| Loaded language 'fr-FR' (short fallback 'fr_FR') from directory '/locales/translations/fr_FR'
+  6.58908|D|engine::reloadLanguages| Switched to OS language: '' -> 'fr-FR' ('fr_FR')
+  6.59349|D|GELua.core_settings_settings.| set font: opensans_regular
+  6.59441|D|GELua.core_settings_graphic.graphic| Applying graphic settings: \\.\DISPLAY1, Window, 1280 x 720 165 Hz
+  6.59443|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false
+  6.59873|D|GELua.core_settings_graphic.graphic| Resizing window to 1280 x 720 via placement: 0 1 -1 -1 -1 -1 312 137 896 1608
+  6.60127|D|GELua.core_settings_graphic.graphic| Available Video Modes : { "1920 1080", "1680 1050", "1600 1024", "1600 900", "1440 1080", "1440 900", "1366 768", "1360 768", "1280 1024", "1280 960", "1280 800", "1280 768", "1280 720", "1176 664", "1152 864", "1024 768", "800 600", "720 576", "720 480", "640 480" }
+  6.60140|D|sfx| Using default audio device: G27FC (NVIDIA High Definition Audio)
+  6.62071|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+  6.62072|I|GELua.telemetry_core.telemetry| Telemetry disabled via settings - operating in no-op mode
+  6.62110|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+  6.63192|D|GELua.core_modmanager.initDB| mountEntry -- /mods/gameproject_akagi.zip:  : gameproject_akagi
+  6.66704|D|GELua.core_modmanager.initDB| mountEntry -- /mods/gameproject_akina_day_dry.zip:  : gameproject_akina_day_dry
+  6.66726|D|GELua.core_modmanager.initDB| mountEntry -- /mods/japan_p21_probe_pair.zip:  : japan_p21_probe_pair
+  6.67105|W|GELua.core_modmanager.initDB| mod vanished: /mods/japan_p21_probe_control.zip
+  6.67134|D|GELua.core_modmanager.initDB| Notification : took 0.26480000000006ms to reorganise 1927 files
+  6.67979|D|GELua.core_modmanager.initDB| Notification : took 8.4488999999994ms to callback
+  6.69549|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 11
+  6.69592|D|GELua.core_versionUpdate.| Saving lastVersion to disk: "0.40.5.0.302427"
+  7.04278|I|GELua.core_locales.core_locales| Locale files loaded from: /locales/translations/fr_FR/
+  7.05982|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+  7.06379|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+  7.06551|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+  7.06563|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+  7.06604|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+  7.23573|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+  7.23966|I|GpuCull| registry: 64 instances, 1 groups, 1 cmds, 1 batches, 11 KiB scene + 0 KiB per view
+ 10.25528|D|hookProtector| ALLOWED module 'pdh.dll' (fullPath: 'C:\Windows\System32\pdh.dll')
+ 10.25701|D|hookProtector| ALLOWED module 'capabilityaccessmanagerclient.dll' (fullPath: 'C:\Windows\System32\CapabilityAccessManagerClient.dll')
+ 10.25880|D|hookProtector| ALLOWED module 'netprofm.dll' (fullPath: 'C:\Windows\System32\netprofm.dll')
+ 10.26024|D|hookProtector| ALLOWED module 'workflowservicehostperformancecounters.dll' (fullPath: 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\WorkflowServiceHostPerformanceCounters.dll')
+ 10.26246|D|hookProtector| ALLOWED module 'lsm.dll' (fullPath: 'C:\Windows\System32\lsm.dll')
+ 10.26322|D|hookProtector| ALLOWED module 'hvhostsvc.dll' (fullPath: 'C:\Windows\System32\hvhostsvc.dll')
+ 10.40780|D|hookProtector| ALLOWED module 'windows.system.launcher.dll' (fullPath: 'C:\Windows\System32\Windows.System.Launcher.dll')
+ 10.40894|D|hookProtector| ALLOWED module 'windows.staterepositorycore.dll' (fullPath: 'C:\Windows\System32\Windows.StateRepositoryCore.dll')
+ 10.41322|D|hookProtector| ALLOWED module 'windows.security.credentials.ui.userconsentverifier.dll' (fullPath: 'C:\Windows\System32\Windows.Security.Credentials.UI.UserConsentVerifier.dll')
+ 10.42648|D|hookProtector| ALLOWED module 'dxgmms2.sys' (fullPath: 'C:\Windows\System32\drivers\dxgmms2.sys')
+ 10.43221|D|hookProtector| ALLOWED module 'rdpcorets.dll' (fullPath: 'C:\Windows\System32\rdpcorets.dll')
+ 10.44454|D|hookProtector| ALLOWED module 'srv2.sys' (fullPath: 'C:\Windows\System32\drivers\srv2.sys')
+ 10.44671|D|hookProtector| ALLOWED module 'netlogon.dll' (fullPath: 'C:\Windows\System32\netlogon.dll')
+ 10.45975|D|hookProtector| ALLOWED module 'usbxhci.sys' (fullPath: 'C:\Windows\System32\drivers\USBXHCI.SYS')
+ 10.46121|D|hookProtector| ALLOWED module 'drt.dll' (fullPath: 'C:\Windows\System32\drt.dll')
+ 10.47859|D|hookProtector| ALLOWED module 'ndis.sys' (fullPath: 'C:\Windows\System32\drivers\ndis.sys')
+ 10.48015|D|hookProtector| ALLOWED module 'advapi32res.dll' (fullPath: 'C:\Windows\System32\advapi32res.dll')
+ 10.48239|D|hookProtector| ALLOWED module 'w32time.dll' (fullPath: 'C:\Windows\System32\w32time.dll')
+ 10.49556|D|hookProtector| ALLOWED module 'mrxsmb.sys' (fullPath: 'C:\Windows\System32\drivers\mrxsmb.sys')
+ 10.49632|D|hookProtector| ALLOWED module 'appvetwclientres.dll' (fullPath: 'C:\Windows\System32\appvetwclientres.dll')
+ 10.50200|D|hookProtector| ALLOWED module 'tcpip.sys' (fullPath: 'C:\Windows\System32\drivers\tcpip.sys')
+ 10.50465|D|hookProtector| ALLOWED module 'wevtsvc.dll' (fullPath: 'C:\Windows\System32\wevtsvc.dll')
+ 10.51384|D|hookProtector| ALLOWED module 'taskmgr.exe' (fullPath: 'C:\Windows\System32\Taskmgr.exe')
+ 10.51741|D|hookProtector| ALLOWED module 'peerdistsvc.dll' (fullPath: 'C:\Windows\System32\PeerDistSvc.dll')
+ 10.51807|D|hookProtector| ALLOWED module 'wsmres.dll' (fullPath: 'C:\Windows\System32\WsmRes.dll')
+ 10.51906|D|hookProtector| ALLOWED module 'vid.dll' (fullPath: 'C:\Windows\System32\vid.dll')
+ 10.53661|D|hookProtector| ALLOWED module 'ntfs.sys' (fullPath: 'C:\Windows\System32\drivers\ntfs.sys')
+ 10.53863|D|hookProtector| ALLOWED module 'mprddm.dll' (fullPath: 'C:\Windows\System32\mprddm.dll')
+ 10.53959|D|hookProtector| ALLOWED module 'logoncli.dll' (fullPath: 'C:\Windows\System32\logoncli.dll')
+ 10.54075|D|hookProtector| ALLOWED module 'wldap32.dll' (fullPath: 'C:\Windows\System32\Wldap32.dll')
+ 10.54232|D|hookProtector| ALLOWED module 'pacer.sys' (fullPath: 'C:\Windows\System32\drivers\pacer.sys')
+ 10.54357|D|hookProtector| ALLOWED module 'pnrpsvc.dll' (fullPath: 'C:\Windows\System32\pnrpsvc.dll')
+ 10.54521|D|hookProtector| ALLOWED module 'azroles.dll' (fullPath: 'C:\Windows\System32\azroles.dll')
+ 10.54712|D|hookProtector| ALLOWED module 'fxsresm.dll' (fullPath: 'C:\Windows\System32\FXSRESM.dll')
+ 10.55007|D|hookProtector| ALLOWED module 'lsasrv.dll' (fullPath: 'C:\Windows\System32\lsasrv.dll')
+ 10.55184|D|hookProtector| ALLOWED module 'afd.sys' (fullPath: 'C:\Windows\System32\drivers\afd.sys')
+ 10.55369|D|hookProtector| ALLOWED module 'fvevol.sys' (fullPath: 'C:\Windows\System32\drivers\fvevol.sys')
+ 10.55561|D|hookProtector| ALLOWED module 'spaceport.sys' (fullPath: 'C:\Windows\System32\drivers\spaceport.sys')
+ 10.56144|D|hookProtector| ALLOWED module 'refs.sys' (fullPath: 'C:\Windows\System32\drivers\refs.sys')
+ 10.56704|D|hookProtector| ALLOWED module 'mispace.dll' (fullPath: 'C:\Windows\System32\mispace.dll')
+ 10.56791|D|hookProtector| ALLOWED module 'vmbkmcl.sys' (fullPath: 'C:\Windows\System32\drivers\vmbkmcl.sys')
+ 10.56881|D|hookProtector| ALLOWED module 'smbdirect.sys' (fullPath: 'C:\Windows\System32\drivers\smbdirect.sys')
+ 10.57052|D|hookProtector| ALLOWED module 'cscsvc.dll' (fullPath: 'C:\Windows\System32\cscsvc.dll')
+ 10.57266|D|hookProtector| ALLOWED module 'iphlpsvc.dll' (fullPath: 'C:\Windows\System32\iphlpsvc.dll')
+ 10.57387|D|hookProtector| ALLOWED module 'dmvsc.sys' (fullPath: 'C:\Windows\System32\drivers\dmvsc.sys')
+ 10.57480|D|hookProtector| ALLOWED module 'bthserv.dll' (fullPath: 'C:\Windows\System32\bthserv.dll')
+ 10.57727|D|hookProtector| ALLOWED module 'storport.sys' (fullPath: 'C:\Windows\System32\drivers\storport.sys')
+ 10.57866|D|hookProtector| ALLOWED module 'servicemodelperformancecounters.dll' (fullPath: 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ServiceModelPerformanceCounters.dll')
+ 10.57980|D|hookProtector| ALLOWED module 'umpoext.dll' (fullPath: 'C:\Windows\System32\umpoext.dll')
+ 10.58111|D|hookProtector| ALLOWED module 'winnat.sys' (fullPath: 'C:\Windows\System32\drivers\winnat.sys')
+ 10.58467|D|hookProtector| ALLOWED module 'http.sys' (fullPath: 'C:\Windows\System32\drivers\http.sys')
+ 10.58552|D|hookProtector| ALLOWED module 'psevents.dll' (fullPath: 'C:\Windows\System32\WindowsPowerShell\v1.0\PSEvents.dll')
+ 10.71719|D|hookProtector| ALLOWED module 'perfos.dll' (fullPath: 'C:\Windows\System32\perfos.dll')
+ 10.71798|D|hookProtector| ALLOWED module 'pfclient.dll' (fullPath: 'C:\Windows\System32\pfclient.dll')
+ 13.19000|I|CEF.MainGEUI#local://local/ui/ui-vue/dist/runtime.js:798| [runtime-sfc] static cache: mode=base base=418 total=418
+ 14.68463|D|GELua.util_richPresence.Rich Presence| Playing
+ 14.68465|I|GELua.util_richPresence.Rich Presence| Setting activity to main_menu
+ 15.13163|W|GELua.ui_apps.| getUIAppsData() took too long: 402 ms. This probably needs optimization.
+ 15.13357|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 15.73697|D|GELua.util_richPresence.Rich Presence| Playing
+ 17.55068|D|GELua.core_gamestate.gamestate| show main menu (true)
+ 17.55071|D|GELua.util_richPresence.Rich Presence| Playing
+ 17.55078|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 17.57455|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu (transition_1_ac6a79fc-d354-4a8e-97b7-08b8caa4423c)
+ 17.59660|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 17.59663|D|GELua.core_gamestate.gamestate| ui finished loading
+ 17.67609|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: menu after 0.07s
+ 17.73052|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+ 17.73056|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: menu after 0.03s
+ 17.79653|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_1_ac6a79fc-d354-4a8e-97b7-08b8caa4423c
+ 20.92980|D|ScePadInputDeviceSystem| removing unused sce devices
+ 26.66964|D|hookProtector| ALLOWED module 'coreuicomponents.dll' (fullPath: 'C:\Windows\System32\CoreUIComponents.dll')
+ 27.46784|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Loaded configuration from settings/freeroamConfigurator.json
+ 27.46796|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu.freeroamLevels (transition_2_59f3a98b-4452-4aaa-b4ca-4b5b41d24fd8)
+ 27.52984|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: menu.freeroamLevels after 0.05s
+ 27.57985|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: menu.freeroamLevels after 0.02s
+ 27.60581|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_2_59f3a98b-4452-4aaa-b4ca-4b5b41d24fd8
+ 27.61321|I|GELua.ui_freeroamSelector_general.| Reloading gameplay data for gameplay selector
+ 50.73049|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+ 50.74662|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=japan_p21_probe, spawnPointName=p21_spawn_akina
+ 50.81385|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu.freeroamLevels.level (transition_3_db410166-79b9-476f-a61b-07576ecee4c3)
+ 50.86354|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: menu.freeroamLevels.level after 0.04s
+ 50.94686|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_3_db410166-79b9-476f-a61b-07576ecee4c3
+ 57.14742|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+ 57.16334|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=japan_p21_probe, spawnPointName=p21_spawn_akagi
+ 58.41449|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+ 58.43014|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=japan_p21_probe, spawnPointName=p21_spawn_akina
+ 59.34771|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+ 59.36354|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=japan_p21_probe, spawnPointName=p21_spawn_akagi
+ 60.14763|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+ 60.16364|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=japan_p21_probe, spawnPointName=p21_spawn_akina
+ 89.29938|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+ 89.31548|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=japan_p21_probe, spawnPointName=p21_spawn_akina
+ 89.38230|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu.freeroamLevels.vehicles (transition_4_3b546f44-a9cd-4d6c-9fa7-2976daadf211)
+ 89.46544|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: menu.freeroamLevels.vehicles after 0.05s
+ 89.48217|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_4_3b546f44-a9cd-4d6c-9fa7-2976daadf211
+ 89.78949|I|GELua.core_vehiclePaints.| Found 260 paints, 52 paint collections, 59 multiPaintSetups in 4 paint libraries, 1 same-name paint names
+ 89.85460|I|GELua.print| loadVehicles took: 372.3971 ms
+ 89.85462|I|GELua.ui_vehicleSelector_general.| Reloading vehicle data for vehicle selector
+ 90.00518|I|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:40959| Freeroam vehicle selector took 705 ms to show (14 thumbnails)
+ 92.43811|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+ 92.44041|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Saved configuration to settings/freeroamConfigurator.json
+ 92.44047|D|GELua.core_gamestate.gamestate| loading screen request from: freeroam; value before was: nil; first = true; loadingActive = true
+ 92.44049|D|GELua.core_gamestate.gamestate| sending show loading screen
+ 92.44052|D|GELua.core_gamestate.gamestate| exec fun direct
+ 92.79589|D|GELua.ge_extensions_gameplay_crawl_boundary.crawl_boundary| Reset boundary objects tracking
+ 92.79592|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 12
+ 92.79707|D|GELua.core_gamestate.gamestate| loading screen request from: levels; value before was: nil; first = false; loadingActive = true
+ 92.79708|D|GELua.core_gamestate.gamestate| exec fun direct
+ 92.79712|D|GELua.core_gamestate.gamestate| loading screen request from: server.lua; value before was: nil; first = false; loadingActive = true
+ 92.79713|D|GELua.core_gamestate.gamestate| exec fun direct
+ 92.79714|I|GELua.levelLoading| Level loading: '/levels/japan_p21_probe/'...
+ 92.81975|D|LoadingManager| Starting to load objects for /levels/japan_p21_probe/main/
+ 92.85530|I|ScatterSky| coordinate grid VB ready: 760 segments
+ 92.85558|I|ScatterSky| equatorial grid VB ready: 816 segments
+ 92.85577|I|ScatterSky| meridian VB ready: 76 segments
+ 92.85599|I|ScatterSky| moon path VB ready: 72 segments
+ 92.85616|I|ScatterSky| loaded 743 constellation segments
+ 92.86294|I|ScatterSky| loaded 8404 stars (mag <= 6.5)
+ 92.86306|I|ScatterSky| star VB ready: 8404 stars, 16808 tris
+ 92.86328|I|ScatterSky| constellation VB ready: 743 segments
+ 92.86340|I|ScatterSky| loaded 88 constellation labels
+ 92.86402|D|LoadingManager| Loaded     1x engine.loading.stage.Environment::ScatterSky           in 0.042s (0.042s each; 0.042s total so far in this category)
+ 93.01395|I|collada| Importing COLLADA: SM_akagi_dry_road_00_6a158619_61066039.dae ...
+ 93.21936|I|collada| Importing COLLADA: SM_akagi_dry_roadlineA_00_4d4fb694_1d232bd6.dae ...
+ 93.24291|D|LoadingManager| Loaded     4x engine.loading.stage.Meshes::TSStatic             in 0.379s (0.095s each; 0.379s total so far in this category)
+ 93.24311|I|engine::SceneStaticManagerRender::_onObjectsReady| *** Built static data in 0.000s
+ 93.24836|D|hookProtector| ALLOWED module 'explorerframe.dll' (fullPath: 'C:\Windows\System32\ExplorerFrame.dll')
+ 93.24897|I|GELua.levelLoading| Level loaded: /levels/japan_p21_probe/main.level.json
+ 93.24948|I|PhysicsPlugin| Physics collision reloading...
+ 93.25054|I|libbeamng.engine.staticCollision| *** Loaded Static Collision in 0.001s, Verts: 1346, Tris: 1539, Memory: 0.07MB
+ 93.25055|I|collisionCache| shared mesh cache: 5 unique meshes, 5 instances
+ 93.25056|I|collisionCache|   unique 0.05mb, total (no sharing) 0.05mb, saved by sharing 0.00mb
+ 93.25057|I|PhysicsPlugin| Physics collision reloaded in 0.001s (5 instances generated in 0.000s, using  0.05mb)
+ 93.25111|I|GELua.spawn.lua| spawning vivace at initial position (0.000000,0.000000,31.500000)
+ 93.25117|D|GELua.spawn.lua| Spawning vehicle 'vivace', available memory: 21.020 GB free
+ 93.25128|I|spawn| Spawning object 'vivace' with config: vehicles/vivace/ardente_S_410Q_DCT.pc
+ 93.30462|D|GELua.core_vehicle_manager.vehicleLoader| partConfigData [string] = "vehicles/vivace/ardente_S_410Q_DCT.pc"
+ 93.39447|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal util_screenshotCreator_currentConfigThumbnail: 59.84 ms
+ 93.39449|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_thumbnail: 64.85 ms
+ 93.40001|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_partmgmt: 87.77 ms
+ 93.71493|W|GELua.core_licensePlateDesign.licensePlateDesign| could not find vehicles/common/licenseplates/japan_p21_probe/licensePlate-default.sktemplate.json
+ 93.73087|I|flexPaint| loaded 3 atlas fonts from art/sktemplates/fonts.json
+ 93.79620|I|collada|  # Mesh Cache rebuilt summary: 7 of 186 files freshly loaded, 0 files already in cache
+ 93.79622|I|collada| 768 of 3807 meshes loaded -> 20.17 % 
+ 93.82831|D|GELua.core_vehicle_manager.loader| GE load time: 0.5236893 s
+ 93.83366|I|vehicleOverrideMat| shape built, bindless partData=15521904 velocity=15532512
+ 94.15380|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=15521904 velocity=15532512 flexVisibility=false
+ 94.15506|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=15521904 velocity=15532512 flexVisibility=false
+ 94.15660|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=15521904 velocity=15532512 flexVisibility=false
+ 94.15795|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=15521904 velocity=15532512 flexVisibility=false
+ 94.24420|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+ 94.24448|D|GELua.core_camera.| Camera switched to "orbit"
+ 94.24592|D|GELua.util_richPresence.Rich Presence| Playing with Cherrier FCV
+ 94.24630|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+ 94.24631|I|inputRegistry| Created ffbid 0, ptr 0x2764bb6c000, on device xinput0 with axis id=0
+ 94.24635|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerr', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 94.24638|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerr' (abandoning search on this device)
+ 94.24639|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'up' (abandoning search on this device)
+ 94.24640|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 94.24640|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 94.24641|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+ 94.24641|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 94.24642|D|inputHelper|           Failed to assign any FFB interface for action "accelerate" in vehicle 'vivace', vehicle ID 18256. Dumping the 2 binding candidates that were considered:
+ 94.24642|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerr"
+ 94.24643|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "up"
+ 94.24643|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+ 94.24644|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x27612dc4c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+ 94.24644|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerl', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 94.24645|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerl' (abandoning search on this device)
+ 94.24645|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'down' (abandoning search on this device)
+ 94.24646|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 94.24647|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 94.24647|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+ 94.24647|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 94.24648|D|inputHelper|           Failed to assign any FFB interface for action "brake" in vehicle 'vivace', vehicle ID 18256. Dumping the 2 binding candidates that were considered:
+ 94.24648|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerl"
+ 94.24649|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "down"
+ 94.24649|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+ 94.24651|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x27612dc4c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+ 94.24654|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+ 94.25141|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+ 94.25411|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+ 94.25427|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+ 94.25485|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+ 94.25487|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+ 94.25490|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerr', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 94.25491|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerr' (abandoning search on this device)
+ 94.25491|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'up' (abandoning search on this device)
+ 94.25492|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 94.25493|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 94.25493|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+ 94.25493|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 94.25494|D|inputHelper|           Failed to assign any FFB interface for action "accelerate" in vehicle 'vivace', vehicle ID 18256. Dumping the 2 binding candidates that were considered:
+ 94.25494|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerr"
+ 94.25495|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "up"
+ 94.25495|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+ 94.25496|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x27612dc4c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+ 94.25496|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerl', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 94.25497|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerl' (abandoning search on this device)
+ 94.25497|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'down' (abandoning search on this device)
+ 94.25498|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 94.25499|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 94.25499|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+ 94.25500|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 94.25500|D|inputHelper|           Failed to assign any FFB interface for action "brake" in vehicle 'vivace', vehicle ID 18256. Dumping the 2 binding candidates that were considered:
+ 94.25501|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerl"
+ 94.25501|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "down"
+ 94.25501|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+ 94.25502|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x27612dc4c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+ 94.25505|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+ 94.31281|D|libbeamng.:18256| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+ 94.31878|D|libbeamng.default.init:18256| spawning vehicle /vehicles/vivace/
+ 94.52481|D|libbeamng.loader:18256| Vehicle loading took: 5.7846999999924 ms
+ 94.58949|D|libbeamng.controller.init:18256| Using relocated controller controller 'vehicleController' at '/vehicleController/vehicleController.lua', original file path: '/vehicleController.lua'
+ 94.58954|D|libbeamng.controller.init:18256| Using relocated controller controller 'adaptiveBrakeLights' at '/braking/adaptiveBrakeLights.lua', original file path: '/adaptiveBrakeLights.lua'
+ 94.58955|D|libbeamng.controller.init:18256| Using relocated controller controller 'postCrashBrake' at '/braking/postCrashBrake.lua', original file path: '/postCrashBrake.lua'
+ 94.79153|D|GELua.util_richPresence.Rich Presence| Playing Freeroam with Cherrier FCV
+ 94.79158|I|GELua.util_richPresence.Rich Presence| Setting activity to level_generic
+ 94.79167|D|GELua.util_richPresence.Rich Presence| Playing Freeroam on Japan P21 Probe with Cherrier FCV
+ 94.79851|I|GELua.freeroam_freeroam.freeroam| Setting environment date to: 2026-06-20
+ 94.93578|D|GELua.clientStartMission| starting levelPath: /levels/japan_p21_probe/main.level.json
+ 94.93659|W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive
+ 94.93707|D|GELua.freeroam_facilities.| Loaded facilities on level japan_p21_probe (0 garages, 0 gasStations, 0 dealerships)
+ 94.93798|I|GELua.core_environment.environment.nightLights| Registered 0 night lights, 0 night emissive TSStatics and 0 day/night intensity lights
+ 94.94090|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: play (transition_5_f99d6274-60a7-4d10-90b6-a75279c323e2)
+ 94.94093|I|GELua.levelLoading| Loading screen disabled after 2.144s
+ 94.94094|I|GELua.levelLoading| Level loaded in 2.144s: init 0.003s + datablocks 0.019s + materials 0.000s + objects 0.430s + ai.map 0.000s + decals 0.000s + physics 0.001s + cam 0.000s + player 1.534s + fade 0.156s
+ 94.94095|D|GELua.core_gamestate.gamestate| loading screen request from: worldReadyState; value before was: nil; first = false; loadingActive = true
+ 94.94096|D|GELua.core_gamestate.gamestate| exec fun direct
+ 94.94243|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Source
+ 94.94245|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Taille de la carte
+ 94.94245|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Région
+ 94.94940|I|GELua.ui_uinavi.| No minimap data found in levels info.json. Creating minimap data from terrainblock data...
+ 94.95393|I|GELua.P21_PROBE| {"expectedSlots":["MI_akagi_dry_roadLine_00","MI_akagi_dry_road_00","MI_akagi_dry_road_01","MI_akagi_dry_road_02","MI_akina_dry_road_00","MI_akina_dry_roadline_00","MI_akina_dry_roadline_01"],"sample":"first-update","vehicle":{"forward":[0.73575925827026,0.67724317312241,-0],"position":[0,0,31.5]},"roads":[{"name":"p21_akina_road","renderEnabled":false,"collisionType":"Visible Mesh Final","materials":[{"name":"MI_akina_dry_road_00","mapTo":"MI_akina_dry_road_00","definitionFile":"/levels/japan_p21_probe/art/road_subset.materials.json","groundType":"ASPHALT_OLD","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_N_n.normal.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_C_r.data.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_C_r.data.png","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_D_d.color.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_D_o.data.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_D_o.data.png","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_crack_00_N_n.normal.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_crack_00_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_crack_00_D_d.color.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_crack_00_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_crack_00_D_o.data.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_crack_00_D_o.data.png","vfsExists":false}}}}],"shapeName":"/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_akina_dry_road_00_0a4b6d79_01ad46b0.dae"},{"name":"p21_akina_markings","renderEnabled":false,"collisionType":"None","materials":[{"name":"MI_akina_dry_roadline_01","mapTo":"MI_akina_dry_roadline_01","definitionFile":"/levels/japan_p21_probe/art/road_subset.materials.json","groundType":"","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_01_N_n.normal.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_01_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_01_D_d.color.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_01_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_01_D_o.data.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_01_D_o.data.png","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}},{"name":"MI_akina_dry_roadline_00","mapTo":"MI_akina_dry_roadline_00","definitionFile":"/levels/japan_p21_probe/art/road_subset.materials.json","groundType":"","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_00_N_n.normal.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_00_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_00_D_d.color.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_00_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_00_D_o.data.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_00_D_o.data.png","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}],"shapeName":"/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_akina_dry_roadline_00_579f59ef_516383a2.dae"},{"name":"p21_akagi_road","renderEnabled":false,"collisionType":"Visible Mesh Final","materials":[{"name":"MI_akagi_dry_road_00","mapTo":"MI_akagi_dry_road_00","definitionFile":"/levels/japan_p21_probe/art/road_subset.materials.json","groundType":"ASPHALT_OLD","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_00_N_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_00_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_00_C_r.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_00_C_r.data.png","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_00_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_00_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_o.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_o.data.png","vfsExists":false}},"1":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_N_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_r.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_r.data.png","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_mix.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_mix.data.png","vfsExists":false}}}},{"name":"MI_akagi_dry_road_02","mapTo":"MI_akagi_dry_road_02","definitionFile":"/levels/japan_p21_probe/art/road_subset.materials.json","groundType":"ASPHALT_OLD","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_02_N_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_02_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_02_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_02_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_o.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_o.data.png","vfsExists":false}},"1":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_N_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_r.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_r.data.png","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_mix.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_mix.data.png","vfsExists":false}}}},{"name":"MI_akagi_dry_road_01","mapTo":"MI_akagi_dry_road_01","definitionFile":"/levels/japan_p21_probe/art/road_subset.materials.json","groundType":"CONCRETE","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_01_N_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_01_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_01_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_01_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}],"shapeName":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_akagi_dry_road_00_6a158619_61066039.dae"},{"name":"p21_akagi_markings","renderEnabled":false,"collisionType":"Visible Mesh Final","materials":[{"name":"MI_akagi_dry_roadLine_00","mapTo":"MI_akagi_dry_roadLine_00","definitionFile":"/levels/japan_p21_probe/art/road_subset.materials.json","groundType":"","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_roadLine_00_N_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_roadLine_00_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_roadLine_00_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_roadLine_00_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_roadLine_00_D_o.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_roadLine_00_D_o.data.png","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}],"shapeName":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_akagi_dry_roadlineA_00_4d4fb694_1d232bd6.dae"}],"status":"Observed"}
+ 94.95436|D|GELua.serverConnection| Everything should be loaded setting worldReadyState to 1
+ 94.97046|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 12
+ 95.00882|D|GELua.gameplay_missions_missions.| Found 544 file-based missions.
+ 95.04644|W|libbeamng.:18256| [This extension is quite slow and should be optimized] onExtensionLoaded gameplayInterface: 64.19 ms
+ 95.05060|D|libbeamng.hydros.init:18256| FFB update rate heuristics: potentially supported freq:   0.0, clamped freq:  30.0, safe freq:  30.0
+ 95.05061|D|libbeamng.hydros.init:18256| FFB settings: requested freq: 0.000, rate selection mode: auto, final used frequency: 30.000
+ 95.05064|D|libbeamng.hydros.init:18256| FFB summary: vehicle: "/vehicles/vivace/" (id 18256), type: 'steering', strength: 100.000, smoothing: 14.000
+ 95.05075|D|libbeamng.hydros.init:18256| FFB update rate heuristics: potentially supported freq:   0.0, clamped freq:  30.0, safe freq:  30.0
+ 95.05076|D|libbeamng.hydros.init:18256| FFB settings: requested freq: 0.000, rate selection mode: auto, final used frequency: 30.000
+ 95.05078|D|libbeamng.hydros.init:18256| FFB summary: vehicle: "/vehicles/vivace/" (id 18256), type: 'steering', strength: 100.000, smoothing: 14.000
+ 95.08972|D|GELua._lua_ge_extensions_gameplay_missions_proceduralMissionGenerators_timeTrialMissions.| Hid 0 prodecural TimeTrials missions because they were hidden by real missions.
+ 95.08973|D|GELua.gameplay_missions_missions.| Found 0 procedural missions for level japan_p21_probe.
+ 95.08982|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/japan_p21_probe/crawls/
+ 95.15275|D|GELua.gamestate| Checking material finished loading
+ 95.15277|D|GELua.core_gamestate.gamestate| show main menu (false)
+ 95.15278|D|GELua.core_gamestate.gamestate| sending hide loading screen; showing main menu (false)
+ 95.15643|I|GpuCull| registry: 256 instances, 7 groups, 5 cmds, 3 batches, 44 KiB scene + 2 KiB per view
+ 95.16400|I|GpuCull| more than 4 culled views in one frame, the pool wraps and the reused views get a barrier first
+ 95.25634|I|GpuCull| registry: 320 instances, 9 groups, 8 cmds, 5 batches, 55 KiB scene + 2 KiB per view
+ 95.58018|I|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:51703| Loading Screen: deactivating (false)
+ 95.58923|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+ 95.58936|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Clearing all locked filters
+ 95.58956|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 1
+ 95.58994|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: play after 0.07s
+ 96.06518|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_5_f99d6274-60a7-4d10-90b6-a75279c323e2
+ 96.33475|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+ 96.61527|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+ 97.60262|I|GELua.P21_PROBE| {"expectedSlots":["MI_akagi_dry_roadLine_00","MI_akagi_dry_road_00","MI_akagi_dry_road_01","MI_akagi_dry_road_02","MI_akina_dry_road_00","MI_akina_dry_roadline_00","MI_akina_dry_roadline_01"],"sample":"settled3s","vehicle":{"forward":[0.73583698272705,0.67713707685471,-0.0054168738424778],"position":[-0.00031154515454546,0.0030086957849562,30.224323272705]},"roads":[{"name":"p21_akina_road","renderEnabled":false,"collisionType":"Visible Mesh Final","materials":[{"name":"MI_akina_dry_road_00","mapTo":"MI_akina_dry_road_00","definitionFile":"/levels/japan_p21_probe/art/road_subset.materials.json","groundType":"ASPHALT_OLD","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_N_n.normal.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_C_r.data.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_C_r.data.png","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_D_d.color.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_D_o.data.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_D_o.data.png","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_crack_00_N_n.normal.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_crack_00_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_crack_00_D_d.color.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_crack_00_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_crack_00_D_o.data.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_crack_00_D_o.data.png","vfsExists":false}}}}],"shapeName":"/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_akina_dry_road_00_0a4b6d79_01ad46b0.dae"},{"name":"p21_akina_markings","renderEnabled":false,"collisionType":"None","materials":[{"name":"MI_akina_dry_roadline_01","mapTo":"MI_akina_dry_roadline_01","definitionFile":"/levels/japan_p21_probe/art/road_subset.materials.json","groundType":"","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_01_N_n.normal.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_01_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_01_D_d.color.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_01_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_01_D_o.data.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_01_D_o.data.png","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}},{"name":"MI_akina_dry_roadline_00","mapTo":"MI_akina_dry_roadline_00","definitionFile":"/levels/japan_p21_probe/art/road_subset.materials.json","groundType":"","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_00_N_n.normal.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_00_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_00_D_d.color.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_00_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_00_D_o.data.dds","reference":"/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_00_D_o.data.png","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}],"shapeName":"/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_akina_dry_roadline_00_579f59ef_516383a2.dae"},{"name":"p21_akagi_road","renderEnabled":false,"collisionType":"Visible Mesh Final","materials":[{"name":"MI_akagi_dry_road_00","mapTo":"MI_akagi_dry_road_00","definitionFile":"/levels/japan_p21_probe/art/road_subset.materials.json","groundType":"ASPHALT_OLD","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_00_N_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_00_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_00_C_r.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_00_C_r.data.png","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_00_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_00_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_o.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_o.data.png","vfsExists":false}},"1":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_N_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_r.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_r.data.png","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_mix.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_mix.data.png","vfsExists":false}}}},{"name":"MI_akagi_dry_road_02","mapTo":"MI_akagi_dry_road_02","definitionFile":"/levels/japan_p21_probe/art/road_subset.materials.json","groundType":"ASPHALT_OLD","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_02_N_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_02_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_02_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_02_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_o.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_o.data.png","vfsExists":false}},"1":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_N_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_r.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_r.data.png","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_mix.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_mix.data.png","vfsExists":false}}}},{"name":"MI_akagi_dry_road_01","mapTo":"MI_akagi_dry_road_01","definitionFile":"/levels/japan_p21_probe/art/road_subset.materials.json","groundType":"CONCRETE","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_01_N_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_01_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_01_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_01_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}],"shapeName":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_akagi_dry_road_00_6a158619_61066039.dae"},{"name":"p21_akagi_markings","renderEnabled":false,"collisionType":"Visible Mesh Final","materials":[{"name":"MI_akagi_dry_roadLine_00","mapTo":"MI_akagi_dry_roadLine_00","definitionFile":"/levels/japan_p21_probe/art/road_subset.materials.json","groundType":"","autoGenerated":false,"layers":{"3":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"0":{"normalMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_roadLine_00_N_n.normal.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_roadLine_00_N_n.normal.png","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_roadLine_00_D_d.color.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_roadLine_00_D_d.color.png","vfsExists":false},"opacityMap":{"compiledExists":true,"compiledCandidate":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_roadLine_00_D_o.data.dds","reference":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_roadLine_00_D_o.data.png","vfsExists":false}},"2":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}},"1":{"normalMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"roughnessMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"baseColorMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false},"opacityMap":{"compiledExists":false,"compiledCandidate":"","reference":"","vfsExists":false}}}}],"shapeName":"/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_akagi_dry_roadlineA_00_4d4fb694_1d232bd6.dae"}],"status":"Observed"}
+ 97.82811|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 2
+ 97.84632|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.58062, 0.22187, 0.39444
+ 97.84649|I|GELua.ui_apps_minimap_minimap.| Canvas Pos and size valid again: 320, 168, 1280, 720
+ 97.84652|I|GELua.ui_apps_minimap_minimap.| Window Pos and size: 320, 536.046875, 359.953125, 351.953125
+127.92732|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-07_18-06-31.png'!
+138.64051|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-07_18-06-42.png'!
+151.91611|D|engine::sProcessBitmap| Saved screenshot 'screenshots/2026-11/screenshot_2026-11-07_18-06-55.png'!
+1231.00779|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+1231.00782|D|GELua.simTimeAuthority| pushPauseRequest id: ui_pause_home_tab, pauseCounter: 1
+1231.00789|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause (transition_6_bfb28559-fb36-4952-b89f-6390c249c560)
+1231.04287|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause after 0.01s
+1231.07755|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause after 0.01s
+1231.10656|I|GELua.freeroam_vueBigMap.| Generating cache data for bigmap...
+1231.10658|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 13
+1231.10674|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/japan_p21_probe/crawls/
+1231.10691|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 14
+1231.10697|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/japan_p21_probe/crawls/
+1231.10704|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+1231.10711|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_6_bfb28559-fb36-4952-b89f-6390c249c560
+1231.10754|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+1231.10755|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 14
+1232.97949|D|GELua.core_gamestate.gamestate| loading screen request from: serverConnection; value before was: nil; first = true; loadingActive = false
+1232.97952|D|GELua.core_gamestate.gamestate| sending show loading screen
+1232.97954|D|GELua.core_gamestate.gamestate| ui initialised (true)
+1232.97954|D|GELua.core_gamestate.gamestate| waiting for ui (false)
+1234.08496|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+1234.08499|I|GELua.server.lua| *** Level ended: /levels/japan_p21_probe/main.level.json
+1234.08616|I|GELua.gameplay_speedTrapLeaderboards.| Saving leaderboards to settings/cloud/speedTrapLeaderboards/
+1234.08725|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+1234.09273|D|GELua.util_richPresence.Rich Presence| Playing Freeroam on Japan P21 Probe
+1234.09575|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+1234.10030|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+1234.10058|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+1234.10165|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+1234.11268|D|vfs| Empty path will be resolved to root but should not be used: '' -> ''
+1234.11270|D|GELua.core_gamestate.gamestate| show main menu (true)
+1234.11272|D|GELua.core_gamestate.gamestate| sending hide loading screen; showing main menu (true)
+1234.11302|I|GELua.ui_photomode_shared.ui_pause_photomode| [Photomode] session end ignored (already inactive)
+1234.11308|I|GELua.util_richPresence.Rich Presence| Setting activity to main_menu
+1234.11344|D|GELua.util_richPresence.Rich Presence| Playing on Japan P21 Probe
+1234.20603|D|GELua.simTimeAuthority| popPauseRequest id: ui_pause_home_tab, pauseCounter: 0
+1234.20613|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu (transition_7_e463d05d-69b6-4dd1-8c48-8233b18c7ed0)
+1234.25840|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: menu after 0.02s
+1234.25969|I|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:51703| Loading Screen: deactivating (false)
+1234.27513|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 1
+1234.29190|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: menu after 0.01s
+1234.30918|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_7_e463d05d-69b6-4dd1-8c48-8233b18c7ed0
+1235.70811|D|engine::MainLoop::shutdown| *** shutdown ***
+1235.70818|I|GELua.|      136 bytes   0.0094 ms TOTAL onPreExit()
+1235.70819|I|GELua.|      136 bytes   0.0094 ms[++++++++++] extensions.onPreExit
+1235.71120|D|vfs| Empty path will be resolved to root but should not be used: '' -> ''
+1235.71262|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+1235.71289|I|GELua.|    17024 bytes   4.5702 ms TOTAL onExit()
+1235.71291|I|GELua.|     1620 bytes   1.0676 ms[+++++     ] extensions.onExit
+1235.71292|I|GELua.|        0 bytes   0.0011 ms[          ] disconnectWrapper.bool
+1235.71292|I|GELua.|      160 bytes   0.0021 ms[          ] disconnectActual.physicsStopSimulation
+1235.71293|I|GELua.|        0 bytes   0.0028 ms[          ] disconnectActual.findCanvas
+1235.71294|I|GELua.|        0 bytes   0.0055 ms[          ] disconnectActual.hideMouse
+1235.71296|I|GELua.|        0 bytes   0.0030 ms[          ] disconnectActual.setVars
+1235.71297|I|GELua.|        0 bytes   0.0028 ms[          ] server.destroy.setvar (x2)
+1235.71297|I|GELua.|        0 bytes   0.0042 ms[          ] endMission.clearLogs
+1235.71298|I|GELua.|        0 bytes   0.0011 ms[          ] endMission.finalSet
+1235.71298|I|GELua.|        0 bytes   0.0002 ms[          ] server.destroy.endMission
+1235.71299|I|GELua.|        0 bytes   0.0030 ms[          ] server.destroy.physics
+1235.71300|I|GELua.|        0 bytes   1.8911 ms[++++++++++] server.destroy.datablocks
+1235.71300|I|GELua.|        0 bytes   0.0035 ms[          ] server.destroy.sessioncount
+1235.71301|I|GELua.|        0 bytes   0.0009 ms[          ] server.destroy.rawsets
+1235.71301|I|GELua.|        0 bytes   0.0003 ms[          ] disconnectActual.server
+1235.71302|I|GELua.|        0 bytes   0.0199 ms[          ] disconnectActual.filename
+1235.71303|I|GELua.|        0 bytes   0.0002 ms[          ] disconnectActual.requestExitLoadingScreen
+1235.71303|I|GELua.|        0 bytes   0.0005 ms[          ] disconnectActual.callback
+1235.71304|I|GELua.|        0 bytes   0.0003 ms[          ] disconnectWrapper.help
+1235.71304|I|GELua.|        0 bytes   0.0004 ms[          ] noLoadingScreenDisconnect
+1235.71305|I|GELua.|        0 bytes   0.0013 ms[          ] PhysicsPlugin
+1235.71306|I|GELua.|        0 bytes   0.0002 ms[          ] ParentOnExit
+1235.71306|I|GELua.|       64 bytes   0.0036 ms[          ] MainEventManager.find
+1235.71307|I|GELua.|        0 bytes   0.0043 ms[          ] MainEventManager.onExit
+1235.71308|I|GELua.|    15180 bytes   1.5503 ms[++++++++  ] settings
+1235.71308|I|PlayerActionLog| Last 5 player actions (oldest first, consecutive repeats merged):
+1235.71309|I|PlayerActionLog|  -     6.629s (    1x) apply video mode \\.\DISPLAY1, Window, 1280 x 720 165 Hz
+1235.71309|I|PlayerActionLog|  -     6.731s (    1x) change setting folderCleanupRequested
+1235.71310|I|PlayerActionLog|  -    92.832s (    1x) load level /levels/japan_p21_probe/main.level.json
+1235.71310|I|PlayerActionLog|  -    93.286s (    1x) spawn vehicle 'vivace' config 'vehicles/vivace/ardente_S_410Q_DCT.pc'
+1235.71311|I|PlayerActionLog|  -   127.936s (    3x) take screenshot
+1235.71315|D|input| Succesfully unacquired directinput device mouse0
+1235.71320|D|input| Succesfully unacquired directinput device keyboard0
+1235.71323|D|input| Succesfully unacquired directinput device joystick0
+1235.75077|D|engine::DiscordIntegration::shutdown| Discord shutting down ...
+1235.75116|D|fmod| main_preload: Closing project
+1235.75601|D|fmod| vehicle_preload: Closing project
+1235.75854|D|fmod| vehicle: Closing project
+1235.80562|D|fmod| music: Closing project
+1235.80571|D|fmod| ambient_maps: Closing project
+1235.80652|D|fmod| ui: Closing project
+1235.80706|D|fmod| speech: Closing project
+1236.39081|I|engine::MainLoop::shutdown| This part of shutdown procedure took 0.68 seconds. These are the sub-stages that took more than 10ms to shutdown: ModuleManager.shutdown.GameEngineLua: 37ms, ModuleManager.shutdown.SFXModule: 200ms, ModuleManager.shutdown.ModuleCEF: 29ms, ModuleManager.shutdown.BBEF_SHUT:GFXModule: 79ms, ModuleManager.shutdown.BBEF_SHUT:MaterialManagerModule: 67ms, ModuleManager.shutdown.GFXModule: 87ms, Platform: 156ms

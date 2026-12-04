@@ -1,0 +1,41 @@
+{
+  "scope": "Independent planner/frame review by source-port worker; no root source edits",
+  "date": "2026-11-18",
+  "commands": [
+    "python -m unittest discover -s tests -p test_p30_planner.py -v"
+  ],
+  "planner_test_count": 8,
+  "planner_tests_passed": 8,
+  "actual_candidate": "Akina end to Akagi start, direct quintic tension0.4",
+  "measurements": {
+    "length_m": 4856.14040725126,
+    "centerline_max_abs_grade": 0.10064952688224105,
+    "actual_section_max_longitudinal_grade": 0.10659224814459342,
+    "actual_section_max_transverse_grade": 0.09257064214142453,
+    "exact_seam_vertex_error_m": [
+      0,
+      0
+    ],
+    "world_float32_seam_vertex_error_m": [
+      0.00011172574971749882,
+      0.00016926175702376456
+    ]
+  },
+  "reviewed": [
+    "Travel-direction reversal at destination",
+    "Crown residual local basis transport",
+    "Signed inward slope correction from source face normals",
+    "Source edge breakpoints preserved in backend common lateral grid",
+    "Static geometric metrics remain separate from native acceptance"
+  ],
+  "findings_pending_root": [
+    "Enforce actual generated full-width grade/crossfall instead of frame-only bank/centerline limits",
+    "Validate all used configurable profile fields for finite meaningful limits and sourceport frame orthogonality"
+  ],
+  "hashes": {
+    "tools/p30_ports.py": "734381e46a237940e20fc32ae3fb709412714c74d1c931322d5ecb466fa06d25",
+    "tests/test_p30_ports.py": "207b1849ceda74f52bb02a4083151b294479db8cec400b5c7ba11b41608b4581",
+    "reports/p30_ports01/catalog.json": "7a7999e724f932a48e40e288243fb239f510192f3a7d8431bf001cd72ccebe82"
+  },
+  "native_verified": false
+}

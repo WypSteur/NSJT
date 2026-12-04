@@ -1,0 +1,1243 @@
+{
+  "spawns": {
+    "p25_akagi_7967e8d65a0952e3a4c2": [
+      5237.4057617188,
+      -70.372200012207,
+      42.200420379639
+    ],
+    "p25_akagi_6cfa3ca7c2671af1eebc": [
+      6709.3051757812,
+      1758.4138183594,
+      456.33847045898
+    ],
+    "p24_akina_27288423006793eedb93": [
+      1798.9367675781,
+      1986.2442626953,
+      665.18060302734
+    ],
+    "p24_akina_9201b54c2117dea49c7c": [
+      170.60394287109,
+      307.66885375977,
+      1130.1311035156
+    ]
+  },
+  "mission": "/levels/not_so_japan_toge/main.level.json",
+  "missingSceneNames": {},
+  "forestTypes": {
+    "NSJT_FOREST_TYPE_66903a78814c07cb32a62b0bdc320caa93e4bd70f5440018cfb5fbbb06e7bf42": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/fce637ba642779ae4df339a948f373874ef547580315dfbff4bfffddfdab35e1.dae"
+    },
+    "NSJT_FOREST_TYPE_9ab0caa1a49a7bdac335c70d1130381127e421d3dd515c347801b424cd30f3dd": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/bbabd03dcaf9bc0d2987a200b526dd41c197cda14945767bec0054d9a5b12de2.dae"
+    },
+    "NSJT_FOREST_TYPE_0e0a987429ff393621f047e8c5e569954de2984b3d09d5458e1fa062243dda55": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/226d4a8fa018cd41e06d72a11e64386e023207ea1b75758a016de36bc14c7ed9.dae"
+    },
+    "NSJT_FOREST_TYPE_c8974fe0b12d50e2b3ffb47fa6210945d53813698190c2f536e1867d3c666188": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/4a105de88cb31a148a94c79aaf6283e003e8e9fcca9fd9745e3968ca374122d4.dae"
+    },
+    "NSJT_FOREST_TYPE_dd590c77eb7cc88bdbf3a8d86349fa1874836ee6598b6d89345b42a717ea68fa": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/f21bea2ec74d163d1ee8d5995a2eb12e05cf38dad803990a88561ec3b8429def.dae"
+    },
+    "NSJT_FOREST_TYPE_17aef6f3995187620117f9a7f211415868149e4e6def0a46f90725445742d00d": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/8a93d79f4955cd3eabfebc4eac814bf1bb4b407f8d6ea99c81886a68927483e4.dae"
+    },
+    "NSJT_FOREST_TYPE_5e2fabdb03eeb903f9eb3f5f1486b0e65248642d5e0094b1c6c1ef799890a9e3": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/c985a943219bdc51471e127d779fd2aece1ede1219a99ecd520c94d33a4b4513.dae"
+    },
+    "NSJT_FOREST_TYPE_e39feedcf2f6b1560a20dd0bcf80ea6df71bc798c507b9f5d414bdd35b0e9154": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/e2a147d672c783a8a0d4943c06ca3b1b90515ab7f1e01f6c44f0d62a98b00859.dae"
+    },
+    "NSJT_FOREST_TYPE_2a9d1bfc387db6fe73319629e677e92c8cdad2f2e08514e49f9e4771b6145c54": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/421f8ebe789733bd9514c02843130e27a9e1b2950ca3106cca35ce9ab2ede9c4.dae"
+    },
+    "NSJT_FOREST_TYPE_49658678517c400107bcc90164da63fda0ae09fda1235c9ecf80e663e7ae20ac": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/3f3bcafe0c7855aaf9790af50fa6f9319199e15bd29ff7aaa81b7f04ddcbcdba.dae"
+    },
+    "NSJT_FOREST_TYPE_b614750f06e17984f724db7e355be6d1ea4331b4b46d704f36152a71d3dfd99b": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/c382c2aeacbdcdf6589bb1dbaffff2e5c05bb2c1d53fddbf2cfac852bac28e1d.dae"
+    },
+    "NSJT_FOREST_TYPE_82cb0c0c2184a8d3f00a7aa5858cea7801af37fd9d4deeaecf2d964ada04d65f": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/6f71a54f2f7f076bb3f38a26cf0c5ea7cb5577270599f013ed484e18a3d4dbc3.dae"
+    },
+    "NSJT_FOREST_TYPE_4245142ffde333ca15a11b69dd9e03c6f10f7036e81e4c0ef67d41d41ab051b6": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/5dd8f0bad7f26fe36387d388fb01ad41ac2735907cc2f33c1b61b946e6c81da3.dae"
+    },
+    "NSJT_FOREST_TYPE_0594f2486297cd698a1bfeac5bae51b826b7458b88de90da21f3190e11fccf31": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/6c2c17469947b2fd6fdc8455300a1093ea0e980e745d927c8670e8a41144a66b.dae"
+    },
+    "NSJT_FOREST_TYPE_80df94738d909af91a5be25e98cd11658c1542252935786eaf897568df369fde": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/795ca66d5f5aba4f060bb35ebb88a05295168e412feafe3628b603c35787c197.dae"
+    },
+    "NSJT_FOREST_TYPE_f1d5d356614f1c383925a3499d7111d9877d2ed96da784f22e0f5cbb265cca0a": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/647724ccf262fc9746648940bd203ec815d5bc7b96469ea8a98af1421d524f15.dae"
+    },
+    "NSJT_FOREST_TYPE_7472731788f962c828f55c2fa3f87555b29507327fe831bfc6395f80da5a18ed": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/aa58657c61fd78c42052a1c9163c7de4f9adcee83e4b853536c5191fbc6c1139.dae"
+    },
+    "NSJT_FOREST_TYPE_86f7ad5e57e34890881ddec3f386273b4a6dfdef948c1b9f148ece3d8bb74a9a": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/dbcd839c9c0409bcc10909217e55481192c0ece65120e33432c471dc63a454c3.dae"
+    },
+    "NSJT_FOREST_TYPE_4e1ee58a14db6ec6ada0465c8ee69acb66e1947fc82464d12117fba5af343bbe": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/93c1d00d6b12c9c3bca3649f30a1ae4d4a0aabdbcbb209ef8854ca2204b9cb51.dae"
+    },
+    "NSJT_FOREST_TYPE_2c34a6b3ac409a0354d8ef73bb756f76bdb9fe7bce49241fb234ecda6f68e7c9": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/a4f7ec6b20548f4f52eb4de4d1638b529c41c8489709828b300d1c5709ab85c9.dae"
+    },
+    "NSJT_FOREST_TYPE_ab9e836c120b19c3694475c91375c68dafcaa9f265200da9d552f0aa868c2e76": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/8804e5065db08aa46bb0bd02f58fdce6d525e81090cb31bbb2e9a2a6696327b8.dae"
+    },
+    "NSJT_FOREST_TYPE_fac443883f8a3aabf19edc09ec4c5f401b765154a9bb0f280e73fbca1fd37627": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/d7ed86102efc1edcf990c1454634e4e73a0c083d44b0b07113bfe22b2f4d8296.dae"
+    },
+    "NSJT_FOREST_TYPE_71d76bbd48af822565c0feb6f300004aa29077cdf394af151679018cd72400f2": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/6d54f8714e4f052ba1870ff2eea178aa57a12be225a8d7723a743c7b31be7679.dae"
+    },
+    "NSJT_FOREST_TYPE_5691f226acc04b6dec582c6cd9e259c52f672ce1ddfd8f9682d58f8493277f32": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/ced05c1a27b9a73fbd0d7cd82a3b545c8ea9e6e1a4d49da700286bc0865bc58f.dae"
+    },
+    "NSJT_FOREST_TYPE_c67560db3b95c55ace70d6193d88e2f372c6a5ebecb1fc267c72c4c72f366ad3": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/5cf4146cb078a3e5379e005bc4cee4bc549fd305e33639faaf103615db43fb19.dae"
+    },
+    "NSJT_FOREST_TYPE_60da6796eaf531e951f1e0aa78bcc1a43d9a13469ad5c76721005a0fd74907b7": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/81386005f76cb1b81dc30cfcee7f44bf53d70acb2dd3a52889abac6d4691984b.dae"
+    },
+    "NSJT_FOREST_TYPE_5e1f6015d41c0257986c9249b981b049ead4706748047a75fc742c357f90208a": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/2ec402d70d4cb3de1b29c1ea11fe561e2b0d53476041e927843e96c19428bb80.dae"
+    },
+    "NSJT_FOREST_TYPE_f5fc084609afcbd28a870f904181b25053c30eec96514454581b66e70f297405": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/abf8a0232b0a214724da38c106d2fcb108c87b429fc020002f0fc9d8766a172e.dae"
+    },
+    "NSJT_FOREST_TYPE_e366ea6e0398eff92fe4095ea0ff307794c7dbae1a1ea692d6acb7afb114edf8": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/aae8eb5f32eccee186a6e1230ac38d17735dd282126fbe0977e21bb9801ebe08.dae"
+    },
+    "NSJT_FOREST_TYPE_6fb8f22d6c416b16c457aea31d06ebb1ac9a301577886cc68b3eadddab168f17": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/87a6ac5ab638471d159f3417a30f504d4a2e70edd7a26b79fb0d45663abff2b5.dae"
+    },
+    "NSJT_FOREST_TYPE_df7033d38d3e04cd34b99aa2d9eb221b84c46860815a91c643ee1a51717d52cc": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/2576d80c5be76b5a998b2a410a6d79c428a007ce4361388464c01d4173dd263b.dae"
+    },
+    "NSJT_FOREST_TYPE_134aaf2a81b6a21601626af5fef59532eb5531f71857b110f39ea1f825d8d2c5": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/4ee68bd1a8ef71b83afd4c899c2f6dc4d7e32f6059e81048ab5e620c0380c915.dae"
+    },
+    "NSJT_FOREST_TYPE_71cb7a5aec95d09a27cbd07f6fc94d71c61b69715ccc7d4ed466c8c82ea5d23e": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/4ae738baf4799fed0904fa7fa3f7dc5acd297641af88b5a5b2840810b3316079.dae"
+    },
+    "NSJT_FOREST_TYPE_730401a92499013c42ae9246be9b66e8bbd94dba60a975f7b4a7a4c557619a0d": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/3f0a50893aa9eeb14a4e769e4c589e1779fceb6ecae815f01aa06aa78b95f7fb.dae"
+    },
+    "NSJT_FOREST_TYPE_b8b91cb54c3a875d1209afc077d6a963cbfb2c5b350e81ea525e5fcf08a400af": {
+      "className": "forestItemData",
+      "shapeFile": "/levels/not_so_japan_toge/art/canonical/mesh/8d69bf77d727c4c962253e22f5df5a316807b7d1346f3a12722850f827c12d4a.dae"
+    }
+  },
+  "kind": "Precheck",
+  "schema": "nsjt-p25-native-1",
+  "forestClassCount": 1,
+  "terrainClassCount": 2,
+  "terrains": {
+    "p24_akina_9a347b846a78c8d26efe": {
+      "selected": {
+        "internalName": "ASPHALT",
+        "name": "NSJT_TERRAIN_MATERIAL_474b228d5874adc9c7c44a67423f6606427bdb9801586303a254c87a7816f7bb",
+        "diffuseMap": "/levels/not_so_japan_toge/art/canonical/texture/c823a725a1c7a90bd1904de84b0c1e04fc5c0c5f7bd9d914a6ceef2f277ceec0.dds",
+        "groundmodelName": "ASPHALT",
+        "id": 18364,
+        "persistentId": "51011c0e-adbb-44f0-8f9e-6d4592296b43"
+      },
+      "materialCount": 1,
+      "materialName": "ASPHALT",
+      "found": true,
+      "squareSize": 14,
+      "position": [
+        -752.11669921875,
+        3202.0830078125,
+        0
+      ],
+      "maxHeight": "0",
+      "terrainFile": "/levels/not_so_japan_toge/art/canonical/terrain/804147c175a8afa568b0596481f9ac8aad0c3e7030676c0f7705ab109b3dfd0e.ter"
+    },
+    "p25_akagi_1b991a295e61af34f181": {
+      "selected": {
+        "internalName": "NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b",
+        "name": "NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b",
+        "diffuseMap": "/levels/not_so_japan_toge/art/canonical/texture/87c4ed3345f7f8babaec882f2ae987796e9419b84c2ac5f63366b5fbe4b36e55.dds",
+        "groundmodelName": "ASPHALT",
+        "id": 18363,
+        "persistentId": "d1c64e74-3b67-5194-ab04-69057685907a"
+      },
+      "materialCount": 1,
+      "materialName": "NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b",
+      "found": true,
+      "squareSize": 14,
+      "position": [
+        4008.8112792969,
+        3202.0830078125,
+        -155
+      ],
+      "maxHeight": "0",
+      "terrainFile": "/levels/not_so_japan_toge/art/canonical/terrain_derivative/a62bd2a40cb447653c2e61bb1a9a669fe3405668f4261f15dfaae08ec1c505a1.ter"
+    }
+  },
+  "materials": {
+    "NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558.materials.json",
+      "mapTo": "NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_2065ebc47c4c9ef334c40f75bb86104ebe4ee0833985f722b6ef9f0475044553": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/2065ebc47c4c9ef334c40f75bb86104ebe4ee0833985f722b6ef9f0475044553.materials.json",
+      "mapTo": "NSJT_MATERIAL_2065ebc47c4c9ef334c40f75bb86104ebe4ee0833985f722b6ef9f0475044553",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_60d9a813758089aaaa495b2f33342ee504940a4b219d2b188e194877b9f51530": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/60d9a813758089aaaa495b2f33342ee504940a4b219d2b188e194877b9f51530.materials.json",
+      "mapTo": "NSJT_MATERIAL_60d9a813758089aaaa495b2f33342ee504940a4b219d2b188e194877b9f51530",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_5a979ef350702953acb1c4c2686310bd048cebcce1e873fa9c27e7349ffc7e9a": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/5a979ef350702953acb1c4c2686310bd048cebcce1e873fa9c27e7349ffc7e9a.materials.json",
+      "mapTo": "NSJT_MATERIAL_5a979ef350702953acb1c4c2686310bd048cebcce1e873fa9c27e7349ffc7e9a",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_a2fb6d75f1a1aa45ca4274f977dc82832d52aba6bec80a3386cabc366afd65fd": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/a2fb6d75f1a1aa45ca4274f977dc82832d52aba6bec80a3386cabc366afd65fd.materials.json",
+      "mapTo": "NSJT_MATERIAL_a2fb6d75f1a1aa45ca4274f977dc82832d52aba6bec80a3386cabc366afd65fd",
+      "className": "material",
+      "groundType": "WOOD",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_9608134e9876201740c29a557c8d6d32a2bfdc1faa4a21dfb7557cd596fb52f3": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/9608134e9876201740c29a557c8d6d32a2bfdc1faa4a21dfb7557cd596fb52f3.materials.json",
+      "mapTo": "NSJT_MATERIAL_9608134e9876201740c29a557c8d6d32a2bfdc1faa4a21dfb7557cd596fb52f3",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_eae81e61cadaad2a9d9e9a2886cc047ecabffffe84a24478b8f33dec30822ae4": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/eae81e61cadaad2a9d9e9a2886cc047ecabffffe84a24478b8f33dec30822ae4.materials.json",
+      "mapTo": "NSJT_MATERIAL_eae81e61cadaad2a9d9e9a2886cc047ecabffffe84a24478b8f33dec30822ae4",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_CUBEMAP_455c0f0a1c99537094bb2575f7396cbcbf1ae6e33811b9b59bf3e89ae3a38def": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/cubemap/455c0f0a1c99537094bb2575f7396cbcbf1ae6e33811b9b59bf3e89ae3a38def.materials.json",
+      "mapTo": "",
+      "className": "CubemapData",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_17d5e2c9723e718bd069bb244b92851df54bc865159b2c50c6401b2d683495e3": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/17d5e2c9723e718bd069bb244b92851df54bc865159b2c50c6401b2d683495e3.materials.json",
+      "mapTo": "NSJT_MATERIAL_17d5e2c9723e718bd069bb244b92851df54bc865159b2c50c6401b2d683495e3",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_8d3eb101bdfe87ac9d29735ed2585afa28b651c08237024ffcc68e61b175fe42": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/8d3eb101bdfe87ac9d29735ed2585afa28b651c08237024ffcc68e61b175fe42.materials.json",
+      "mapTo": "NSJT_MATERIAL_8d3eb101bdfe87ac9d29735ed2585afa28b651c08237024ffcc68e61b175fe42",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_446a0c0dee8d087125a2abbb8c7cace4deab49ac050c861d7f25da6b0c46b2a4": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/446a0c0dee8d087125a2abbb8c7cace4deab49ac050c861d7f25da6b0c46b2a4.materials.json",
+      "mapTo": "NSJT_MATERIAL_446a0c0dee8d087125a2abbb8c7cace4deab49ac050c861d7f25da6b0c46b2a4",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_cac56fef71ab91e653fb9b7540f29aa448f7dfdacd80dbf3518a43adeb048685": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/cac56fef71ab91e653fb9b7540f29aa448f7dfdacd80dbf3518a43adeb048685.materials.json",
+      "mapTo": "NSJT_MATERIAL_cac56fef71ab91e653fb9b7540f29aa448f7dfdacd80dbf3518a43adeb048685",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9.materials.json",
+      "mapTo": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_CUBEMAP_b1982162caec72f7c9b9bbd02912e85e0a0d4dde320d79eeb938217571e0378f": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/cubemap/b1982162caec72f7c9b9bbd02912e85e0a0d4dde320d79eeb938217571e0378f.materials.json",
+      "mapTo": "",
+      "className": "CubemapData",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_cdef69167f8883e1bd00c34eee1f3268f138e13f695ff2a97a563783429e068f": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/cdef69167f8883e1bd00c34eee1f3268f138e13f695ff2a97a563783429e068f.materials.json",
+      "mapTo": "NSJT_MATERIAL_cdef69167f8883e1bd00c34eee1f3268f138e13f695ff2a97a563783429e068f",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_CUBEMAP_d20522b9abd710a8a5a7a1e7c669be64228e8134102c56a9f67036969730c21a": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/cubemap/d20522b9abd710a8a5a7a1e7c669be64228e8134102c56a9f67036969730c21a.materials.json",
+      "mapTo": "",
+      "className": "CubemapData",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_9496087edfb6ebd58a6dd488bfaaf268c0a93d90528c28e65f74443b9796467c": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/9496087edfb6ebd58a6dd488bfaaf268c0a93d90528c28e65f74443b9796467c.materials.json",
+      "mapTo": "NSJT_MATERIAL_9496087edfb6ebd58a6dd488bfaaf268c0a93d90528c28e65f74443b9796467c",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_d662b8e3ce461022a889f8e723984a5361fc3c05cf96c6da4e5a19e7001420c4": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/d662b8e3ce461022a889f8e723984a5361fc3c05cf96c6da4e5a19e7001420c4.materials.json",
+      "mapTo": "NSJT_MATERIAL_d662b8e3ce461022a889f8e723984a5361fc3c05cf96c6da4e5a19e7001420c4",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_a1120eb21325fee7ef551ed4c652dc1e293f2a4abf6cf8251a8a2e6127998b50": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/a1120eb21325fee7ef551ed4c652dc1e293f2a4abf6cf8251a8a2e6127998b50.materials.json",
+      "mapTo": "NSJT_MATERIAL_a1120eb21325fee7ef551ed4c652dc1e293f2a4abf6cf8251a8a2e6127998b50",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_086398875fa2d28424f1ec65458065c376a8a40e6487e837177c89890afae775": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/086398875fa2d28424f1ec65458065c376a8a40e6487e837177c89890afae775.materials.json",
+      "mapTo": "NSJT_MATERIAL_086398875fa2d28424f1ec65458065c376a8a40e6487e837177c89890afae775",
+      "className": "material",
+      "groundType": "GRASS",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_e6ea4994071836619f828bb1f04f14f4e17d97f1302f1199ba6b91f4a2a5fda3": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/e6ea4994071836619f828bb1f04f14f4e17d97f1302f1199ba6b91f4a2a5fda3.materials.json",
+      "mapTo": "NSJT_MATERIAL_e6ea4994071836619f828bb1f04f14f4e17d97f1302f1199ba6b91f4a2a5fda3",
+      "className": "material",
+      "groundType": "ASPHALT",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_b2fb89a2c51f1fec8cb2390b34c7950cef64b38860f20c8d7fbccd76a74a4200": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/b2fb89a2c51f1fec8cb2390b34c7950cef64b38860f20c8d7fbccd76a74a4200.materials.json",
+      "mapTo": "NSJT_MATERIAL_b2fb89a2c51f1fec8cb2390b34c7950cef64b38860f20c8d7fbccd76a74a4200",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_3b10c6ff25ce57a05a0774f7450a6f0d8714cfe1c9da12a4317e1491d878a82d": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/3b10c6ff25ce57a05a0774f7450a6f0d8714cfe1c9da12a4317e1491d878a82d.materials.json",
+      "mapTo": "NSJT_MATERIAL_3b10c6ff25ce57a05a0774f7450a6f0d8714cfe1c9da12a4317e1491d878a82d",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_2b921fcce08536a9b33e6abefc77cc711ea181cf3b84988c5ac38fa86304dc45": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/2b921fcce08536a9b33e6abefc77cc711ea181cf3b84988c5ac38fa86304dc45.materials.json",
+      "mapTo": "NSJT_MATERIAL_2b921fcce08536a9b33e6abefc77cc711ea181cf3b84988c5ac38fa86304dc45",
+      "className": "material",
+      "groundType": "GRASS2",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_2a411b70e5df7b017af9d3a2416cd0d92710182ba73958b52274bec889f030a7": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/2a411b70e5df7b017af9d3a2416cd0d92710182ba73958b52274bec889f030a7.materials.json",
+      "mapTo": "NSJT_MATERIAL_2a411b70e5df7b017af9d3a2416cd0d92710182ba73958b52274bec889f030a7",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_c4c4a6e54f40223e70eb97e91810c7c2f3443c136b5e8d16c20ad205c5f0eb4c": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/c4c4a6e54f40223e70eb97e91810c7c2f3443c136b5e8d16c20ad205c5f0eb4c.materials.json",
+      "mapTo": "NSJT_MATERIAL_c4c4a6e54f40223e70eb97e91810c7c2f3443c136b5e8d16c20ad205c5f0eb4c",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_1fa11b1d9481fc260ad5cb5e098caa06edb1ddb607b4179507f44e2605769d35": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/1fa11b1d9481fc260ad5cb5e098caa06edb1ddb607b4179507f44e2605769d35.materials.json",
+      "mapTo": "NSJT_MATERIAL_1fa11b1d9481fc260ad5cb5e098caa06edb1ddb607b4179507f44e2605769d35",
+      "className": "material",
+      "groundType": "LEAVES_THIN",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_c2352bec02aa5f4d32e0f821466a7fe2d1c8a4153dcd79990de7adbc1ad86554": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/c2352bec02aa5f4d32e0f821466a7fe2d1c8a4153dcd79990de7adbc1ad86554.materials.json",
+      "mapTo": "NSJT_MATERIAL_c2352bec02aa5f4d32e0f821466a7fe2d1c8a4153dcd79990de7adbc1ad86554",
+      "className": "material",
+      "groundType": "WOOD",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_43a14653f10338135f3a490887e7cecfec3395d9ce755325149dbcaaf71971cd": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/43a14653f10338135f3a490887e7cecfec3395d9ce755325149dbcaaf71971cd.materials.json",
+      "mapTo": "NSJT_MATERIAL_43a14653f10338135f3a490887e7cecfec3395d9ce755325149dbcaaf71971cd",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_2db2fd40f14aeaba3220f8d5c56a979ac1f28a415bcd824b693e9912660e318c": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/2db2fd40f14aeaba3220f8d5c56a979ac1f28a415bcd824b693e9912660e318c.materials.json",
+      "mapTo": "NSJT_MATERIAL_2db2fd40f14aeaba3220f8d5c56a979ac1f28a415bcd824b693e9912660e318c",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_886182ec30e68a91a0c94c3abb103001bba9416ee1ae663454b25ce07d57e208": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/886182ec30e68a91a0c94c3abb103001bba9416ee1ae663454b25ce07d57e208.materials.json",
+      "mapTo": "NSJT_MATERIAL_886182ec30e68a91a0c94c3abb103001bba9416ee1ae663454b25ce07d57e208",
+      "className": "material",
+      "groundType": "ASPHALT_OLD",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_f99a146d74806c2868c82129824ea696093b40105eaadb72015d96b798ee3212": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/f99a146d74806c2868c82129824ea696093b40105eaadb72015d96b798ee3212.materials.json",
+      "mapTo": "NSJT_MATERIAL_f99a146d74806c2868c82129824ea696093b40105eaadb72015d96b798ee3212",
+      "className": "material",
+      "groundType": "LEAVES_THIN",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_57c039d23219994572bc7a739cbfe19d76340fe49769756341c9249fc959a0c2": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/57c039d23219994572bc7a739cbfe19d76340fe49769756341c9249fc959a0c2.materials.json",
+      "mapTo": "NSJT_MATERIAL_57c039d23219994572bc7a739cbfe19d76340fe49769756341c9249fc959a0c2",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_096ebc5ad19431cd1185e20998afa70642e8d4824cc27d566485a671927be46d": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/096ebc5ad19431cd1185e20998afa70642e8d4824cc27d566485a671927be46d.materials.json",
+      "mapTo": "NSJT_MATERIAL_096ebc5ad19431cd1185e20998afa70642e8d4824cc27d566485a671927be46d",
+      "className": "material",
+      "groundType": "leaves_thin",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_0abfa467e665dd2c56b55c62505bb2bdf19842791a5d1e2f9cfd3c85eadb9077": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/0abfa467e665dd2c56b55c62505bb2bdf19842791a5d1e2f9cfd3c85eadb9077.materials.json",
+      "mapTo": "NSJT_MATERIAL_0abfa467e665dd2c56b55c62505bb2bdf19842791a5d1e2f9cfd3c85eadb9077",
+      "className": "material",
+      "groundType": "leaves_strong",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_74b2e07a6a7fdd5369b73fa535569ebc66084339db2d16a77deaabe101ae1ac2": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/74b2e07a6a7fdd5369b73fa535569ebc66084339db2d16a77deaabe101ae1ac2.materials.json",
+      "mapTo": "NSJT_MATERIAL_74b2e07a6a7fdd5369b73fa535569ebc66084339db2d16a77deaabe101ae1ac2",
+      "className": "material",
+      "groundType": "WOOD",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_b66f4fa917dfc99f2099104c7cfcc1354602dafd6ba5a04bf3ecc1e93c976923": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/b66f4fa917dfc99f2099104c7cfcc1354602dafd6ba5a04bf3ecc1e93c976923.materials.json",
+      "mapTo": "NSJT_MATERIAL_b66f4fa917dfc99f2099104c7cfcc1354602dafd6ba5a04bf3ecc1e93c976923",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_a5b56fdc8da8eadbfd3543b6dc45fd2861dc7b1a389b6a19231af0e5fa28cd98": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/a5b56fdc8da8eadbfd3543b6dc45fd2861dc7b1a389b6a19231af0e5fa28cd98.materials.json",
+      "mapTo": "NSJT_MATERIAL_a5b56fdc8da8eadbfd3543b6dc45fd2861dc7b1a389b6a19231af0e5fa28cd98",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_e3692ef0ba0466deae28e44223841b472dafeffde5a6d901eb0c95c3ce2d1b40": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/e3692ef0ba0466deae28e44223841b472dafeffde5a6d901eb0c95c3ce2d1b40.materials.json",
+      "mapTo": "NSJT_MATERIAL_e3692ef0ba0466deae28e44223841b472dafeffde5a6d901eb0c95c3ce2d1b40",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_c5f3ccc41d95d2a9f607038d00c09e23550a51700e51e8583f8cc0a31bfcd93b": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/c5f3ccc41d95d2a9f607038d00c09e23550a51700e51e8583f8cc0a31bfcd93b.materials.json",
+      "mapTo": "NSJT_MATERIAL_c5f3ccc41d95d2a9f607038d00c09e23550a51700e51e8583f8cc0a31bfcd93b",
+      "className": "material",
+      "groundType": "LEAVES_THIN",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_6aac324cefe3b2a39b83e5a21be1f40201dad0b59c75dbb27529bb157208b7cf": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/6aac324cefe3b2a39b83e5a21be1f40201dad0b59c75dbb27529bb157208b7cf.materials.json",
+      "mapTo": "NSJT_MATERIAL_6aac324cefe3b2a39b83e5a21be1f40201dad0b59c75dbb27529bb157208b7cf",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_09758fd08c1495717fa1c6d7c298ca69c215a4f906f9d32bec05caa3b283cb2d": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/09758fd08c1495717fa1c6d7c298ca69c215a4f906f9d32bec05caa3b283cb2d.materials.json",
+      "mapTo": "NSJT_MATERIAL_09758fd08c1495717fa1c6d7c298ca69c215a4f906f9d32bec05caa3b283cb2d",
+      "className": "material",
+      "groundType": "CONCRETE",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_a7db4aa7ccadf515d98e3e7746a8a82633e120551ec661b3acd728f585aca45c": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/a7db4aa7ccadf515d98e3e7746a8a82633e120551ec661b3acd728f585aca45c.materials.json",
+      "mapTo": "NSJT_MATERIAL_a7db4aa7ccadf515d98e3e7746a8a82633e120551ec661b3acd728f585aca45c",
+      "className": "material",
+      "groundType": "ASPHALT_OLD",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_7f004a25a9e1f5c2c8ac99ce9b2d2631d4e4f9e1b914c5626b8e428ed64270e8": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/7f004a25a9e1f5c2c8ac99ce9b2d2631d4e4f9e1b914c5626b8e428ed64270e8.materials.json",
+      "mapTo": "NSJT_MATERIAL_7f004a25a9e1f5c2c8ac99ce9b2d2631d4e4f9e1b914c5626b8e428ed64270e8",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_10227bbdfcedf50e1eb350d6f63b692869667409cec8b3b434f2e321bdc105f0": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/10227bbdfcedf50e1eb350d6f63b692869667409cec8b3b434f2e321bdc105f0.materials.json",
+      "mapTo": "NSJT_MATERIAL_10227bbdfcedf50e1eb350d6f63b692869667409cec8b3b434f2e321bdc105f0",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_3a433e972a7c7f2c02dfab04f7df934cd9099c6e28d7090a994ec22842da69b5": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/3a433e972a7c7f2c02dfab04f7df934cd9099c6e28d7090a994ec22842da69b5.materials.json",
+      "mapTo": "NSJT_MATERIAL_3a433e972a7c7f2c02dfab04f7df934cd9099c6e28d7090a994ec22842da69b5",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_7e522c58874dc0d44cbed3001066d6435497a9c52b2bdfb70afc57b31501c0a3": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/7e522c58874dc0d44cbed3001066d6435497a9c52b2bdfb70afc57b31501c0a3.materials.json",
+      "mapTo": "NSJT_MATERIAL_7e522c58874dc0d44cbed3001066d6435497a9c52b2bdfb70afc57b31501c0a3",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_CUBEMAP_6366d2d9e8896f7dfbfc1a3b78731de1a8eaa52983788d10a0a1b5f35a66c873": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/cubemap/6366d2d9e8896f7dfbfc1a3b78731de1a8eaa52983788d10a0a1b5f35a66c873.materials.json",
+      "mapTo": "",
+      "className": "CubemapData",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_4c25cd0e10c14e1d7d022daac8c1aa7ef8694124c0092ef5e5f38082bf7230e2": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/4c25cd0e10c14e1d7d022daac8c1aa7ef8694124c0092ef5e5f38082bf7230e2.materials.json",
+      "mapTo": "NSJT_MATERIAL_4c25cd0e10c14e1d7d022daac8c1aa7ef8694124c0092ef5e5f38082bf7230e2",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_98badf8261253930bec813b1c03e0c8de884c8b270aa39b92afd48379a66eab4": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/98badf8261253930bec813b1c03e0c8de884c8b270aa39b92afd48379a66eab4.materials.json",
+      "mapTo": "NSJT_MATERIAL_98badf8261253930bec813b1c03e0c8de884c8b270aa39b92afd48379a66eab4",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_d67df794db955a5038f6ece80df9dd6660e9fbd4efa84518c097ccdb32a12213": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/d67df794db955a5038f6ece80df9dd6660e9fbd4efa84518c097ccdb32a12213.materials.json",
+      "mapTo": "NSJT_MATERIAL_d67df794db955a5038f6ece80df9dd6660e9fbd4efa84518c097ccdb32a12213",
+      "className": "material",
+      "groundType": "leaves_strong",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_6c3c025ff9e4f3fdfaedbdb2b6b020f8b3e4c2bf2af5aafcd3faa6eb5994c2ee": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/6c3c025ff9e4f3fdfaedbdb2b6b020f8b3e4c2bf2af5aafcd3faa6eb5994c2ee.materials.json",
+      "mapTo": "NSJT_MATERIAL_6c3c025ff9e4f3fdfaedbdb2b6b020f8b3e4c2bf2af5aafcd3faa6eb5994c2ee",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_af9aa5dd18df371e5c767f59712e063c51f737cd1a5e637679eeefccff5cafb9": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/af9aa5dd18df371e5c767f59712e063c51f737cd1a5e637679eeefccff5cafb9.materials.json",
+      "mapTo": "NSJT_MATERIAL_af9aa5dd18df371e5c767f59712e063c51f737cd1a5e637679eeefccff5cafb9",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_6e5a38bff7325c2f868545497d937ecf05037f4806d80b94fdb94bdaa7a5e9a2": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/6e5a38bff7325c2f868545497d937ecf05037f4806d80b94fdb94bdaa7a5e9a2.materials.json",
+      "mapTo": "NSJT_MATERIAL_6e5a38bff7325c2f868545497d937ecf05037f4806d80b94fdb94bdaa7a5e9a2",
+      "className": "material",
+      "groundType": "ASPHALT_OLD",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_440a47cb59c038fcb614e5b571b32c3a44448f5d3d8245214ee5ce0b541bcde0": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/440a47cb59c038fcb614e5b571b32c3a44448f5d3d8245214ee5ce0b541bcde0.materials.json",
+      "mapTo": "NSJT_MATERIAL_440a47cb59c038fcb614e5b571b32c3a44448f5d3d8245214ee5ce0b541bcde0",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_a3b378870717904b85f9a0d19a5b4cdd1fa59ec4a8f488ecb1531691d4bb2fbf": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/a3b378870717904b85f9a0d19a5b4cdd1fa59ec4a8f488ecb1531691d4bb2fbf.materials.json",
+      "mapTo": "NSJT_MATERIAL_a3b378870717904b85f9a0d19a5b4cdd1fa59ec4a8f488ecb1531691d4bb2fbf",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_CUBEMAP_fb70d5f46907bbf7a07f0eebe5f711d5917bea5ef36734f8f7fc15bcc22c53eb": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/cubemap/fb70d5f46907bbf7a07f0eebe5f711d5917bea5ef36734f8f7fc15bcc22c53eb.materials.json",
+      "mapTo": "",
+      "className": "CubemapData",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab.materials.json",
+      "mapTo": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f.materials.json",
+      "mapTo": "NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_b5cccae563374083bfe0308556c4f6817592e2503c1246660fae6372c323d683": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/b5cccae563374083bfe0308556c4f6817592e2503c1246660fae6372c323d683.materials.json",
+      "mapTo": "NSJT_MATERIAL_b5cccae563374083bfe0308556c4f6817592e2503c1246660fae6372c323d683",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_CUBEMAP_b447f710475c52008d3397db5f42908659c8d34b99a7bc7687dde56dd010edaa": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/cubemap/b447f710475c52008d3397db5f42908659c8d34b99a7bc7687dde56dd010edaa.materials.json",
+      "mapTo": "",
+      "className": "CubemapData",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_7c468839343eace49c1ef85196ba14dfba515b806fb1ac28436f35aa6d25beec": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/7c468839343eace49c1ef85196ba14dfba515b806fb1ac28436f35aa6d25beec.materials.json",
+      "mapTo": "NSJT_MATERIAL_7c468839343eace49c1ef85196ba14dfba515b806fb1ac28436f35aa6d25beec",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_cafb3fe740b3c160954eaac3b1911623eed1798d711794f49d5ae48e6676e4fe": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/cafb3fe740b3c160954eaac3b1911623eed1798d711794f49d5ae48e6676e4fe.materials.json",
+      "mapTo": "NSJT_MATERIAL_cafb3fe740b3c160954eaac3b1911623eed1798d711794f49d5ae48e6676e4fe",
+      "className": "material",
+      "groundType": "GRASS",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_35a630c1b4abdf733ced4d6e24baa58b5b342e4df6834a1a55302bc6e954a8e8": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/35a630c1b4abdf733ced4d6e24baa58b5b342e4df6834a1a55302bc6e954a8e8.materials.json",
+      "mapTo": "NSJT_MATERIAL_35a630c1b4abdf733ced4d6e24baa58b5b342e4df6834a1a55302bc6e954a8e8",
+      "className": "material",
+      "groundType": "ASPHALT_OLD",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_75003dd126186705137db348a88779a059a69b0f9f7eeb3fc3102a3fe6ec9970": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/75003dd126186705137db348a88779a059a69b0f9f7eeb3fc3102a3fe6ec9970.materials.json",
+      "mapTo": "NSJT_MATERIAL_75003dd126186705137db348a88779a059a69b0f9f7eeb3fc3102a3fe6ec9970",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_54fb1308e4519aaeecb5afb76b4c7588f54d9a201a1665c8894a150009f86e72": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/54fb1308e4519aaeecb5afb76b4c7588f54d9a201a1665c8894a150009f86e72.materials.json",
+      "mapTo": "NSJT_MATERIAL_54fb1308e4519aaeecb5afb76b4c7588f54d9a201a1665c8894a150009f86e72",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_a1dc3c742bdfac80dd18d96c2afc4d58347dfc4c59c6fc6d732b7eb955ed3e4f": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/a1dc3c742bdfac80dd18d96c2afc4d58347dfc4c59c6fc6d732b7eb955ed3e4f.materials.json",
+      "mapTo": "NSJT_MATERIAL_a1dc3c742bdfac80dd18d96c2afc4d58347dfc4c59c6fc6d732b7eb955ed3e4f",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_0faeb718874e7b9c81c9c9fc902f7c8a88722b376bae5077b9255da0967df234": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/0faeb718874e7b9c81c9c9fc902f7c8a88722b376bae5077b9255da0967df234.materials.json",
+      "mapTo": "NSJT_MATERIAL_0faeb718874e7b9c81c9c9fc902f7c8a88722b376bae5077b9255da0967df234",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_CUBEMAP_0879da8fc42a08ab20fcfaa964edd21cd564f111f6b72077ba42d32ec91eabea": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/cubemap/0879da8fc42a08ab20fcfaa964edd21cd564f111f6b72077ba42d32ec91eabea.materials.json",
+      "mapTo": "",
+      "className": "CubemapData",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_6ea128e6df8099ecd704469b245600cf7de46f38eed6205128d9ceb3049d671d": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/6ea128e6df8099ecd704469b245600cf7de46f38eed6205128d9ceb3049d671d.materials.json",
+      "mapTo": "NSJT_MATERIAL_6ea128e6df8099ecd704469b245600cf7de46f38eed6205128d9ceb3049d671d",
+      "className": "material",
+      "groundType": "WOOD",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_80e732bfcf4291e3bfb54a29c4b1e3cab92a24accf4cc7d19781bc6b345dba37": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/80e732bfcf4291e3bfb54a29c4b1e3cab92a24accf4cc7d19781bc6b345dba37.materials.json",
+      "mapTo": "NSJT_MATERIAL_80e732bfcf4291e3bfb54a29c4b1e3cab92a24accf4cc7d19781bc6b345dba37",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b": {
+      "fileName": "/levels/not_so_japan_toge/art/terrain/akagi.materials.json",
+      "mapTo": "",
+      "className": "TerrainMaterial",
+      "groundType": "",
+      "persistentId": "d1c64e74-3b67-5194-ab04-69057685907a"
+    },
+    "NSJT_MATERIAL_a9d3dafc5d9d9c4ff3664e6850966ae6778c37743478180882dea7bfacb80bab": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/a9d3dafc5d9d9c4ff3664e6850966ae6778c37743478180882dea7bfacb80bab.materials.json",
+      "mapTo": "NSJT_MATERIAL_a9d3dafc5d9d9c4ff3664e6850966ae6778c37743478180882dea7bfacb80bab",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_7fa36b5f05e0580ccbfce3fb727d71618f7c09d8b0ecc6075fa18f12415847f6": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/7fa36b5f05e0580ccbfce3fb727d71618f7c09d8b0ecc6075fa18f12415847f6.materials.json",
+      "mapTo": "NSJT_MATERIAL_7fa36b5f05e0580ccbfce3fb727d71618f7c09d8b0ecc6075fa18f12415847f6",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_4233d4b8f16e014db852debf988ed98c3e65222ea36e28bf9d479e6018d2da63": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/4233d4b8f16e014db852debf988ed98c3e65222ea36e28bf9d479e6018d2da63.materials.json",
+      "mapTo": "NSJT_MATERIAL_4233d4b8f16e014db852debf988ed98c3e65222ea36e28bf9d479e6018d2da63",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_3fa0db18476c09b94ce066589e751a28a8bd94048a8bac8210db7d11c0ac119a": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/3fa0db18476c09b94ce066589e751a28a8bd94048a8bac8210db7d11c0ac119a.materials.json",
+      "mapTo": "NSJT_MATERIAL_3fa0db18476c09b94ce066589e751a28a8bd94048a8bac8210db7d11c0ac119a",
+      "className": "material",
+      "groundType": "ASPHALT",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_f0313a7706f4dd87d7c72d62f9c1306ee70933ce675548b8efec9a8b131e17e6": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/f0313a7706f4dd87d7c72d62f9c1306ee70933ce675548b8efec9a8b131e17e6.materials.json",
+      "mapTo": "NSJT_MATERIAL_f0313a7706f4dd87d7c72d62f9c1306ee70933ce675548b8efec9a8b131e17e6",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_9c2c2dad4624c8a943d3937de4d4c2d1b46ac1817739829472cf9e2e1883e8c6": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/9c2c2dad4624c8a943d3937de4d4c2d1b46ac1817739829472cf9e2e1883e8c6.materials.json",
+      "mapTo": "NSJT_MATERIAL_9c2c2dad4624c8a943d3937de4d4c2d1b46ac1817739829472cf9e2e1883e8c6",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_TERRAIN_MATERIAL_474b228d5874adc9c7c44a67423f6606427bdb9801586303a254c87a7816f7bb": {
+      "fileName": "/levels/not_so_japan_toge/art/terrain/main.materials.json",
+      "mapTo": "",
+      "className": "TerrainMaterial",
+      "groundType": "",
+      "persistentId": "51011c0e-adbb-44f0-8f9e-6d4592296b43"
+    },
+    "NSJT_MATERIAL_eb1cd5aa9a67175ab549121a827572f05816cfcfe8ebae99dfd1e38e5da1fe5f": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/eb1cd5aa9a67175ab549121a827572f05816cfcfe8ebae99dfd1e38e5da1fe5f.materials.json",
+      "mapTo": "NSJT_MATERIAL_eb1cd5aa9a67175ab549121a827572f05816cfcfe8ebae99dfd1e38e5da1fe5f",
+      "className": "material",
+      "groundType": "CONCRETE2",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_c4aebc4132daf57a71977e430961b5bc76bd27ddea01961ff610bb1cc33b8836": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/c4aebc4132daf57a71977e430961b5bc76bd27ddea01961ff610bb1cc33b8836.materials.json",
+      "mapTo": "NSJT_MATERIAL_c4aebc4132daf57a71977e430961b5bc76bd27ddea01961ff610bb1cc33b8836",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_f91b51968f46527f2bc8089ce7d7d8f0f5ddb7c211e8648aca43f9283b590fe0": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/f91b51968f46527f2bc8089ce7d7d8f0f5ddb7c211e8648aca43f9283b590fe0.materials.json",
+      "mapTo": "NSJT_MATERIAL_f91b51968f46527f2bc8089ce7d7d8f0f5ddb7c211e8648aca43f9283b590fe0",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_84f8a66d2e9a021c3668e1e92cface618479fa57c281ce5be86808efcafd3132": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/84f8a66d2e9a021c3668e1e92cface618479fa57c281ce5be86808efcafd3132.materials.json",
+      "mapTo": "NSJT_MATERIAL_84f8a66d2e9a021c3668e1e92cface618479fa57c281ce5be86808efcafd3132",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_f7e9a9675a453991ed663523ada7293dc1dc08643218ad527784a5f89160e6ec": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/f7e9a9675a453991ed663523ada7293dc1dc08643218ad527784a5f89160e6ec.materials.json",
+      "mapTo": "NSJT_MATERIAL_f7e9a9675a453991ed663523ada7293dc1dc08643218ad527784a5f89160e6ec",
+      "className": "material",
+      "groundType": "LEAVES_THIN",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_54cf9b29fc32c5cc5ffa8847d87cee3098f85a108c1c1e1c8cf0add56a2f4e27": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/54cf9b29fc32c5cc5ffa8847d87cee3098f85a108c1c1e1c8cf0add56a2f4e27.materials.json",
+      "mapTo": "NSJT_MATERIAL_54cf9b29fc32c5cc5ffa8847d87cee3098f85a108c1c1e1c8cf0add56a2f4e27",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_f63bfb9bd606de392a9920905448734d06328de6646ebbd7874f9df9c8371291": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/f63bfb9bd606de392a9920905448734d06328de6646ebbd7874f9df9c8371291.materials.json",
+      "mapTo": "NSJT_MATERIAL_f63bfb9bd606de392a9920905448734d06328de6646ebbd7874f9df9c8371291",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_f50d00e214171edb6ec240d9fb25c1052c29439f644a1566b39a3741b81a289b": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/f50d00e214171edb6ec240d9fb25c1052c29439f644a1566b39a3741b81a289b.materials.json",
+      "mapTo": "NSJT_MATERIAL_f50d00e214171edb6ec240d9fb25c1052c29439f644a1566b39a3741b81a289b",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_f3aae83ac71144bb18e04344b8e5dbc586194ed4199d7b3bf52e834517de717c": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/f3aae83ac71144bb18e04344b8e5dbc586194ed4199d7b3bf52e834517de717c.materials.json",
+      "mapTo": "NSJT_MATERIAL_f3aae83ac71144bb18e04344b8e5dbc586194ed4199d7b3bf52e834517de717c",
+      "className": "material",
+      "groundType": "DIRT_ROCKY",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_f350fadb6d0a4a80119909f5d06976a8af8ae5ad4f3d0999a51efed72d2c8b8e": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/f350fadb6d0a4a80119909f5d06976a8af8ae5ad4f3d0999a51efed72d2c8b8e.materials.json",
+      "mapTo": "NSJT_MATERIAL_f350fadb6d0a4a80119909f5d06976a8af8ae5ad4f3d0999a51efed72d2c8b8e",
+      "className": "material",
+      "groundType": "ASPHALT_OLD",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_ee9ad2076db18986a4ddb67bf5fb23d7b4616f382c15f25392cee1d3afbb778b": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/ee9ad2076db18986a4ddb67bf5fb23d7b4616f382c15f25392cee1d3afbb778b.materials.json",
+      "mapTo": "NSJT_MATERIAL_ee9ad2076db18986a4ddb67bf5fb23d7b4616f382c15f25392cee1d3afbb778b",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_CUBEMAP_47d5c1980fb6b5861594a3945e9b788ccde9bec2a82f69d97584b993372bb025": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/cubemap/47d5c1980fb6b5861594a3945e9b788ccde9bec2a82f69d97584b993372bb025.materials.json",
+      "mapTo": "",
+      "className": "CubemapData",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_60697474e640d2e211d6f976e20cf63cb2a1d72336eb0a8b7a431a10744c9060": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/60697474e640d2e211d6f976e20cf63cb2a1d72336eb0a8b7a431a10744c9060.materials.json",
+      "mapTo": "NSJT_MATERIAL_60697474e640d2e211d6f976e20cf63cb2a1d72336eb0a8b7a431a10744c9060",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_47797294b41003ebea7533ca006115841abf1748c64962e47db7f4c730d6445e": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/47797294b41003ebea7533ca006115841abf1748c64962e47db7f4c730d6445e.materials.json",
+      "mapTo": "NSJT_MATERIAL_47797294b41003ebea7533ca006115841abf1748c64962e47db7f4c730d6445e",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_01d807760d22c5289463df7a1ed361c04210e81e64375969ae5d5136851289f8": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/01d807760d22c5289463df7a1ed361c04210e81e64375969ae5d5136851289f8.materials.json",
+      "mapTo": "NSJT_MATERIAL_01d807760d22c5289463df7a1ed361c04210e81e64375969ae5d5136851289f8",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_b3d4bed671a8f98fe56bb06d6bef80a38ff7373e8d6b19731d8df9e7833afc0d": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/b3d4bed671a8f98fe56bb06d6bef80a38ff7373e8d6b19731d8df9e7833afc0d.materials.json",
+      "mapTo": "NSJT_MATERIAL_b3d4bed671a8f98fe56bb06d6bef80a38ff7373e8d6b19731d8df9e7833afc0d",
+      "className": "material",
+      "groundType": "ASPHALT_OLD",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2.materials.json",
+      "mapTo": "NSJT_MATERIAL_ecc06b53b156cfa950e7a32980d502c54398c6f4ec4633d59f25e0052a8e22b2",
+      "className": "material",
+      "groundType": "GRASS",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_145ad795cefdd64c374abaceef23db80501f0e196d756b736f4aac1d65e191be": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/145ad795cefdd64c374abaceef23db80501f0e196d756b736f4aac1d65e191be.materials.json",
+      "mapTo": "NSJT_MATERIAL_145ad795cefdd64c374abaceef23db80501f0e196d756b736f4aac1d65e191be",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_fef9a2c90d0d9d23e3b3a564312350b36d15932d6ba89070430180c8398a9616": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/fef9a2c90d0d9d23e3b3a564312350b36d15932d6ba89070430180c8398a9616.materials.json",
+      "mapTo": "NSJT_MATERIAL_fef9a2c90d0d9d23e3b3a564312350b36d15932d6ba89070430180c8398a9616",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_f6eef579d28553bac203f5f8f90a6b756379e8ed1da7d612117b0c64c560ddbf": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/f6eef579d28553bac203f5f8f90a6b756379e8ed1da7d612117b0c64c560ddbf.materials.json",
+      "mapTo": "NSJT_MATERIAL_f6eef579d28553bac203f5f8f90a6b756379e8ed1da7d612117b0c64c560ddbf",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_27bd325b041ff27ec2d248d85cb5c39e711ac5e3046e4bb1c2363893f0aa064c": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/27bd325b041ff27ec2d248d85cb5c39e711ac5e3046e4bb1c2363893f0aa064c.materials.json",
+      "mapTo": "NSJT_MATERIAL_27bd325b041ff27ec2d248d85cb5c39e711ac5e3046e4bb1c2363893f0aa064c",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_e943ec926eafb7232a713242a91a8e53c9f6317b13bb4ee0f9643df4dea73487": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/e943ec926eafb7232a713242a91a8e53c9f6317b13bb4ee0f9643df4dea73487.materials.json",
+      "mapTo": "NSJT_MATERIAL_e943ec926eafb7232a713242a91a8e53c9f6317b13bb4ee0f9643df4dea73487",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_15536c05df912e193205dcb756a0cb6b2008bcce40d503adf4343f6a4d888a2a": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/15536c05df912e193205dcb756a0cb6b2008bcce40d503adf4343f6a4d888a2a.materials.json",
+      "mapTo": "NSJT_MATERIAL_15536c05df912e193205dcb756a0cb6b2008bcce40d503adf4343f6a4d888a2a",
+      "className": "material",
+      "groundType": "ASPHALT_OLD",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_3c8d795741a5bb36c1a9b7ad60c15854401547e8bec22c14c2c4b7df1403b609": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/3c8d795741a5bb36c1a9b7ad60c15854401547e8bec22c14c2c4b7df1403b609.materials.json",
+      "mapTo": "NSJT_MATERIAL_3c8d795741a5bb36c1a9b7ad60c15854401547e8bec22c14c2c4b7df1403b609",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_2c0ba4f16fa2ec892d990c996c6cbc56dc352c32d319ecca2a0cf18b4144d7d3": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/2c0ba4f16fa2ec892d990c996c6cbc56dc352c32d319ecca2a0cf18b4144d7d3.materials.json",
+      "mapTo": "NSJT_MATERIAL_2c0ba4f16fa2ec892d990c996c6cbc56dc352c32d319ecca2a0cf18b4144d7d3",
+      "className": "material",
+      "groundType": "ROCK_CLIFF",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_5443664be5527acb128c1a8b856641790e4a6d8c9190369c3b7c38fb243fceac": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/5443664be5527acb128c1a8b856641790e4a6d8c9190369c3b7c38fb243fceac.materials.json",
+      "mapTo": "NSJT_MATERIAL_5443664be5527acb128c1a8b856641790e4a6d8c9190369c3b7c38fb243fceac",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_cad82c449bf48f1c8ffc40e99052c6771082d81f1e2065ba1403818ed5aaaa63": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/cad82c449bf48f1c8ffc40e99052c6771082d81f1e2065ba1403818ed5aaaa63.materials.json",
+      "mapTo": "NSJT_MATERIAL_cad82c449bf48f1c8ffc40e99052c6771082d81f1e2065ba1403818ed5aaaa63",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_ba232b1842c2eb9d627f363556d0f9fed57a8be69d76d1fc23be730273dce8b8": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/ba232b1842c2eb9d627f363556d0f9fed57a8be69d76d1fc23be730273dce8b8.materials.json",
+      "mapTo": "NSJT_MATERIAL_ba232b1842c2eb9d627f363556d0f9fed57a8be69d76d1fc23be730273dce8b8",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_4d263708c10a86b98de0bf2e089fa3ebe64d977f28619fbce9794b585a44d19f": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/4d263708c10a86b98de0bf2e089fa3ebe64d977f28619fbce9794b585a44d19f.materials.json",
+      "mapTo": "NSJT_MATERIAL_4d263708c10a86b98de0bf2e089fa3ebe64d977f28619fbce9794b585a44d19f",
+      "className": "material",
+      "groundType": "leaves_thin",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_05193fee48b32eeb23ee3779f18c8cfd87e36f0d78c86122faa72e3164e61368": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/05193fee48b32eeb23ee3779f18c8cfd87e36f0d78c86122faa72e3164e61368.materials.json",
+      "mapTo": "NSJT_MATERIAL_05193fee48b32eeb23ee3779f18c8cfd87e36f0d78c86122faa72e3164e61368",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_1b2631eb11514f4d83d74eb6c22295e4a8156b8d83d39c749289374098a13661": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/1b2631eb11514f4d83d74eb6c22295e4a8156b8d83d39c749289374098a13661.materials.json",
+      "mapTo": "NSJT_MATERIAL_1b2631eb11514f4d83d74eb6c22295e4a8156b8d83d39c749289374098a13661",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_859ae1bead11122adf4cfaeb2fff060e8f0154e2302869d957700e123e8deb00": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/859ae1bead11122adf4cfaeb2fff060e8f0154e2302869d957700e123e8deb00.materials.json",
+      "mapTo": "NSJT_MATERIAL_859ae1bead11122adf4cfaeb2fff060e8f0154e2302869d957700e123e8deb00",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_8290e1e3c5c465c44e39f0be98f1d4f7333d99de57d1ddba89f5680073d0f30b": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/8290e1e3c5c465c44e39f0be98f1d4f7333d99de57d1ddba89f5680073d0f30b.materials.json",
+      "mapTo": "NSJT_MATERIAL_8290e1e3c5c465c44e39f0be98f1d4f7333d99de57d1ddba89f5680073d0f30b",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_2dadb6135d04b6d4baa68441263de92c848abe2d94ad5168a6a37f33e52a1bc0": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/2dadb6135d04b6d4baa68441263de92c848abe2d94ad5168a6a37f33e52a1bc0.materials.json",
+      "mapTo": "NSJT_MATERIAL_2dadb6135d04b6d4baa68441263de92c848abe2d94ad5168a6a37f33e52a1bc0",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_07990178483f2659eda1b6b0eee39706f0452a45f64a965f69c9ba944bbf9e49": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/07990178483f2659eda1b6b0eee39706f0452a45f64a965f69c9ba944bbf9e49.materials.json",
+      "mapTo": "NSJT_MATERIAL_07990178483f2659eda1b6b0eee39706f0452a45f64a965f69c9ba944bbf9e49",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_9b1d8002e153e943af6758b65e1d21af5e1122aaa815aa977a8ed932acc154ea": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/9b1d8002e153e943af6758b65e1d21af5e1122aaa815aa977a8ed932acc154ea.materials.json",
+      "mapTo": "NSJT_MATERIAL_9b1d8002e153e943af6758b65e1d21af5e1122aaa815aa977a8ed932acc154ea",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_008b73812db5f4bd97caba6c4a3b3153dbd492e2d15c889bf5b2df30d8391dd6": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/008b73812db5f4bd97caba6c4a3b3153dbd492e2d15c889bf5b2df30d8391dd6.materials.json",
+      "mapTo": "NSJT_MATERIAL_008b73812db5f4bd97caba6c4a3b3153dbd492e2d15c889bf5b2df30d8391dd6",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_59aae8e688d83a42b2e534f8f9bec9b172792beedda5d04e8b37f27799cfceb5": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/59aae8e688d83a42b2e534f8f9bec9b172792beedda5d04e8b37f27799cfceb5.materials.json",
+      "mapTo": "NSJT_MATERIAL_59aae8e688d83a42b2e534f8f9bec9b172792beedda5d04e8b37f27799cfceb5",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_667c61fe1f979891289e952b75c7f8206bf7c65a1c9cfb4ec3596a830f3e235f": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/667c61fe1f979891289e952b75c7f8206bf7c65a1c9cfb4ec3596a830f3e235f.materials.json",
+      "mapTo": "NSJT_MATERIAL_667c61fe1f979891289e952b75c7f8206bf7c65a1c9cfb4ec3596a830f3e235f",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_7da8dc2548bef9be2ba38c2e57159e60dd74e9b3a233adbaa39cc761c7cf59a0": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/7da8dc2548bef9be2ba38c2e57159e60dd74e9b3a233adbaa39cc761c7cf59a0.materials.json",
+      "mapTo": "NSJT_MATERIAL_7da8dc2548bef9be2ba38c2e57159e60dd74e9b3a233adbaa39cc761c7cf59a0",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_a3281a08b3f7109f2bf9d1b40cb37e7b71679da775f4dc6e550d6ba2f7544208": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/a3281a08b3f7109f2bf9d1b40cb37e7b71679da775f4dc6e550d6ba2f7544208.materials.json",
+      "mapTo": "NSJT_MATERIAL_a3281a08b3f7109f2bf9d1b40cb37e7b71679da775f4dc6e550d6ba2f7544208",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_777d0b0fbd226326a20fbf16f97c2ed40301ddf6436f6ea84fcf936f24bf62e2": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/777d0b0fbd226326a20fbf16f97c2ed40301ddf6436f6ea84fcf936f24bf62e2.materials.json",
+      "mapTo": "NSJT_MATERIAL_777d0b0fbd226326a20fbf16f97c2ed40301ddf6436f6ea84fcf936f24bf62e2",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_7d8c0b50c4ef9f8a61a48f6e020d43ceedd8f1bebaf73688535630ea2bbed907": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/7d8c0b50c4ef9f8a61a48f6e020d43ceedd8f1bebaf73688535630ea2bbed907.materials.json",
+      "mapTo": "NSJT_MATERIAL_7d8c0b50c4ef9f8a61a48f6e020d43ceedd8f1bebaf73688535630ea2bbed907",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_d100ab98286deb857e51aaa61b3aa3f943734b1d6fe6d8837655698503bd735a": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/d100ab98286deb857e51aaa61b3aa3f943734b1d6fe6d8837655698503bd735a.materials.json",
+      "mapTo": "NSJT_MATERIAL_d100ab98286deb857e51aaa61b3aa3f943734b1d6fe6d8837655698503bd735a",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_a19993d3c03568bd3a63bd98dfc6badd2dd236c99cb7030bbc20a9f5e4523449": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/a19993d3c03568bd3a63bd98dfc6badd2dd236c99cb7030bbc20a9f5e4523449.materials.json",
+      "mapTo": "NSJT_MATERIAL_a19993d3c03568bd3a63bd98dfc6badd2dd236c99cb7030bbc20a9f5e4523449",
+      "className": "material",
+      "groundType": "WOOD",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_a7cb8b03738f446528ed4c11fcf9d9dea7eddf04533336bc9ad8639c2176267c": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/a7cb8b03738f446528ed4c11fcf9d9dea7eddf04533336bc9ad8639c2176267c.materials.json",
+      "mapTo": "NSJT_MATERIAL_a7cb8b03738f446528ed4c11fcf9d9dea7eddf04533336bc9ad8639c2176267c",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_3e0cacf23967dc10ffd8b28d4c9eeb186a700d52e1dfc5c8f53fbc89dff0e194": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/3e0cacf23967dc10ffd8b28d4c9eeb186a700d52e1dfc5c8f53fbc89dff0e194.materials.json",
+      "mapTo": "NSJT_MATERIAL_3e0cacf23967dc10ffd8b28d4c9eeb186a700d52e1dfc5c8f53fbc89dff0e194",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_825a11ee9b8b819c15d51cdc831994972daeb9bc804867d6f6b2ec4daf6a2f98": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/825a11ee9b8b819c15d51cdc831994972daeb9bc804867d6f6b2ec4daf6a2f98.materials.json",
+      "mapTo": "NSJT_MATERIAL_825a11ee9b8b819c15d51cdc831994972daeb9bc804867d6f6b2ec4daf6a2f98",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_b50e79129904c83ada1ec0d668f4ee7745b8c4a269409f0b122ac5f61d05137a": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/b50e79129904c83ada1ec0d668f4ee7745b8c4a269409f0b122ac5f61d05137a.materials.json",
+      "mapTo": "NSJT_MATERIAL_b50e79129904c83ada1ec0d668f4ee7745b8c4a269409f0b122ac5f61d05137a",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_b1c6785648bac706a2e39a850fe2b46e71734dc4c294de1fe9d169973bc1163d": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/b1c6785648bac706a2e39a850fe2b46e71734dc4c294de1fe9d169973bc1163d.materials.json",
+      "mapTo": "NSJT_MATERIAL_b1c6785648bac706a2e39a850fe2b46e71734dc4c294de1fe9d169973bc1163d",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_80c843a2415abe00b87400aeb2794592b9b631749f20f96ee41d4fc0086fe289": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/80c843a2415abe00b87400aeb2794592b9b631749f20f96ee41d4fc0086fe289.materials.json",
+      "mapTo": "NSJT_MATERIAL_80c843a2415abe00b87400aeb2794592b9b631749f20f96ee41d4fc0086fe289",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_5eb1df3e84a1819c451baa68cb3e1115d9f8afc2f67f3730e34d68b4c14b6fa1": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/5eb1df3e84a1819c451baa68cb3e1115d9f8afc2f67f3730e34d68b4c14b6fa1.materials.json",
+      "mapTo": "NSJT_MATERIAL_5eb1df3e84a1819c451baa68cb3e1115d9f8afc2f67f3730e34d68b4c14b6fa1",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_e9054486ceb5cbf3ed7c2df1afd0330b9ad16581da06e04c2c2d9611ce809152": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/e9054486ceb5cbf3ed7c2df1afd0330b9ad16581da06e04c2c2d9611ce809152.materials.json",
+      "mapTo": "NSJT_MATERIAL_e9054486ceb5cbf3ed7c2df1afd0330b9ad16581da06e04c2c2d9611ce809152",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_d86c974a54cb10e3ebb1a0eab86d4d8c6452ae269dbf782ddcc42421c2c9c14b": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/d86c974a54cb10e3ebb1a0eab86d4d8c6452ae269dbf782ddcc42421c2c9c14b.materials.json",
+      "mapTo": "NSJT_MATERIAL_d86c974a54cb10e3ebb1a0eab86d4d8c6452ae269dbf782ddcc42421c2c9c14b",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_a4bc3c89dc2fa14cda6e39f249c44d5aece35957761e91bc99e6695e3509b90c": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/a4bc3c89dc2fa14cda6e39f249c44d5aece35957761e91bc99e6695e3509b90c.materials.json",
+      "mapTo": "NSJT_MATERIAL_a4bc3c89dc2fa14cda6e39f249c44d5aece35957761e91bc99e6695e3509b90c",
+      "className": "material",
+      "groundType": "LEAVES_THIN",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_04cbad956df16dc39f87773e9dc0d50a6b50d89d11a32a4a634d102a98def528": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/04cbad956df16dc39f87773e9dc0d50a6b50d89d11a32a4a634d102a98def528.materials.json",
+      "mapTo": "NSJT_MATERIAL_04cbad956df16dc39f87773e9dc0d50a6b50d89d11a32a4a634d102a98def528",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_046c8144078fd083db184c0178432e14672c3aef46c7d90c1dc41c116393950d": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/046c8144078fd083db184c0178432e14672c3aef46c7d90c1dc41c116393950d.materials.json",
+      "mapTo": "NSJT_MATERIAL_046c8144078fd083db184c0178432e14672c3aef46c7d90c1dc41c116393950d",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_a81d2924a21064f3951ea454c7a0998b44e44ad9daa9001485fca7a4d223a8fb": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/a81d2924a21064f3951ea454c7a0998b44e44ad9daa9001485fca7a4d223a8fb.materials.json",
+      "mapTo": "NSJT_MATERIAL_a81d2924a21064f3951ea454c7a0998b44e44ad9daa9001485fca7a4d223a8fb",
+      "className": "material",
+      "groundType": "LEAVES_THIN",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_8398be3e1a99d8342759107409c43f7bd1c8a30e261141b46046c09f9503e20c": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/8398be3e1a99d8342759107409c43f7bd1c8a30e261141b46046c09f9503e20c.materials.json",
+      "mapTo": "NSJT_MATERIAL_8398be3e1a99d8342759107409c43f7bd1c8a30e261141b46046c09f9503e20c",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_b1afdc4c3422d0130af34154b8e73d020243cfcfc683839f9e22612f707caab2": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/b1afdc4c3422d0130af34154b8e73d020243cfcfc683839f9e22612f707caab2.materials.json",
+      "mapTo": "NSJT_MATERIAL_b1afdc4c3422d0130af34154b8e73d020243cfcfc683839f9e22612f707caab2",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_b5b659ab67a50e65411ed11d1a48d0a93d140241dad489a3b977e3dcd4c35d2a": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/b5b659ab67a50e65411ed11d1a48d0a93d140241dad489a3b977e3dcd4c35d2a.materials.json",
+      "mapTo": "NSJT_MATERIAL_b5b659ab67a50e65411ed11d1a48d0a93d140241dad489a3b977e3dcd4c35d2a",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_b5ee5e7de1f74afc2509d9671f7a768281625178500a87ab285b183d469ab1ec": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/b5ee5e7de1f74afc2509d9671f7a768281625178500a87ab285b183d469ab1ec.materials.json",
+      "mapTo": "NSJT_MATERIAL_b5ee5e7de1f74afc2509d9671f7a768281625178500a87ab285b183d469ab1ec",
+      "className": "material",
+      "groundType": "ASPHALT",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_c18e17422a5989ac9278896b5560d79454634780690e54b6217c0b30e3451d98": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/c18e17422a5989ac9278896b5560d79454634780690e54b6217c0b30e3451d98.materials.json",
+      "mapTo": "NSJT_MATERIAL_c18e17422a5989ac9278896b5560d79454634780690e54b6217c0b30e3451d98",
+      "className": "material",
+      "groundType": "WOOD",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_915911d483162739b9af413c0338135c49e513b14d94b485cbc59a46ec15dea2": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/915911d483162739b9af413c0338135c49e513b14d94b485cbc59a46ec15dea2.materials.json",
+      "mapTo": "NSJT_MATERIAL_915911d483162739b9af413c0338135c49e513b14d94b485cbc59a46ec15dea2",
+      "className": "material",
+      "groundType": "",
+      "persistentId": ""
+    },
+    "NSJT_MATERIAL_16e4158c6f024ed8e674c5c99956d3d9551f4be59beedf2433f9b302f6bc90e1": {
+      "fileName": "/levels/not_so_japan_toge/art/canonical/material/16e4158c6f024ed8e674c5c99956d3d9551f4be59beedf2433f9b302f6bc90e1.materials.json",
+      "mapTo": "NSJT_MATERIAL_16e4158c6f024ed8e674c5c99956d3d9551f4be59beedf2433f9b302f6bc90e1",
+      "className": "material",
+      "groundType": "LEAVES_THIN",
+      "persistentId": ""
+    }
+  },
+  "positions": {
+    "p25_akagi_4a0bdf9057c672588e51": [
+      6247.1044921875,
+      839.3876953125,
+      -1401.7680664062
+    ],
+    "p25_omitted_position_witness": [
+      0,
+      0,
+      0
+    ],
+    "p25_akagi_637f685307dc927730a2": [
+      4760.927734375,
+      0,
+      0
+    ]
+  }
+}

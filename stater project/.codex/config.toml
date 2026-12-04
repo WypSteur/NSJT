@@ -1,0 +1,17 @@
+# Scope: this trusted project only. Adjust /model if unavailable.
+model = "gpt-6.1-sol"
+model_reasoning_effort = "high"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+web_search = "cached"
+
+[features]
+prefer_mxc = true
+multi_agent = true
+
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 3
+# Subagents choose per-role models below; these are safe defaults for ad-hoc agents.
+default_subagent_model = "gpt-6-luna"
+default_subagent_reasoning_effort = "high"

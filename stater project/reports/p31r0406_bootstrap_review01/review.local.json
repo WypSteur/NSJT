@@ -1,0 +1,37 @@
+{
+  "schema": "nsjt-p31r0406-bootstrap-review-1",
+  "status": "Passed",
+  "checks": {
+    "exit0": true,
+    "clean_collection": true,
+    "not_staged": true,
+    "exact_launch": true,
+    "version_build_renderer": true,
+    "effective_userpath": true,
+    "no_level_loaded": true,
+    "suppression": true,
+    "log_current_matches": true,
+    "no_error_severity": true,
+    "mods_empty": true,
+    "no_loose_overrides": true,
+    "integrity_collection": true,
+    "current_executable_hash": true,
+    "phase_budgets": true,
+    "crossing_unused": true,
+    "protected_baseline_before_after_current": true,
+    "package_helper_pins": true
+  },
+  "source_log_sha256": "f1938e6c451fe34f5f0c63aa58e1b9f675caa8adf5ff548246fdb9cf497fb55d",
+  "native_warnings": [
+    "  3.57724|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent",
+    " 32.70000|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments."
+  ],
+  "native_errors": [],
+  "protected_files": 98,
+  "source_archives_verified": 13,
+  "retained_files_verified": 24381,
+  "reviewed_at_utc": "2026-11-19T14:15:04.151482+00:00",
+  "review_scope": "Coordinator review of actual frozen session and current state. Existing independent package/guard QA retained; no new independent runtime review claimed.",
+  "connector_native_result": "Unknown; no map loaded",
+  "review_staged_or_launched_game": false
+}

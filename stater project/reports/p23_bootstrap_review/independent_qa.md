@@ -1,0 +1,14 @@
+# Independent P2.3 Bootstrap QA
+
+**Verdict: Passed for the empty isolated bootstrap only.** Independently re-read native launch/exit records, raw log, active profile and mod database, session/protected snapshots, explicit authorization and fresh discovery. No launch, staging, package/source/profile/plan mutation or road validation was performed by this reviewer.
+
+- Native session: 2026-11-08 23:26:32–23:27:26 CET, PID23432, exit0; closure has no failure or collection errors.
+- Native identity is `desktop-j688b68\wypsteur`; Administrators is deny-only in the recorded token. Exact pinned executable, Bin64 CWD and suppression arguments match the approved procedure. Fresh discovery records no running BeamNG process and executable0.40.5.0.302427/SHA-256 `43f546374d820e7249d0307cb44767f1253922c3334b4c03f59585ca93a53aea`.
+- Raw log independently establishes `C:\Users\WypSteur\BeamNG_P23\roads01\current`, build302427/D3D12, Steam not in use, inactive cloud, disabled command listener and telemetry. No `Level loading:` or `Level loaded:` event. Active mods contains only empty `db.json`; no staged ZIP or loose-level override.
+- Frozen57161-byte log SHA-256 `952ba31bfba37d3f52e495305b77311fba825b1ea6eed6ae69c9d98ae428be56` matches the actual current profile log. Severity counts:330D/101I/2W/0E. Warnings are the window client/target extent mismatch and UI router signature mismatch. A debug shader temporary-file removal message is not an Error and does not establish road failure. Shutdown completes normally.
+- Rehashed all13 source archives with metadata,2441 retained historical files,21 installed records and173 tool/config/build/baseline files. All checks pass. Protected35-file comparison permits only the global version INI timestamp rewrite: its85bytes and SHA-256 `27694d40c957b515b32471a6cd2f89a50860e13f3024d40976afaf8d282d43cc` are unchanged. No registry override change.
+- Bootstrap budget is0 and authorization false. Control/Pair remain unarmed at review time; neither starts automatically. Explicit approval already permits conditional Control after coordinator review; human support/rolling/steering/braking acceptance remains mandatory before Pair.
+
+Machine-readable independent results: `independent_analysis.local.json` (18checks, all true). Review used existing read-only guard checks plus independent raw-log/launch/exit/hash assertions; it did not invoke a consumed Bootstrap preflight. The coordinator's separate reproducible verifier supplies the retained reproduction command.
+
+**Unknown:** canonical road import, actual materials, collision configuration, tire support, driving behavior and ground selection. Empty-menu success verifies none of those. Only the conditional Control session may now be prepared/armed by the coordinator; Pair still requires actual Control evidence and human acceptance.

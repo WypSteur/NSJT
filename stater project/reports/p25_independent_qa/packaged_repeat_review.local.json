@@ -1,0 +1,35 @@
+{
+  "verdict": "Passed independently repeated static assembly and actual ZIP verification; native compatibility Unknown",
+  "checks": {
+    "root_repeat_record_matches_frozen_candidate_and_qa": true,
+    "actual_both_zip_bytes_share_pinned_hash": true,
+    "actual_zip_pinned_size": true,
+    "actual_zip_exact2025_member_set": true,
+    "actual_zip_payloads_match_final_manifest": true,
+    "independent_repeat_runtime_payload_set_exact": true,
+    "independent_repeat_every_payload_hash_exact": true,
+    "independent_repeat_manifest_bytes_exact": true,
+    "independent_repeat_registry_bytes_exact": true,
+    "independent_repeat_all_report_names_and_bytes_exact": true,
+    "independent_repeat_all_source_metadata_names_and_bytes_exact": true,
+    "59check_source_QA_report_retained_unchanged": true
+  },
+  "checks_passed": 12,
+  "checks_total": 12,
+  "manifest_sha256": "b3b2a3ca162c92078d9b0eeb3d50157847dc5c7ecc335be193511dd735241756",
+  "registry_sha256": "56da9665c522a09bb765d00e2291a016e913a7f85574f7d028acecc1787270f7",
+  "source_QA_report_sha256": "0503ed94827b92afcb8e5b894f11dfe5557facb3e7872b58bf738aec846dbe11",
+  "root_repeat_record_sha256": "f23128a7bc52a6be7851239b8cefc7090be046f4ade7fe0474ab600c618cd2af",
+  "package_sha256": "60bcd9ecf0e97fb04d30252eb7cdf37f659c3770752b603bd8240f97c492b912",
+  "repeat_zip_sha256": "60bcd9ecf0e97fb04d30252eb7cdf37f659c3770752b603bd8240f97c492b912",
+  "package_size_bytes": 571784205,
+  "runtime_payloads": 2025,
+  "runtime_payload_bytes": 1345623743,
+  "reports": 17,
+  "metadata_files": 43,
+  "limitations": [
+    "Assembly was repeated in memory from the preserved accepted Akina tree and hash-verified Akagi cache; no additional full output tree was written.",
+    "Actual repeat ZIP exists and hashes identically. The source611DAE and69337forest comparison remains separately frozen in results_release03.local.json.",
+    "No staging, launch, profile/plan/source/code/installation edits performed; not runtime authorization or native acceptance."
+  ]
+}

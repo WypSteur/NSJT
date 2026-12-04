@@ -1,0 +1,481 @@
+{
+  "schema": "nsjt-p25r-visual-followup-1",
+  "date": "2026-11-17",
+  "status": "Visual evidence confirms map and 3D backdrop symptoms; exact draw identity Unknown",
+  "source_static_evidence": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p25r_circles\\final01\\evidence.local.json",
+  "static_evidence_sha256": "badb3482999ec78f5e5492fe0cb7febdce7ae42dd7d994d175228936d2b293f5",
+  "native_observations": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p25r_runtime01\\session_observation01\\observations.local.json",
+  "native_observations_sha256": "522d10f7abd7eb66c04f685ca6ff2863c2a2d72293e809f19ee477600d955138",
+  "observations_count": 1,
+  "observation_labels": [
+    "precheck"
+  ],
+  "native_camera_is_precheck_only": {
+    "activeName": "orbit",
+    "fovDeg": 65.000098331178,
+    "position": [
+      169.9889745089,
+      304.48078966886,
+      1132.0851836999
+    ],
+    "rotation": [
+      0.14910173068841,
+      -0.011215223580429,
+      0.074163506204542,
+      0.98597295450393
+    ]
+  },
+  "native_bigMapActive_precheck_only": false,
+  "native_environment_precheck_only": {
+    "bigMapLevelBorderVisible": "0",
+    "fogDensity": "0.00039999999",
+    "visibleDistance": "10000"
+  },
+  "screenshots": [
+    {
+      "path": "C:\\Users\\WypSteur\\AppData\\Local\\Temp\\codex-clipboard-ee72534d-0f85-4400-a2ac-54959fcf822b.png",
+      "sha256": "5f6b7d9928156ece58d53c331d3d07da4c7186336561f2dbec242dfb1481a898",
+      "width": 1920,
+      "height": 1012,
+      "visually_observed": "Map view: repeated concentric textured walls around both regions",
+      "camera_metadata_correspondence": "Unknown; only precheck was logged"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\AppData\\Local\\Temp\\codex-clipboard-7ac1e8ac-294e-41c6-a468-1be187329519.png",
+      "sha256": "e5b7f1b2036b1d16125fbeb7e8e50943aa1e5eac324be960fc26a3b1c8bb1be4",
+      "width": 1911,
+      "height": 1009,
+      "visually_observed": "Normal 3D: close vegetation wall and local forest/grass",
+      "camera_metadata_correspondence": "Unknown; only precheck was logged"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\AppData\\Local\\Temp\\codex-clipboard-b5bf71eb-fa43-4322-be68-ce8cdb34181f.png",
+      "sha256": "dba983cd4b11e098313164c00bde879367fb5191361bdcbeee897e63ccc5652d",
+      "width": 1904,
+      "height": 997,
+      "visually_observed": "Normal 3D: road surface and utility pole near road edge",
+      "camera_metadata_correspondence": "Unknown; only precheck was logged"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\AppData\\Local\\Temp\\codex-clipboard-0ce85b82-8e67-43eb-ab30-9d9e06c633b0.png",
+      "sha256": "a6e161c581278459ed37bf88f63c351b4fb11f3fd0daa5c1462e5d2634c343d5",
+      "width": 1916,
+      "height": 992,
+      "visually_observed": "Normal 3D: very large textured surfaces, visible undersides and open void",
+      "camera_metadata_correspondence": "Unknown; only precheck was logged"
+    }
+  ],
+  "distant_shell_candidates": [
+    {
+      "generated_name": "p24_akina_886c6b19f04e8e0228e6",
+      "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:2",
+      "source_shape": "/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_myogi_DistantView_00_1f84bfeb_543357cd.dae",
+      "stage": "akina",
+      "native_precheck": {
+        "bounds": {
+          "max": [
+            5872.75390625,
+            5330.4560546875,
+            1826.8214111328
+          ],
+          "min": [
+            -4607.62890625,
+            -5149.947265625,
+            300.03869628906
+          ]
+        },
+        "collisionType": "None",
+        "found": true,
+        "hidden": false,
+        "isRenderEnabled": "false",
+        "position": [
+          632.56256103516,
+          90.254493713379,
+          1063.4300537109
+        ],
+        "rotationMatrix": "-0.0202832166 0.999794245 0 -0.999794245 -0.0202832166 0 0 0 1",
+        "scale": "1.28499651 1.28499353 0.859999955",
+        "shapeName": "/levels/not_so_japan_toge/art/canonical/mesh/c67db4e0072eb623918a73057fb3c90ec67ec83c8034e23bd2f40104c842302d.dae",
+        "useInstanceRenderData": "1"
+      },
+      "analytical_geometry_bounds": {
+        "min_xyz": [
+          -4503.432516313318,
+          -5045.751186619604,
+          300.03870594489786
+        ],
+        "max_xyz": [
+          5768.557621453335,
+          5226.260210671826,
+          1826.821394055102
+        ]
+      }
+    },
+    {
+      "generated_name": "p24_akina_a524cbacb557fcaef81d",
+      "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:3",
+      "source_shape": "/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_myogi_DistantView_00_1f84bfeb_543357cd.dae",
+      "stage": "akina",
+      "native_precheck": {
+        "bounds": {
+          "max": [
+            10552.357421875,
+            10009.90625,
+            2102.634765625
+          ],
+          "min": [
+            -9287.232421875,
+            -9829.685546875,
+            12.185180664062
+          ]
+        },
+        "collisionType": "None",
+        "found": true,
+        "hidden": false,
+        "isRenderEnabled": "false",
+        "position": [
+          632.56256103516,
+          90.110000610352,
+          1057.4100341797
+        ],
+        "rotationMatrix": "-0.652919292 0.757427454 0 -0.757427454 -0.652919292 0 0 0 1",
+        "scale": "1.7593987 1.75939512 1.17750001",
+        "shapeName": "/levels/not_so_japan_toge/art/canonical/mesh/c67db4e0072eb623918a73057fb3c90ec67ec83c8034e23bd2f40104c842302d.dae",
+        "useInstanceRenderData": "1"
+      },
+      "analytical_geometry_bounds": {
+        "min_xyz": [
+          -6381.254553201549,
+          -6923.710652506823,
+          12.185190123356051
+        ],
+        "max_xyz": [
+          7646.377009973216,
+          7103.927988473066,
+          2102.634869876644
+        ]
+      }
+    },
+    {
+      "generated_name": "p24_akina_1d7d35eeb1278d11d1dd",
+      "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:1005",
+      "source_shape": "/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_myogi_DistantView_00_1f84bfeb_543357cd.dae",
+      "stage": "akina",
+      "native_precheck": {
+        "bounds": {
+          "max": [
+            4735.1674804688,
+            4192.8696289062,
+            1541.8483886719
+          ],
+          "min": [
+            -3470.05078125,
+            -4012.3491210938,
+            205.91351318359
+          ]
+        },
+        "collisionType": "None",
+        "found": true,
+        "hidden": false,
+        "isRenderEnabled": "false",
+        "position": [
+          632.55828857422,
+          90.260398864746,
+          873.88098144531
+        ],
+        "rotationMatrix": "0.796920598 0.604084015 0 -0.604084015 0.796920598 0 0 0 1",
+        "scale": "0.732499957 0.732499957 0.752499998",
+        "shapeName": "/levels/not_so_japan_toge/art/canonical/mesh/c67db4e0072eb623918a73057fb3c90ec67ec83c8034e23bd2f40104c842302d.dae",
+        "useInstanceRenderData": "1"
+      },
+      "analytical_geometry_bounds": {
+        "min_xyz": [
+          -2295.172657517585,
+          -2837.4706888703736,
+          205.91352177532883
+        ],
+        "max_xyz": [
+          3560.2899605146777,
+          3017.99090292607,
+          1541.8484402246713
+        ]
+      }
+    },
+    {
+      "generated_name": "p24_akina_f30961b32e39cd7c9bca",
+      "source": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:1006",
+      "source_shape": "/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_myogi_DistantView_00_1f84bfeb_543357cd.dae",
+      "stage": "akina",
+      "native_precheck": {
+        "bounds": {
+          "max": [
+            5371.5859375,
+            4829.2783203125,
+            1325.0573730469
+          ],
+          "min": [
+            -4106.4609375,
+            -4648.7690429688,
+            512.84454345703
+          ]
+        },
+        "collisionType": "None",
+        "found": true,
+        "hidden": false,
+        "isRenderEnabled": "false",
+        "position": [
+          632.56256103516,
+          90.25464630127,
+          918.95098876953
+        ],
+        "rotationMatrix": "-0.931298494 -0.364257187 0 0.364257187 -0.931298494 0 0 0 1",
+        "scale": "0.91499728 0.91499728 0.457499981",
+        "shapeName": "/levels/not_so_japan_toge/art/canonical/mesh/c67db4e0072eb623918a73057fb3c90ec67ec83c8034e23bd2f40104c842302d.dae",
+        "useInstanceRenderData": "1"
+      },
+      "analytical_geometry_bounds": {
+        "min_xyz": [
+          -3019.0516411515373,
+          -3561.358703715948,
+          512.8445428656237
+        ],
+        "max_xyz": [
+          4284.175392174694,
+          3741.867996315948,
+          1325.0574351343764
+        ]
+      }
+    },
+    {
+      "generated_name": "p25_akagi_cfbc5dfdfb9c98384f2f",
+      "source": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json:46",
+      "source_shape": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_myogi_DistantView_00_1f84bfeb_261d883a.dae",
+      "stage": "akagi",
+      "native_precheck": {
+        "bounds": {
+          "max": [
+            12574.208007812,
+            8378.6474609375,
+            606.80786132812
+          ],
+          "min": [
+            -1841.5200195312,
+            -6037.083984375,
+            18.026275634766
+          ]
+        },
+        "collisionType": "None",
+        "found": true,
+        "hidden": false,
+        "isRenderEnabled": "false",
+        "position": [
+          5366.34375,
+          1170.7818603516,
+          312.41708374023
+        ],
+        "rotationMatrix": "-0.613130271 -0.789981842 0 0.789981842 -0.613130271 0 0 0 1",
+        "scale": "1.28499591 1.28499305 0.331646502",
+        "shapeName": "/levels/not_so_japan_toge/art/canonical/mesh/627fe94a9d9d4ce36b977424e93005fdaaf9ba9c9ab14ee06d2fbd048c1be8a4.dae",
+        "useInstanceRenderData": "1"
+      },
+      "analytical_geometry_bounds": {
+        "min_xyz": [
+          231.86823314656795,
+          -3963.694479734403,
+          18.026290790071187
+        ],
+        "max_xyz": [
+          10500.81814511365,
+          6305.258199734403,
+          606.8078772099288
+        ]
+      }
+    },
+    {
+      "generated_name": "p25_akagi_5a34553bf89f1fb0dd18",
+      "source": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json:47",
+      "source_shape": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_myogi_DistantView_00_1f84bfeb_7951951b.dae",
+      "stage": "akagi",
+      "native_precheck": {
+        "bounds": {
+          "max": [
+            14725.83984375,
+            10530.197265625,
+            1537.3937988281
+          ],
+          "min": [
+            -3992.0297851562,
+            -8187.6572265625,
+            -553.05590820312
+          ]
+        },
+        "collisionType": "None",
+        "found": true,
+        "hidden": false,
+        "isRenderEnabled": "false",
+        "position": [
+          5366.9047851562,
+          1171.2697753906,
+          492.16891479492
+        ],
+        "rotationMatrix": "0.904827595 -0.42577818 0 0.42577818 0.904827595 0 0 0 1",
+        "scale": "1.75939906 1.759395 1.17750001",
+        "shapeName": "/levels/not_so_japan_toge/art/canonical/mesh/ee17bd9d7aad031f89d5e1437848b1f94c69df6024e4e10adf056a81d8e08294.dae",
+        "useInstanceRenderData": "1"
+      },
+      "analytical_geometry_bounds": {
+        "min_xyz": [
+          -1662.6751403263024,
+          -5858.302583184501,
+          -553.055924876644
+        ],
+        "max_xyz": [
+          12396.486296550305,
+          8200.842892298231,
+          1537.393754876644
+        ]
+      }
+    },
+    {
+      "generated_name": "p25_akagi_321f6994404ee59082ec",
+      "source": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json:1350",
+      "source_shape": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_myogi_DistantView_00_1f84bfeb_7951951b.dae",
+      "stage": "akagi",
+      "native_precheck": {
+        "bounds": {
+          "max": [
+            8473.9560546875,
+            4240.2592773438,
+            1258.1823730469
+          ],
+          "min": [
+            2322.0078125,
+            -1840.9007568359,
+            -499.98962402344
+          ]
+        },
+        "collisionType": "None",
+        "found": true,
+        "hidden": false,
+        "isRenderEnabled": "false",
+        "position": [
+          5397.9814453125,
+          1199.6790771484,
+          379.0964050293
+        ],
+        "rotationMatrix": "-0.997015536 -0.038375251 -0.0669886097 0.0380838215 -0.999258757 0.00562251732 -0.0671547204 0.00305455434 0.997737885",
+        "scale": "0.732500017 0.732500076 0.752499998",
+        "shapeName": "/levels/not_so_japan_toge/art/canonical/mesh/ee17bd9d7aad031f89d5e1437848b1f94c69df6024e4e10adf056a81d8e08294.dae",
+        "useInstanceRenderData": "1"
+      },
+      "analytical_geometry_bounds": {
+        "min_xyz": [
+          2433.6412471118233,
+          -1730.24055908559,
+          -484.01123736628074
+        ],
+        "max_xyz": [
+          8362.321892417687,
+          4129.598736863045,
+          1242.2040442198509
+        ]
+      }
+    },
+    {
+      "generated_name": "p25_akagi_e4cfef29c8d848859d0c",
+      "source": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json:1351",
+      "source_shape": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_myogi_DistantView_00_1f84bfeb_7951951b.dae",
+      "stage": "akagi",
+      "native_precheck": {
+        "bounds": {
+          "max": [
+            9828.5908203125,
+            5616.8120117188,
+            1126.8020019531
+          ],
+          "min": [
+            961.32928466797,
+            -3217.1728515625,
+            -260.33703613281
+          ]
+        },
+        "collisionType": "None",
+        "found": true,
+        "hidden": false,
+        "isRenderEnabled": "false",
+        "position": [
+          5394.9599609375,
+          1199.8193359375,
+          433.23251342773
+        ],
+        "rotationMatrix": "0.969691753 -0.235250622 0.0659930259 0.234919459 0.971929967 0.0128449434 -0.0671623796 0.00304740923 0.997737408",
+        "scale": "0.914997041 0.914996982 0.457500011",
+        "shapeName": "/levels/not_so_japan_toge/art/canonical/mesh/ee17bd9d7aad031f89d5e1437848b1f94c69df6024e4e10adf056a81d8e08294.dae",
+        "useInstanceRenderData": "1"
+      },
+      "analytical_geometry_bounds": {
+        "min_xyz": [
+          1728.8063960985523,
+          -2452.1644238232316,
+          -217.62867927691144
+        ],
+        "max_xyz": [
+          9061.114042408666,
+          4851.802429460855,
+          1084.0937013557657
+        ]
+      }
+    }
+  ],
+  "source_generated_TSStatic_coverage": {
+    "source_qualified": 2362,
+    "actual": 2363,
+    "missing_source_names": [],
+    "additional_names": [
+      "p25_omitted_position_witness"
+    ],
+    "only_addition": {
+      "__parent": "p25_akagi_b2997d1fc791bb81ae8a",
+      "class": "TSStatic",
+      "collisionType": "None",
+      "decalType": "None",
+      "isRenderEnabled": false,
+      "locked": true,
+      "name": "p25_omitted_position_witness",
+      "persistentId": "9b0846de-39d5-549d-a0ed-d190d07993d4",
+      "playAmbient": false,
+      "shapeName": "/levels/not_so_japan_toge/art/canonical/mesh/630d32a70d5cc32709700117545f8ef81df6705c38758fce891933b8d404589c.dae",
+      "useInstanceRenderData": true
+    },
+    "only_addition_source_witness": {
+      "acceptance": "Native getPosition must return 0,0,0; otherwise stop without stage acceptance",
+      "counterpart": "p25_akagi_637f685307dc927730a2",
+      "diagnostic_instance_changes": [
+        "name",
+        "persistentId",
+        "isRenderEnabled"
+      ],
+      "expected_counterpart_position": [
+        4760.9279,
+        0,
+        0
+      ],
+      "generated_name": "p25_omitted_position_witness",
+      "position": "Source omission preserved; no position serialized",
+      "source": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json:736",
+      "source_asset_unchanged": true,
+      "test_only": true
+    },
+    "pole_addition": "No importer-authored utility pole; only extra instance duplicates source forestA mesh",
+    "pictured_pole_exact_source_member": "Unknown without scene-object/camera correlation"
+  },
+  "artistic_scope": "User approves early-generated-version suppression of distant backdrops while retaining immutable source resources and textures; root implements separately",
+  "limitations": [
+    "No screenshots are tied to labelled native camera samples",
+    "No per-draw object picker/identity was collected",
+    "Not every forest-like surface is necessarily one of the eight distant shells",
+    "Native world boxes conservatively enclose transformed local boxes; they need not equal tight transformed-vertex AABBs",
+    "One precheck and exit0 do not complete the planned multi-view/final-capture visual acceptance gate",
+    "Any subsequent generated suppression requires its own regression checks and native visual acceptance"
+  ]
+}

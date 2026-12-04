@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {
+      "a": "haruna_akagi_1_5000_3301",
+      "b": "haruna_akagi_2_5000_3301",
+      "destination_port_xy_separation_m": 578.2080885173507,
+      "distinct_original_itineraries": true,
+      "hausdorff_xy_m": 1450.706201239658
+    },
+    {
+      "a": "haruna_akagi_1_5000_3301",
+      "b": "haruna_akagi_3_5000_3301",
+      "destination_port_xy_separation_m": 437.46661775789426,
+      "distinct_original_itineraries": true,
+      "hausdorff_xy_m": 437.4666177578943
+    },
+    {
+      "a": "haruna_akagi_2_5000_3301",
+      "b": "haruna_akagi_3_5000_3301",
+      "destination_port_xy_separation_m": 428.30238296360375,
+      "distinct_original_itineraries": true,
+      "hausdorff_xy_m": 1598.4152846896607
+    }
+  ],
+  "schema": "nsjt-p33-independent-alternatives-1",
+  "scope": "Different generated-only design alternatives; never a chosenfinalartisticlayout"
+}

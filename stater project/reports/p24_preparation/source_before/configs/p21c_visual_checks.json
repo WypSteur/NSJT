@@ -1,0 +1,118 @@
+{
+  "schema": "p21c-visual-checks-1",
+  "seed": 2103,
+  "status": "Proposed; no P2.1C runtime authorization",
+  "level": "japan_p21b_material",
+  "variant": "skin",
+  "skin_package_sha256": "7c3f27745c1af7d3f5e568f87dbe242dea1bcee25f7da76ac126d4254dd10ed0",
+  "scope": "Human-operated read-only observation after explicit authorization; no scene/material save or source changes",
+  "instances": [
+    {
+      "name": "p21b_akina_original_flags",
+      "pilot": "akina",
+      "position_m": [
+        -4,
+        0,
+        2
+      ],
+      "diagnostic_visibility": false
+    },
+    {
+      "name": "p21b_akagi_original_flags",
+      "pilot": "akagi",
+      "position_m": [
+        4,
+        0,
+        2
+      ],
+      "diagnostic_visibility": false
+    },
+    {
+      "name": "p21b_akina_visibility_diagnostic",
+      "pilot": "akina",
+      "position_m": [
+        -4,
+        8,
+        2
+      ],
+      "diagnostic_visibility": true
+    },
+    {
+      "name": "p21b_akagi_visibility_diagnostic",
+      "pilot": "akagi",
+      "position_m": [
+        4,
+        8,
+        2
+      ],
+      "diagnostic_visibility": true
+    }
+  ],
+  "controls": [
+    "Retain default renderer and unchanged graphics/detail settings",
+    "Do not alter FOV or resolution during the outward/return comparison",
+    "Use F8 free camera, not object transforms, to change viewpoint",
+    "Keep all four instances identifiable by world position and row",
+    "Do not forceDetail, edit opacity, modify materials, save level, or hot reload",
+    "Disable Material Editor highlight/isolate before source-equivalent appearance captures"
+  ],
+  "capture_sequence": [
+    {
+      "id": "close_out",
+      "band": "close",
+      "direction": "outward",
+      "framing": "Both stages with body panels, glass and wheels readable; use one extra close view if either is obscured"
+    },
+    {
+      "id": "medium_out",
+      "band": "medium",
+      "direction": "outward",
+      "framing": "All four props remain separable; recede along one viewing direction"
+    },
+    {
+      "id": "distant_out",
+      "band": "distant",
+      "direction": "outward",
+      "framing": "All four props small but distinguishable; capture a still view after movement stops"
+    },
+    {
+      "id": "medium_return",
+      "band": "medium",
+      "direction": "return",
+      "framing": "Approach along the same viewing direction; capture any dotted transition and a stationary repeat"
+    },
+    {
+      "id": "close_return",
+      "band": "close",
+      "direction": "return",
+      "framing": "Repeat close inspection; note whether solid appearance returns"
+    }
+  ],
+  "observation_fields": [
+    "capture filename and SHA-256",
+    "capture sequence id",
+    "instance identity or Unknown",
+    "visible/missing",
+    "solid/stippled/other",
+    "body/window/wheel/shadow affected",
+    "moving camera or stationary",
+    "symptom persists after camera stops",
+    "renderer/version",
+    "resolution",
+    "FOV if actually recorded otherwise Unknown",
+    "camera pose/distance only if actually recorded otherwise Unknown",
+    "effective material evidence reference distinct from raw target/name/skin text"
+  ],
+  "distance_policy": "Close/medium/distant are qualitative framing bands, not measured metres or LOD thresholds",
+  "pass_policy": "Source-equivalent appearance plus independently established effective per-consumer material binding; screenshots alone cannot distinguish equal base-color payloads",
+  "unknown_policy": "If effective binding or field provenance cannot be established, isolation remains Unknown even with two definitions and no visible difference",
+  "artifact_policy": "Record distance/instance/skin correlation; do not infer opacity or LOD cause without controlled evidence",
+  "prohibited": [
+    "graphics API changes",
+    "LOD/opacity workarounds",
+    "source editing",
+    "unapproved discriminator materials",
+    "new game starts without authorization"
+  ],
+  "binding_reference": "P2_1C_BINDING_EVIDENCE.md: namespace-selected positive exclusive viewport highlight/isolate plus independent field-provenance logs; ambiguous focus is Unknown"
+}

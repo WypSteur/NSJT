@@ -1,0 +1,64 @@
+{
+  "authorization": {
+    "Bootstrap": false,
+    "Candidate": false
+  },
+  "decisions_needed": [
+    "Explicit two-gate native authorization only; no artistic choice needed"
+  ],
+  "engine_records_verified": 29,
+  "historical_profile_drift": "Retained without restoration or attribution; current reviewed reference used",
+  "independent_repeat": {
+    "passed": 12,
+    "total": 12
+  },
+  "independent_runtime_guard_review": {
+    "passed": 21,
+    "total": 21
+  },
+  "independent_source_comparisons": {
+    "passed": 59,
+    "total": 59
+  },
+  "launch_budget": {
+    "Bootstrap": 0,
+    "Candidate": 0
+  },
+  "mandatory_static_blockers": [],
+  "native_unknowns": [
+    "Omitted-position exact default",
+    "Two-terrain native material attachment/contact",
+    "Full combined rendering/forest/road contact",
+    "Combined performance"
+  ],
+  "package": {
+    "destination": "C:\\Users\\WypSteur\\BeamNG_P25\\combined01\\current\\mods\\not_so_japan_toge.zip",
+    "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release03\\not_so_japan_toge.zip",
+    "sha256": "60bcd9ecf0e97fb04d30252eb7cdf37f659c3770752b603bd8240f97c492b912",
+    "size_bytes": 571784205
+  },
+  "phase": "P2.5 static assembly + prepared approval boundary",
+  "preflight": {
+    "authorized": false,
+    "launch_budget": 0,
+    "phase": "Bootstrap",
+    "staged_or_launched": false,
+    "status": "Read-only preflight passed"
+  },
+  "profile_exists": false,
+  "protected_files_verified": 66,
+  "retained_history_files_verified": 13853,
+  "runtime_staged_or_launched": false,
+  "sessions_exist": {
+    "Bootstrap": false,
+    "Candidate": false
+  },
+  "source_archives_verified": 13,
+  "status": "Passed static checks; native acceptance Unknown",
+  "test_suite": {
+    "log_sha256": "93cd5b6900676c1c73b7c1ff41a12487c3ba0a36b8c216bd14c77921ac9f68b0",
+    "passed": 37,
+    "seconds": 205.695,
+    "total": 37
+  }
+}

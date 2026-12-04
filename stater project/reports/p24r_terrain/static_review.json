@@ -1,0 +1,20 @@
+{
+  "status": "Verified by static script, not native execution",
+  "checks": {
+    "source_archive_hash_matches_pin": true,
+    "one_source_terrain_material_slot": true,
+    "both_defs_share_internal_and_pid": true,
+    "diffuse_maps_distinguish_definitions": true,
+    "direct_native_material_query_draft": true,
+    "draft_does_not_use_mutating_calls": true,
+    "draft_has_no_automatic_hooks": true,
+    "draft_guards_exact_original_mission": true,
+    "draft_guards_exact_source_terrain": true,
+    "draft_zero_native_index": true,
+    "draft_getter_failures_unknown": true,
+    "history_not_relabelled_as_current": true
+  },
+  "passed": 12,
+  "total": 12,
+  "draft_sha256": "802c16e3970a43114a6724d9d83fbb64ef67e6857099b03c42b592ef38096b1a"
+}

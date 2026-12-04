@@ -1,0 +1,104 @@
+{
+  "actual_vehicle": {
+    "configuration": "vehicles/vivace/ardente_S_410Q_DCT.pc",
+    "model": "vivace",
+    "native_manager_lines": [
+      " 35.85538|D|GELua.core_vehicle_manager.vehicleLoader| partConfigData [string] = \"vehicles/vivace/ardente_S_410Q_DCT.pc\""
+    ],
+    "native_spawn_lines": [
+      " 35.79425|I|spawn| Spawning object 'vivace' with config: vehicles/vivace/ardente_S_410Q_DCT.pc"
+    ],
+    "source": "installed-stock"
+  },
+  "checks": {
+    "actual_stock_config_spawn_manager": true,
+    "all_errors_known_preview_only": true,
+    "bootstrap_control_consumed": true,
+    "bootstrap_log_preserved": true,
+    "conditional_approval": true,
+    "consumer_markings": true,
+    "consumer_road": true,
+    "existing_both_packages_verify": true,
+    "exit0_clean_collection": true,
+    "five_new_hash_verified_captures": true,
+    "frozen_current_log_match": true,
+    "history2441_engine21_match": true,
+    "installed_stock_vehicle_unchanged": true,
+    "integrity_closure_pass": true,
+    "isolation_version_renderer": true,
+    "material_MI_akina_dry_road_00": true,
+    "material_MI_akina_dry_roadline_00": true,
+    "material_MI_akina_dry_roadline_01": true,
+    "native_context": true,
+    "no_game_process": true,
+    "no_shape_fallback_errors": true,
+    "one_level_load_end": true,
+    "only_allowed_identical_byte_timestamp": true,
+    "only_pinned_control_active": true,
+    "packaged_only_two_source_shapes_no_floor": true,
+    "pair_not_started": true,
+    "protected35_contents_registry": true,
+    "source13_unchanged": true,
+    "suppression_context": true,
+    "thirteen_texture_occurrences_resolve": true,
+    "toolchain173_match": true,
+    "two_consumer_three_definition_records": true
+  },
+  "errors": [],
+  "exact_physical_equivalence": "Unknown",
+  "exit": {
+    "EndUtc": "2026-11-08T22:32:54.3033374Z",
+    "ExitCode": 0,
+    "Pid": 24112
+  },
+  "launch": {
+    "Args": [
+      "-userpath",
+      "C:\\Users\\WypSteur\\BeamNG_P23\\roads01",
+      "-nosteam",
+      "-notelemetry",
+      "-nosubmitcrashreport",
+      "-nocmdlistener"
+    ],
+    "Executable": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+    "Phase": "Control",
+    "RequiredStockVehicle": {
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\vehicles\\vivace.zip",
+      "archive_sha256": "6495efae3597925b0141caf050b329e646b889981f18255918148eac1e6c3498",
+      "configuration": "vehicles/vivace/ardente_S_410Q_DCT.pc",
+      "member": "vehicles/vivace/ardente_S_410Q_DCT.pc",
+      "model": "vivace",
+      "sha256": "a3ab0caa01acd64c1b6396eb43b659230a901a846a25af666441ffebdef176e6"
+    },
+    "StartUtc": "2026-11-08T22:31:00.2057838Z",
+    "WorkingDirectory": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64"
+  },
+  "log_bytes": 77974,
+  "log_sha256": "a0b1187b6959044e109871653fde0882b1dd95ec91f0d8932d0c813830def3b6",
+  "named_tire_ground_model": "Unknown; runtime Material.groundType verified only",
+  "no_launch_staging_or_profile_write_by_coordinator": true,
+  "protected_mtime_changes": [
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini"
+  ],
+  "record_counts": {
+    "P23_ROADS_CONSUMER": 2,
+    "P23_ROADS_DEFINITION": 3
+  },
+  "road_material_draw_scope": "Definitions and targets verified; textured road/marking appearance needs actual PNG review, not every draw-call identity proof",
+  "severity_errors": [
+    " 18.19727|E|cef_local| request_fail | reason=NOT_FOUND url=levels/japan_p23_roads/_preview.png",
+    " 18.19735|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/japan_p23_roads/_preview.png | response: 404 - Not Found",
+    " 18.36802|E|cef_local| request_fail | reason=NOT_FOUND url=levels/japan_p23_roads/_preview.png",
+    " 18.36820|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/japan_p23_roads/_preview.png | response: 404 - Not Found",
+    " 18.37701|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image"
+  ],
+  "status": "Verified Control native import/material/collision fields/integrity; human driving verdict separate",
+  "texture_occurrences": 13,
+  "warnings": [
+    "  0.81325|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent",
+    " 18.09322|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.",
+    " 36.22094|W|GELua.core_licensePlateDesign.licensePlateDesign| could not find vehicles/common/licenseplates/japan_p23_roads/licensePlate-default.sktemplate.json",
+    " 37.55534|W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive",
+    " 81.52724|W|GELua.screenshot| embedded metadata read unavailable: readScreenshotEmbeddedMetadata is missing"
+  ]
+}

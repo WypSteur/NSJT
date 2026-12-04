@@ -1,0 +1,12 @@
+{
+  "status": "Read-only preflight Passed",
+  "phase": "Crossing",
+  "authorized": true,
+  "launch_budget": 1,
+  "staged_or_launched": false,
+  "command": "python tools/p31_runtime.py preflight reports/p31_runtime01/plan.local.json Crossing",
+  "exit_code": 0,
+  "recorded_at_utc": "2026-11-19T09:47:47.887275+00:00",
+  "coordinator_review": "reports/p31_bootstrap_review/coordinator_review.local.json",
+  "independent_qa": "reports/p31_bootstrap_review/independent_qa.local.json"
+}

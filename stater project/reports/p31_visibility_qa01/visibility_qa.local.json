@@ -1,0 +1,170 @@
+{
+  "schema": "nsjt-p31-independent-visibility-qa-1",
+  "scope": "Read-only QA; only this new report written. No game, staging, source, profile or previous-build changes.",
+  "native_failure": {
+    "status": "Observed",
+    "errors": [
+      {
+        "line": 1994,
+        "text": "1880.01966|E|engine::SceneStaticManager::_rebuildNodes| Shape with invalid detail levels: /levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/deck.dae"
+      },
+      {
+        "line": 1995,
+        "text": "1880.25862|E|engine::SceneStaticManager::_rebuildNodes| Shape with invalid detail levels: /levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/viaduct_support.dae"
+      }
+    ]
+  },
+  "generated_meshes": [
+    {
+      "member": "levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/deck.dae",
+      "sha256": "f68a21f99f63140cdcfe6155613481d5db8f53962b745abe43862bf9af4655ec",
+      "source_nodes": [
+        {
+          "id": "base00",
+          "name": "base00",
+          "type": "NODE"
+        },
+        {
+          "id": "start01",
+          "name": "start01",
+          "type": "NODE"
+        },
+        {
+          "id": "p30_conn_5e0e1e56d7608c906504_deck_a0",
+          "name": "p30_conn_5e0e1e56d7608c906504_deck_a0",
+          "type": "NODE"
+        }
+      ],
+      "in_memory_proposal_geometry_and_materials_exact": {
+        "asset": true,
+        "library_effects": true,
+        "library_materials": true,
+        "library_geometries": true,
+        "scene": true
+      },
+      "proposed_geometry_node": {
+        "id": "p30_conn_5e0e1e56d7608c906504_deck_a400",
+        "name": "p30_conn_5e0e1e56d7608c906504_deck_a400",
+        "type": "NODE"
+      },
+      "proposed_null_node_parent": "base00 (sibling of start01)"
+    },
+    {
+      "member": "levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/viaduct_support.dae",
+      "sha256": "efb9d0b9a7a17ed045db4cfcdf927ab28f0b47d42f1a84169066ae6bf9c1c28c",
+      "source_nodes": [
+        {
+          "id": "base00",
+          "name": "base00",
+          "type": "NODE"
+        },
+        {
+          "id": "start01",
+          "name": "start01",
+          "type": "NODE"
+        },
+        {
+          "id": "p30_conn_5e0e1e56d7608c906504_viaduct_support_a0",
+          "name": "p30_conn_5e0e1e56d7608c906504_viaduct_support_a0",
+          "type": "NODE"
+        }
+      ],
+      "in_memory_proposal_geometry_and_materials_exact": {
+        "asset": true,
+        "library_effects": true,
+        "library_materials": true,
+        "library_geometries": true,
+        "scene": true
+      },
+      "proposed_geometry_node": {
+        "id": "p30_conn_5e0e1e56d7608c906504_viaduct_support_a400",
+        "name": "p30_conn_5e0e1e56d7608c906504_viaduct_support_a400",
+        "type": "NODE"
+      },
+      "proposed_null_node_parent": "base00 (sibling of start01)"
+    }
+  ],
+  "accepted_canonical_controls": [
+    {
+      "member": "levels/not_so_japan_toge/art/canonical/mesh/003ac71ea44dc442e4f85eadd5f18b98dcdf57396183e79f480cc9f37dde2972.dae",
+      "sha256": "9f7199cd5d7cbacd99a365cda75939d354c5a3d3a85600747c72a006bf304b6b",
+      "nodes": [
+        {
+          "id": "base00",
+          "name": "base00",
+          "type": "NODE"
+        },
+        {
+          "id": "start01",
+          "name": "start01",
+          "type": "NODE"
+        },
+        {
+          "id": "node_a400",
+          "name": "node_a400",
+          "type": "NODE"
+        },
+        {
+          "id": "nulldetail25",
+          "name": "nulldetail25",
+          "type": "NODE"
+        }
+      ]
+    },
+    {
+      "member": "levels/not_so_japan_toge/art/canonical/mesh/0056f04deb49d26a50bc70f00282646e181ee874c71581bf8c89ab6118efe16c.dae",
+      "sha256": "774a9aafcf10a127c93b5486c6d0778685b42bf05f7752e95af12f44ac15167a",
+      "nodes": [
+        {
+          "id": "base00",
+          "name": "base00",
+          "type": "NODE"
+        },
+        {
+          "id": "start01",
+          "name": "start01",
+          "type": "NODE"
+        },
+        {
+          "id": "node_a200",
+          "name": "node_a200",
+          "type": "NODE"
+        },
+        {
+          "id": "nulldetail25",
+          "name": "nulldetail25",
+          "type": "NODE"
+        }
+      ]
+    }
+  ],
+  "prior_p25r_render_field_controls": [
+    {
+      "objects": 11,
+      "render_field_false": 11,
+      "false_and_hidden_false": 9
+    }
+  ],
+  "finding": {
+    "status": "Observed render failure with strongly supported cause; native fix remains Unknown",
+    "cause": "Both imported generated shapes are rejected by SceneStaticManager::_rebuildNodes as invalid detail levels. Both generator output nodes explicitly use sole *_a0 render detail and omit nulldetail. This differs from accepted canonical positive render detail plus null cutoff. XML validity, import completion, nonempty bounds and scene isRenderEnabled=true do not validate native rendering.",
+    "render_field_caveat": "getField(isRenderEnabled,0) false alone is inconclusive: earlier P25R observations return the same field for source objects including hidden=false. Installed Lua uses obj:isRenderEnabled() method. No proof that field false is the initiating cause.",
+    "smallest_proposed_fix": "Change generated geometry node id+name *_a0 to *_a400 and add empty nulldetail25 directly under base00 as sibling of start01, matching accepted canonical structure. Keep all mesh arrays, bindings, TSStatic fields and collision types unchanged. Native confirmation required; no blind render-field mutation or forceDetail workaround.",
+    "smallest_verification": "Add emitted-hierarchy positive-detail/null-order regression against accepted controls; prove XML numerical payload and material bindings unchanged, generated world geometry fingerprint unchanged, deterministic new build. Future explicitly authorized fresh native gate must have zero invalid-detail errors for exact new shapes and visible road+supports; separately prove tire support and continuous crossing. Observe method isRenderEnabled(), getField and hidden against a visible canonical road control if needed."
+  },
+  "official_sources": [
+    {
+      "url": "https://docs.beamng.com/modding/levels/export_dae/",
+      "supports": "Trailing letter+number is pixel LOD switch size; nulldetail is final pixel cutoff."
+    },
+    {
+      "url": "https://docs.beamng.com/modding/levels/level_classes/tsstatic/",
+      "supports": "Shape detail levels govern TSStatic rendering; shape load/bounds is separate from valid detail selection."
+    }
+  ],
+  "limits": [
+    "No native importer internals available as source; precise internal reason for rejecting zero-only details is inference from log plus emitted hierarchy and controls.",
+    "No fresh native run or actual visual fix verified.",
+    "No claim that isRenderEnabled=false necessarily means hidden under static render batching."
+  ]
+}

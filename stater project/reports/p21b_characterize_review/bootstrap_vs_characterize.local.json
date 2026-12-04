@@ -1,0 +1,74 @@
+{
+  "acceptance": "Unknown: manual contextual assessment required",
+  "count_changes": {
+    "D|inputHelper|           Failed to assign any FFB interface for action \"accelerate\" in vehicle 'pickup', vehicle ID 18235. Dumping the 2 binding candidates that were considered:": {
+      "after": 2,
+      "before": 0
+    },
+    "D|inputHelper|           Failed to assign any FFB interface for action \"brake\" in vehicle 'pickup', vehicle ID 18235. Dumping the 2 binding candidates that were considered:": {
+      "after": 2,
+      "before": 0
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 21037056; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "after": 1,
+      "before": 0
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 21086208; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "after": 1,
+      "before": 0
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 21106688; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "after": 1,
+      "before": 0
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 21127168; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "after": 1,
+      "before": 0
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 21176320; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "after": 1,
+      "before": 0
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 21196800; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "after": 1,
+      "before": 0
+    },
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments.": {
+      "after": 0,
+      "before": 1
+    },
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.": {
+      "after": 3,
+      "before": 0
+    },
+    "W|GELua.core_licensePlateDesign.licensePlateDesign| could not find vehicles/common/licenseplates/japan_p21b_material/licensePlate-default.sktemplate.json": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive": {
+      "after": 1,
+      "before": 0
+    },
+    "W|transientPool| 'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope": {
+      "after": 2,
+      "before": 0
+    }
+  },
+  "new_issue_signatures": [
+    "D|inputHelper|           Failed to assign any FFB interface for action \"accelerate\" in vehicle 'pickup', vehicle ID 18235. Dumping the 2 binding candidates that were considered:",
+    "D|inputHelper|           Failed to assign any FFB interface for action \"brake\" in vehicle 'pickup', vehicle ID 18235. Dumping the 2 binding candidates that were considered:",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 21037056; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 21086208; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 21106688; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 21127168; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 21176320; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 21196800; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.",
+    "W|GELua.core_licensePlateDesign.licensePlateDesign| could not find vehicles/common/licenseplates/japan_p21b_material/licensePlate-default.sktemplate.json",
+    "W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive",
+    "W|transientPool| 'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope"
+  ],
+  "removed_issue_signatures": [
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments."
+  ]
+}

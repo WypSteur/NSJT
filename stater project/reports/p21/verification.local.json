@@ -1,0 +1,50 @@
+{
+  "all_authorization_false": true,
+  "all_runtime_sessions_absent": true,
+  "bootstrap_preflight": {
+    "archives": 13,
+    "phase": "Bootstrap",
+    "status": "Read-only preflight passed; no staging/launch"
+  },
+  "framework_dependencies": "preparation/framework_dependencies.local.json",
+  "independent_qa": "Passed; engineering and final document reviewed; no launch or edits by reviewer",
+  "pair_budget": 0,
+  "powershell": [
+    "Parser PASS",
+    "PowerShell 7 Bootstrap ValidateOnly PASS",
+    "Windows PowerShell 5 Bootstrap ValidateOnly PASS",
+    "Unapproved invocation refused",
+    "Control blocked pending bootstrap review"
+  ],
+  "profile_absent": true,
+  "retained_completed_baseline_fingerprints": 122,
+  "runtime_verified": false,
+  "source_archives_match_p0": 13,
+  "unit_tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "duration_s": 11.531,
+    "independent_qa_passed": 68,
+    "passed": 68,
+    "skipped": 0
+  },
+  "variants": {
+    "control": {
+      "geometry_supported_spawn": true,
+      "ledger": true,
+      "materials": 3,
+      "no_support_floor": true,
+      "roads": 2,
+      "runtime_verified": false,
+      "source_hashes": true
+    },
+    "pair": {
+      "geometry_supported_spawn": true,
+      "ledger": true,
+      "materials": 7,
+      "no_support_floor": true,
+      "roads": 4,
+      "runtime_verified": false,
+      "source_hashes": true
+    }
+  }
+}

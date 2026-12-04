@@ -1,0 +1,47 @@
+{
+  "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+  "gradients": [
+    "art/sky_gradients/default/gradient_ambient.png",
+    "art/sky_gradients/default/gradient_colorize.png",
+    "art/sky_gradients/default/gradient_fog.png",
+    "art/sky_gradients/default/gradient_nightColor.png",
+    "art/sky_gradients/default/gradient_nightFogColor.png",
+    "art/sky_gradients/default/gradient_sunscale.png"
+  ],
+  "named_definition_candidates": {
+    "BNG_Sky_02_cubemap": [],
+    "BNG_SunFlare_3": [],
+    "Moon_Glow_Mat": [],
+    "nightCubemap": []
+  },
+  "sha256": "51e3b9b0eed070a6ca67ba3c62c609b4a322c5fcebfeb10f491b6228a2f9d8bb",
+  "status": "Observed static candidates; runtime lookup unverified",
+  "named_reference_occurrences": {
+    "BNG_Sky_02_cubemap": [
+      "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip!art/cubemaps/BNG_Sky_02/materials.json",
+      "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\levels\\template.zip!levels/template/main/MissionGroup/level_objects/sky_and_sun/items.level.json",
+      "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\levels\\template.zip!levels/template/main/MissionGroup/sky_and_sun/items.level.json"
+    ],
+    "BNG_SunFlare_3": [
+      "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\levels\\template.zip!levels/template/main/MissionGroup/sky_and_sun/items.level.json"
+    ],
+    "Moon_Glow_Mat": [
+      "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip!art/skies/night/materials.json",
+      "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\levels\\template.zip!levels/template/main/MissionGroup/level_objects/sky_and_sun/items.level.json",
+      "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\levels\\template.zip!levels/template/main/MissionGroup/sky_and_sun/items.level.json"
+    ],
+    "nightCubemap": [
+      "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\levels\\template.zip!levels/template/main/MissionGroup/level_objects/sky_and_sun/items.level.json",
+      "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\levels\\template.zip!levels/template/main/MissionGroup/sky_and_sun/items.level.json"
+    ]
+  },
+  "limitation": "Occurrences may be uses rather than definitions; runtime common environment resolution remains unverified.",
+  "casefold_named_candidates": {
+    "BNG_SunFlare_3": [
+      "art/datablocks/lights.datablocks.json"
+    ],
+    "nightCubemap": [
+      "art/skies/night/materials.json"
+    ]
+  }
+}

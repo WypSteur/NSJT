@@ -1,0 +1,32 @@
+{
+  "status": "Completed: observed isolated bootstrap pass",
+  "performed_by": "User in ordinary non-elevated PowerShell outside Codex",
+  "launch_budget": 1,
+  "executable": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+  "executable_sha256": "fff6bde231d4d676c3e7d94ef0341e66c91d608b8a83104562fefb44ad12e19f",
+  "cwd": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64",
+  "userpath": "C:\\Users\\WypSteur\\BeamNG_P20R\\probe01",
+  "argv": [
+    "-userpath",
+    "C:\\Users\\WypSteur\\BeamNG_P20R\\probe01",
+    "-nosteam",
+    "-notelemetry",
+    "-nosubmitcrashreport",
+    "-nocmdlistener"
+  ],
+  "source_maps_staged": false,
+  "root_exists_before_approval": false,
+  "proposal_script": "reports/p20r/native_probe.proposed.ps1",
+  "proposal_script_sha256": "51d7c10c00916c484e794837ebfb22985844d53e832d2cfc6ec02e4407436eb6",
+  "powershell_parse_passed": true,
+  "script_executed": true,
+  "authorization_received": true,
+  "normal_control_result": "Observed menu D3D12 and exit0; three settings/stat content changes recorded",
+  "authorization_text": "do it",
+  "authorization_scope": "Approval in reply to one user-performed native PowerShell probe; no automated launch or retry",
+  "executed_by": "User",
+  "game_launch_count": 1,
+  "launch_budget_remaining": 0,
+  "result_record": "reports/p20r/isolated_probe_result.local.json",
+  "new_launch_authorized": false
+}

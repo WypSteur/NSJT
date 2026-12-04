@@ -1,0 +1,70 @@
+{
+  "checks": {
+    "1375_history_and21_engine_fingerprints_match": true,
+    "13_source_archives_unchanged": true,
+    "35_protected_contents_sizes_registry_match": true,
+    "90_current_toolchain_build_fingerprints_match": true,
+    "bootstrap_start_consumed": true,
+    "comparison_not_started": true,
+    "effective_userpath_exact": true,
+    "empty_mods_no_loose_level": true,
+    "exit0_clean_collection": true,
+    "frozen_current_log_match": true,
+    "native_context_matches_plan": true,
+    "native_integrity_closure_pass": true,
+    "no_error_severity_lines": true,
+    "no_game_process": true,
+    "no_level_loaded": true,
+    "only_allowed_identical_byte_ini_timestamp_change": true,
+    "original_conditional_approval_exists": true,
+    "steam_cloud_listener_suppressed": true,
+    "target_version_renderer": true
+  },
+  "client_date": "2026-11-08 Europe/Paris",
+  "collada_import": "Unknown; Comparison not yet run",
+  "effective_binding": "Unknown",
+  "errors": [],
+  "exit": {
+    "EndUtc": "2026-11-08T17:19:42.9356332Z",
+    "ExitCode": 0,
+    "Pid": 17332
+  },
+  "launch": {
+    "Args": [
+      "-userpath",
+      "C:\\Users\\WypSteur\\BeamNG_P22R\\carg01",
+      "-nosteam",
+      "-notelemetry",
+      "-nosubmitcrashreport",
+      "-nocmdlistener"
+    ],
+    "Executable": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+    "Phase": "Bootstrap",
+    "StartUtc": "2026-11-08T17:18:50.7100636Z",
+    "WorkingDirectory": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64"
+  },
+  "log_bytes": 76665,
+  "log_sha256": "59f8563107c26d7ae31c792d618e45606f356212925712264feab339253a0926",
+  "no_staging_or_launch_by_codex": true,
+  "protected_mtime_changes": [
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini"
+  ],
+  "status": "Verified runtime empty-menu bootstrap only",
+  "warnings": [
+    "  2.34883|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_manager: 161.30 ms",
+    "  2.35780|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_camera: 195.44 ms",
+    "  2.78819|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_traffic: 51.74 ms",
+    "  2.78821|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal career_career: 73.62 ms",
+    "  2.91900|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_markerInteraction: 74.42 ms",
+    "  2.91901|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_missions_missionScreen: 80.49 ms",
+    "  3.04532|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_vehicleSelector_general: 76.92 ms",
+    "  3.12432|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_tiles: 64.19 ms",
+    "  3.12434|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_general: 71.70 ms",
+    "  3.16903|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gridSelector: 207.47 ms",
+    "  3.42360|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_router: 189.82 ms",
+    "  3.45256|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_uiStateManager: 225.88 ms",
+    "  5.02055|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent",
+    " 22.97716|W|GELua.ui_apps.| getUIAppsData() took too long: 435 ms. This probably needs optimization.",
+    " 42.77006|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments."
+  ]
+}

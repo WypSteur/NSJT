@@ -1,0 +1,349 @@
+{
+  "accepted_archive": "build/p31_lod_fix/release01/not_so_japan_toge.zip",
+  "accepted_skeleton": {
+    "levels/not_so_japan_toge/main/items.level.json": "{\"class\":\"SimGroup\",\"enabled\":\"1\",\"name\":\"MissionGroup\",\"persistentId\":\"07491da1-5c6e-534b-9b59-abd0ac10853d\"}\n"
+  },
+  "accepted_terrain_materials": {
+    "levels/not_so_japan_toge/art/terrain/akagi.materials.json": {
+      "NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b": {
+        "class": "TerrainMaterial",
+        "diffuseMap": "/levels/not_so_japan_toge/art/canonical/texture/87c4ed3345f7f8babaec882f2ae987796e9419b84c2ac5f63366b5fbe4b36e55.dds",
+        "groundmodelName": "ASPHALT",
+        "internalName": "NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b",
+        "name": "NSJT_TERRAIN_MATERIAL_c223112566a4170c1225c20b8021d7b1e1b3381546ced0e63bdff531ddfa654b",
+        "persistentId": "d1c64e74-3b67-5194-ab04-69057685907a"
+      }
+    },
+    "levels/not_so_japan_toge/art/terrain/main.materials.json": {
+      "NSJT_TERRAIN_MATERIAL_474b228d5874adc9c7c44a67423f6606427bdb9801586303a254c87a7816f7bb": {
+        "class": "TerrainMaterial",
+        "diffuseMap": "/levels/not_so_japan_toge/art/canonical/texture/c823a725a1c7a90bd1904de84b0c1e04fc5c0c5f7bd9d914a6ceef2f277ceec0.dds",
+        "groundmodelName": "ASPHALT",
+        "internalName": "ASPHALT",
+        "name": "NSJT_TERRAIN_MATERIAL_474b228d5874adc9c7c44a67423f6606427bdb9801586303a254c87a7816f7bb",
+        "persistentId": "51011c0e-adbb-44f0-8f9e-6d4592296b43"
+      }
+    }
+  },
+  "accepted_terrain_members": {
+    "levels/not_so_japan_toge/art/canonical/terrain/804147c175a8afa568b0596481f9ac8aad0c3e7030676c0f7705ab109b3dfd0e.ter": {
+      "bytes": 196625,
+      "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104"
+    },
+    "levels/not_so_japan_toge/art/canonical/terrain/804147c175a8afa568b0596481f9ac8aad0c3e7030676c0f7705ab109b3dfd0e.terrain.json": {
+      "bytes": 515,
+      "sha256": "203507261c0989e778035623d225b14dd5bcf269c5bd74699005125e6baddb28"
+    },
+    "levels/not_so_japan_toge/art/canonical/terrain/d7a0d667468f041da608e35225f1d78f7a4620536134685a005b97f5a57b9c49.ter": {
+      "bytes": 196625,
+      "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104"
+    },
+    "levels/not_so_japan_toge/art/canonical/terrain_derivative/a62bd2a40cb447653c2e61bb1a9a669fe3405668f4261f15dfaae08ec1c505a1.ter": {
+      "bytes": 196704,
+      "sha256": "963256394db0bb4244aa61fc317d871a1d8750cccd9733230925929ec9d6ead7"
+    },
+    "levels/not_so_japan_toge/art/canonical/terrain_derivative/a62bd2a40cb447653c2e61bb1a9a669fe3405668f4261f15dfaae08ec1c505a1.terrain.json": {
+      "bytes": 605,
+      "sha256": "2d32668410961c636d9f3fb963370a6b4e7746398798dc866a75763ac3c6a4aa"
+    }
+  },
+  "status": "Observed read-only fixture planning; no native evidence",
+  "witnesses": {
+    "akagi": {
+      "audio_defaults": [
+        {
+          "__parent": "Level_objects",
+          "_line": 6,
+          "_member": "levels/gameproject_akagi/main/missiongroup/level_objects/items.level.json",
+          "class": "SFXEmitter",
+          "fadeInTime": 0,
+          "fadeOutTime": 0,
+          "is3D": false,
+          "isStreaming": true,
+          "locked": true,
+          "name": "Rain_Sound",
+          "numDrops": "0",
+          "position": [
+            -119.407692,
+            -42.3697281,
+            100.306946
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ],
+          "track": "amb_rain_medium",
+          "volume": 0
+        },
+        {
+          "__parent": "Level_objects",
+          "_line": 9,
+          "_member": "levels/gameproject_akagi/main/missiongroup/level_objects/items.level.json",
+          "class": "SFXEmitter",
+          "fadeInTime": 0,
+          "fadeOutTime": 0,
+          "filename": "/levels/gameproject_akagi/art/sound/rain_hard.mp3",
+          "is3D": false,
+          "isStreaming": true,
+          "locked": true,
+          "name": "thndr_rain",
+          "numDrops": "0",
+          "persistentId": "269cea0e-a6ed-499f-a874-a454f3cc4703",
+          "scale": [
+            100,
+            100,
+            100
+          ],
+          "sourceGroup": "AudioChannelEnvironment",
+          "volume": 0
+        },
+        {
+          "__parent": "Sound",
+          "_line": 1,
+          "_member": "levels/gameproject_akagi/main/missiongroup/sound/items.level.json",
+          "class": "SFXSpace",
+          "name": "SFXSpace_3",
+          "position": [
+            1971.37964,
+            1048.81726,
+            194.596344
+          ],
+          "scale": [
+            4000,
+            5000,
+            1000
+          ],
+          "soundAmbience": "Amb_WC_Forest"
+        },
+        {
+          "__parent": "Sound",
+          "_line": 2,
+          "_member": "levels/gameproject_akagi/main/missiongroup/sound/items.level.json",
+          "class": "SFXSpace",
+          "name": "SFXSpace_2",
+          "position": [
+            1971.37964,
+            1048.81726,
+            194.596344
+          ],
+          "scale": [
+            4000,
+            5000,
+            1000
+          ],
+          "soundAmbience": "Amb_EC_Forest_Sparse"
+        },
+        {
+          "__parent": "Sound",
+          "_line": 3,
+          "_member": "levels/gameproject_akagi/main/missiongroup/sound/items.level.json",
+          "class": "SFXSpace",
+          "name": "SFXSpace_1",
+          "position": [
+            1971.37964,
+            1048.81726,
+            194.596344
+          ],
+          "scale": [
+            4000,
+            5000,
+            1000
+          ],
+          "soundAmbience": "Amb_ATT_Mountain"
+        }
+      ],
+      "canonical_closure": {
+        "res_0faafe5e5b2b3cc2931d21ab0085a86e1f28e593a1162356d29dbd604040fc76": {
+          "bytes": 9557,
+          "path": "levels/not_so_japan_toge/art/canonical/mesh/0faafe5e5b2b3cc2931d21ab0085a86e1f28e593a1162356d29dbd604040fc76.dae",
+          "sha256": "27c1771fcae79d344b0b0122c166003037ddde1883b385677736416982575a71",
+          "type": "mesh"
+        },
+        "res_6ee6721091f79442a535d566ec2aefa81052bd864be4ac6772dad7bd90dd8e5f": {
+          "bytes": 87548,
+          "path": "levels/not_so_japan_toge/art/canonical/texture/6ee6721091f79442a535d566ec2aefa81052bd864be4ac6772dad7bd90dd8e5f.data.dds",
+          "sha256": "6902298460c0a693b15cffd9ebacc5ae182c6cbe065a2f5e9cc72219457cd2e1",
+          "type": "texture"
+        },
+        "res_75299d74450ffa538df719dcee387b91c0edbac86281fbf05bd82b76ad6cb2fd": {
+          "bytes": 174948,
+          "path": "levels/not_so_japan_toge/art/canonical/texture/75299d74450ffa538df719dcee387b91c0edbac86281fbf05bd82b76ad6cb2fd.color.dds",
+          "sha256": "a0624164e79f587b733ea934c7b6cf29236d4054ccceab06f0aab5b73822250f",
+          "type": "texture"
+        },
+        "res_8d3eb101bdfe87ac9d29735ed2585afa28b651c08237024ffcc68e61b175fe42": {
+          "bytes": 898,
+          "path": "levels/not_so_japan_toge/art/canonical/material/8d3eb101bdfe87ac9d29735ed2585afa28b651c08237024ffcc68e61b175fe42.materials.json",
+          "sha256": "458ece7700eee8507f65d3c0ceffdbf7ca8a328d369399810b7d3a0d5848f693",
+          "type": "material"
+        }
+      },
+      "record": {
+        "__parent": "exported",
+        "_line": 1080,
+        "_member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+        "class": "TSStatic",
+        "collisionType": "None",
+        "decalType": "None",
+        "isRenderEnabled": false,
+        "locked": true,
+        "playAmbient": false,
+        "shapeName": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_akagi_dry_net_53_2d379637_4a92bf2f.dae",
+        "useInstanceRenderData": true
+      },
+      "source_terrain": [
+        {
+          "__parent": "Level_objects",
+          "_line": 5,
+          "_member": "levels/gameproject_akagi/main/missiongroup/level_objects/items.level.json",
+          "class": "TerrainBlock",
+          "maxHeight": 0,
+          "name": "theTerrain",
+          "numDrops": "0",
+          "position": [
+            -752.116699,
+            3202.08301,
+            -155
+          ],
+          "rotationMatrix": [
+            0.999999881,
+            0,
+            0,
+            0,
+            0.999999821,
+            0,
+            0,
+            0,
+            0.999999881
+          ],
+          "squareSize": 14,
+          "terrainFile": "/levels/gameproject_akagi/terrain.ter",
+          "volume": "0"
+        }
+      ],
+      "total_bytes": 272951
+    },
+    "akina": {
+      "audio_defaults": [
+        {
+          "__parent": "Level_objects",
+          "_line": 6,
+          "_member": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/items.level.json",
+          "class": "SFXEmitter",
+          "fadeInTime": 0,
+          "fadeOutTime": 0,
+          "is3D": false,
+          "isStreaming": true,
+          "locked": true,
+          "name": "Rain_Sound",
+          "numDrops": "0",
+          "position": [
+            -119.407692,
+            -42.3697281,
+            100.306946
+          ],
+          "scale": [
+            100,
+            100,
+            100
+          ],
+          "track": "amb_rain_medium",
+          "volume": 0
+        },
+        {
+          "__parent": "Level_objects",
+          "_line": 9,
+          "_member": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/items.level.json",
+          "class": "SFXEmitter",
+          "fadeInTime": 0,
+          "fadeOutTime": 0,
+          "fileName": "/levels/gameproject_akina_day_dry/art/sound/rain_hard.mp3",
+          "is3D": false,
+          "isStreaming": true,
+          "locked": true,
+          "name": "thndr_rain",
+          "numDrops": "0",
+          "persistentId": "269cea0e-a6ed-499f-a874-a454f3cc4703",
+          "scale": [
+            100,
+            100,
+            100
+          ],
+          "sourceGroup": "AudioChannelEnvironment",
+          "volume": 0
+        }
+      ],
+      "canonical_closure": {
+        "res_3c8d795741a5bb36c1a9b7ad60c15854401547e8bec22c14c2c4b7df1403b609": {
+          "bytes": 830,
+          "path": "levels/not_so_japan_toge/art/canonical/material/3c8d795741a5bb36c1a9b7ad60c15854401547e8bec22c14c2c4b7df1403b609.materials.json",
+          "sha256": "74ee0f82bc0313aa895cd01b0840a02c18db41880ba775c0668c21c947a39fed",
+          "type": "material"
+        },
+        "res_65fbc8defa186e424f22821c5e92373d6a226903b2d4ea5229a56d405c920810": {
+          "bytes": 2908,
+          "path": "levels/not_so_japan_toge/art/canonical/texture/65fbc8defa186e424f22821c5e92373d6a226903b2d4ea5229a56d405c920810.data.dds",
+          "sha256": "c3136ffff31685d119c9aa5f10ec3f649b8f6d733f27bcdedb3932be21d752c1",
+          "type": "texture"
+        },
+        "res_7e2d1c0ddefaa492cba9dbee5238fa1f5dd24f7472211b1d4d98cf7bdc6768a8": {
+          "bytes": 5668,
+          "path": "levels/not_so_japan_toge/art/canonical/texture/7e2d1c0ddefaa492cba9dbee5238fa1f5dd24f7472211b1d4d98cf7bdc6768a8.color.dds",
+          "sha256": "656de5ee05a25dd7b13bdc0801b295ca31c4f6006135a99c634e8c5ddda4fb26",
+          "type": "texture"
+        },
+        "res_814eaa6bba8ccca44dabff07b19b43e67144ca55bd61130a5d37cecff5917a49": {
+          "bytes": 9753,
+          "path": "levels/not_so_japan_toge/art/canonical/mesh/814eaa6bba8ccca44dabff07b19b43e67144ca55bd61130a5d37cecff5917a49.dae",
+          "sha256": "0da955e7aee344e6c7116cb0e6e4eb803fd6988a4c28fae628287dfb54fe13d9",
+          "type": "mesh"
+        }
+      },
+      "record": {
+        "__parent": "exported",
+        "_line": 672,
+        "_member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+        "class": "TSStatic",
+        "collisionType": "None",
+        "decalType": "None",
+        "isRenderEnabled": false,
+        "playAmbient": false,
+        "shapeName": "/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_akina_dry_Mountain_tettou_2144af56_6e98f3d9.dae",
+        "useInstanceRenderData": true
+      },
+      "source_terrain": [
+        {
+          "__parent": "Level_objects",
+          "_line": 5,
+          "_member": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/items.level.json",
+          "class": "TerrainBlock",
+          "locked": true,
+          "maxHeight": 0,
+          "name": "theTerrain",
+          "numDrops": "0",
+          "position": [
+            -752.116699,
+            3202.08301,
+            0
+          ],
+          "rotationMatrix": [
+            0.999999881,
+            0,
+            0,
+            0,
+            0.999999821,
+            0,
+            0,
+            0,
+            0.999999881
+          ],
+          "squareSize": 14,
+          "terrainFile": "/levels/gameproject_akina_day_dry/terrain.ter",
+          "volume": "0"
+        }
+      ],
+      "total_bytes": 19159
+    }
+  }
+}

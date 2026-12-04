@@ -1,0 +1,58 @@
+{
+  "checks": [
+    {
+      "all_vertex_Z_exact": true,
+      "maximum_edge_grade_ratio_difference": 1.3379054808471125e-16,
+      "maximum_edge_length_difference_m": 1.5027978861326119e-12,
+      "maximum_face_normal_vertical_component_difference": 1.1102230246251565e-16,
+      "native_contact": "Not established by this mathematical invariant test",
+      "port_id": "nsjt.port.akina.start.v1",
+      "source_collisionType": "Visible Mesh Final",
+      "source_shape": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+      "source_shape_sha256": "9cfbcfb0f6163cfa48055fa5abb18e4b8adbe03f4969ca5a97b9bc4d690edad0",
+      "topology_indices_and_original_payload": "Read-only original; no rewritten geometry output",
+      "triangles_checked": 40
+    },
+    {
+      "all_vertex_Z_exact": true,
+      "maximum_edge_grade_ratio_difference": 1.5838025335668249e-15,
+      "maximum_edge_length_difference_m": 9.192646643896296e-13,
+      "maximum_face_normal_vertical_component_difference": 2.220446049250313e-16,
+      "native_contact": "Not established by this mathematical invariant test",
+      "port_id": "nsjt.port.akina.end.v1",
+      "source_collisionType": "Visible Mesh Final",
+      "source_shape": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_59_0a4b6e1d_01ad46b0.dae",
+      "source_shape_sha256": "5815487090f6f67a410c684762ad3b441a0a4543b67601e42e7ad126ce673396",
+      "topology_indices_and_original_payload": "Read-only original; no rewritten geometry output",
+      "triangles_checked": 96
+    },
+    {
+      "all_vertex_Z_exact": true,
+      "maximum_edge_grade_ratio_difference": 3.1807889655510735e-13,
+      "maximum_edge_length_difference_m": 1.8534063173092363e-12,
+      "maximum_face_normal_vertical_component_difference": 4.318767565791859e-14,
+      "native_contact": "Not established by this mathematical invariant test",
+      "port_id": "nsjt.port.akagi.start.v1",
+      "source_collisionType": "Visible Mesh Final",
+      "source_shape": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+      "source_shape_sha256": "fef2f5391337aee7ffa3f02fd1e50e1828c7f9b16347f6396b65352955cc6349",
+      "topology_indices_and_original_payload": "Read-only original; no rewritten geometry output",
+      "triangles_checked": 816
+    },
+    {
+      "all_vertex_Z_exact": true,
+      "maximum_edge_grade_ratio_difference": 1.8668400159072007e-13,
+      "maximum_edge_length_difference_m": 1.616928813064078e-12,
+      "maximum_face_normal_vertical_component_difference": 2.2537527399890678e-14,
+      "native_contact": "Not established by this mathematical invariant test",
+      "port_id": "nsjt.port.akagi.end.v1",
+      "source_collisionType": "Visible Mesh Final",
+      "source_shape": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+      "source_shape_sha256": "1b6cfe481204adc3563215adfe034136de765d33359dd9e4f248c99eea16834e",
+      "topology_indices_and_original_payload": "Read-only original; no rewritten geometry output",
+      "triangles_checked": 504
+    }
+  ],
+  "native_transformed_collision": "Unknown; rotated release blocked",
+  "schema": "nsjt-p32-source-road-invariants/1"
+}

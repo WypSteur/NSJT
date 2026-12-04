@@ -1,0 +1,114 @@
+{
+  "status": "Four supplied screenshots independently viewed and hash-verified; separate from incomplete native capture protocol",
+  "images": [
+    {
+      "source": "C:\\Users\\WypSteur\\AppData\\Local\\Temp\\codex-clipboard-ee72534d-0f85-4400-a2ac-54959fcf822b.png",
+      "copy": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p25r_observation_review01\\user_screenshots\\map_overview.png",
+      "sha256": "5f6b7d9928156ece58d53c331d3d07da4c7186336561f2dbec242dfb1481a898",
+      "bytes": 1763547,
+      "label": "map_overview",
+      "provenance": "User supplied after closed Observation; not captured by native wrapper",
+      "camera_pose": "Unknown",
+      "exact_log_timestamp_correlation": "Unknown",
+      "independent_actual_copy_hash": "5f6b7d9928156ece58d53c331d3d07da4c7186336561f2dbec242dfb1481a898",
+      "pixel_dimensions": [
+        1920,
+        1012
+      ],
+      "mode": "RGBA",
+      "source_temp_still_available": true,
+      "source_and_copy_bytes_equal": true
+    },
+    {
+      "source": "C:\\Users\\WypSteur\\AppData\\Local\\Temp\\codex-clipboard-7ac1e8ac-294e-41c6-a468-1be187329519.png",
+      "copy": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p25r_observation_review01\\user_screenshots\\forest_close.png",
+      "sha256": "e5b7f1b2036b1d16125fbeb7e8e50943aa1e5eac324be960fc26a3b1c8bb1be4",
+      "bytes": 4151460,
+      "label": "forest_close",
+      "provenance": "User supplied after closed Observation; not captured by native wrapper",
+      "camera_pose": "Unknown",
+      "exact_log_timestamp_correlation": "Unknown",
+      "independent_actual_copy_hash": "e5b7f1b2036b1d16125fbeb7e8e50943aa1e5eac324be960fc26a3b1c8bb1be4",
+      "pixel_dimensions": [
+        1911,
+        1009
+      ],
+      "mode": "RGBA",
+      "source_temp_still_available": true,
+      "source_and_copy_bytes_equal": true
+    },
+    {
+      "source": "C:\\Users\\WypSteur\\AppData\\Local\\Temp\\codex-clipboard-b5bf71eb-fa43-4322-be68-ce8cdb34181f.png",
+      "copy": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p25r_observation_review01\\user_screenshots\\road_utility_pole.png",
+      "sha256": "dba983cd4b11e098313164c00bde879367fb5191361bdcbeee897e63ccc5652d",
+      "bytes": 3785788,
+      "label": "road_utility_pole",
+      "provenance": "User supplied after closed Observation; not captured by native wrapper",
+      "camera_pose": "Unknown",
+      "exact_log_timestamp_correlation": "Unknown",
+      "independent_actual_copy_hash": "dba983cd4b11e098313164c00bde879367fb5191361bdcbeee897e63ccc5652d",
+      "pixel_dimensions": [
+        1904,
+        997
+      ],
+      "mode": "RGBA",
+      "source_temp_still_available": true,
+      "source_and_copy_bytes_equal": true
+    },
+    {
+      "source": "C:\\Users\\WypSteur\\AppData\\Local\\Temp\\codex-clipboard-0ce85b82-8e67-43eb-ab30-9d9e06c633b0.png",
+      "copy": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p25r_observation_review01\\user_screenshots\\distant_planes_3d.png",
+      "sha256": "a6e161c581278459ed37bf88f63c351b4fb11f3fd0daa5c1462e5d2634c343d5",
+      "bytes": 3604471,
+      "label": "distant_planes_3d",
+      "provenance": "User supplied after closed Observation; not captured by native wrapper",
+      "camera_pose": "Unknown",
+      "exact_log_timestamp_correlation": "Unknown",
+      "independent_actual_copy_hash": "a6e161c581278459ed37bf88f63c351b4fb11f3fd0daa5c1462e5d2634c343d5",
+      "pixel_dimensions": [
+        1916,
+        992
+      ],
+      "mode": "RGBA",
+      "source_temp_still_available": true,
+      "source_and_copy_bytes_equal": true
+    }
+  ],
+  "findings": [
+    {
+      "image": "map_overview",
+      "status": "Observed directly in supplied image",
+      "finding": "Pause/Map view identifies the combined technical level and Alpha v0.40.5. Multiple large curved textured wall/shell bands surround the visible stage regions. This is concrete rendered geometry/texture evidence, beyond the prior verbal circles report.",
+      "limits": "No logged screenshot camera pose, scale, exact timestamp or per-draw object identity; do not assert exactly which three of four authored shells correspond to each visible band."
+    },
+    {
+      "image": "distant_planes_3d",
+      "status": "Observed directly in supplied image",
+      "finding": "Ordinary3D view with red stock-looking vehicle and road shows very large landscape-textured planes with abrupt edges, gaps and an overhead band crossing the view. Visual background artifacts therefore occur in a supplied3D view as well as map view.",
+      "limits": "This does not prove every visible plane is one of the eight distant-view instances, nor establish its precise stage/world position."
+    },
+    {
+      "image": "forest_close",
+      "status": "Observed directly in supplied image",
+      "finding": "Close ground/vegetation view shows grass, a tree trunk, leafy branches, dense background foliage and the red vehicle.",
+      "limits": "Cannot enumerate69,337placements, verify forest type bindings, source-equivalent LOD behavior or physical vegetation/ground contact from this image."
+    },
+    {
+      "image": "road_utility_pole",
+      "status": "Observed directly in supplied image",
+      "finding": "Textured road/markings, guardrail, trees and cut slope are visible. A utility-pole silhouette projects onto the roadway in the perspective view.",
+      "limits": "Actual pole world placement/collision and source parity remain unverified; no automatic pole or road geometry correction is justified from this single view."
+    }
+  ],
+  "evidence_ranking": [
+    "Native log directly establishes successful one-level load, candidate identities at precheck and absence of old loader failure.",
+    "External user images directly establish visible map bands and large3Dplanar/background artifacts.",
+    "Authored cylindrical geometry, repeatedsourceinstances and conditional originalmap-controller behavior strongly support the distant-view hypothesis.",
+    "Exact screenshot-to-object causal mapping and corrected-background runtime behavior remain unverified."
+  ],
+  "diagnostic_sequence_status": "Onlyprechecklogged. These external images do not retroactively supply missing capture labels, camera states orfinalmarker.",
+  "limits": [
+    "No image changes/cropping/reencoding, game start, staged package, profile mutation or geometry change performed.",
+    "SourceTemp-to-copy matching hashes are provenance checks; image filenames are coordinator labels rather than native capture IDs."
+  ]
+}

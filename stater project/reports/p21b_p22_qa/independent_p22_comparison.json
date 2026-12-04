@@ -1,0 +1,71 @@
+{
+  "status": "Verified independent source-to-prepared-data comparisons, not engine behavior",
+  "checks": {
+    "akina_source_scene_attributes": true,
+    "akina_positions": true,
+    "akina_ai_nodes": true,
+    "akina_forest_all_fields": true,
+    "akina_forest_positions": true,
+    "akina_forest_definition_fields": true,
+    "akagi_source_scene_attributes": true,
+    "akagi_positions": true,
+    "akagi_ai_nodes": true,
+    "akagi_forest_all_fields": true,
+    "akagi_forest_positions": true,
+    "akagi_forest_definition_fields": true,
+    "all_scenes_consumed": true,
+    "all_forests_consumed": true,
+    "all_names_unique": true,
+    "all_ids_unique": true,
+    "all_parents_resolve": true,
+    "unrunnable": true
+  },
+  "counts": {
+    "akina": {
+      "scenes": 1047,
+      "forest": 44024,
+      "source_names": 39,
+      "source_classes": {
+        "SimGroup": 10,
+        "DecalRoad": 1,
+        "TSStatic": 1008,
+        "Forest": 1,
+        "CloudLayer": 3,
+        "ScatterSky": 1,
+        "LevelInfo": 1,
+        "TimeOfDay": 1,
+        "TerrainBlock": 1,
+        "SFXEmitter": 3,
+        "Precipitation": 1,
+        "ForestWindEmitter": 1,
+        "PointLight": 1,
+        "SpotLight": 9,
+        "SpawnSphere": 2,
+        "SFXSpace": 3
+      }
+    },
+    "akagi": {
+      "scenes": 1401,
+      "forest": 25313,
+      "source_names": 38,
+      "source_classes": {
+        "SimGroup": 11,
+        "DecalRoad": 10,
+        "TSStatic": 1354,
+        "Forest": 1,
+        "CloudLayer": 3,
+        "ScatterSky": 1,
+        "LevelInfo": 1,
+        "TimeOfDay": 1,
+        "TerrainBlock": 1,
+        "SFXEmitter": 3,
+        "Precipitation": 1,
+        "ForestWindEmitter": 1,
+        "PointLight": 1,
+        "SpotLight": 7,
+        "SpawnSphere": 2,
+        "SFXSpace": 3
+      }
+    }
+  }
+}

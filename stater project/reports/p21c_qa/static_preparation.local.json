@@ -1,0 +1,49 @@
+{
+  "checks": {
+    "akagi_opacity_expected": true,
+    "akagi_source_definition_equal_except_name_mapTo": true,
+    "akagi_source_hash_preserved": true,
+    "akina_opacity_expected": true,
+    "akina_source_definition_equal_except_name_mapTo": true,
+    "akina_source_hash_preserved": true,
+    "static_fixture_verify": true
+  },
+  "fixture_verification": {
+    "order_ab": {
+      "diagnostic_support_materials": 1,
+      "immutable_slots": true,
+      "labelled_diagnostic_support": true,
+      "original_rotations_preserved": true,
+      "props": 4,
+      "runtime_verified": false,
+      "source_hashes": true,
+      "source_material_definitions": 2,
+      "status": "Verified by static tests only"
+    },
+    "order_ba": {
+      "diagnostic_support_materials": 1,
+      "immutable_slots": true,
+      "labelled_diagnostic_support": true,
+      "original_rotations_preserved": true,
+      "props": 4,
+      "runtime_verified": false,
+      "source_hashes": true,
+      "source_material_definitions": 2,
+      "status": "Verified by static tests only"
+    },
+    "skin": {
+      "diagnostic_support_materials": 1,
+      "immutable_slots": true,
+      "labelled_diagnostic_support": true,
+      "original_rotations_preserved": true,
+      "props": 4,
+      "runtime_verified": false,
+      "source_hashes": true,
+      "source_material_definitions": 2,
+      "status": "Verified by static tests only"
+    }
+  },
+  "runtime_staged_or_launched": false,
+  "source_artifacts_modified": false,
+  "status": "Verified by static review; runtime isolation Unknown"
+}

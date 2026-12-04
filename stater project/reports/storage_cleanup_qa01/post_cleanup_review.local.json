@@ -1,0 +1,933 @@
+{
+  "status": "Post-cleanup independent review Passed; Observation remains separate and unarmed",
+  "checks": {
+    "clean_exact6075_execution_ledger": true,
+    "every_exact_target_absent": true,
+    "all4051_kept_copies_actualsha_and_size": true,
+    "unique_old_mainLevel_sha_size_mtime_exact": true,
+    "active_runtime_plan_actualhash_unchanged": true,
+    "observation_still_unarmed_unused": true,
+    "no_observation_staging_or_loose_override": true,
+    "generated_package_and_helper_actualpins": true,
+    "build/p25_combined/release01_remaining_count_and_bytes_exact": true,
+    "build/p25_combined/release01_manifests_all_expected_files_retained": true,
+    "build/p25_combined/release01_source_metadata_all_expected_files_retained": true,
+    "build/p25_combined/release01_all_source_metadata_matches_accepted_kept_copy": true,
+    "build/p25_combined/release01_canonical_registry_identities_unchanged": true,
+    "build/p25_combined/release01_manifest_retained_parseable": true,
+    "build/p25_combined/release02_remaining_count_and_bytes_exact": true,
+    "build/p25_combined/release02_manifests_all_expected_files_retained": true,
+    "build/p25_combined/release02_source_metadata_all_expected_files_retained": true,
+    "build/p25_combined/release02_all_source_metadata_matches_accepted_kept_copy": true,
+    "build/p25_combined/release02_canonical_registry_identities_unchanged": true,
+    "build/p25_combined/release02_manifest_retained_parseable": true,
+    "build/p25r_combined/release02_remaining_count_and_bytes_exact": true,
+    "build/p25r_combined/release02_manifests_all_expected_files_retained": true,
+    "build/p25r_combined/release02_source_metadata_all_expected_files_retained": true,
+    "build/p25r_combined/release02_all_source_metadata_matches_accepted_kept_copy": true,
+    "build/p25r_combined/release02_canonical_registry_identities_unchanged": true,
+    "build/p25r_combined/release02_manifest_retained_parseable": true,
+    "repeat_package_retained_pinned_sha": true,
+    "all4036851412_logicalbytes_recorded": true,
+    "no_recursive_directory_deletion_recorded": true
+  },
+  "passed": 29,
+  "total": 29,
+  "failures": [],
+  "details": {
+    "unique_old_mainLevel_sha_size_mtime_exact": [
+      {
+        "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\engineering_tree\\levels\\not_so_japan_toge\\mainLevel.lua",
+        "relative_member": "levels/not_so_japan_toge/mainLevel.lua",
+        "sha256": "8e633758abfaaa40f50b8932269d0e5465e294dbe017d060890df4a74418ae6b",
+        "size_bytes": 19817,
+        "mtime_ns": 1794596802452263000,
+        "atime_ns": 1794596802452263000,
+        "recovery_source": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release03\\engineering_tree\\levels\\not_so_japan_toge\\mainLevel.lua"
+      }
+    ]
+  },
+  "retained_copy_count": 4051,
+  "retained_metadata_fingerprints": [
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\manifests\\akagi_assets.json",
+      "size_bytes": 14204381,
+      "sha256": "0fd727cde6c46a18c3fa5aedafe853ba4083c7290f45808d31e137f977a5231d"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\manifests\\akagi_scene.json",
+      "size_bytes": 3875326,
+      "sha256": "4eaa84001938bc0a508bf97fabee6717ce05214e57e08b01cb11d6451dafdb7a"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\manifests\\akagi_source_disposition.json",
+      "size_bytes": 493716,
+      "sha256": "2c28365f65d96990df6fe08c3c1371eb708776078aed2872ff228481850d3820"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\manifests\\akina_regression.json",
+      "size_bytes": 975,
+      "sha256": "7f613560bc094b1c562d5b1ff0e7a69ffc5cf70790889880041a21c781d2826f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\manifests\\akina_source_disposition.json",
+      "size_bytes": 558831,
+      "sha256": "f8fcf4534d9438766a19d6ad847c2ccc8ee3324f742bc3e0cb8979ae024d0635"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\manifests\\base_game.json",
+      "size_bytes": 25065,
+      "sha256": "cc87cd68f44bfbdede3762bdb42efc292ea82896076a8f7dd8bcc62d068ffed4"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\manifests\\controller.json",
+      "size_bytes": 24567,
+      "sha256": "27a1b5b896ecc3b9183d14f062bd1b2298fdd1a2e72b41a7cecb52f6d993f3d7"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\manifests\\dependency_closure.json",
+      "size_bytes": 489475,
+      "sha256": "4acdba7a6e89401710ddb56d0d6fb221a3918968d9c3b0df5575ae89b0fe9ed4"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\manifests\\forest_terrain.json",
+      "size_bytes": 15606368,
+      "sha256": "c3611e87137c666a28a314cfd83d303ce84fe222453c975f988780472556d98d"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\manifests\\native_default_witness.json",
+      "size_bytes": 577,
+      "sha256": "9493da327ea84039be065364fea2eea9986fd31ab1130e1b52cd3545ca383fbe"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\manifests\\optional_contracts.json",
+      "size_bytes": 6337,
+      "sha256": "d72ad8820c665b400c88f88d20ea809acae2e5c37ac9b5af6f427f8f761d8814"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\manifests\\retained_akina_minimap.json",
+      "size_bytes": 206,
+      "sha256": "fc866fc8b2f68946d7b656a7d8a0a5cc111711c052744548b73b046b8c2fabb9"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\manifests\\selector.json",
+      "size_bytes": 3527,
+      "sha256": "23949915cc3425ffd1644f986070241571131f92ed948af75790b5b167917a01"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\manifests\\typed_resources.json",
+      "size_bytes": 18151,
+      "sha256": "2703f1d87fab0c977dfb984295f773268417fced91ae030eb440183e1dcd052f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\vehicles\\common\\licenseplates\\gameproject_akagi\\licensePlate-default.json",
+      "size_bytes": 1607,
+      "sha256": "4b84d9a15cd4d83f5de8a9ebb819153fd12897e3655a34cc1b6ddca9e171b16f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\vehicles\\common\\licenseplates\\gameproject_akagi\\licenseplate-jp.html",
+      "size_bytes": 8444,
+      "sha256": "8d20e83d7faa4cc65c97dfa25bd2632ec03906cf146d6925508ebf2399c04427"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\vehicles\\common\\licenseplates\\gameproject_akagi\\platefont_JP.json",
+      "size_bytes": 4971,
+      "sha256": "4ba1931563bfe8c8f9952344ee198881baf4157972297bc895aaf83440939153"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\city.sites.json",
+      "size_bytes": 33758,
+      "sha256": "e5f09bae01b77c580c1713e61179ac5c2cc7dca8ca03bbb2fe089e4e4f2a47a1"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\info.json",
+      "size_bytes": 907,
+      "sha256": "f951cbd7f26431b9a589e6cdd41b2da5b24d44f631439df01383e10c00f78545"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\main.decals.json",
+      "size_bytes": 261,
+      "sha256": "43846036fa886b55354d60d5483519beb41656f18655fab7db19a890e0e26433"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\main.wetmat_data.json",
+      "size_bytes": 853,
+      "sha256": "caf788526a6072fbf6e1c668fef3fdb5655c80f18fd13c6093eb3e88e8baccfe"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\mainlevel.lua",
+      "size_bytes": 36842,
+      "sha256": "7b1590404b984b457c0cf7a392f88f130fabcfff63d43747840981fbaa669b97"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\terrain.ter",
+      "size_bytes": 196625,
+      "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\terrain.terrain.json",
+      "size_bytes": 513,
+      "sha256": "8a966de64c33d8f7ffdcca3e61fd945075e165659ef58cae30698c815f96a7f2"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\art\\biometool.json",
+      "size_bytes": 184,
+      "sha256": "377b42b8260d55b656e7aac0f78c5c646281cda4f9800055248c53248f29e0cd"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\campaths\\perftest.campath.json",
+      "size_bytes": 101670,
+      "sha256": "216a110852617d7fed3682611d0a4e477b1072149ece8ac5293d165c61dab106"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_busha_00_6cc079ec_62fb8d63.forest4.json",
+      "size_bytes": 847578,
+      "sha256": "b419f8dfabfcd889c391f618262fd5e4b281930d27b92c41a202b478da57591f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_bushb_00_6cc0058d_62fb1904.forest4.json",
+      "size_bytes": 661504,
+      "sha256": "8d835d3fd48c05250e5d3ec57ecd7739da712aa745ca35a944ae1a7f9a8f4bea"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_bushc_00_6cbf912e_62faa4a5.forest4.json",
+      "size_bytes": 309686,
+      "sha256": "08b433a0cff20cce199ff8e9665544318cb4c3dd09506d3220e88fb7715d480f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_bushd_00_6cbf1ccf_62fa3046.forest4.json",
+      "size_bytes": 304492,
+      "sha256": "3dd2cfa9d5e9cce35d0a5cd8d7c0e981e39865061fae43b09c5f71979ad7faec"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_grassa_00_3a03795c_0e854e5d.forest4.json",
+      "size_bytes": 1033137,
+      "sha256": "45137d57da46c41cda3e2288ca314483aeaf0ef0bd967c631fed73ce15e6d7a5"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_grassb_00_3a0304fd_0e854e5e.forest4.json",
+      "size_bytes": 629051,
+      "sha256": "012dfa76c2873cda0a5aa30496c96ab67c039cf46dcf2b343ac698845fa84bd4"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_grassc_00_3a02909e_0e854e5d.forest4.json",
+      "size_bytes": 623592,
+      "sha256": "ac0f8cec12fd005253020d7939947b5124b9b03908187c72140bd7ec5a6fafb6"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_grassd_00_3a021c3f_0e854e5d.forest4.json",
+      "size_bytes": 624169,
+      "sha256": "353511e130d9844e75716176274fdd90ab709696975683329446e99c91a8c5be"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_grasse_00_3a01a7e0_0e854e5d.forest4.json",
+      "size_bytes": 626748,
+      "sha256": "2a0c3418761864c29789afbd783ad9ab7fd04c78c0fe53e262127a80786c834a"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treea01_00_7e868c1f_50e8ea82.forest4.json",
+      "size_bytes": 94759,
+      "sha256": "eaad3eefdcf1778f68943bb982e6dc47b10bb97a4e031e518af243f96f6887aa"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treea02_00_7e87007e_50e8ea82.forest4.json",
+      "size_bytes": 91042,
+      "sha256": "dcadf3c112a81e825320ceb65b2eb58ca44f817562b04587fe72dbe8ffe589a1"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treea03_00_7e8774dd_50e8ea82.forest4.json",
+      "size_bytes": 103421,
+      "sha256": "a036db20ba2c9b7d3d3b7fea12ffae3d3db6da8098301e7337ccb0bcb7f087e8"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treeb01_00_7fc49b42_50e95ee1.forest4.json",
+      "size_bytes": 113728,
+      "sha256": "8e2e8004a6a9edb49e84e2e577c2906c961060d5023b3d8d2c0789e3b73daa9a"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treec01_00_7e0fc2a3_50e9d340.forest4.json",
+      "size_bytes": 106198,
+      "sha256": "128a25be7bf6bc9c445cdae4ba792a521ec54eb6509fa1ff2ff3cffe783e92ed"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treec02_00_7e0f4e44_50e9d340.forest4.json",
+      "size_bytes": 77112,
+      "sha256": "5aa2221a48b13e96e171575fa37d99287826f5a450f2399b8f27aa85ba60b58d"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\items.level.json",
+      "size_bytes": 111,
+      "sha256": "76e257c500e85184a92d57b337b04dcecaa626416d75dcdb41408c0405bc2c39"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\items.level.json",
+      "size_bytes": 1004,
+      "sha256": "c715960fa38899365d7ecabf4fcde37a0e9a073ea5e80322845d65443e96471b"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\airoads\\items.level.json",
+      "size_bytes": 16026,
+      "sha256": "66cd3d9727e2a73cd5210508dbdb593a9aa182138d2d683487a4fa693ab56726"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\bigmap\\items.level.json",
+      "size_bytes": 327,
+      "sha256": "0b5edce306e921a459ee7b8ffe51aea5149cc1186879cd905351c302c5ddd17f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\exported\\items.level.json",
+      "size_bytes": 591523,
+      "sha256": "df3ef2c1845af095f6cd0f18e6c66b40e55489c354b2af99a313298e1426727b"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\level_objects\\items.level.json",
+      "size_bytes": 4020,
+      "sha256": "461122b7d0a40d32c50ad51db06f943b5c3884483110994cc76ce55ddcb96d03"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\lights\\items.level.json",
+      "size_bytes": 2084,
+      "sha256": "538fe503d75484ed8e9bdc241e98804472109b6921fee35815eba82d947eb274"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\playerdroppoints\\items.level.json",
+      "size_bytes": 894,
+      "sha256": "185bc1619068a2ea091ae1e12cd691e1f65341413d066d2b701a19abeda3ea13"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\rainroad\\items.level.json",
+      "size_bytes": 34953,
+      "sha256": "f188ada87bba32f8296157b628c048c2e409b4e5968ff3b5002b1a3325688a31"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\sound\\items.level.json",
+      "size_bytes": 927,
+      "sha256": "24bd0c8126ab87f45bb67c7248b9d9dc6a0c1f69b74bd6a27d6eb77c0d430326"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\level_objects\\cloud\\items.level.json",
+      "size_bytes": 1485,
+      "sha256": "90b3082080ae55fedfec429f4b6f85be4d26cf285742dc1ac76742d9f1811f15"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\level_objects\\thunder\\items.level.json",
+      "size_bytes": 780,
+      "sha256": "01e7eec926b300202af45292b3cdc9e613ea2e1706fc4e7efe017a14fed72c18"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\art\\forest\\managedItemData.json",
+      "size_bytes": 8497,
+      "sha256": "0e8943d46725f860a257bdc23ff05f103d8aee80d3f73fda826ca9549edfaa1e"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\levels\\gameproject_akagi\\art\\terrain\\main.materials.json",
+      "size_bytes": 548,
+      "sha256": "8077caf7b605e88ce322a6b7fd8bf0f6088bcf341af2136c0417d3dfb0a2d01e"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\generated_inactive\\levels\\not_so_japan_toge\\art\\canonical\\material\\d830e1f133980f0e2869c16639b89b73017e04b235e667e0ccc7901fa8496b54.materials.json",
+      "size_bytes": 955,
+      "sha256": "095091bf4ba69150daec8db50a51af10e8fd81f82380b1d4fd50f9331892133a"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release01\\source_metadata\\akagi\\generated_inactive\\levels\\not_so_japan_toge\\art\\canonical\\material\\fa61eb547330a544dc9f2f219f7bc1b8431c6133cc17ee1220fbe3e2e5890348.materials.json",
+      "size_bytes": 955,
+      "sha256": "b2cb506e98cae7c713e07a9cefda09dc6e64f6d4b9a9c2d9dca0636cc57dc21d"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\manifests\\akagi_assets.json",
+      "size_bytes": 14204381,
+      "sha256": "0fd727cde6c46a18c3fa5aedafe853ba4083c7290f45808d31e137f977a5231d"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\manifests\\akagi_scene.json",
+      "size_bytes": 3877648,
+      "sha256": "c5a0ca9c01a3299822e6c292e743d48c78e9139ef724d8d2df027b47121f0292"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\manifests\\akagi_source_disposition.json",
+      "size_bytes": 493716,
+      "sha256": "2c28365f65d96990df6fe08c3c1371eb708776078aed2872ff228481850d3820"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\manifests\\akina_regression.json",
+      "size_bytes": 975,
+      "sha256": "7f613560bc094b1c562d5b1ff0e7a69ffc5cf70790889880041a21c781d2826f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\manifests\\akina_source_disposition.json",
+      "size_bytes": 558831,
+      "sha256": "f8fcf4534d9438766a19d6ad847c2ccc8ee3324f742bc3e0cb8979ae024d0635"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\manifests\\base_game.json",
+      "size_bytes": 25065,
+      "sha256": "cc87cd68f44bfbdede3762bdb42efc292ea82896076a8f7dd8bcc62d068ffed4"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\manifests\\controller.json",
+      "size_bytes": 24567,
+      "sha256": "6272c4207c8972ea77daab8b10cb787c3ad734627d0058efc03033d0860bdd70"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\manifests\\dependency_closure.json",
+      "size_bytes": 489475,
+      "sha256": "4acdba7a6e89401710ddb56d0d6fb221a3918968d9c3b0df5575ae89b0fe9ed4"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\manifests\\forest_terrain.json",
+      "size_bytes": 15606368,
+      "sha256": "c3611e87137c666a28a314cfd83d303ce84fe222453c975f988780472556d98d"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\manifests\\native_default_witness.json",
+      "size_bytes": 577,
+      "sha256": "9493da327ea84039be065364fea2eea9986fd31ab1130e1b52cd3545ca383fbe"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\manifests\\optional_contracts.json",
+      "size_bytes": 6337,
+      "sha256": "d72ad8820c665b400c88f88d20ea809acae2e5c37ac9b5af6f427f8f761d8814"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\manifests\\retained_akina_minimap.json",
+      "size_bytes": 206,
+      "sha256": "fc866fc8b2f68946d7b656a7d8a0a5cc111711c052744548b73b046b8c2fabb9"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\manifests\\selector.json",
+      "size_bytes": 3527,
+      "sha256": "23949915cc3425ffd1644f986070241571131f92ed948af75790b5b167917a01"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\manifests\\typed_resources.json",
+      "size_bytes": 18151,
+      "sha256": "2703f1d87fab0c977dfb984295f773268417fced91ae030eb440183e1dcd052f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\vehicles\\common\\licenseplates\\gameproject_akagi\\licensePlate-default.json",
+      "size_bytes": 1607,
+      "sha256": "4b84d9a15cd4d83f5de8a9ebb819153fd12897e3655a34cc1b6ddca9e171b16f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\vehicles\\common\\licenseplates\\gameproject_akagi\\licenseplate-jp.html",
+      "size_bytes": 8444,
+      "sha256": "8d20e83d7faa4cc65c97dfa25bd2632ec03906cf146d6925508ebf2399c04427"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\vehicles\\common\\licenseplates\\gameproject_akagi\\platefont_JP.json",
+      "size_bytes": 4971,
+      "sha256": "4ba1931563bfe8c8f9952344ee198881baf4157972297bc895aaf83440939153"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\city.sites.json",
+      "size_bytes": 33758,
+      "sha256": "e5f09bae01b77c580c1713e61179ac5c2cc7dca8ca03bbb2fe089e4e4f2a47a1"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\info.json",
+      "size_bytes": 907,
+      "sha256": "f951cbd7f26431b9a589e6cdd41b2da5b24d44f631439df01383e10c00f78545"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main.decals.json",
+      "size_bytes": 261,
+      "sha256": "43846036fa886b55354d60d5483519beb41656f18655fab7db19a890e0e26433"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main.wetmat_data.json",
+      "size_bytes": 853,
+      "sha256": "caf788526a6072fbf6e1c668fef3fdb5655c80f18fd13c6093eb3e88e8baccfe"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\mainlevel.lua",
+      "size_bytes": 36842,
+      "sha256": "7b1590404b984b457c0cf7a392f88f130fabcfff63d43747840981fbaa669b97"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\terrain.ter",
+      "size_bytes": 196625,
+      "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\terrain.terrain.json",
+      "size_bytes": 513,
+      "sha256": "8a966de64c33d8f7ffdcca3e61fd945075e165659ef58cae30698c815f96a7f2"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\art\\biometool.json",
+      "size_bytes": 184,
+      "sha256": "377b42b8260d55b656e7aac0f78c5c646281cda4f9800055248c53248f29e0cd"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\campaths\\perftest.campath.json",
+      "size_bytes": 101670,
+      "sha256": "216a110852617d7fed3682611d0a4e477b1072149ece8ac5293d165c61dab106"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_busha_00_6cc079ec_62fb8d63.forest4.json",
+      "size_bytes": 847578,
+      "sha256": "b419f8dfabfcd889c391f618262fd5e4b281930d27b92c41a202b478da57591f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_bushb_00_6cc0058d_62fb1904.forest4.json",
+      "size_bytes": 661504,
+      "sha256": "8d835d3fd48c05250e5d3ec57ecd7739da712aa745ca35a944ae1a7f9a8f4bea"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_bushc_00_6cbf912e_62faa4a5.forest4.json",
+      "size_bytes": 309686,
+      "sha256": "08b433a0cff20cce199ff8e9665544318cb4c3dd09506d3220e88fb7715d480f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_bushd_00_6cbf1ccf_62fa3046.forest4.json",
+      "size_bytes": 304492,
+      "sha256": "3dd2cfa9d5e9cce35d0a5cd8d7c0e981e39865061fae43b09c5f71979ad7faec"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_grassa_00_3a03795c_0e854e5d.forest4.json",
+      "size_bytes": 1033137,
+      "sha256": "45137d57da46c41cda3e2288ca314483aeaf0ef0bd967c631fed73ce15e6d7a5"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_grassb_00_3a0304fd_0e854e5e.forest4.json",
+      "size_bytes": 629051,
+      "sha256": "012dfa76c2873cda0a5aa30496c96ab67c039cf46dcf2b343ac698845fa84bd4"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_grassc_00_3a02909e_0e854e5d.forest4.json",
+      "size_bytes": 623592,
+      "sha256": "ac0f8cec12fd005253020d7939947b5124b9b03908187c72140bd7ec5a6fafb6"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_grassd_00_3a021c3f_0e854e5d.forest4.json",
+      "size_bytes": 624169,
+      "sha256": "353511e130d9844e75716176274fdd90ab709696975683329446e99c91a8c5be"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_grasse_00_3a01a7e0_0e854e5d.forest4.json",
+      "size_bytes": 626748,
+      "sha256": "2a0c3418761864c29789afbd783ad9ab7fd04c78c0fe53e262127a80786c834a"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treea01_00_7e868c1f_50e8ea82.forest4.json",
+      "size_bytes": 94759,
+      "sha256": "eaad3eefdcf1778f68943bb982e6dc47b10bb97a4e031e518af243f96f6887aa"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treea02_00_7e87007e_50e8ea82.forest4.json",
+      "size_bytes": 91042,
+      "sha256": "dcadf3c112a81e825320ceb65b2eb58ca44f817562b04587fe72dbe8ffe589a1"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treea03_00_7e8774dd_50e8ea82.forest4.json",
+      "size_bytes": 103421,
+      "sha256": "a036db20ba2c9b7d3d3b7fea12ffae3d3db6da8098301e7337ccb0bcb7f087e8"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treeb01_00_7fc49b42_50e95ee1.forest4.json",
+      "size_bytes": 113728,
+      "sha256": "8e2e8004a6a9edb49e84e2e577c2906c961060d5023b3d8d2c0789e3b73daa9a"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treec01_00_7e0fc2a3_50e9d340.forest4.json",
+      "size_bytes": 106198,
+      "sha256": "128a25be7bf6bc9c445cdae4ba792a521ec54eb6509fa1ff2ff3cffe783e92ed"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treec02_00_7e0f4e44_50e9d340.forest4.json",
+      "size_bytes": 77112,
+      "sha256": "5aa2221a48b13e96e171575fa37d99287826f5a450f2399b8f27aa85ba60b58d"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\items.level.json",
+      "size_bytes": 111,
+      "sha256": "76e257c500e85184a92d57b337b04dcecaa626416d75dcdb41408c0405bc2c39"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\items.level.json",
+      "size_bytes": 1004,
+      "sha256": "c715960fa38899365d7ecabf4fcde37a0e9a073ea5e80322845d65443e96471b"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\airoads\\items.level.json",
+      "size_bytes": 16026,
+      "sha256": "66cd3d9727e2a73cd5210508dbdb593a9aa182138d2d683487a4fa693ab56726"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\bigmap\\items.level.json",
+      "size_bytes": 327,
+      "sha256": "0b5edce306e921a459ee7b8ffe51aea5149cc1186879cd905351c302c5ddd17f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\exported\\items.level.json",
+      "size_bytes": 591523,
+      "sha256": "df3ef2c1845af095f6cd0f18e6c66b40e55489c354b2af99a313298e1426727b"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\level_objects\\items.level.json",
+      "size_bytes": 4020,
+      "sha256": "461122b7d0a40d32c50ad51db06f943b5c3884483110994cc76ce55ddcb96d03"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\lights\\items.level.json",
+      "size_bytes": 2084,
+      "sha256": "538fe503d75484ed8e9bdc241e98804472109b6921fee35815eba82d947eb274"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\playerdroppoints\\items.level.json",
+      "size_bytes": 894,
+      "sha256": "185bc1619068a2ea091ae1e12cd691e1f65341413d066d2b701a19abeda3ea13"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\rainroad\\items.level.json",
+      "size_bytes": 34953,
+      "sha256": "f188ada87bba32f8296157b628c048c2e409b4e5968ff3b5002b1a3325688a31"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\sound\\items.level.json",
+      "size_bytes": 927,
+      "sha256": "24bd0c8126ab87f45bb67c7248b9d9dc6a0c1f69b74bd6a27d6eb77c0d430326"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\level_objects\\cloud\\items.level.json",
+      "size_bytes": 1485,
+      "sha256": "90b3082080ae55fedfec429f4b6f85be4d26cf285742dc1ac76742d9f1811f15"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\level_objects\\thunder\\items.level.json",
+      "size_bytes": 780,
+      "sha256": "01e7eec926b300202af45292b3cdc9e613ea2e1706fc4e7efe017a14fed72c18"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\art\\forest\\managedItemData.json",
+      "size_bytes": 8497,
+      "sha256": "0e8943d46725f860a257bdc23ff05f103d8aee80d3f73fda826ca9549edfaa1e"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\art\\terrain\\main.materials.json",
+      "size_bytes": 548,
+      "sha256": "8077caf7b605e88ce322a6b7fd8bf0f6088bcf341af2136c0417d3dfb0a2d01e"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\generated_inactive\\levels\\not_so_japan_toge\\art\\canonical\\material\\d830e1f133980f0e2869c16639b89b73017e04b235e667e0ccc7901fa8496b54.materials.json",
+      "size_bytes": 955,
+      "sha256": "095091bf4ba69150daec8db50a51af10e8fd81f82380b1d4fd50f9331892133a"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25_combined\\release02\\source_metadata\\akagi\\generated_inactive\\levels\\not_so_japan_toge\\art\\canonical\\material\\fa61eb547330a544dc9f2f219f7bc1b8431c6133cc17ee1220fbe3e2e5890348.materials.json",
+      "size_bytes": 955,
+      "sha256": "b2cb506e98cae7c713e07a9cefda09dc6e64f6d4b9a9c2d9dca0636cc57dc21d"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\manifests\\akagi_assets.json",
+      "size_bytes": 14204381,
+      "sha256": "0fd727cde6c46a18c3fa5aedafe853ba4083c7290f45808d31e137f977a5231d"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\manifests\\akagi_scene.json",
+      "size_bytes": 3877648,
+      "sha256": "c5a0ca9c01a3299822e6c292e743d48c78e9139ef724d8d2df027b47121f0292"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\manifests\\akagi_source_disposition.json",
+      "size_bytes": 493716,
+      "sha256": "2c28365f65d96990df6fe08c3c1371eb708776078aed2872ff228481850d3820"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\manifests\\akina_regression.json",
+      "size_bytes": 1004,
+      "sha256": "d522207dfc9e8c3a2928fce88f50002a4b84d83383c97a78edace0f82b22143b"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\manifests\\akina_source_disposition.json",
+      "size_bytes": 558831,
+      "sha256": "f8fcf4534d9438766a19d6ad847c2ccc8ee3324f742bc3e0cb8979ae024d0635"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\manifests\\base_game.json",
+      "size_bytes": 25065,
+      "sha256": "cc87cd68f44bfbdede3762bdb42efc292ea82896076a8f7dd8bcc62d068ffed4"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\manifests\\controller.json",
+      "size_bytes": 24567,
+      "sha256": "6272c4207c8972ea77daab8b10cb787c3ad734627d0058efc03033d0860bdd70"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\manifests\\dependency_closure.json",
+      "size_bytes": 489790,
+      "sha256": "f158814d959afc4f1576783efd6c4e448c0e18fb6b52cfd7d90e46c8815bc0a1"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\manifests\\forest_terrain.json",
+      "size_bytes": 15606368,
+      "sha256": "c3611e87137c666a28a314cfd83d303ce84fe222453c975f988780472556d98d"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\manifests\\material_identities.json",
+      "size_bytes": 201833,
+      "sha256": "37e06e5cdc39b8f6f7ec858b8f3c59370ff1e98c930a0a595d9705670d3afdb7"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\manifests\\material_registration_disposition.json",
+      "size_bytes": 35901,
+      "sha256": "683dad9b1df0623f9c5809304b7ae16b65a7b60273f0f09fa81e191217193c8e"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\manifests\\native_default_witness.json",
+      "size_bytes": 577,
+      "sha256": "9493da327ea84039be065364fea2eea9986fd31ab1130e1b52cd3545ca383fbe"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\manifests\\optional_contracts.json",
+      "size_bytes": 6337,
+      "sha256": "d72ad8820c665b400c88f88d20ea809acae2e5c37ac9b5af6f427f8f761d8814"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\manifests\\retained_akina_minimap.json",
+      "size_bytes": 206,
+      "sha256": "fc866fc8b2f68946d7b656a7d8a0a5cc111711c052744548b73b046b8c2fabb9"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\manifests\\selector.json",
+      "size_bytes": 3527,
+      "sha256": "23949915cc3425ffd1644f986070241571131f92ed948af75790b5b167917a01"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\manifests\\terrain_policy_verification.json",
+      "size_bytes": 274,
+      "sha256": "d3a7653aaa1bf9257e51c09b9426f7a1170bcda02dc5ac0c88b5401f22f33650"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\manifests\\typed_resources.json",
+      "size_bytes": 18151,
+      "sha256": "2703f1d87fab0c977dfb984295f773268417fced91ae030eb440183e1dcd052f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\vehicles\\common\\licenseplates\\gameproject_akagi\\licensePlate-default.json",
+      "size_bytes": 1607,
+      "sha256": "4b84d9a15cd4d83f5de8a9ebb819153fd12897e3655a34cc1b6ddca9e171b16f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\vehicles\\common\\licenseplates\\gameproject_akagi\\licenseplate-jp.html",
+      "size_bytes": 8444,
+      "sha256": "8d20e83d7faa4cc65c97dfa25bd2632ec03906cf146d6925508ebf2399c04427"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\vehicles\\common\\licenseplates\\gameproject_akagi\\platefont_JP.json",
+      "size_bytes": 4971,
+      "sha256": "4ba1931563bfe8c8f9952344ee198881baf4157972297bc895aaf83440939153"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\city.sites.json",
+      "size_bytes": 33758,
+      "sha256": "e5f09bae01b77c580c1713e61179ac5c2cc7dca8ca03bbb2fe089e4e4f2a47a1"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\info.json",
+      "size_bytes": 907,
+      "sha256": "f951cbd7f26431b9a589e6cdd41b2da5b24d44f631439df01383e10c00f78545"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main.decals.json",
+      "size_bytes": 261,
+      "sha256": "43846036fa886b55354d60d5483519beb41656f18655fab7db19a890e0e26433"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main.wetmat_data.json",
+      "size_bytes": 853,
+      "sha256": "caf788526a6072fbf6e1c668fef3fdb5655c80f18fd13c6093eb3e88e8baccfe"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\mainlevel.lua",
+      "size_bytes": 36842,
+      "sha256": "7b1590404b984b457c0cf7a392f88f130fabcfff63d43747840981fbaa669b97"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\terrain.ter",
+      "size_bytes": 196625,
+      "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\terrain.terrain.json",
+      "size_bytes": 513,
+      "sha256": "8a966de64c33d8f7ffdcca3e61fd945075e165659ef58cae30698c815f96a7f2"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\art\\biometool.json",
+      "size_bytes": 184,
+      "sha256": "377b42b8260d55b656e7aac0f78c5c646281cda4f9800055248c53248f29e0cd"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\campaths\\perftest.campath.json",
+      "size_bytes": 101670,
+      "sha256": "216a110852617d7fed3682611d0a4e477b1072149ece8ac5293d165c61dab106"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_busha_00_6cc079ec_62fb8d63.forest4.json",
+      "size_bytes": 847578,
+      "sha256": "b419f8dfabfcd889c391f618262fd5e4b281930d27b92c41a202b478da57591f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_bushb_00_6cc0058d_62fb1904.forest4.json",
+      "size_bytes": 661504,
+      "sha256": "8d835d3fd48c05250e5d3ec57ecd7739da712aa745ca35a944ae1a7f9a8f4bea"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_bushc_00_6cbf912e_62faa4a5.forest4.json",
+      "size_bytes": 309686,
+      "sha256": "08b433a0cff20cce199ff8e9665544318cb4c3dd09506d3220e88fb7715d480f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_bushd_00_6cbf1ccf_62fa3046.forest4.json",
+      "size_bytes": 304492,
+      "sha256": "3dd2cfa9d5e9cce35d0a5cd8d7c0e981e39865061fae43b09c5f71979ad7faec"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_grassa_00_3a03795c_0e854e5d.forest4.json",
+      "size_bytes": 1033137,
+      "sha256": "45137d57da46c41cda3e2288ca314483aeaf0ef0bd967c631fed73ce15e6d7a5"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_grassb_00_3a0304fd_0e854e5e.forest4.json",
+      "size_bytes": 629051,
+      "sha256": "012dfa76c2873cda0a5aa30496c96ab67c039cf46dcf2b343ac698845fa84bd4"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_grassc_00_3a02909e_0e854e5d.forest4.json",
+      "size_bytes": 623592,
+      "sha256": "ac0f8cec12fd005253020d7939947b5124b9b03908187c72140bd7ec5a6fafb6"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_grassd_00_3a021c3f_0e854e5d.forest4.json",
+      "size_bytes": 624169,
+      "sha256": "353511e130d9844e75716176274fdd90ab709696975683329446e99c91a8c5be"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_grasse_00_3a01a7e0_0e854e5d.forest4.json",
+      "size_bytes": 626748,
+      "sha256": "2a0c3418761864c29789afbd783ad9ab7fd04c78c0fe53e262127a80786c834a"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treea01_00_7e868c1f_50e8ea82.forest4.json",
+      "size_bytes": 94759,
+      "sha256": "eaad3eefdcf1778f68943bb982e6dc47b10bb97a4e031e518af243f96f6887aa"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treea02_00_7e87007e_50e8ea82.forest4.json",
+      "size_bytes": 91042,
+      "sha256": "dcadf3c112a81e825320ceb65b2eb58ca44f817562b04587fe72dbe8ffe589a1"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treea03_00_7e8774dd_50e8ea82.forest4.json",
+      "size_bytes": 103421,
+      "sha256": "a036db20ba2c9b7d3d3b7fea12ffae3d3db6da8098301e7337ccb0bcb7f087e8"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treeb01_00_7fc49b42_50e95ee1.forest4.json",
+      "size_bytes": 113728,
+      "sha256": "8e2e8004a6a9edb49e84e2e577c2906c961060d5023b3d8d2c0789e3b73daa9a"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treec01_00_7e0fc2a3_50e9d340.forest4.json",
+      "size_bytes": 106198,
+      "sha256": "128a25be7bf6bc9c445cdae4ba792a521ec54eb6509fa1ff2ff3cffe783e92ed"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\forest\\sm_akagi_dry_treec02_00_7e0f4e44_50e9d340.forest4.json",
+      "size_bytes": 77112,
+      "sha256": "5aa2221a48b13e96e171575fa37d99287826f5a450f2399b8f27aa85ba60b58d"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\items.level.json",
+      "size_bytes": 111,
+      "sha256": "76e257c500e85184a92d57b337b04dcecaa626416d75dcdb41408c0405bc2c39"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\items.level.json",
+      "size_bytes": 1004,
+      "sha256": "c715960fa38899365d7ecabf4fcde37a0e9a073ea5e80322845d65443e96471b"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\airoads\\items.level.json",
+      "size_bytes": 16026,
+      "sha256": "66cd3d9727e2a73cd5210508dbdb593a9aa182138d2d683487a4fa693ab56726"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\bigmap\\items.level.json",
+      "size_bytes": 327,
+      "sha256": "0b5edce306e921a459ee7b8ffe51aea5149cc1186879cd905351c302c5ddd17f"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\exported\\items.level.json",
+      "size_bytes": 591523,
+      "sha256": "df3ef2c1845af095f6cd0f18e6c66b40e55489c354b2af99a313298e1426727b"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\level_objects\\items.level.json",
+      "size_bytes": 4020,
+      "sha256": "461122b7d0a40d32c50ad51db06f943b5c3884483110994cc76ce55ddcb96d03"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\lights\\items.level.json",
+      "size_bytes": 2084,
+      "sha256": "538fe503d75484ed8e9bdc241e98804472109b6921fee35815eba82d947eb274"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\playerdroppoints\\items.level.json",
+      "size_bytes": 894,
+      "sha256": "185bc1619068a2ea091ae1e12cd691e1f65341413d066d2b701a19abeda3ea13"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\rainroad\\items.level.json",
+      "size_bytes": 34953,
+      "sha256": "f188ada87bba32f8296157b628c048c2e409b4e5968ff3b5002b1a3325688a31"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\sound\\items.level.json",
+      "size_bytes": 927,
+      "sha256": "24bd0c8126ab87f45bb67c7248b9d9dc6a0c1f69b74bd6a27d6eb77c0d430326"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\level_objects\\cloud\\items.level.json",
+      "size_bytes": 1485,
+      "sha256": "90b3082080ae55fedfec429f4b6f85be4d26cf285742dc1ac76742d9f1811f15"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\main\\missiongroup\\level_objects\\thunder\\items.level.json",
+      "size_bytes": 780,
+      "sha256": "01e7eec926b300202af45292b3cdc9e613ea2e1706fc4e7efe017a14fed72c18"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\art\\forest\\managedItemData.json",
+      "size_bytes": 8497,
+      "sha256": "0e8943d46725f860a257bdc23ff05f103d8aee80d3f73fda826ca9549edfaa1e"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\levels\\gameproject_akagi\\art\\terrain\\main.materials.json",
+      "size_bytes": 548,
+      "sha256": "8077caf7b605e88ce322a6b7fd8bf0f6088bcf341af2136c0417d3dfb0a2d01e"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\generated_inactive\\levels\\not_so_japan_toge\\art\\canonical\\material\\d830e1f133980f0e2869c16639b89b73017e04b235e667e0ccc7901fa8496b54.materials.json",
+      "size_bytes": 955,
+      "sha256": "095091bf4ba69150daec8db50a51af10e8fd81f82380b1d4fd50f9331892133a"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p25r_combined\\release02\\source_metadata\\akagi\\generated_inactive\\levels\\not_so_japan_toge\\art\\canonical\\material\\fa61eb547330a544dc9f2f219f7bc1b8431c6133cc17ee1220fbe3e2e5890348.materials.json",
+      "size_bytes": 955,
+      "sha256": "b2cb506e98cae7c713e07a9cefda09dc6e64f6d4b9a9c2d9dca0636cc57dc21d"
+    }
+  ],
+  "execution_record_sha256": "7644e0ad0b72762251f7482cc5df5b4739c835588cb42d75e42b99c2d41cc42e",
+  "execution_CFreeBytesBefore": 1144479744,
+  "execution_CFreeBytesAfter": 5201162240,
+  "limits": [
+    "Disk free capacity is dynamic; numbers describe execution sampling times.",
+    "Rehydrate disposed duplicate materializations before replaying archived full-tree repeat QA. Exact mappings/mtime and kept bytes remain.",
+    "The parent separately runs complete current runtime source/engine/retention/toolchain/preparation closure.",
+    "Initial generic17manifest assumption for oldintermediate builds was corrected to their14manifests, consistent with exact pre/post counts; no cleanup loss was observed.",
+    "No source mutation, staging, game launch, runtime-plan edit or additional cleanup performed by reviewer."
+  ]
+}

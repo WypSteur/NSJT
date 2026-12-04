@@ -1,0 +1,52 @@
+{
+  "line_count": 605,
+  "severity_counts": {
+    "D": 491,
+    "I": 109,
+    "W": 2,
+    "unparsed": 3
+  },
+  "issue_counts": {
+    "D|engine::ShaderGen::initShaderGen| Failed to remove file /temp/shaders/procedural/autogenConditioners.h": 1,
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments.": 1,
+    "W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent": 1
+  },
+  "context_events": [
+    "  0.00083|D|logging| -- Log started - v 0.40.4.0 - x64 - build 296339 - 2026-11-06 13:13:54 +0100 -----",
+    "  0.00084|D|logging| -- buildbot 296339 on GitLab",
+    "  0.00084|D|logging| -- Log Format: Time since startup | Message level: D(ebug), I(nfo), W(arning), E(rror), A(lways) | Message",
+    "  0.00194|D|bng::Version::saveStoredVersion| Saving version '0.40.4.0' to ini file 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini'",
+    "  0.09108|I|engine| Virtual Filesystem: user path: C:\\Users\\WypSteur\\BeamNG_P21\\probe01\\current\\ (Command line argument (-userpath))",
+    "  0.56997|D|platform| Microsoft Windows 11 23H2 Pro (v10.0) (build 22631), 64-bit",
+    "  0.57828|D|fmod| FMOD API version: 2.03.14",
+    "  0.61337|I|HTTP| curl version: 8.22.0-DEV, SSL: LibreSSL/4.3.1 (Schannel)",
+    "  0.85242|D|GELua.core_versionUpdate.| Current version: '\"0.40.4.0.296339\"' ('\"0.40\"'), last version: '' (''), newInstall: 'true'",
+    "  0.85243|D|GELua.core_versionUpdate.| Folder cleanup skipped",
+    "  0.87554|D|GELua.core_modmanager.getModsDisabledAfterUpdate| Checking if mods should be disabled after update. updatedFromVersion: ''",
+    "  0.87555|D|GELua.core_modmanager.getModsDisabledAfterUpdate| No need to disable mods: no version update detected",
+    "  1.94440|I|d3d12| runtime D3D12SDKVersion 619 (requested 619) from D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\D3D12\\D3D12Core.dll",
+    "  2.00171|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'autoMipMapLevel' to 1.",
+    "  2.00199|I|d3d12| Driver version: 32.0.15.9636",
+    "  2.98830|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false",
+    "  3.00645|I|imgui| Copied imgui.ini to user folder",
+    "  3.82685|D|input| Successfully set device 'mouse0' cooperative level scope=background, access=non-exclusive",
+    "  3.82852|D|input| Successfully acquired device 'mouse0' with requested cooperative level scope=background, access=non-exclusive",
+    "  3.82859|D|input| Successfully set device 'keyboard0' cooperative level scope=background, access=non-exclusive",
+    "  3.82876|D|input| Successfully acquired device 'keyboard0' with requested cooperative level scope=background, access=non-exclusive",
+    "  3.82887|D|input| Successfully set device 'joystick0' cooperative level scope=background, access=exclusive",
+    "  3.82899|D|input| Successfully acquired device 'joystick0' with requested cooperative level scope=background, access=exclusive",
+    "  5.19897|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false",
+    "  5.59704|D|GELua.core_versionUpdate.| Saving lastVersion to disk: \"0.40.4.0.296339\"",
+    " 56.39020|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=west_coast_usa, spawnPointName=spawns_industrial",
+    " 56.67455|I|GELua.ui_vehicleSelector_general.| Display data updated to version 11",
+    " 56.67727|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu.freeroamLevels (transition_4_79476153-e3c6-41bf-98ee-f8ea4c6836ef)",
+    " 56.72338|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: menu.freeroamLevels after 0.05s",
+    " 56.84554|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: menu.freeroamLevels after 0.02s",
+    " 56.91315|I|GELua.ui_freeroamSelector_general.| Freeroam selector display data updated to version 13",
+    " 67.51546|I|PlayerActionLog|  -     5.628s (    1x) change setting lastVersion"
+  ],
+  "limitations": [
+    "Warnings and keyword matches are leads, not pass/fail decisions",
+    "No physical or visual acceptance derived from a clean log"
+  ]
+}

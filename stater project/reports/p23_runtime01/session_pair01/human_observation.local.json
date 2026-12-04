@@ -1,0 +1,25 @@
+{
+  "acceptance": {
+    "akagi": {
+      "braking": true,
+      "rolling": true,
+      "steering": true,
+      "support": true
+    },
+    "akina": {
+      "braking": true,
+      "rolling": true,
+      "steering": true,
+      "support": true
+    }
+  },
+  "answer": "All four checks worked on both patches with the specified stock car",
+  "limits": "Qualitative human observations only; no friction/braking-distance/tire-force or exhaustivecollision equivalence measurement",
+  "phase": "Pair",
+  "question_id": "call_0c2ad1a2533f45ba85f8df9cffc1936f",
+  "same_loaded_level_confirmed": true,
+  "schema": "nsjt-p23-human-contact-1",
+  "source": "Explicit user reply in this chat",
+  "stock_vehicle_confirmed_by_human": true,
+  "vehicle_body_observation": "Later screenshots appear to show rear/body deformation; cause/timing separately queried, not attributed to source roads"
+}

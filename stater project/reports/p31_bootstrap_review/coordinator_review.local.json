@@ -1,0 +1,51 @@
+{
+  "schema": "nsjt-p31-bootstrap-review-1",
+  "status": "Passed",
+  "checks": {
+    "native_exit0": true,
+    "wrapper_success": true,
+    "expected_userpath": true,
+    "expected_build": true,
+    "D3D12": true,
+    "Steam_inactive": true,
+    "command_listener_disabled": true,
+    "no_level_load": true,
+    "log_copy_matches_current": true,
+    "exact_launch": true,
+    "source_and_retention_collection_verified": true,
+    "protected_reference_and_current_match": true,
+    "mods_empty": true,
+    "no_loose_overrides": true,
+    "bootstrap_consumed_crossing_unused": true
+  },
+  "source_log_sha256": "3af19e87b08ad710cabc8b31255dc5fb26cf5eb4a1eed4c8bab2d9932d09afee",
+  "protected_snapshot": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p31_runtime01\\session_bootstrap01\\protected_after.local.json",
+  "protected_files": 98,
+  "identical_byte_timestamp_changes": [
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini"
+  ],
+  "source_archives_verified": 13,
+  "retained_files_verified": 22550,
+  "native_errors": [],
+  "native_warnings": [
+    "  3.35168|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_manager: 166.59 ms",
+    "  3.36069|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_camera: 200.76 ms",
+    "  3.78392|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_traffic: 51.29 ms",
+    "  3.78394|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal career_career: 73.33 ms",
+    "  3.90337|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_markerInteraction: 63.19 ms",
+    "  3.90339|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_missions_missionScreen: 69.82 ms",
+    "  4.02518|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_vehicleSelector_general: 72.26 ms",
+    "  4.09845|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_tiles: 59.89 ms",
+    "  4.09847|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_general: 66.98 ms",
+    "  4.14205|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gridSelector: 196.37 ms",
+    "  4.39022|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_router: 189.96 ms",
+    "  4.41946|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_uiStateManager: 225.78 ms",
+    "  6.22196|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent",
+    " 24.79770|W|GELua.ui_apps.| getUIAppsData() took too long: 439 ms. This probably needs optimization.",
+    "103.16684|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments."
+  ],
+  "runtime_profile": "C:\\Users\\WypSteur\\BeamNG_P31\\connector01\\current",
+  "source_maps_or_connector_loaded": false,
+  "connector_native_status": "Unknown; not yet tested",
+  "staged_or_launched_by_review": false
+}

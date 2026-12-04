@@ -1,0 +1,400 @@
+{
+  "schema": "nsjt-p25-spatial-1",
+  "status": "Conditional static engineering envelopes, not native bounds",
+  "placement": {
+    "akina": [
+      0,
+      0,
+      0
+    ],
+    "akagi": [
+      4760.9279,
+      0,
+      0
+    ],
+    "yaw": 0,
+    "scale": 1,
+    "artistic_layout": false
+  },
+  "stages": {
+    "akina": {
+      "retained_static_categories": {
+        "all_instantiated_static_geometry_including_effects": {
+          "max_xyz": [
+            2048114.6999916714,
+            2048852.9982300715,
+            2049059.61255
+          ],
+          "min_xyz": [
+            -2047885.3000038227,
+            -2047147.0017693206,
+            -2046940.38745
+          ]
+        },
+        "core_gameproject_static_geometry": {
+          "max_xyz": [
+            2048114.6999916714,
+            2048852.9982300715,
+            2049059.61255
+          ],
+          "min_xyz": [
+            -2047885.3000038227,
+            -2047147.0017693206,
+            -2046940.38745
+          ]
+        },
+        "dedicated_colmesh": {
+          "max_xyz": [
+            2010.8339839999999,
+            2326.56079,
+            1131.269904
+          ],
+          "min_xyz": [
+            104.31698399999993,
+            283.91039,
+            663.8893039999999
+          ]
+        },
+        "extra_asphalt_semantic_surface": {
+          "max_xyz": [
+            2073.79,
+            2296.11,
+            1131.307
+          ],
+          "min_xyz": [
+            130.122,
+            244.3506,
+            664.9998
+          ]
+        },
+        "gameproject_statics_excluding_skybox_and_distantview": {
+          "max_xyz": [
+            2967.805,
+            2658.245,
+            1323.104
+          ],
+          "min_xyz": [
+            -708.1086,
+            -1376.786,
+            595.1389
+          ]
+        },
+        "nominal_road_filename_family": {
+          "max_xyz": [
+            2074.66,
+            2325.154,
+            1130.03
+          ],
+          "min_xyz": [
+            34.90603,
+            28.7843,
+            665.0385
+          ]
+        },
+        "primary_semantic_road_surface": {
+          "max_xyz": [
+            2074.66,
+            2325.154,
+            1130.03
+          ],
+          "min_xyz": [
+            34.90603,
+            28.7843,
+            665.0385
+          ]
+        }
+      },
+      "forest_conservative_geometry_envelope": {
+        "min_xyz": [
+          20.721823479499953,
+          81.60452771690849,
+          632.1592558002351
+        ],
+        "max_xyz": [
+          1980.3823531270002,
+          2367.7539625050977,
+          1164.9125548882264
+        ]
+      },
+      "forest_placements": 44024,
+      "terrain_conservative_256_cell_extent": {
+        "min_xyz": [
+          -752.116699,
+          3202.08301,
+          0.0
+        ],
+        "max_xyz": [
+          2831.883301,
+          6786.08301,
+          0.0
+        ]
+      },
+      "terrain_actual_sample_grid_cells": 255,
+      "local_sound_scopes": [
+        {
+          "source": "levels/gameproject_akina_day_dry/main/missiongroup/sounds/items.level.json:1",
+          "class": "SFXSpace",
+          "conservative_sphere": {
+            "min_xyz": [
+              -12836.453588757824,
+              -12530.935038757825,
+              -13081.851178757825
+            ],
+            "max_xyz": [
+              15518.440168757825,
+              15823.958718757824,
+              15273.042578757824
+            ]
+          },
+          "scope": "Declared maxDistance sphere or scale-vector norm; native SFXSpace rolloff/box semantics remain Unknown"
+        },
+        {
+          "source": "levels/gameproject_akina_day_dry/main/missiongroup/sounds/items.level.json:2",
+          "class": "SFXSpace",
+          "conservative_sphere": {
+            "min_xyz": [
+              -12836.453588757824,
+              -12530.935038757825,
+              -13081.851178757825
+            ],
+            "max_xyz": [
+              15518.440168757825,
+              15823.958718757824,
+              15273.042578757824
+            ]
+          },
+          "scope": "Declared maxDistance sphere or scale-vector norm; native SFXSpace rolloff/box semantics remain Unknown"
+        },
+        {
+          "source": "levels/gameproject_akina_day_dry/main/missiongroup/sounds/items.level.json:3",
+          "class": "SFXSpace",
+          "conservative_sphere": {
+            "min_xyz": [
+              -12836.453588757824,
+              -12530.935038757825,
+              -13081.851178757825
+            ],
+            "max_xyz": [
+              15518.440168757825,
+              15823.958718757824,
+              15273.042578757824
+            ]
+          },
+          "scope": "Declared maxDistance sphere or scale-vector norm; native SFXSpace rolloff/box semantics remain Unknown"
+        },
+        {
+          "source": "levels/gameproject_akina_day_dry/main/missiongroup/sounds/items.level.json:4",
+          "class": "SFXEmitter",
+          "conservative_sphere": {
+            "min_xyz": [
+              -3864.0022,
+              -2781.80347,
+              -4219.487854
+            ],
+            "max_xyz": [
+              6135.9978,
+              7218.19653,
+              5780.512146
+            ]
+          },
+          "scope": "Declared maxDistance sphere or scale-vector norm; native SFXSpace rolloff/box semantics remain Unknown"
+        }
+      ]
+    },
+    "akagi": {
+      "retained_static_categories": {
+        "all_instantiated_static_geometry_including_effects": {
+          "max_xyz": [
+            26752.749938474637,
+            17908.07540239392,
+            1537.393754876644
+          ],
+          "min_xyz": [
+            -14339.804357081557,
+            -16335.721010569558,
+            -1333.172796175919
+          ]
+        },
+        "core_gameproject_static_geometry": {
+          "max_xyz": [
+            12396.486296550305,
+            8200.842892298231,
+            1537.393754876644
+          ],
+          "min_xyz": [
+            -1662.6751403263024,
+            -5858.302583184501,
+            -553.055924876644
+          ]
+        },
+        "dedicated_colmesh": {
+          "max_xyz": [
+            6819.382809999999,
+            1786.654995,
+            457.66549899999995
+          ],
+          "min_xyz": [
+            5092.76391,
+            -157.71260499999994,
+            27.843898999999993
+          ]
+        },
+        "extra_asphalt_semantic_surface": {
+          "max_xyz": [
+            6810.357899999999,
+            1806.69,
+            458.1271
+          ],
+          "min_xyz": [
+            5189.4909,
+            -147.4994,
+            43.33304
+          ]
+        },
+        "gameproject_statics_excluding_skybox_and_distantview": {
+          "max_xyz": [
+            7547.037899999999,
+            3192.739,
+            651.9347
+          ],
+          "min_xyz": [
+            3967.805,
+            -1186.108,
+            -100.0
+          ]
+        },
+        "nominal_road_filename_family": {
+          "max_xyz": [
+            6827.1779,
+            1972.03,
+            470.046
+          ],
+          "min_xyz": [
+            4758.273023,
+            -157.085,
+            0.0
+          ]
+        },
+        "primary_semantic_road_surface": {
+          "max_xyz": [
+            6827.571899999999,
+            1972.03,
+            470.046
+          ],
+          "min_xyz": [
+            4758.273023,
+            -157.085,
+            0.0
+          ]
+        }
+      },
+      "forest_conservative_geometry_envelope": {
+        "min_xyz": [
+          4999.051985531716,
+          -193.30692786550145,
+          -14.486645923339811
+        ],
+        "max_xyz": [
+          7138.074527827222,
+          1935.506613680418,
+          499.7218247960709
+        ]
+      },
+      "forest_placements": 25313,
+      "terrain_conservative_256_cell_extent": {
+        "min_xyz": [
+          4008.8112009999995,
+          3202.08301,
+          -155.0
+        ],
+        "max_xyz": [
+          7592.8112009999995,
+          6786.08301,
+          -155.0
+        ]
+      },
+      "terrain_actual_sample_grid_cells": 255,
+      "local_sound_scopes": [
+        {
+          "source": "levels/gameproject_akagi/main/missiongroup/sound/items.level.json:1",
+          "class": "SFXSpace",
+          "conservative_sphere": {
+            "min_xyz": [
+              251.56684159214,
+              -5431.92343840786,
+              -6286.14435440786
+            ],
+            "max_xyz": [
+              13213.04823840786,
+              7529.55795840786,
+              6675.337042407859
+            ]
+          },
+          "scope": "Declared maxDistance sphere or scale-vector norm; native SFXSpace rolloff/box semantics remain Unknown"
+        },
+        {
+          "source": "levels/gameproject_akagi/main/missiongroup/sound/items.level.json:2",
+          "class": "SFXSpace",
+          "conservative_sphere": {
+            "min_xyz": [
+              251.56684159214,
+              -5431.92343840786,
+              -6286.14435440786
+            ],
+            "max_xyz": [
+              13213.04823840786,
+              7529.55795840786,
+              6675.337042407859
+            ]
+          },
+          "scope": "Declared maxDistance sphere or scale-vector norm; native SFXSpace rolloff/box semantics remain Unknown"
+        },
+        {
+          "source": "levels/gameproject_akagi/main/missiongroup/sound/items.level.json:3",
+          "class": "SFXSpace",
+          "conservative_sphere": {
+            "min_xyz": [
+              251.56684159214,
+              -5431.92343840786,
+              -6286.14435440786
+            ],
+            "max_xyz": [
+              13213.04823840786,
+              7529.55795840786,
+              6675.337042407859
+            ]
+          },
+          "scope": "Declared maxDistance sphere or scale-vector norm; native SFXSpace rolloff/box semantics remain Unknown"
+        },
+        {
+          "source": "levels/gameproject_akagi/main/missiongroup/sound/items.level.json:4",
+          "class": "SFXEmitter",
+          "conservative_sphere": {
+            "min_xyz": [
+              1711.31218,
+              -3244.7220500000003,
+              -4544.259033
+            ],
+            "max_xyz": [
+              11711.31218,
+              6755.27795,
+              5455.740967
+            ]
+          },
+          "scope": "Declared maxDistance sphere or scale-vector norm; native SFXSpace rolloff/box semantics remain Unknown"
+        }
+      ]
+    }
+  },
+  "core_scenery_x_gap_m": 1000.0,
+  "primary_road_x_gap_m": 2683.613023,
+  "background_envelopes_overlap": true,
+  "sound_scopes_overlap_possible": true,
+  "policy": "Keep original background geometry; do not move regions kilometres further merely to avoid sky bounds",
+  "limitations": [
+    "Retained TSStatic geometry assumes origin for omitted positions; native witness assertion required",
+    "Forest envelope includes mesh extent via orientation-independent conservative sphere, not native culling bounds",
+    "Terrain extent is conservative and almost-identity source rotation retained; not physical contact proof",
+    "Overlapping ambience/distant backgrounds require native visual/audio inspection; no geometry trimming authorized"
+  ]
+}

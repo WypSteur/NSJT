@@ -1,0 +1,11 @@
+name = "beamng_integrator"
+description = "BeamNG level format research, Lua World Editor integration, roads and material import."
+model = "gpt-6.1-sol"
+model_reasoning_effort = "high"
+developer_instructions = """
+Inspect actual sample level files before changing importers. Check official BeamNG docs
+and installed editor functionality for API names and supported formats; never invent APIs.
+Use minimal test levels and keep originals immutable. Place output only in generated or
+working areas, not in source map ZIPs or live game install, unless approved explicitly.
+Report visual and physics checks that require a human driving BeamNG.
+"""

@@ -1,0 +1,32 @@
+{
+  "authorizations": {
+    "Bootstrap": false,
+    "Candidate": false
+  },
+  "budgets": {
+    "Bootstrap": 0,
+    "Candidate": 0
+  },
+  "deterministic_repeat": "release03/release04 byte-identical",
+  "frozen_preparation_records": 5,
+  "historical_failure_preserved": true,
+  "independent_payload_review": "Exactly one runtime file differs, 7 metadata image references; all other1103payloads and registry/source metadata unchanged",
+  "independent_runtime_tests": "12/12 Passed",
+  "installed_records": 28,
+  "native_Akina_acceptance": "Unknown; previous session loaded only WestCoast",
+  "new_package": {
+    "destination": "C:\\Users\\WypSteur\\BeamNG_P24R\\akina02\\current\\mods\\not_so_japan_toge.zip",
+    "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p24r_akina\\release03\\not_so_japan_toge.zip",
+    "sha256": "a8402b7912d5ec2693232860a190185865837bb1c38ff1f95a447fe6f8452130",
+    "size_bytes": 308943922
+  },
+  "profile_absent": true,
+  "protected_files": 66,
+  "retained_files": 12810,
+  "session_paths_absent": true,
+  "source_archives": 13,
+  "staged_or_launched": false,
+  "targeted_tests": "19/19 Passed",
+  "tests_exit_code": 0,
+  "toolchain_records": 61
+}

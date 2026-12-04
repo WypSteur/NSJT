@@ -1,0 +1,39 @@
+{
+  "line_count": 248,
+  "severity_counts": {
+    "D": 198,
+    "E": 9,
+    "I": 8,
+    "unparsed": 33
+  },
+  "issue_counts": {
+    "  (*temporary) = <failed to get printable value>: 'expect userdata, got table'  {1:table: 0x020cf16cca40, 2:table: 0x020cf16cca88, 3:<failed to get printable value>: 'expect userdata, got table', 4:function: 0x020cf167a378, registerEvent:function: 0x020cf16ccf80, isSubClassOf:function: 0x020cf165f868, isNameChangeAllowed:function: 0x020cf18e24d8, getFieldsForEditor:function: 0x020cf16772a0, getDynamicFields:function: 0x020cf167a698, removeAll:function: 0x020cf16cd0f8, setCanSave:function: 0x020cf167d178, getID:function: 0x020cf16791b8, getStaticDataFieldbyName:function: 0x020cf167a378, serializeToDirectories:function: 0x020cf167c178, __newindex:function: 0x020cf1650e08, setEditorOnly:function: 0x020cf18e22b8, __index:function: 0x020cf1650dd8, decRefCount:function: 0x020cf167bb38 (more...)}": 2,
+    "E|Crashreport| *** A crash has happened in C++ code on main thread \"\". To fix it, please provide a programmer with the crash report (ZIP file when available, or DMP file otherwise).": 1,
+    "E|Crashreport| *** For context, this is the current GELUA callstack (which may or may NOT have called the buggy C++ code):": 1,
+    "E|Crashreport| *** If the previous log lines are timestamped milliseconds away from this line, they might be related to the crash. Otherwise, the logs are likely unrelated.": 1,
+    "E|GELua.main_static_crashrpt| ": 1,
+    "E|GameEngineLua| *** FATAL LUA ERROR: [string \"lua/ge/client/parseArgs.lua\"]:58: attempt to call global 'setFullScreen' (a nil value)": 1,
+    "E|GameEngineLua| *** in chunk: line": 1,
+    "E|GameEngineLua| *** while executing this line: onGameEngineStartup()": 1,
+    "E|PlayerActionLog| Last 0 player actions (oldest first, consecutive repeats merged):": 1,
+    "E|engine::GFXD3D11Shader::_init| Invalid ShaderModel": 1
+  },
+  "context_events": [
+    "  0.00050|D|logging| -- Log started - v 0.40.4.0 - x64 - build 296339 - 2026-11-05 22:52:37 +0100 -----",
+    "  0.00051|D|logging| -- buildbot 296339 on GitLab",
+    "  0.00051|D|logging| -- Log Format: Time since startup | Message level: D(ebug), I(nfo), W(arning), E(rror), A(lways) | Message",
+    "  0.00173|D|bng::Version::saveStoredVersion| Saving version '0.40.4.0' to ini file 'C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini'",
+    "  0.09571|I|engine| Virtual Filesystem: user path: C:\\Users\\WypSteur\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\LocalCache\\Local\\BeamNG_P2\\akina\\current\\ (Command line argument (-userpath))",
+    "  0.56535|D|platform| Microsoft Windows 11 23H2 Pro (v10.0) (build 22631), 64-bit",
+    "  0.57332|D|fmod| FMOD API version: 2.03.14",
+    "  0.59287|I|HTTP| curl version: 8.22.0-DEV, SSL: LibreSSL/4.3.1 (Schannel)",
+    "  0.83944|D|GELua.core_versionUpdate.| Current version: '\"0.40.4.0.296339\"' ('\"0.40\"'), last version: '' (''), newInstall: 'true'",
+    "  0.83945|D|GELua.core_versionUpdate.| Folder cleanup skipped",
+    "  0.86598|D|GELua.core_modmanager.getModsDisabledAfterUpdate| Checking if mods should be disabled after update. updatedFromVersion: ''",
+    "  0.86598|D|GELua.core_modmanager.getModsDisabledAfterUpdate| No need to disable mods: no version update detected"
+  ],
+  "limitations": [
+    "Warnings and keyword matches are leads, not pass/fail decisions",
+    "No physical or visual acceptance derived from a clean log"
+  ]
+}

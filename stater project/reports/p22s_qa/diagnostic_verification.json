@@ -1,0 +1,46 @@
+{
+  "status": "Verified static only; effective rendering Unknown",
+  "package_sha256": "37bd17484161fbe9bb2982a57ecd345ab5584ad1123747fdbf6c26334c66f53d",
+  "changed_files": [
+    "levels/japan_p22_canonical/art/canonical/material/03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab.materials.json",
+    "levels/japan_p22_canonical/art/canonical/material/9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9.materials.json",
+    "levels/japan_p22_canonical/info.json",
+    "levels/japan_p22_canonical/mainLevel.lua"
+  ],
+  "material_only_overrides": [
+    {
+      "pilot": "akina",
+      "name": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab",
+      "mapTo": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab",
+      "field": "Stages/0/baseColorFactor",
+      "value": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "all_other_fields_identical": true
+    },
+    {
+      "pilot": "akagi",
+      "name": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9",
+      "mapTo": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9",
+      "field": "Stages/0/baseColorFactor",
+      "value": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "all_other_fields_identical": true
+    }
+  ],
+  "protected_DAE_DDS_scene_bytes_unchanged": true,
+  "source_control_mesh_and_material_unchanged": true,
+  "production_registry_unchanged": true,
+  "no_instance_tint_or_skin_assignment": true,
+  "no_material_editor_or_render_mutation_in_instrumentation": true,
+  "material_factor_actual_native_query_planned": true,
+  "diagnostic_all_files_repeat_identical": 24,
+  "observation_only_reference_materials_scene_DAE_DDS_unchanged": true
+}

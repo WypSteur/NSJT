@@ -1,0 +1,187 @@
+{
+  "catalog_sha256": "7a7999e724f932a48e40e288243fb239f510192f3a7d8431bf001cd72ccebe82",
+  "ports": [
+    {
+      "boundary_polyline_m": [
+        [
+          34.90603,
+          33.06656,
+          1130.0
+        ],
+        [
+          36.7092,
+          30.92633,
+          1130.0
+        ],
+        [
+          38.51382,
+          28.7843,
+          1130.0
+        ]
+      ],
+      "boundary_vertex_count": 3,
+      "endpoint_cross_section_peak_height_m": 0.0,
+      "full_3d_width_m": 5.599455276337157,
+      "outward_grade_from_3d_tangent": 0.0,
+      "outward_tangent_length": 1.0,
+      "port_id": "nsjt.port.akina.start.v1",
+      "position_m": [
+        36.709925,
+        30.925430000000002,
+        1130.0
+      ],
+      "source_shape_sha256": "9cfbcfb0f6163cfa48055fa5abb18e4b8adbe03f4969ca5a97b9bc4d690edad0",
+      "surface_center_m": null,
+      "xy_width_m": 5.599455276337157
+    },
+    {
+      "boundary_polyline_m": [
+        [
+          2073.92,
+          2123.205,
+          668.0045
+        ],
+        [
+          2074.29,
+          2126.02,
+          668.0169
+        ],
+        [
+          2074.66,
+          2128.835,
+          668.0292
+        ]
+      ],
+      "boundary_vertex_count": 3,
+      "endpoint_cross_section_peak_height_m": 0.024699999999938882,
+      "full_3d_width_m": 5.678477796910093,
+      "outward_grade_from_3d_tangent": -0.0005267040591613092,
+      "outward_tangent_length": 1.0,
+      "port_id": "nsjt.port.akina.end.v1",
+      "position_m": [
+        2074.29,
+        2126.02,
+        668.01685
+      ],
+      "source_shape_sha256": "5815487090f6f67a410c684762ad3b441a0a4543b67601e42e7ad126ce673396",
+      "surface_center_m": [
+        2074.29,
+        2126.02,
+        668.0169
+      ],
+      "xy_width_m": 5.678424077153881
+    },
+    {
+      "boundary_polyline_m": [
+        [
+          1991.84,
+          1972.03,
+          470.046
+        ],
+        [
+          1990.661,
+          1971.796,
+          470.0376
+        ],
+        [
+          1990.27,
+          1971.718,
+          470.0359
+        ],
+        [
+          1987.535,
+          1971.175,
+          470.019
+        ],
+        [
+          1984.781,
+          1970.625,
+          470.0021
+        ],
+        [
+          1984.071,
+          1970.48,
+          469.997
+        ],
+        [
+          1983.58,
+          1970.39,
+          469.951
+        ]
+      ],
+      "boundary_vertex_count": 7,
+      "endpoint_cross_section_peak_height_m": 0.09499999999997044,
+      "full_3d_width_m": 8.421770894532779,
+      "outward_grade_from_3d_tangent": 0.09592966864907432,
+      "outward_tangent_length": 1.0,
+      "port_id": "nsjt.port.akagi.start.v1",
+      "position_m": [
+        1987.71,
+        1971.21,
+        469.99850000000004
+      ],
+      "source_shape_sha256": "fef2f5391337aee7ffa3f02fd1e50e1828c7f9b16347f6396b65352955cc6349",
+      "surface_center_m": null,
+      "xy_width_m": 8.42123506381335
+    },
+    {
+      "boundary_polyline_m": [
+        [
+          -2.654877,
+          2.282059,
+          0.01699995
+        ],
+        [
+          -2.104996,
+          1.809532,
+          0.0155
+        ],
+        [
+          -5.62668e-05,
+          0.000136375,
+          0.008553504
+        ],
+        [
+          2.086212,
+          -1.793304,
+          0.001035332
+        ],
+        [
+          2.465118,
+          -2.118942,
+          0.0
+        ]
+      ],
+      "boundary_vertex_count": 5,
+      "endpoint_cross_section_peak_height_m": 0.01699995,
+      "full_3d_width_m": 6.751551495791615,
+      "outward_grade_from_3d_tangent": -0.03811881137204841,
+      "outward_tangent_length": 1.0,
+      "port_id": "nsjt.port.akagi.end.v1",
+      "position_m": [
+        -0.0948795,
+        0.08155849999999987,
+        0.008499975
+      ],
+      "source_shape_sha256": "1b6cfe481204adc3563215adfe034136de765d33359dd9e4f248c99eea16834e",
+      "surface_center_m": null,
+      "xy_width_m": 6.751530093395569
+    }
+  ],
+  "required_final_checks": [
+    "Actual new deck vertices at both boundary polylines, including every crown/lip breakpoint",
+    "Arrival tangent is negative source outward tangent, and cross-section order reverses exactly once",
+    "Grade uses horizontal chainage and equals tangent.z/hypot(tangent.x,tangent.y)",
+    "Continuous curvature evaluated on spline derivatives, with critical points or documented conservative numerical tolerance",
+    "C2 tested at every generated vertical knot using one-sided derivatives; source second derivative remains separately evidenced",
+    "Full width and thickness collision envelope, including tree crowns/trunks conservatism, not centerline only",
+    "Source contact/marking-lip exceptions narrowly qualified by identity and geometry; no broad source collision exemptions",
+    "Terrain generated on both sides excludes drivable lane and retains explicit DEM/design difference",
+    "Rigid transform has yaw-only orthonormal rotation, determinant+1, unchanged scale and source pairwise distances/relative elevations",
+    "Deterministic package byte comparison from two builds and source/base/registry hashes preserved",
+    "No playable runtime package declared until TerrainBlock yaw and omitted transform defaults are verified",
+    "No native/contact/physical-equivalence claim from static geometry"
+  ],
+  "schema": "nsjt-p33-independent-initial-qa-1",
+  "status": "Observed source evidence, not a new-road acceptance"
+}

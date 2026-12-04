@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nsjt:connections:1",
+  "title": "NSJT connection contracts version 1",
+  "oneOf": [
+    {"$ref":"#/$defs/StageDefinition"},
+    {"$ref":"#/$defs/RoadPort"},
+    {"$ref":"#/$defs/ConnectionProfile"},
+    {"$ref":"#/$defs/ConnectionCandidate"},
+    {"$ref":"#/$defs/ConnectionBuild"}
+  ],
+  "$defs": {
+    "xyz":{"type":"array","items":{"type":"number"},"minItems":3,"maxItems":3},
+    "StageDefinition": {
+      "type":"object",
+      "required":["schema","stage_id","source_identity","coordinate_frame","world_transform","protected_geometry","road_graph","ports","spawn_route_metadata"],
+      "properties":{"schema":{"const":"nsjt-stage-definition-1"},"stage_id":{"type":"string"},"ports":{"type":"array","items":{"type":"string"}},"world_transform":{"$ref":"#/$defs/transform"}}
+    },
+    "transform":{"type":"object","required":["translation_m","yaw_degrees","scale"],"properties":{"translation_m":{"$ref":"#/$defs/xyz"},"yaw_degrees":{"type":"number"},"scale":{"const":1}}},
+    "RoadPort": {
+      "type":"object","required":["schema","id","stage_id","source_consumer","local","world","transform","qualification"],
+      "properties":{"schema":{"const":"nsjt-road-port-1"},"id":{"type":"string"},"transform":{"$ref":"#/$defs/transform"},"world":{"$ref":"#/$defs/section"},"local":{"$ref":"#/$defs/section"}}
+    },
+    "section":{"type":"object","required":["position_m","outward_tangent_unit","surface_normal_unit","left_edge_m","right_edge_m","edge_polyline_m"],"properties":{"position_m":{"$ref":"#/$defs/xyz"},"outward_tangent_unit":{"$ref":"#/$defs/xyz"},"surface_normal_unit":{"$ref":"#/$defs/xyz"},"left_edge_m":{"$ref":"#/$defs/xyz"},"right_edge_m":{"$ref":"#/$defs/xyz"},"edge_polyline_m":{"type":"array","minItems":2,"items":{"$ref":"#/$defs/xyz"}}}},
+    "ConnectionProfile":{
+      "type":"object","required":["schema","id","seed","design_rationale","width_m","max_grade","min_horizontal_radius_m","min_vertical_radius_m","max_crossfall","deck_depth_m","sample_spacing_m","permissions","weights"],
+      "properties":{"schema":{"const":"nsjt-connections-1"},"id":{"type":"string"},"seed":{"type":"integer"},"width_m":{"type":"number","exclusiveMinimum":0},"max_grade":{"type":"number","exclusiveMinimum":0,"exclusiveMaximum":1}}
+    },
+    "ConnectionCandidate":{
+      "type":"object","required":["schema","id","from_port","to_port","frames","metrics","violations","feasibility","native_acceptance"],
+      "properties":{"schema":{"const":"nsjt-connection-candidate-1"},"frames":{"type":"array","minItems":2,"items":{"type":"object","required":["position","tangent","normal","width","left","right","distance_m"],"properties":{"position":{"$ref":"#/$defs/xyz"},"tangent":{"$ref":"#/$defs/xyz"},"normal":{"$ref":"#/$defs/xyz"},"width":{"type":"number","exclusiveMinimum":0}}}},"native_acceptance":{"enum":["Unknown","Passed","Failed"]}}
+    },
+    "ConnectionBuild":{
+      "type":"object","required":["schema","candidate_id","candidate_fingerprint","static_ready","blockers","runtime_authorized","package_created","overlay_sha256","accepted_baseline_sha256","source_zip_runtime_dependencies"],
+      "properties":{"schema":{"const":"nsjt-connector-build-1"},"source_zip_runtime_dependencies":{"const":[]},"runtime_authorized":{"type":"boolean"},"static_ready":{"type":"boolean"}}
+    }
+  }
+}

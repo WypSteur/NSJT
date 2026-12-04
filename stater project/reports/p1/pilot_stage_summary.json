@@ -1,0 +1,3213 @@
+{
+  "schema_version": "p1-pilot-1",
+  "status": "Observed",
+  "in_game_verified": false,
+  "analysis_settings": {
+    "surface_normal_z_min": 0.3,
+    "surface_dedup_decimals": 5,
+    "boundary_weld_decimals": 4,
+    "cross_section_merge_m": 0.03,
+    "cross_section_height_merge_m": 0.05,
+    "geometry_tangent_radius_m": 30,
+    "ai_seed_height_search_limit_m": 20,
+    "note": "Numerical/search settings, not calibrated survey errors or physics tolerances"
+  },
+  "stages": [
+    {
+      "stage_id": "gameproject_akina_day_dry",
+      "status": "Observed",
+      "source_archive": "gameproject_akina_day_dry.zip",
+      "source_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "rights": {
+        "intended_use": "private local technical experimentation",
+        "permissions": "Unknown",
+        "handling": "restricted-local-only"
+      },
+      "coordinate_frame": {
+        "frame_id": "gameproject_akina_day_dry:source-scene-metres-zup",
+        "unit": "metre",
+        "up_axis": "+Z",
+        "handedness": "right-handed analysis convention per COLLADA; installed import unverified",
+        "north_reference": null,
+        "forward_axis": "route varies; no single global road heading",
+        "composition": "p_scene = T_scene @ R_scene @ S_scene @ M_DAE_parent @ M_DAE_local @ p_mesh; column vectors; matrices serialized row by row",
+        "scene_parent_policy": "SimGroup organizational; no recursive parent transforms applied; no pilot SimGroup has transform fields",
+        "omitted_transform_fields": "analysis assumes position=0, rotation=I, scale=1; road/collision geometry overlap and primary BeamNG docs support convention; installed default behavior unverified",
+        "dae_unit_axis_counts": [
+          {
+            "unit_meter": 1.0,
+            "up_axis": "Z_UP",
+            "count": 744
+          }
+        ],
+        "engine_verified": false
+      },
+      "coverage": {
+        "dae_members_parsed": 744,
+        "scene_records": 1047,
+        "tsstatic_records": 1008,
+        "resolved_tsstatic_shape_members": 707,
+        "unresolved_tsstatic_shapes": [],
+        "parse_or_unsupported_problems": [
+          {
+            "member": "levels/gameproject_akina_day_dry/art/satview/satview.dae",
+            "errors": [],
+            "unsupported": [
+              {
+                "kind": "ambiguous polygon tessellation",
+                "geometry_id": "EXPORT_GOOGLE_SAT_WM-mesh",
+                "polygon_count": 4096,
+                "note": "Exact polygon refs, source coordinates and bounds retained; no engine tessellation assumed"
+              }
+            ]
+          }
+        ],
+        "primitive_kind_counts": {
+          "triangles": 1146,
+          "lines": 10,
+          "polylist": 1
+        },
+        "exact_instantiated_dae_triangle_count_before_scene_repetition": 1319761,
+        "line_segments_before_scene_repetition": 216,
+        "untriangulated_polygons_before_scene_repetition": 4096,
+        "scope": "Full arrays/indexes/nodes of all DAE members and TSStatic transforms; separate conservative forest bounds and documented terrain-array summary; no installed engine verification"
+      },
+      "bounds": {
+        "all_instantiated_static_geometry_including_effects": {
+          "min_xyz": [
+            -2047885.3000038227,
+            -2047147.0017693206,
+            -2046940.38745
+          ],
+          "max_xyz": [
+            2048114.6999916714,
+            2048852.9982300715,
+            2049059.61255
+          ]
+        },
+        "core_gameproject_static_geometry": {
+          "min_xyz": [
+            -2047885.3000038227,
+            -2047147.0017693206,
+            -2046940.38745
+          ],
+          "max_xyz": [
+            2048114.6999916714,
+            2048852.9982300715,
+            2049059.61255
+          ]
+        },
+        "gameproject_statics_excluding_skybox_and_distantview": {
+          "min_xyz": [
+            -708.1086,
+            -1376.786,
+            595.1389
+          ],
+          "max_xyz": [
+            2967.805,
+            2658.245,
+            1323.104
+          ]
+        },
+        "nominal_road_filename_family": {
+          "min_xyz": [
+            34.90603,
+            28.7843,
+            665.0385
+          ],
+          "max_xyz": [
+            2074.66,
+            2325.154,
+            1130.03
+          ]
+        },
+        "primary_semantic_road_surface": {
+          "min_xyz": [
+            34.90603,
+            28.7843,
+            665.0385
+          ],
+          "max_xyz": [
+            2074.66,
+            2325.154,
+            1130.03
+          ]
+        },
+        "dedicated_colmesh": {
+          "min_xyz": [
+            104.31698399999993,
+            283.91039,
+            663.8893039999999
+          ],
+          "max_xyz": [
+            2010.8339839999999,
+            2326.56079,
+            1131.269904
+          ]
+        },
+        "extra_asphalt_semantic_surface": {
+          "min_xyz": [
+            130.122,
+            244.3506,
+            664.9998
+          ],
+          "max_xyz": [
+            2073.79,
+            2296.11,
+            1131.307
+          ]
+        }
+      },
+      "road_surface_analysis": {
+        "selection": "instantiated Material slots ^MI_(akina|akagi)_dry_road_[0-9]+$, nonvertical faces abs(normal.z)/norm > .3; no physics assertion",
+        "triangle_count_after_analysis_deduplication": 8015,
+        "analysis_duplicate_triangles": 0,
+        "nominal_road_filename_family_triangle_count": 10509,
+        "extra_asphalt_triangles": 3982,
+        "extra_analysis_duplicate_triangles": 0,
+        "dedicated_colmesh_triangles": 16428,
+        "ai_roads": [
+          {
+            "scene": {
+              "member": "levels/gameproject_akina_day_dry/main/missiongroup/airoads/items.level.json",
+              "line": 1,
+              "name": null,
+              "persistentId": "1a8a2d46-eb0d-40dd-9f7a-5f6f846d53cf"
+            },
+            "node_count": 478,
+            "first_node": [
+              39.9220695,
+              33.096756,
+              1130,
+              5.5
+            ],
+            "last_node": [
+              2073.35889,
+              2126.42065,
+              668.018616,
+              5.5
+            ],
+            "route_polyline_length_m": 8226.87594244243
+          }
+        ],
+        "collision_relationship": "Primary road instances explicitly Visible Mesh Final; separate colmesh instances omit collisionType. Unequal bounds show separate mesh is not a complete road duplicate; runtime coverage unknown."
+      },
+      "endpoints": [
+        {
+          "status": "Observed",
+          "candidate_zone": "start",
+          "external_connection_status": "Unknown: terminal-zone surface sample; not an approved connection boundary",
+          "ai_seed_index": 0,
+          "ai_seed_xyz": [
+            39.9220695,
+            33.096756,
+            1130.0
+          ],
+          "ai_vertical_offset_m": 0.0,
+          "position_m": [
+            39.65856448086687,
+            33.40953658945087,
+            1130.0
+          ],
+          "outward_tangent_unit": [
+            -0.7647776529811704,
+            -0.6442942972746326,
+            -0.0
+          ],
+          "surface_normal_unit": [
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "outward_bearing_degrees_from_source_x": -139.8872150954876,
+          "grade_radians": -0.0,
+          "grade_percent": -0.0,
+          "crossfall_radians": 0.0,
+          "crossfall_percent": 0.0,
+          "semantic_surface_horizontal_width_m": 5.599459920291597,
+          "semantic_surface_chord_width_m": 5.599459920291597,
+          "drivable_width_m": null,
+          "left_edge_m": [
+            41.46241452809774,
+            31.2683656815495,
+            1130.0
+          ],
+          "right_edge_m": [
+            37.854714433636,
+            35.55070749735224,
+            1130.0
+          ],
+          "support_triangle_index": 37,
+          "support_barycentric": [
+            0.00040725372017569317,
+            0.48194396107652054,
+            0.5176487852033037
+          ],
+          "support_plane_residual_m": 0.0,
+          "geometry_tangent_evidence": {
+            "boundary_segment_count": 8,
+            "axis_eigenvalue_ratio": 219155748001.7162,
+            "angle_from_ai_hint_degrees": 1.0065082603405187,
+            "radius_m": 30,
+            "weld_precision_m": 0.0001
+          },
+          "estimator_sensitivity_not_survey_error": [
+            {
+              "radius_m": 15,
+              "supported": true,
+              "angle_from_ai_hint_degrees": 1.0065125450733232,
+              "horizontal_width_m": 5.599459920291354
+            },
+            {
+              "radius_m": 45,
+              "supported": true,
+              "angle_from_ai_hint_degrees": 0.9885296681057825,
+              "horizontal_width_m": 5.5994601970484545
+            }
+          ],
+          "geometric_boundary_probe": {
+            "boundary_edge_index": 2,
+            "position_m": [
+              36.709945980429374,
+              30.92544454352765,
+              1130.0
+            ],
+            "distance_along_outward_xy_m": 3.8555238753950523,
+            "edge_direction_alignment_with_outward": 1.2615496990143579e-05,
+            "classification": "transverse geometric boundary candidate",
+            "plane_height_delta_m": 0.0,
+            "external_clearance_verified": false,
+            "note": "First selected-surface boundary intersection; topology/seam/barrier/other-surface checks still required"
+          },
+          "cross_section_triangle_indices": [
+            36,
+            37,
+            38,
+            39
+          ],
+          "vertical_hit_count": 1,
+          "disconnected_span_count": 1,
+          "validation": {
+            "in_game_verified": false,
+            "artistic_acceptance": null,
+            "position_uncertainty_m": null,
+            "angular_uncertainty_radians": null,
+            "static_candidate_checks_passed": true
+          },
+          "method": "AI terminal seed -> vertical triangle intersection -> local boundary-edge direction tensor (AI selects longitudinal family/sign) -> lateral connected triangle slice -> midpoint surface support; grade from central triangle plane; normal flipped upward",
+          "unknowns": [
+            "Physical contact and effective drivable width",
+            "External corridor, barriers and safe clearance",
+            "Runtime import/LOD/default-transform equivalence",
+            "Survey error is not calibrated; numerical settings are not accuracy claims"
+          ],
+          "endpoint_id": "gameproject_akina_day_dry:ai-start",
+          "frame_id": "gameproject_akina_day_dry:source-scene-metres-zup",
+          "ai_scene": {
+            "member": "levels/gameproject_akina_day_dry/main/missiongroup/airoads/items.level.json",
+            "line": 1,
+            "name": null,
+            "persistentId": "1a8a2d46-eb0d-40dd-9f7a-5f6f846d53cf"
+          },
+          "support_origin": {
+            "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+            "scene": {
+              "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+              "line": 673,
+              "name": null,
+              "persistentId": null
+            },
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "geometry_id": "SM_akina_dry_road_00_0a4b6d79_01ad46b0-mesh",
+            "primitive_index": 0,
+            "material_slot": "MI_akina_dry_road_00",
+            "collisionType": "Visible Mesh Final",
+            "isRenderEnabled": false,
+            "triangle_index": 37
+          },
+          "cross_section_origins": [
+            {
+              "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+              "scene": {
+                "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+                "line": 673,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akina_dry_road_00_0a4b6d79_01ad46b0-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akina_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 36
+            },
+            {
+              "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+              "scene": {
+                "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+                "line": 673,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akina_dry_road_00_0a4b6d79_01ad46b0-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akina_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 37
+            },
+            {
+              "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+              "scene": {
+                "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+                "line": 673,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akina_dry_road_00_0a4b6d79_01ad46b0-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akina_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 38
+            },
+            {
+              "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+              "scene": {
+                "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+                "line": 673,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akina_dry_road_00_0a4b6d79_01ad46b0-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akina_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 39
+            }
+          ],
+          "dedicated_collision_hits": [],
+          "additional_asphalt_material_hit_count": 0
+        },
+        {
+          "status": "Observed",
+          "candidate_zone": "end",
+          "external_connection_status": "Unknown: terminal-zone surface sample; not an approved connection boundary",
+          "ai_seed_index": 477,
+          "ai_seed_xyz": [
+            2073.35889,
+            2126.42065,
+            668.018616
+          ],
+          "ai_vertical_offset_m": -2.911628166657465e-05,
+          "position_m": [
+            2073.3252116092117,
+            2126.1397069755785,
+            668.0172619534104
+          ],
+          "outward_tangent_unit": [
+            0.9928913062125108,
+            -0.11902406720906039,
+            -0.0003542211556817885
+          ],
+          "surface_normal_unit": [
+            -0.0001686356339511917,
+            -0.004382765735334146,
+            0.9999903814170075
+          ],
+          "outward_bearing_degrees_from_source_x": -6.8357825149397105,
+          "grade_radians": -0.00035422116308929873,
+          "grade_percent": -0.03542211779043201,
+          "crossfall_radians": 0.0044374183001071035,
+          "crossfall_percent": 0.4437447425599493,
+          "semantic_surface_horizontal_width_m": 5.680648404884996,
+          "semantic_surface_chord_width_m": 5.680704333262148,
+          "drivable_width_m": null,
+          "left_edge_m": [
+            2073.663278569188,
+            2128.9598403599334,
+            668.029825452705
+          ],
+          "right_edge_m": [
+            2072.9871446492357,
+            2123.3195735912236,
+            668.004617874065
+          ],
+          "support_triangle_index": 7961,
+          "support_barycentric": [
+            0.7567939586901222,
+            0.24300059875101818,
+            0.00020544255885955094
+          ],
+          "support_plane_residual_m": 3.162861707594017e-14,
+          "geometry_tangent_evidence": {
+            "boundary_segment_count": 16,
+            "axis_eigenvalue_ratio": 5635.699880683315,
+            "angle_from_ai_hint_degrees": 6.293625876645273,
+            "radius_m": 30,
+            "weld_precision_m": 0.0001
+          },
+          "estimator_sensitivity_not_survey_error": [
+            {
+              "radius_m": 15,
+              "supported": true,
+              "angle_from_ai_hint_degrees": 6.449169274148825,
+              "horizontal_width_m": 5.680606135796511
+            },
+            {
+              "radius_m": 45,
+              "supported": true,
+              "angle_from_ai_hint_degrees": 6.179663311100491,
+              "horizontal_width_m": 5.6807059490150795
+            }
+          ],
+          "geometric_boundary_probe": {
+            "boundary_edge_index": 4250,
+            "position_m": [
+              2074.290524299709,
+              2126.0239889288673,
+              668.0169174294227
+            ],
+            "distance_along_outward_xy_m": 0.9722238717341751,
+            "edge_direction_alignment_with_outward": 0.011382396134336873,
+            "classification": "transverse geometric boundary candidate",
+            "plane_height_delta_m": -1.4170268514135387e-07,
+            "external_clearance_verified": false,
+            "note": "First selected-surface boundary intersection; topology/seam/barrier/other-surface checks still required"
+          },
+          "cross_section_triangle_indices": [
+            7959,
+            7960,
+            7961,
+            7962
+          ],
+          "vertical_hit_count": 1,
+          "disconnected_span_count": 1,
+          "validation": {
+            "in_game_verified": false,
+            "artistic_acceptance": null,
+            "position_uncertainty_m": null,
+            "angular_uncertainty_radians": null,
+            "static_candidate_checks_passed": true
+          },
+          "method": "AI terminal seed -> vertical triangle intersection -> local boundary-edge direction tensor (AI selects longitudinal family/sign) -> lateral connected triangle slice -> midpoint surface support; grade from central triangle plane; normal flipped upward",
+          "unknowns": [
+            "Physical contact and effective drivable width",
+            "External corridor, barriers and safe clearance",
+            "Runtime import/LOD/default-transform equivalence",
+            "Survey error is not calibrated; numerical settings are not accuracy claims"
+          ],
+          "endpoint_id": "gameproject_akina_day_dry:ai-end",
+          "frame_id": "gameproject_akina_day_dry:source-scene-metres-zup",
+          "ai_scene": {
+            "member": "levels/gameproject_akina_day_dry/main/missiongroup/airoads/items.level.json",
+            "line": 1,
+            "name": null,
+            "persistentId": "1a8a2d46-eb0d-40dd-9f7a-5f6f846d53cf"
+          },
+          "support_origin": {
+            "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_59_0a4b6e1d_01ad46b0.dae",
+            "scene": {
+              "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+              "line": 732,
+              "name": null,
+              "persistentId": null
+            },
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "geometry_id": "SM_akina_dry_road_59_0a4b6e1d_01ad46b0-mesh",
+            "primitive_index": 0,
+            "material_slot": "MI_akina_dry_road_00",
+            "collisionType": "Visible Mesh Final",
+            "isRenderEnabled": false,
+            "triangle_index": 90
+          },
+          "cross_section_origins": [
+            {
+              "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_59_0a4b6e1d_01ad46b0.dae",
+              "scene": {
+                "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+                "line": 732,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akina_dry_road_59_0a4b6e1d_01ad46b0-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akina_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 88
+            },
+            {
+              "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_59_0a4b6e1d_01ad46b0.dae",
+              "scene": {
+                "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+                "line": 732,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akina_dry_road_59_0a4b6e1d_01ad46b0-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akina_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 89
+            },
+            {
+              "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_59_0a4b6e1d_01ad46b0.dae",
+              "scene": {
+                "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+                "line": 732,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akina_dry_road_59_0a4b6e1d_01ad46b0-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akina_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 90
+            },
+            {
+              "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_59_0a4b6e1d_01ad46b0.dae",
+              "scene": {
+                "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+                "line": 732,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akina_dry_road_59_0a4b6e1d_01ad46b0-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akina_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 91
+            }
+          ],
+          "dedicated_collision_hits": [],
+          "additional_asphalt_material_hit_count": 0
+        }
+      ],
+      "forest_transform_assessment": {
+        "status": "Observed",
+        "placement_count": 44024,
+        "files": [
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_day_dry_tree_000_78581979_47bfcb37.forest4.json",
+            "sha256": "439e07c81fcc0e0abc000487595bb58b1fb474348d9bd56c6039c47c62b97a5b",
+            "placement_count": 554,
+            "position_bounds": {
+              "min_xyz": [
+                119.580727,
+                106.751411,
+                664.924866
+              ],
+              "max_xyz": [
+                1954.07886,
+                2334.98071,
+                1133.0509
+              ]
+            },
+            "scale_component_min": [
+              0.5828592331841562,
+              0.5828592331841562,
+              0.582859218
+            ],
+            "scale_component_max": [
+              1.5160404877951832,
+              1.5160404904039266,
+              1.5160405745178287
+            ],
+            "rotation_determinant_range": [
+              0.9999997544942363,
+              1.0000002697996015
+            ],
+            "maximum_rotation_orthogonality_error": 2.6979960154882576e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                111.89667649419722,
+                99.87709711018313,
+                660.5045799999999
+              ],
+              "max_xyz": [
+                1960.5691637241966,
+                2343.7823523488005,
+                1145.6052216050089
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_day_dry_tree_001_78581978_47bfcb38.forest4.json",
+            "sha256": "e48ec9d57764550fdd44b9cac17da6ef8edec04cce8f5bd32fb3a325af68966e",
+            "placement_count": 600,
+            "position_bounds": {
+              "min_xyz": [
+                109.409317,
+                116.193542,
+                664.754089
+              ],
+              "max_xyz": [
+                1955.23547,
+                2334.34058,
+                1133.86182
+              ]
+            },
+            "scale_component_min": [
+              0.6010664645552408,
+              0.6010664576597851,
+              0.6010664819806643
+            ],
+            "scale_component_max": [
+              1.5501698176855625,
+              1.550169866115567,
+              1.550169859954471
+            ],
+            "rotation_determinant_range": [
+              0.9999997265895585,
+              1.0000002419621978
+            ],
+            "maximum_rotation_orthogonality_error": 2.73410441509192e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                103.3481010883893,
+                109.44366867286935,
+                660.636233
+              ],
+              "max_xyz": [
+                1960.1609967063346,
+                2343.141985016457,
+                1146.804162420341
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_dry_bunaa_001_03bd2b08_102d72ce.forest4.json",
+            "sha256": "7b89bd09101a032dc436890b815b21269349a1a1f63a53433d7286955c064181",
+            "placement_count": 263,
+            "position_bounds": {
+              "min_xyz": [
+                93.8624573,
+                351.036499,
+                665.709167
+              ],
+              "max_xyz": [
+                1839.42249,
+                2328.3938,
+                1130.35083
+              ]
+            },
+            "scale_component_min": [
+              0.8103550289818533,
+              0.8103550289818533,
+              0.810355008
+            ],
+            "scale_component_max": [
+              2.3945006225689225,
+              2.394500727933212,
+              2.3945004838414445
+            ],
+            "rotation_determinant_range": [
+              0.9999997277732358,
+              1.000000274812722
+            ],
+            "maximum_rotation_orthogonality_error": 2.748127219120988e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                89.578446531665,
+                346.4973007685749,
+                663.6969287236171
+              ],
+              "max_xyz": [
+                1842.573387998182,
+                2333.0422864044017,
+                1144.3843504929023
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_dry_bunab_001_03af1387_102d72ce.forest4.json",
+            "sha256": "d23b35477aaa8169859da29efafee87ecc7539c8d83debc932cfaf29b516cc1e",
+            "placement_count": 145,
+            "position_bounds": {
+              "min_xyz": [
+                94.6162262,
+                296.195129,
+                671.304138
+              ],
+              "max_xyz": [
+                1855.61304,
+                2253.31421,
+                1131.37451
+              ]
+            },
+            "scale_component_min": [
+              0.739120527358676,
+              0.739120527358676,
+              0.739120483
+            ],
+            "scale_component_max": [
+              1.704452938267588,
+              1.704452938267588,
+              1.70445287
+            ],
+            "rotation_determinant_range": [
+              0.999999765208027,
+              1.0000002406281798
+            ],
+            "maximum_rotation_orthogonality_error": 2.4062817982617446e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                89.15102201732554,
+                289.1592163793831,
+                668.2676292321242
+              ],
+              "max_xyz": [
+                1863.3954000178057,
+                2263.3459525360636,
+                1144.4809387881512
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_dry_bush_crowd_00_234ce51a_49d4a73e.forest4.json",
+            "sha256": "a504ce62b62a757aad95da0589351f15f08117aade19f8dbf00ddc0fbba3a843",
+            "placement_count": 125,
+            "position_bounds": {
+              "min_xyz": [
+                121.668297,
+                547.282898,
+                664.399719
+              ],
+              "max_xyz": [
+                1821.04785,
+                2301.34961,
+                1131.74866
+              ]
+            },
+            "scale_component_min": [
+              0.7001308375213399,
+              0.7001308653930041,
+              0.7001308976032553
+            ],
+            "scale_component_max": [
+              1.9377590435099636,
+              1.9377590678242804,
+              1.9377590124010513
+            ],
+            "rotation_determinant_range": [
+              0.9999997633378106,
+              1.000000165455733
+            ],
+            "maximum_rotation_orthogonality_error": 2.4599503334332695e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                116.87668289764049,
+                541.0039233494639,
+                663.2842137493185
+              ],
+              "max_xyz": [
+                1826.7498919314496,
+                2307.870206678154,
+                1136.737019442432
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_dry_bush_crowd_01_234ce51b_49d4a73e.forest4.json",
+            "sha256": "6de1882030328f24f4c10bd8b3ec2458e1b5dab26989df462e6968e9cbe733b9",
+            "placement_count": 124,
+            "position_bounds": {
+              "min_xyz": [
+                96.7535934,
+                265.168945,
+                665.679626
+              ],
+              "max_xyz": [
+                1818.36499,
+                2270.05664,
+                1134.07703
+              ]
+            },
+            "scale_component_min": [
+              0.556650174456769,
+              0.5566501686214083,
+              0.5566501122338088
+            ],
+            "scale_component_max": [
+              1.749048090224966,
+              1.7490481056839682,
+              1.7490482563826537
+            ],
+            "rotation_determinant_range": [
+              0.9999997742258213,
+              1.0000002682331268
+            ],
+            "maximum_rotation_orthogonality_error": 2.629441410162414e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                91.41383222891604,
+                259.4999341806852,
+                665.3232275724417
+              ],
+              "max_xyz": [
+                1823.572971579916,
+                2273.2221982866577,
+                1137.354848344305
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_dry_bush_crowd_02_234ce51c_49d4a73e.forest4.json",
+            "sha256": "bc9b367d5c9c84cda1b3dec5a403b91b2b59e4e38a07593e668f344ed8178393",
+            "placement_count": 124,
+            "position_bounds": {
+              "min_xyz": [
+                133.886047,
+                291.792236,
+                664.436401
+              ],
+              "max_xyz": [
+                1819.45325,
+                2331.07397,
+                1133.62524
+              ]
+            },
+            "scale_component_min": [
+              0.4788884009372748,
+              0.47888839786586973,
+              0.4788884188906286
+            ],
+            "scale_component_max": [
+              1.604793165989146,
+              1.604793152178404,
+              1.6047931948209129
+            ],
+            "rotation_determinant_range": [
+              0.9999997442301682,
+              1.0000001959328506
+            ],
+            "maximum_rotation_orthogonality_error": 2.496025817144698e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                128.35304819047957,
+                285.96701177838634,
+                663.4365336926064
+              ],
+              "max_xyz": [
+                1822.4060551193497,
+                2336.8827902345224,
+                1136.1565999638078
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_dry_busha_100_191d75c4_378d2010.forest4.json",
+            "sha256": "31f889fa8786ae1c177f7f61cb724a6746d1cc908c00560e5cf89b1ffa2d4fac",
+            "placement_count": 125,
+            "position_bounds": {
+              "min_xyz": [
+                95.1456528,
+                430.299072,
+                1064.41492
+              ],
+              "max_xyz": [
+                369.87323,
+                819.275818,
+                1130.30823
+              ]
+            },
+            "scale_component_min": [
+              0.8023285371834856,
+              0.802328554890114,
+              0.802328535170364
+            ],
+            "scale_component_max": [
+              1.4957488423280627,
+              1.4957488503510006,
+              1.4957487660103679
+            ],
+            "rotation_determinant_range": [
+              0.9999997891286413,
+              1.0000002594099262
+            ],
+            "maximum_rotation_orthogonality_error": 2.717312386213422e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                92.37977437399397,
+                426.52963374097084,
+                1062.7817036701406
+              ],
+              "max_xyz": [
+                373.38021127241717,
+                822.2084156214055,
+                1132.7242180255703
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_dry_camphora_001_65cf43e2_37fc3a22.forest4.json",
+            "sha256": "50903e3ceeef2171575fef21200d0a6c6e79fc6e2499910ea8602dfdd79d8a5b",
+            "placement_count": 570,
+            "position_bounds": {
+              "min_xyz": [
+                96.1190033,
+                216.449295,
+                667.592285
+              ],
+              "max_xyz": [
+                1841.68201,
+                2330.00391,
+                1133.13684
+              ]
+            },
+            "scale_component_min": [
+              0.6498824507411468,
+              0.6498824507411468,
+              0.649882376
+            ],
+            "scale_component_max": [
+              1.6219388182983225,
+              1.6219388182983225,
+              1.62193871
+            ],
+            "rotation_determinant_range": [
+              0.999999760232509,
+              1.0000002697996015
+            ],
+            "maximum_rotation_orthogonality_error": 2.775341675365084e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                88.9514441553604,
+                208.15431518384727,
+                664.5296566247583
+              ],
+              "max_xyz": [
+                1851.5256300580097,
+                2338.701857642778,
+                1146.5149141962893
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_dry_conyza_100_4d76fabf_378d2010.forest4.json",
+            "sha256": "5bf36b9d36d6799699347439df24fd755c4b1de9a3a04dc85e3569026d6de10f",
+            "placement_count": 380,
+            "position_bounds": {
+              "min_xyz": [
+                101.821358,
+                225.225021,
+                665.86908
+              ],
+              "max_xyz": [
+                1790.8728,
+                2329.88696,
+                1133.52063
+              ]
+            },
+            "scale_component_min": [
+              0.32109920077114346,
+              0.32109919465449016,
+              0.3210991875607318
+            ],
+            "scale_component_max": [
+              1.4934383114858558,
+              1.4934383404394203,
+              1.4934383726189826
+            ],
+            "rotation_determinant_range": [
+              0.9999997598704377,
+              1.0000002496977396
+            ],
+            "maximum_rotation_orthogonality_error": 2.6853625412215365e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                101.33666412723342,
+                224.50402113806283,
+                665.4855750178386
+              ],
+              "max_xyz": [
+                1791.1854513971125,
+                2330.7108076168342,
+                1134.9464760274911
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_dry_ferna_100_70c7af37_378d2010.forest4.json",
+            "sha256": "fcd8d1d06c63a3abdbf2f0b02de807baae4b50a3f470278851ff608e5d790509",
+            "placement_count": 1504,
+            "position_bounds": {
+              "min_xyz": [
+                94.3737106,
+                361.368408,
+                665.002808
+              ],
+              "max_xyz": [
+                1828.06274,
+                2335.17261,
+                1132.63977
+              ]
+            },
+            "scale_component_min": [
+              0.17419026697952023,
+              0.1741902690400701,
+              0.17419027006194462
+            ],
+            "scale_component_max": [
+              1.1624700669842651,
+              1.162470074560251,
+              1.162470099903348
+            ],
+            "rotation_determinant_range": [
+              0.9999997448549167,
+              1.0000002774678374
+            ],
+            "maximum_rotation_orthogonality_error": 2.653028389199008e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                92.40681302002106,
+                359.1943810466026,
+                664.8375414371745
+              ],
+              "max_xyz": [
+                1828.9313991269723,
+                2337.0225204898684,
+                1134.370498487023
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_dry_japonica_100_32eb7c50_378d2010.forest4.json",
+            "sha256": "5aa8f4358736a92b83f450157b9af2bae32031d09dab9eb6c37b4f310a84dcee",
+            "placement_count": 6208,
+            "position_bounds": {
+              "min_xyz": [
+                98.9888,
+                281.559357,
+                665.000916
+              ],
+              "max_xyz": [
+                1831.41064,
+                2334.66968,
+                1133.52393
+              ]
+            },
+            "scale_component_min": [
+              0.12159131425962291,
+              0.12159131630973692,
+              0.12159131018066334
+            ],
+            "scale_component_max": [
+              1.4992670245220239,
+              1.4992671013645655,
+              1.499267189901839
+            ],
+            "rotation_determinant_range": [
+              0.999999723508148,
+              1.0000002914632782
+            ],
+            "maximum_rotation_orthogonality_error": 2.943172520142312e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                98.74034056905587,
+                281.28274573257613,
+                664.9844292802669
+              ],
+              "max_xyz": [
+                1831.7557757639643,
+                2335.1999410911626,
+                1134.139834347944
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_dry_knotweeda_100_5ccb414f_378d2010.forest4.json",
+            "sha256": "321dfd4f391a90f8a5898a47c20699e3c675af873964ff1d8c04c6378def7fcb",
+            "placement_count": 6702,
+            "position_bounds": {
+              "min_xyz": [
+                99.1009521,
+                261.053864,
+                664.937378
+              ],
+              "max_xyz": [
+                1830.87781,
+                2332.82739,
+                1133.48914
+              ]
+            },
+            "scale_component_min": [
+              0.12659630315795803,
+              0.12659629927301205,
+              0.1265963011400107
+            ],
+            "scale_component_max": [
+              1.9839778648631972,
+              1.983977836511782,
+              1.9839777784507608
+            ],
+            "rotation_determinant_range": [
+              0.9999997172584489,
+              1.0000002769415466
+            ],
+            "maximum_rotation_orthogonality_error": 2.8524408279828606e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                98.74425376320481,
+                259.9684426173815,
+                664.8022291710058
+              ],
+              "max_xyz": [
+                1831.2363546510724,
+                2333.8699332878095,
+                1135.0634981455185
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_dry_knotweedb_100_5cd958d0_378d2010.forest4.json",
+            "sha256": "c9e078bd21ac169fcb4197110935db7670e3cc21b6745128e503802cde6446cf",
+            "placement_count": 6447,
+            "position_bounds": {
+              "min_xyz": [
+                99.1106796,
+                277.531311,
+                664.77948
+              ],
+              "max_xyz": [
+                1875.52783,
+                2335.63599,
+                1133.54089
+              ]
+            },
+            "scale_component_min": [
+              0.1271700528991703,
+              0.1271700533320122,
+              0.12717005547347943
+            ],
+            "scale_component_max": [
+              1.9876857859868233,
+              1.9876857539278248,
+              1.9876857608787195
+            ],
+            "rotation_determinant_range": [
+              0.9999997176221662,
+              1.0000002935110708
+            ],
+            "maximum_rotation_orthogonality_error": 3.025540455947606e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                98.53256368246763,
+                275.93629899463195,
+                664.6216646728863
+              ],
+              "max_xyz": [
+                1876.335444594113,
+                2337.2592692005082,
+                1134.8458428374959
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_dry_zelkovaa_001_0e74c328_11b26147.forest4.json",
+            "sha256": "4eaa06c54bccfea00e368805aca8353d631841d7342be812af3c39b1f32bb151",
+            "placement_count": 413,
+            "position_bounds": {
+              "min_xyz": [
+                93.3540497,
+                255.136337,
+                666.541992
+              ],
+              "max_xyz": [
+                1838.40723,
+                2334.07153,
+                1132.43665
+              ]
+            },
+            "scale_component_min": [
+              0.5345465072770935,
+              0.5345465034773104,
+              0.5345465087662752
+            ],
+            "scale_component_max": [
+              1.6327341895156382,
+              1.6327341895156382,
+              1.63273418
+            ],
+            "rotation_determinant_range": [
+              0.9999997411268062,
+              1.0000002393065814
+            ],
+            "maximum_rotation_orthogonality_error": 2.588731938812927e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                86.3942432358435,
+                249.1302593661634,
+                662.0303944851023
+              ],
+              "max_xyz": [
+                1849.5533591457943,
+                2344.2138145878025,
+                1147.4522360430592
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_grass_12_507a6a45_378d2011.forest4.json",
+            "sha256": "657d7ac9b77a66cd0ed3245de2470b76251a3578d5c43bab05953da6801cff1f",
+            "placement_count": 4212,
+            "position_bounds": {
+              "min_xyz": [
+                22.7124367,
+                231.226227,
+                665.793396
+              ],
+              "max_xyz": [
+                1829.16809,
+                2326.51172,
+                1155.11426
+              ]
+            },
+            "scale_component_min": [
+              0.2234171893352909,
+              0.22341719113409417,
+              0.22341719059295734
+            ],
+            "scale_component_max": [
+              2.4996491597835186,
+              2.499649105043747,
+              2.499649108316934
+            ],
+            "rotation_determinant_range": [
+              0.9999996892626554,
+              1.0000002843208062
+            ],
+            "maximum_rotation_orthogonality_error": 2.998215106186919e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                22.15490294867302,
+                230.2477697799247,
+                665.711016955502
+              ],
+              "max_xyz": [
+                1829.5760354067274,
+                2327.271088469526,
+                1155.9180320717153
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_grass_13_507a6a46_378d2011.forest4.json",
+            "sha256": "87decd5bc1b8bd6d4f777299bd259c57693618bbae9f02988ce6d6dd5dd143d0",
+            "placement_count": 4307,
+            "position_bounds": {
+              "min_xyz": [
+                34.2520447,
+                241.244766,
+                665.025146
+              ],
+              "max_xyz": [
+                1851.2605,
+                2325.1853,
+                1156.13379
+              ]
+            },
+            "scale_component_min": [
+              9.999999298596827e-05,
+              9.999999298148242e-05,
+              9.999999070238385e-05
+            ],
+            "scale_component_max": [
+              2.4989471697116645,
+              2.498947118616243,
+              2.498947192937734
+            ],
+            "rotation_determinant_range": [
+              0.9999997220385536,
+              1.0000002673423545
+            ],
+            "maximum_rotation_orthogonality_error": 2.822908110600153e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                33.482971002879,
+                240.2335737088126,
+                664.9317969359897
+              ],
+              "max_xyz": [
+                1851.9207883333138,
+                2326.0727243326505,
+                1157.1443873869937
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_grass_14_507a6a47_378d2011.forest4.json",
+            "sha256": "bb72efa18205fba26b5a3f09c568853ba634a8795a13b112e84207e9fd0ebda0",
+            "placement_count": 4228,
+            "position_bounds": {
+              "min_xyz": [
+                30.2914906,
+                232.809265,
+                664.856628
+              ],
+              "max_xyz": [
+                1830.09766,
+                2327.59668,
+                1154.39893
+              ]
+            },
+            "scale_component_min": [
+              9.9999994462634e-05,
+              9.999999155653706e-05,
+              9.999999241689511e-05
+            ],
+            "scale_component_max": [
+              2.4984127329796597,
+              2.498412745028898,
+              2.498412842996457
+            ],
+            "rotation_determinant_range": [
+              0.9999997253939087,
+              1.0000002846345097
+            ],
+            "maximum_rotation_orthogonality_error": 2.846345097395897e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                29.582535360779453,
+                231.78064626141642,
+                664.7728712319057
+              ],
+              "max_xyz": [
+                1831.0137520365477,
+                2328.2757949436736,
+                1155.2689911225075
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_grass_15_507a6a48_378d2011.forest4.json",
+            "sha256": "4c697951e65dd3efce4a5dee857a4f84e5f1f8e74f9986d987d9abc39c6b2380",
+            "placement_count": 2758,
+            "position_bounds": {
+              "min_xyz": [
+                101.026154,
+                232.586639,
+                664.717346
+              ],
+              "max_xyz": [
+                1818.62915,
+                2309.60229,
+                1133.55701
+              ]
+            },
+            "scale_component_min": [
+              9.999999356200778e-05,
+              9.99999981580887e-05,
+              9.999999659681269e-05
+            ],
+            "scale_component_max": [
+              1.999328739148015,
+              1.9993287901706485,
+              1.9993287177541148
+            ],
+            "rotation_determinant_range": [
+              0.9999997249474306,
+              1.0000002930816767
+            ],
+            "maximum_rotation_orthogonality_error": 2.8009005104134843e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                100.11686750936485,
+                232.09329994008823,
+                664.0689904858752
+              ],
+              "max_xyz": [
+                1819.2731230955908,
+                2310.0399478327786,
+                1135.2065498986642
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akina_day_dry/forest/sm_akina_grass_16_507a6a49_378d2011.forest4.json",
+            "sha256": "95f7b97772a9abe22967c008608b5ff54dc50bee8890766a72daf860d0dbb9ee",
+            "placement_count": 4235,
+            "position_bounds": {
+              "min_xyz": [
+                33.7626457,
+                231.941696,
+                665.706299
+              ],
+              "max_xyz": [
+                1849.22192,
+                2327.22119,
+                1156.62805
+              ]
+            },
+            "scale_component_min": [
+              9.999999550197084e-05,
+              9.999998954561871e-05,
+              9.999998883543858e-05
+            ],
+            "scale_component_max": [
+              2.497970340321513,
+              2.4979703077728854,
+              2.4979703072112107
+            ],
+            "rotation_determinant_range": [
+              0.999999705431139,
+              1.000000289077104
+            ],
+            "maximum_rotation_orthogonality_error": 3.024807825324771e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                33.30568993959861,
+                230.574937301942,
+                665.4018380363221
+              ],
+              "max_xyz": [
+                1850.0072727280847,
+                2327.90506789701,
+                1157.5279865532614
+              ]
+            }
+          }
+        ],
+        "problems": [],
+        "conservative_source_scene_bounds": {
+          "min_xyz": [
+            22.15490294867302,
+            99.87709711018313,
+            660.5045799999999
+          ],
+          "max_xyz": [
+            1960.5691637241966,
+            2344.2138145878025,
+            1157.5279865532614
+          ]
+        },
+        "method": "Every serialized pos/rotationMatrix/scalar scale evaluated using row-major T@R@S; transformed eight-corner local DAE AABBs bound each instance conservatively. No forest geometry/placement exported.",
+        "limitations": [
+          "AABB-corner bounds may exceed actual rotated foliage extents",
+          "Forest matrix/import behavior remains unverified in installed engine",
+          "Moving Forest scene object alone does not transform placements"
+        ]
+      },
+      "terrain_array_assessment": [
+        {
+          "version": 9,
+          "size": 256,
+          "height_sample_count": 65536,
+          "stored_height_u16_min": 16384,
+          "stored_height_u16_max": 16384,
+          "layer_histogram": {
+            "0": 65536
+          },
+          "material_count": 1,
+          "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104",
+          "method": "Documented .ter v9 little-endian u8 version/u32 size/u16 heights/u8 layers/u32 material count; material-name strings not decoded",
+          "status": "Observed",
+          "member": "levels/gameproject_akina_day_dry/terrain.ter",
+          "scene_member": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/items.level.json",
+          "scene_line": 5,
+          "raw_position": [
+            -752.116699,
+            3202.08301,
+            0
+          ],
+          "raw_rotationMatrix": [
+            0.999999881,
+            0,
+            0,
+            0,
+            0.999999821,
+            0,
+            0,
+            0,
+            0.999999881
+          ],
+          "squareSize": 14,
+          "maxHeight": 0,
+          "nominal_horizontal_footprint_m": 3584,
+          "documented_local_height_range_m": [
+            0.0,
+            0.0
+          ],
+          "interpretation": "Stored heights are constant; under documented serialized maxHeight conversion these are a plane, not the mountainous road elevation profile. Installed engine handling of maxHeight=0 is unverified."
+        }
+      ],
+      "rigid_placement_assessment": {
+        "status": "Proposed",
+        "scale": 1,
+        "allowed_candidate_motion": "translation plus yaw about +Z; pitch/roll would change road grade/banking relative to gravity",
+        "must_transform_together": [
+          "all road/collision/static/forest instances",
+          "AI node world positions",
+          "spawns/checkpoints/triggers",
+          "terrain/effects where intended"
+        ],
+        "unknowns": [
+          "Runtime cross-level asset loading",
+          "Material and object namespace isolation",
+          "Render-disabled fields",
+          "Terrain/background/controller placement behavior"
+        ]
+      }
+    },
+    {
+      "stage_id": "gameproject_akagi",
+      "status": "Observed",
+      "source_archive": "gameproject_akagi.zip",
+      "source_sha256": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "rights": {
+        "intended_use": "private local technical experimentation",
+        "permissions": "Unknown",
+        "handling": "restricted-local-only"
+      },
+      "coordinate_frame": {
+        "frame_id": "gameproject_akagi:source-scene-metres-zup",
+        "unit": "metre",
+        "up_axis": "+Z",
+        "handedness": "right-handed analysis convention per COLLADA; installed import unverified",
+        "north_reference": null,
+        "forward_axis": "route varies; no single global road heading",
+        "composition": "p_scene = T_scene @ R_scene @ S_scene @ M_DAE_parent @ M_DAE_local @ p_mesh; column vectors; matrices serialized row by row",
+        "scene_parent_policy": "SimGroup organizational; no recursive parent transforms applied; no pilot SimGroup has transform fields",
+        "omitted_transform_fields": "analysis assumes position=0, rotation=I, scale=1; road/collision geometry overlap and primary BeamNG docs support convention; installed default behavior unverified",
+        "dae_unit_axis_counts": [
+          {
+            "unit_meter": 1.0,
+            "up_axis": "Z_UP",
+            "count": 611
+          }
+        ],
+        "engine_verified": false
+      },
+      "coverage": {
+        "dae_members_parsed": 611,
+        "scene_records": 1401,
+        "tsstatic_records": 1354,
+        "resolved_tsstatic_shape_members": 586,
+        "unresolved_tsstatic_shapes": [],
+        "parse_or_unsupported_problems": [],
+        "primitive_kind_counts": {
+          "triangles": 1151,
+          "lines": 7
+        },
+        "exact_instantiated_dae_triangle_count_before_scene_repetition": 1045132,
+        "line_segments_before_scene_repetition": 240,
+        "untriangulated_polygons_before_scene_repetition": 0,
+        "scope": "Full arrays/indexes/nodes of all DAE members and TSStatic transforms; separate conservative forest bounds and documented terrain-array summary; no installed engine verification"
+      },
+      "bounds": {
+        "all_instantiated_static_geometry_including_effects": {
+          "min_xyz": [
+            -19100.732257081556,
+            -16335.721010569558,
+            -1333.172796175919
+          ],
+          "max_xyz": [
+            21991.82203847464,
+            17908.07540239392,
+            1537.393754876644
+          ]
+        },
+        "core_gameproject_static_geometry": {
+          "min_xyz": [
+            -6423.603040326302,
+            -5858.302583184501,
+            -553.055924876644
+          ],
+          "max_xyz": [
+            7635.558396550306,
+            8200.842892298231,
+            1537.393754876644
+          ]
+        },
+        "gameproject_statics_excluding_skybox_and_distantview": {
+          "min_xyz": [
+            -793.1229,
+            -1186.108,
+            -100.0
+          ],
+          "max_xyz": [
+            2786.11,
+            3192.739,
+            651.9347
+          ]
+        },
+        "nominal_road_filename_family": {
+          "min_xyz": [
+            -2.654877,
+            -157.085,
+            0.0
+          ],
+          "max_xyz": [
+            2066.25,
+            1972.03,
+            470.046
+          ]
+        },
+        "primary_semantic_road_surface": {
+          "min_xyz": [
+            -2.654877,
+            -157.085,
+            0.0
+          ],
+          "max_xyz": [
+            2066.644,
+            1972.03,
+            470.046
+          ]
+        },
+        "dedicated_colmesh": {
+          "min_xyz": [
+            331.83601,
+            -157.71260499999994,
+            27.843898999999993
+          ],
+          "max_xyz": [
+            2058.45491,
+            1786.654995,
+            457.66549899999995
+          ]
+        },
+        "extra_asphalt_semantic_surface": {
+          "min_xyz": [
+            428.563,
+            -147.4994,
+            43.33304
+          ],
+          "max_xyz": [
+            2049.43,
+            1806.69,
+            458.1271
+          ]
+        }
+      },
+      "road_surface_analysis": {
+        "selection": "instantiated Material slots ^MI_(akina|akagi)_dry_road_[0-9]+$, nonvertical faces abs(normal.z)/norm > .3; no physics assertion",
+        "triangle_count_after_analysis_deduplication": 29887,
+        "analysis_duplicate_triangles": 0,
+        "nominal_road_filename_family_triangle_count": 24342,
+        "extra_asphalt_triangles": 3443,
+        "extra_analysis_duplicate_triangles": 0,
+        "dedicated_colmesh_triangles": 17184,
+        "ai_roads": [
+          {
+            "scene": {
+              "member": "levels/gameproject_akagi/main/missiongroup/airoads/items.level.json",
+              "line": 1,
+              "name": null,
+              "persistentId": "831a967c-3450-4c7d-bf1b-0d39b1d97f79"
+            },
+            "node_count": 429,
+            "first_node": [
+              1987.93115,
+              1969.85388,
+              469.890442,
+              6
+            ],
+            "last_node": [
+              1.34202921,
+              1.39440238,
+              0.0913064554,
+              6
+            ],
+            "route_polyline_length_m": 6603.119293152962
+          }
+        ],
+        "collision_relationship": "Primary road instances explicitly Visible Mesh Final; separate colmesh instances omit collisionType. Unequal bounds show separate mesh is not a complete road duplicate; runtime coverage unknown."
+      },
+      "endpoints": [
+        {
+          "status": "Observed",
+          "candidate_zone": "start",
+          "external_connection_status": "Unknown: terminal-zone surface sample; not an approved connection boundary",
+          "ai_seed_index": 0,
+          "ai_seed_xyz": [
+            1987.93115,
+            1969.85388,
+            469.890442
+          ],
+          "ai_vertical_offset_m": -4.7923731472110376e-06,
+          "position_m": [
+            1987.970253493123,
+            1969.861182178291,
+            469.89064650789015
+          ],
+          "outward_tangent_unit": [
+            -0.18275562973584442,
+            0.9786646156181434,
+            0.0938932901588087
+          ],
+          "surface_normal_unit": [
+            0.012086243915036848,
+            -0.09325808004966761,
+            0.9955686079891611
+          ],
+          "outward_bearing_degrees_from_source_x": 100.5775722319285,
+          "grade_radians": 0.09403180011663202,
+          "grade_percent": 9.430992624650552,
+          "crossfall_radians": -0.008243948999503712,
+          "crossfall_percent": -0.8244135764911721,
+          "semantic_surface_horizontal_width_m": 8.418971664900837,
+          "semantic_surface_chord_width_m": 8.419257761004626,
+          "drivable_width_m": null,
+          "left_edge_m": [
+            1983.83229827702,
+            1969.0884612693412,
+            469.8249843526419
+          ],
+          "right_edge_m": [
+            1992.1082087092257,
+            1970.6339030872412,
+            469.89439149804826
+          ],
+          "support_triangle_index": 5673,
+          "support_barycentric": [
+            0.3130069830668277,
+            0.6233248346640314,
+            0.06366818226914085
+          ],
+          "support_plane_residual_m": 8.640522956372214e-15,
+          "geometry_tangent_evidence": {
+            "boundary_segment_count": 31,
+            "axis_eigenvalue_ratio": 7076.047206421812,
+            "angle_from_ai_hint_degrees": 2.1133488063706167,
+            "radius_m": 30,
+            "weld_precision_m": 0.0001
+          },
+          "estimator_sensitivity_not_survey_error": [
+            {
+              "radius_m": 15,
+              "supported": true,
+              "angle_from_ai_hint_degrees": 2.2824101433940385,
+              "horizontal_width_m": 8.418858701913802
+            },
+            {
+              "radius_m": 45,
+              "supported": true,
+              "angle_from_ai_hint_degrees": 1.965143424271392,
+              "horizontal_width_m": 8.419130990588435
+            }
+          ],
+          "geometric_boundary_probe": {
+            "boundary_edge_index": 8509,
+            "position_m": [
+              1987.718122194872,
+              1971.2113566185797,
+              470.0201315411676
+            ],
+            "distance_along_outward_xy_m": 1.373514182950545,
+            "edge_direction_alignment_with_outward": 0.01137518552925551,
+            "classification": "transverse geometric boundary candidate",
+            "plane_height_delta_m": -5.098801517533502e-05,
+            "external_clearance_verified": false,
+            "note": "First selected-surface boundary intersection; topology/seam/barrier/other-surface checks still required"
+          },
+          "cross_section_triangle_indices": [
+            5670,
+            5671,
+            5672,
+            5673,
+            5984,
+            5985,
+            6088,
+            6089,
+            6266,
+            6267,
+            6462,
+            6463
+          ],
+          "vertical_hit_count": 1,
+          "disconnected_span_count": 1,
+          "validation": {
+            "in_game_verified": false,
+            "artistic_acceptance": null,
+            "position_uncertainty_m": null,
+            "angular_uncertainty_radians": null,
+            "static_candidate_checks_passed": true
+          },
+          "method": "AI terminal seed -> vertical triangle intersection -> local boundary-edge direction tensor (AI selects longitudinal family/sign) -> lateral connected triangle slice -> midpoint surface support; grade from central triangle plane; normal flipped upward",
+          "unknowns": [
+            "Physical contact and effective drivable width",
+            "External corridor, barriers and safe clearance",
+            "Runtime import/LOD/default-transform equivalence",
+            "Survey error is not calibrated; numerical settings are not accuracy claims"
+          ],
+          "endpoint_id": "gameproject_akagi:ai-start",
+          "frame_id": "gameproject_akagi:source-scene-metres-zup",
+          "ai_scene": {
+            "member": "levels/gameproject_akagi/main/missiongroup/airoads/items.level.json",
+            "line": 1,
+            "name": null,
+            "persistentId": "831a967c-3450-4c7d-bf1b-0d39b1d97f79"
+          },
+          "support_origin": {
+            "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+            "scene": {
+              "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+              "line": 1084,
+              "name": null,
+              "persistentId": null
+            },
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+            "primitive_index": 0,
+            "material_slot": "MI_akagi_dry_road_00",
+            "collisionType": "Visible Mesh Final",
+            "isRenderEnabled": false,
+            "triangle_index": 21
+          },
+          "cross_section_origins": [
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akagi_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 18
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akagi_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 19
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akagi_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 20
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akagi_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 21
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 1,
+              "material_slot": "MI_akagi_dry_road_02",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 60
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 1,
+              "material_slot": "MI_akagi_dry_road_02",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 61
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 1,
+              "material_slot": "MI_akagi_dry_road_02",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 164
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 1,
+              "material_slot": "MI_akagi_dry_road_02",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 165
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 2,
+              "material_slot": "MI_akagi_dry_road_01",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 70
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 2,
+              "material_slot": "MI_akagi_dry_road_01",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 71
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 2,
+              "material_slot": "MI_akagi_dry_road_01",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 266
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 2,
+              "material_slot": "MI_akagi_dry_road_01",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 267
+            }
+          ],
+          "dedicated_collision_hits": [],
+          "additional_asphalt_material_hit_count": 0
+        },
+        {
+          "status": "Observed",
+          "candidate_zone": "end",
+          "external_connection_status": "Unknown: terminal-zone surface sample; not an approved connection boundary",
+          "ai_seed_index": 428,
+          "ai_seed_xyz": [
+            1.34202921,
+            1.39440238,
+            0.0913064554
+          ],
+          "ai_vertical_offset_m": -0.009842799289492637,
+          "position_m": [
+            1.1759013840885186,
+            1.540585015569031,
+            0.08222444292815727
+          ],
+          "outward_tangent_unit": [
+            -0.6601300645283001,
+            -0.7501983529849884,
+            -0.03782497963612145
+          ],
+          "surface_normal_unit": [
+            -0.022253652129598105,
+            -0.03080166177870486,
+            0.9992777554807097
+          ],
+          "outward_bearing_degrees_from_source_x": -131.34586238146898,
+          "grade_radians": -0.037834004997858654,
+          "grade_percent": -3.7852067355222605,
+          "crossfall_radians": -0.003316056659192806,
+          "crossfall_percent": -0.3316068813955461,
+          "semantic_surface_horizontal_width_m": 6.760749135643115,
+          "semantic_surface_chord_width_m": 6.760786307195634,
+          "drivable_width_m": null,
+          "left_edge_m": [
+            3.7136688960467534,
+            -0.6924999075863987,
+            0.07057967217810422
+          ],
+          "right_edge_m": [
+            -1.3618661278697155,
+            3.7736699387244617,
+            0.0929987815457867
+          ],
+          "support_triangle_index": 28776,
+          "support_barycentric": [
+            0.5165104911823029,
+            0.4385702111564062,
+            0.04491929766129086
+          ],
+          "support_plane_residual_m": 1.3958910879771746e-17,
+          "geometry_tangent_evidence": {
+            "boundary_segment_count": 16,
+            "axis_eigenvalue_ratio": 7826.991912259316,
+            "angle_from_ai_hint_degrees": 1.4922408738229485,
+            "radius_m": 30,
+            "weld_precision_m": 0.0001
+          },
+          "estimator_sensitivity_not_survey_error": [
+            {
+              "radius_m": 15,
+              "supported": true,
+              "angle_from_ai_hint_degrees": 1.6385715519433388,
+              "horizontal_width_m": 6.760684419110726
+            },
+            {
+              "radius_m": 45,
+              "supported": true,
+              "angle_from_ai_hint_degrees": 1.3844769795734235,
+              "horizontal_width_m": 6.76082499324168
+            }
+          ],
+          "geometric_boundary_probe": {
+            "boundary_edge_index": 2,
+            "position_m": [
+              -0.10228045332583324,
+              0.08800777243323576,
+              0.00889085327969906
+            ],
+            "distance_along_outward_xy_m": 1.9348719484172376,
+            "edge_direction_alignment_with_outward": 0.011583035163500514,
+            "classification": "transverse geometric boundary candidate",
+            "plane_height_delta_m": -9.468633323812814e-05,
+            "external_clearance_verified": false,
+            "note": "First selected-surface boundary intersection; topology/seam/barrier/other-surface checks still required"
+          },
+          "cross_section_triangle_indices": [
+            28773,
+            28774,
+            28775,
+            28776,
+            28957,
+            28958,
+            29009,
+            29010
+          ],
+          "vertical_hit_count": 1,
+          "disconnected_span_count": 1,
+          "validation": {
+            "in_game_verified": false,
+            "artistic_acceptance": null,
+            "position_uncertainty_m": null,
+            "angular_uncertainty_radians": null,
+            "static_candidate_checks_passed": true
+          },
+          "method": "AI terminal seed -> vertical triangle intersection -> local boundary-edge direction tensor (AI selects longitudinal family/sign) -> lateral connected triangle slice -> midpoint surface support; grade from central triangle plane; normal flipped upward",
+          "unknowns": [
+            "Physical contact and effective drivable width",
+            "External corridor, barriers and safe clearance",
+            "Runtime import/LOD/default-transform equivalence",
+            "Survey error is not calibrated; numerical settings are not accuracy claims"
+          ],
+          "endpoint_id": "gameproject_akagi:ai-end",
+          "frame_id": "gameproject_akagi:source-scene-metres-zup",
+          "ai_scene": {
+            "member": "levels/gameproject_akagi/main/missiongroup/airoads/items.level.json",
+            "line": 1,
+            "name": null,
+            "persistentId": "831a967c-3450-4c7d-bf1b-0d39b1d97f79"
+          },
+          "support_origin": {
+            "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+            "scene": {
+              "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+              "line": 1143,
+              "name": null,
+              "persistentId": null
+            },
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+            "primitive_index": 0,
+            "material_slot": "MI_akagi_dry_road_00",
+            "collisionType": "Visible Mesh Final",
+            "isRenderEnabled": false,
+            "triangle_index": 121
+          },
+          "cross_section_origins": [
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1143,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akagi_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 118
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1143,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akagi_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 119
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1143,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akagi_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 120
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1143,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akagi_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 121
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1143,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+              "primitive_index": 1,
+              "material_slot": "MI_akagi_dry_road_02",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 50
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1143,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+              "primitive_index": 1,
+              "material_slot": "MI_akagi_dry_road_02",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 51
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1143,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+              "primitive_index": 1,
+              "material_slot": "MI_akagi_dry_road_02",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 102
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1143,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+              "primitive_index": 1,
+              "material_slot": "MI_akagi_dry_road_02",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 103
+            }
+          ],
+          "dedicated_collision_hits": [],
+          "additional_asphalt_material_hit_count": 0
+        }
+      ],
+      "forest_transform_assessment": {
+        "status": "Observed",
+        "placement_count": 25313,
+        "files": [
+          {
+            "member": "levels/gameproject_akagi/forest/sm_akagi_dry_busha_00_6cc079ec_62fb8d63.forest4.json",
+            "sha256": "b419f8dfabfcd889c391f618262fd5e4b281930d27b92c41a202b478da57591f",
+            "placement_count": 3360,
+            "position_bounds": {
+              "min_xyz": [
+                368.131592,
+                -162.001266,
+                32.5878983
+              ],
+              "max_xyz": [
+                2055.13452,
+                1557.16528,
+                441.935303
+              ]
+            },
+            "scale_component_min": [
+              0.703880854622783,
+              0.7038808740161895,
+              0.7038808517642108
+            ],
+            "scale_component_max": [
+              1.709032100179887,
+              1.7090320905753105,
+              1.7090320802341232
+            ],
+            "rotation_determinant_range": [
+              0.9999997306319899,
+              1.0000002896539284
+            ],
+            "maximum_rotation_orthogonality_error": 2.812842085919698e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                366.07375601837117,
+                -164.11822244168388,
+                31.719045884558994
+              ],
+              "max_xyz": [
+                2057.4066719040347,
+                1559.6456506529512,
+                444.65702829587985
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akagi/forest/sm_akagi_dry_bushb_00_6cc0058d_62fb1904.forest4.json",
+            "sha256": "8d835d3fd48c05250e5d3ec57ecd7739da712aa745ca35a944ae1a7f9a8f4bea",
+            "placement_count": 2607,
+            "position_bounds": {
+              "min_xyz": [
+                322.215881,
+                -163.405487,
+                22.9337482
+              ],
+              "max_xyz": [
+                2078.00586,
+                1766.36755,
+                458.795898
+              ]
+            },
+            "scale_component_min": [
+              9.999999420901586e-05,
+              9.999999101816249e-05,
+              9.9999987457958e-05
+            ],
+            "scale_component_max": [
+              1.713949419457763,
+              1.7139494840929765,
+              1.7139494459595979
+            ],
+            "rotation_determinant_range": [
+              0.999999727937338,
+              1.000000282057996
+            ],
+            "maximum_rotation_orthogonality_error": 2.82474306390057e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                320.0561654376317,
+                -166.05682655191478,
+                20.56535399637469
+              ],
+              "max_xyz": [
+                2082.600193258818,
+                1770.4802483558094,
+                462.9840487303253
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akagi/forest/sm_akagi_dry_bushc_00_6cbf912e_62faa4a5.forest4.json",
+            "sha256": "08b433a0cff20cce199ff8e9665544318cb4c3dd09506d3220e88fb7715d480f",
+            "placement_count": 1231,
+            "position_bounds": {
+              "min_xyz": [
+                381.07019,
+                -161.720535,
+                30.23493
+              ],
+              "max_xyz": [
+                2053.6582,
+                1778.98303,
+                459.724335
+              ]
+            },
+            "scale_component_min": [
+              0.500347875911561,
+              0.5003478733543499,
+              0.500347850483785
+            ],
+            "scale_component_max": [
+              1.5000000873736334,
+              1.5000000812397551,
+              1.5000001478617115
+            ],
+            "rotation_determinant_range": [
+              0.9999997423758779,
+              1.0000002824195682
+            ],
+            "maximum_rotation_orthogonality_error": 2.8249433992044715e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                380.0691734338398,
+                -163.01365221194948,
+                29.70112243167263
+              ],
+              "max_xyz": [
+                2054.6863975983674,
+                1779.9382304543956,
+                460.9114879912187
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akagi/forest/sm_akagi_dry_bushd_00_6cbf1ccf_62fa3046.forest4.json",
+            "sha256": "3dd2cfa9d5e9cce35d0a5cd8d7c0e981e39865061fae43b09c5f71979ad7faec",
+            "placement_count": 1209,
+            "position_bounds": {
+              "min_xyz": [
+                382.296387,
+                -161.295792,
+                30.6139393
+              ],
+              "max_xyz": [
+                2056.09985,
+                1775.16675,
+                459.640564
+              ]
+            },
+            "scale_component_min": [
+              0.500357071693674,
+              0.5003570713235568,
+              0.5003571026949029
+            ],
+            "scale_component_max": [
+              1.4997405783599502,
+              1.4997406400388469,
+              1.4997405675679514
+            ],
+            "rotation_determinant_range": [
+              0.9999997456939765,
+              1.0000002851676464
+            ],
+            "maximum_rotation_orthogonality_error": 2.761877428980597e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                381.60639761795426,
+                -161.99834013194413,
+                30.323646940598145
+              ],
+              "max_xyz": [
+                2056.418713962844,
+                1775.5050415131063,
+                460.41457341029417
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akagi/forest/sm_akagi_dry_grassa_00_3a03795c_0e854e5d.forest4.json",
+            "sha256": "45137d57da46c41cda3e2288ca314483aeaf0ef0bd967c631fed73ce15e6d7a5",
+            "placement_count": 4199,
+            "position_bounds": {
+              "min_xyz": [
+                383.161316,
+                -145.826416,
+                29.3171234
+              ],
+              "max_xyz": [
+                2373.37451,
+                1775.28943,
+                495.949707
+              ]
+            },
+            "scale_component_min": [
+              0.44298012150145505,
+              0.44298011812517335,
+              0.4429801015861624
+            ],
+            "scale_component_max": [
+              2.0298495678047037,
+              2.0298494967939886,
+              2.0298495520580064
+            ],
+            "rotation_determinant_range": [
+              0.999999697681461,
+              1.000000283574766
+            ],
+            "maximum_rotation_orthogonality_error": 3.0087177926851894e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                381.0792029376405,
+                -148.04704722240788,
+                28.71858793674738
+              ],
+              "max_xyz": [
+                2375.2461791372257,
+                1776.7574128701604,
+                497.5357693125865
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akagi/forest/sm_akagi_dry_grassb_00_3a0304fd_0e854e5e.forest4.json",
+            "sha256": "012dfa76c2873cda0a5aa30496c96ab67c039cf46dcf2b343ac698845fa84bd4",
+            "placement_count": 2478,
+            "position_bounds": {
+              "min_xyz": [
+                376.834778,
+                -143.685638,
+                29.1507397
+              ],
+              "max_xyz": [
+                2373.72119,
+                1778.97278,
+                496.137451
+              ]
+            },
+            "scale_component_min": [
+              0.5005492570500655,
+              0.5005492592942465,
+              0.5005492585690473
+            ],
+            "scale_component_max": [
+              1.4983641498184896,
+              1.4983641830043535,
+              1.4983642242930537
+            ],
+            "rotation_determinant_range": [
+              0.9999997127436314,
+              1.000000273231854
+            ],
+            "maximum_rotation_orthogonality_error": 2.87621588768161e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                375.9787702747287,
+                -144.46244922740777,
+                28.957823479305794
+              ],
+              "max_xyz": [
+                2374.7207435672244,
+                1779.3412273171998,
+                497.30529660006744
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akagi/forest/sm_akagi_dry_grassc_00_3a02909e_0e854e5d.forest4.json",
+            "sha256": "ac0f8cec12fd005253020d7939947b5124b9b03908187c72140bd7ec5a6fafb6",
+            "placement_count": 2457,
+            "position_bounds": {
+              "min_xyz": [
+                418.675232,
+                -143.488556,
+                31.3815269
+              ],
+              "max_xyz": [
+                2374.09985,
+                1776.36731,
+                496.549133
+              ]
+            },
+            "scale_component_min": [
+              0.5003662021265124,
+              0.5003662211350508,
+              0.500366163367158
+            ],
+            "scale_component_max": [
+              1.1998474915057469,
+              1.1998474971410789,
+              1.199847439929547
+            ],
+            "rotation_determinant_range": [
+              0.9999997128320625,
+              1.0000002712709515
+            ],
+            "maximum_rotation_orthogonality_error": 2.842334515529288e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                417.28199254014726,
+                -144.63942397502862,
+                30.932488091356706
+              ],
+              "max_xyz": [
+                2374.8894966441444,
+                1777.1145688910947,
+                497.79950712605216
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akagi/forest/sm_akagi_dry_grassd_00_3a021c3f_0e854e5d.forest4.json",
+            "sha256": "353511e130d9844e75716176274fdd90ab709696975683329446e99c91a8c5be",
+            "placement_count": 2459,
+            "position_bounds": {
+              "min_xyz": [
+                380.127502,
+                -144.814194,
+                29.3669872
+              ],
+              "max_xyz": [
+                2373.97607,
+                1773.66638,
+                496.420807
+              ]
+            },
+            "scale_component_min": [
+              0.5013824322701496,
+              0.5013824286645879,
+              0.5013824188175816
+            ],
+            "scale_component_max": [
+              1.4144153475368542,
+              1.4144153213086341,
+              1.4144154933378146
+            ],
+            "rotation_determinant_range": [
+              0.9999996938652214,
+              1.00000028505928
+            ],
+            "maximum_rotation_orthogonality_error": 2.8855670575200776e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                379.36089573484105,
+                -145.65310430261425,
+                29.03175793214744
+              ],
+              "max_xyz": [
+                2374.953482017849,
+                1774.360238880902,
+                497.71572799333296
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akagi/forest/sm_akagi_dry_grasse_00_3a01a7e0_0e854e5d.forest4.json",
+            "sha256": "2a0c3418761864c29789afbd783ad9ab7fd04c78c0fe53e262127a80786c834a",
+            "placement_count": 2469,
+            "position_bounds": {
+              "min_xyz": [
+                421.536255,
+                -144.718918,
+                31.1520844
+              ],
+              "max_xyz": [
+                2373.77002,
+                1777.72876,
+                496.292114
+              ]
+            },
+            "scale_component_min": [
+              0.5002746444477782,
+              0.5002746333757587,
+              0.5002746474461193
+            ],
+            "scale_component_max": [
+              1.2158388080263145,
+              1.2158388256165718,
+              1.215838763311229
+            ],
+            "rotation_determinant_range": [
+              0.9999997424933809,
+              1.000000285311698
+            ],
+            "maximum_rotation_orthogonality_error": 2.78146336185614e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                420.8863263359813,
+                -145.6146367079742,
+                30.960356918767324
+              ],
+              "max_xyz": [
+                2375.1277756133163,
+                1778.5558581749183,
+                497.4127869074678
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akagi/forest/sm_akagi_dry_treea01_00_7e868c1f_50e8ea82.forest4.json",
+            "sha256": "eaad3eefdcf1778f68943bb982e6dc47b10bb97a4e031e518af243f96f6887aa",
+            "placement_count": 457,
+            "position_bounds": {
+              "min_xyz": [
+                293.395508,
+                -162.861267,
+                16.5838337
+              ],
+              "max_xyz": [
+                2072.68384,
+                1896.93689,
+                467.594177
+              ]
+            },
+            "scale_component_min": [
+              0.801757947390489,
+              0.801757947390489,
+              0.801757932
+            ],
+            "scale_component_max": [
+              1.4391800384998101,
+              1.4391800384998101,
+              1.43918002
+            ],
+            "rotation_determinant_range": [
+              0.9999997443571261,
+              1.0000002562612516
+            ],
+            "maximum_rotation_orthogonality_error": 2.5626125155220336e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                287.2424750135769,
+                -167.22548940158126,
+                14.35993948367048
+              ],
+              "max_xyz": [
+                2078.0191863080327,
+                1903.265514772282,
+                480.3409061935028
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akagi/forest/sm_akagi_dry_treea02_00_7e87007e_50e8ea82.forest4.json",
+            "sha256": "dcadf3c112a81e825320ceb65b2eb58ca44f817562b04587fe72dbe8ffe589a1",
+            "placement_count": 450,
+            "position_bounds": {
+              "min_xyz": [
+                289.796204,
+                -166.035965,
+                18.3356628
+              ],
+              "max_xyz": [
+                2075.79224,
+                1882.97559,
+                461.293762
+              ]
+            },
+            "scale_component_min": [
+              0.7408988501368065,
+              0.7408988501368065,
+              0.740898848
+            ],
+            "scale_component_max": [
+              1.4410184153667476,
+              1.4410184153667476,
+              1.44101846
+            ],
+            "rotation_determinant_range": [
+              0.9999997298091503,
+              1.000000270507509
+            ],
+            "maximum_rotation_orthogonality_error": 2.705075090592146e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                285.6829731497487,
+                -170.0302088807341,
+                16.49160561274208
+              ],
+              "max_xyz": [
+                2080.4465807695547,
+                1886.9357838557976,
+                474.3068127277056
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akagi/forest/sm_akagi_dry_treea03_00_7e8774dd_50e8ea82.forest4.json",
+            "sha256": "a036db20ba2c9b7d3d3b7fea12ffae3d3db6da8098301e7337ccb0bcb7f087e8",
+            "placement_count": 503,
+            "position_bounds": {
+              "min_xyz": [
+                304.813141,
+                -159.997101,
+                21.9577312
+              ],
+              "max_xyz": [
+                2075.86035,
+                1861.46118,
+                461.413208
+              ]
+            },
+            "scale_component_min": [
+              0.7388364082281569,
+              0.7388364082281569,
+              0.738836408
+            ],
+            "scale_component_max": [
+              1.7655398506903228,
+              1.7655398565816478,
+              1.7655398313099868
+            ],
+            "rotation_determinant_range": [
+              0.9999997436376601,
+              1.0000002370814682
+            ],
+            "maximum_rotation_orthogonality_error": 2.5636234002313074e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                299.5456747728476,
+                -165.72023027133724,
+                19.960198268636322
+              ],
+              "max_xyz": [
+                2084.893484653091,
+                1867.429388600441,
+                473.0068307701313
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akagi/forest/sm_akagi_dry_treeb01_00_7fc49b42_50e95ee1.forest4.json",
+            "sha256": "8e2e8004a6a9edb49e84e2e577c2906c961060d5023b3d8d2c0789e3b73daa9a",
+            "placement_count": 547,
+            "position_bounds": {
+              "min_xyz": [
+                269.421112,
+                -166.228699,
+                15.223258
+              ],
+              "max_xyz": [
+                2075.19482,
+                1909.20642,
+                464.112915
+              ]
+            },
+            "scale_component_min": [
+              0.7160937795719264,
+              0.7160937795719264,
+              0.716093779
+            ],
+            "scale_component_max": [
+              1.739037101687208,
+              1.739037101687208,
+              1.73903728
+            ],
+            "rotation_determinant_range": [
+              0.9999997378936116,
+              1.000000251502414
+            ],
+            "maximum_rotation_orthogonality_error": 2.6210638837120825e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                263.03681794004785,
+                -171.62602419343062,
+                13.469005730921499
+              ],
+              "max_xyz": [
+                2083.0915651701134,
+                1915.780127160164,
+                476.52956136950877
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akagi/forest/sm_akagi_dry_treec01_00_7e0fc2a3_50e9d340.forest4.json",
+            "sha256": "128a25be7bf6bc9c445cdae4ba792a521ec54eb6509fa1ff2ff3cffe783e92ed",
+            "placement_count": 514,
+            "position_bounds": {
+              "min_xyz": [
+                279.813843,
+                -167.185272,
+                15.7965136
+              ],
+              "max_xyz": [
+                2078.56592,
+                1887.44922,
+                463.57196
+              ]
+            },
+            "scale_component_min": [
+              0.8058349766046815,
+              0.8058349766046815,
+              0.805834949
+            ],
+            "scale_component_max": [
+              1.6062381369131582,
+              1.6062381369131582,
+              1.60623813
+            ],
+            "rotation_determinant_range": [
+              0.9999997521357007,
+              1.0000002644788237
+            ],
+            "maximum_rotation_orthogonality_error": 2.6447882373048515e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                270.834528262046,
+                -174.12841117366426,
+                11.3668797059354
+              ],
+              "max_xyz": [
+                2090.265990889224,
+                1894.5537985925969,
+                476.5102642359312
+              ]
+            }
+          },
+          {
+            "member": "levels/gameproject_akagi/forest/sm_akagi_dry_treec02_00_7e0f4e44_50e9d340.forest4.json",
+            "sha256": "5aa2221a48b13e96e171575fa37d99287826f5a450f2399b8f27aa85ba60b58d",
+            "placement_count": 373,
+            "position_bounds": {
+              "min_xyz": [
+                267.653839,
+                -164.478378,
+                18.1673584
+              ],
+              "max_xyz": [
+                2069.86548,
+                1914.27966,
+                468.928101
+              ]
+            },
+            "scale_component_min": [
+              0.49403215736107464,
+              0.49403215736107464,
+              0.494032174
+            ],
+            "scale_component_max": [
+              1.5071074649044085,
+              1.5071074649044085,
+              1.50710738
+            ],
+            "rotation_determinant_range": [
+              0.9999997518126068,
+              1.0000002398199976
+            ],
+            "maximum_rotation_orthogonality_error": 2.586222861422627e-07,
+            "conservative_transformed_shape_aabb": {
+              "min_xyz": [
+                260.06833017007324,
+                -172.36441049477816,
+                12.424513514009234
+              ],
+              "max_xyz": [
+                2078.527349608023,
+                1917.812143368402,
+                475.59773527547924
+              ]
+            }
+          }
+        ],
+        "problems": [],
+        "conservative_source_scene_bounds": {
+          "min_xyz": [
+            260.06833017007324,
+            -174.12841117366426,
+            11.3668797059354
+          ],
+          "max_xyz": [
+            2375.2461791372257,
+            1917.812143368402,
+            497.79950712605216
+          ]
+        },
+        "method": "Every serialized pos/rotationMatrix/scalar scale evaluated using row-major T@R@S; transformed eight-corner local DAE AABBs bound each instance conservatively. No forest geometry/placement exported.",
+        "limitations": [
+          "AABB-corner bounds may exceed actual rotated foliage extents",
+          "Forest matrix/import behavior remains unverified in installed engine",
+          "Moving Forest scene object alone does not transform placements"
+        ]
+      },
+      "terrain_array_assessment": [
+        {
+          "version": 9,
+          "size": 256,
+          "height_sample_count": 65536,
+          "stored_height_u16_min": 16384,
+          "stored_height_u16_max": 16384,
+          "layer_histogram": {
+            "0": 65536
+          },
+          "material_count": 1,
+          "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104",
+          "method": "Documented .ter v9 little-endian u8 version/u32 size/u16 heights/u8 layers/u32 material count; material-name strings not decoded",
+          "status": "Observed",
+          "member": "levels/gameproject_akagi/terrain.ter",
+          "scene_member": "levels/gameproject_akagi/main/missiongroup/level_objects/items.level.json",
+          "scene_line": 5,
+          "raw_position": [
+            -752.116699,
+            3202.08301,
+            -155
+          ],
+          "raw_rotationMatrix": [
+            0.999999881,
+            0,
+            0,
+            0,
+            0.999999821,
+            0,
+            0,
+            0,
+            0.999999881
+          ],
+          "squareSize": 14,
+          "maxHeight": 0,
+          "nominal_horizontal_footprint_m": 3584,
+          "documented_local_height_range_m": [
+            0.0,
+            0.0
+          ],
+          "interpretation": "Stored heights are constant; under documented serialized maxHeight conversion these are a plane, not the mountainous road elevation profile. Installed engine handling of maxHeight=0 is unverified."
+        }
+      ],
+      "rigid_placement_assessment": {
+        "status": "Proposed",
+        "scale": 1,
+        "allowed_candidate_motion": "translation plus yaw about +Z; pitch/roll would change road grade/banking relative to gravity",
+        "must_transform_together": [
+          "all road/collision/static/forest instances",
+          "AI node world positions",
+          "spawns/checkpoints/triggers",
+          "terrain/effects where intended"
+        ],
+        "unknowns": [
+          "Runtime cross-level asset loading",
+          "Material and object namespace isolation",
+          "Render-disabled fields",
+          "Terrain/background/controller placement behavior"
+        ]
+      }
+    }
+  ]
+}

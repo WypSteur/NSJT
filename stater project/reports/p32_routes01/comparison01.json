@@ -1,0 +1,101 @@
+{
+  "design_preference_only": true,
+  "input_sha256": "5da4abd6f31c67f8e4bd1082c4e642f0810b7d728d1fdd8322104363ed051b77",
+  "interpretation": "Soft proxies guide future corridor investigation only. Hard constraints override every score. No road safety or enjoyment claim.",
+  "ranked_context_candidates": [
+    "haruna_akagi_3",
+    "haruna_akagi_1",
+    "haruna_akagi_2"
+  ],
+  "routes": [
+    {
+      "engineered_route_selectable": false,
+      "hard_status": "Rejected as direct engineered centerline",
+      "original_projected_polyline_length_m": 30209.90913064995,
+      "readability_and_driving_flow": "Unknown until engineered geometry/native observation",
+      "resampled_chord_length_m": 29999.270796062734,
+      "resampling_chord_loss_m": 210.63833458721638,
+      "resampling_error_gate": "Measured diagnostic only; no surveyed width or exact seam tolerance acceptance",
+      "resampling_hausdorff_m": 8.597465798550004,
+      "route_id": "haruna_akagi_1",
+      "soft_components": {
+        "curve_variety": 0.8474724308354608,
+        "landuse_variety": 0.6207933071475107,
+        "non_built_up_context": 0.7256198347107439,
+        "relief_variety": 0.9802875328063965,
+        "rural_context": 0.6834710743801653,
+        "straight_curve_rhythm": 1.0
+      },
+      "soft_preference_score": 77.36752296124453,
+      "water_crossings": "Unknown: no complete water centerline overlay acquired",
+      "weights": {
+        "curve_variety": 0.15,
+        "landuse_variety": 0.1,
+        "non_built_up_context": 0.25,
+        "relief_variety": 0.1,
+        "rural_context": 0.3,
+        "straight_curve_rhythm": 0.1
+      }
+    },
+    {
+      "engineered_route_selectable": false,
+      "hard_status": "Rejected as direct engineered centerline",
+      "original_projected_polyline_length_m": 38133.10098572434,
+      "readability_and_driving_flow": "Unknown until engineered geometry/native observation",
+      "resampled_chord_length_m": 37815.47055715419,
+      "resampling_chord_loss_m": 317.63042857014807,
+      "resampling_error_gate": "Measured diagnostic only; no surveyed width or exact seam tolerance acceptance",
+      "resampling_hausdorff_m": 9.215030099294836,
+      "route_id": "haruna_akagi_2",
+      "soft_components": {
+        "curve_variety": 0.8462363378649329,
+        "landuse_variety": 0.6869124826504518,
+        "non_built_up_context": 0.6588081204977079,
+        "relief_variety": 1.0,
+        "rural_context": 0.5435494433529797,
+        "straight_curve_rhythm": 1.0
+      },
+      "soft_preference_score": 72.33935620751059,
+      "water_crossings": "Unknown: no complete water centerline overlay acquired",
+      "weights": {
+        "curve_variety": 0.15,
+        "landuse_variety": 0.1,
+        "non_built_up_context": 0.25,
+        "relief_variety": 0.1,
+        "rural_context": 0.3,
+        "straight_curve_rhythm": 0.1
+      }
+    },
+    {
+      "engineered_route_selectable": false,
+      "hard_status": "Rejected as direct engineered centerline",
+      "original_projected_polyline_length_m": 32644.187336517443,
+      "readability_and_driving_flow": "Unknown until engineered geometry/native observation",
+      "resampled_chord_length_m": 32280.056147893203,
+      "resampling_chord_loss_m": 364.13118862424017,
+      "resampling_error_gate": "Measured diagnostic only; no surveyed width or exact seam tolerance acceptance",
+      "resampling_hausdorff_m": 10.485865017267978,
+      "route_id": "haruna_akagi_3",
+      "soft_components": {
+        "curve_variety": 0.8596714382490288,
+        "landuse_variety": 0.7130944899043314,
+        "non_built_up_context": 0.7452180566182096,
+        "relief_variety": 0.9688375282287598,
+        "rural_context": 0.703902065799541,
+        "straight_curve_rhythm": 1.0
+      },
+      "soft_preference_score": 79.46190514450781,
+      "water_crossings": "Unknown: no complete water centerline overlay acquired",
+      "weights": {
+        "curve_variety": 0.15,
+        "landuse_variety": 0.1,
+        "non_built_up_context": 0.25,
+        "relief_variety": 0.1,
+        "rural_context": 0.3,
+        "straight_curve_rhythm": 0.1
+      }
+    }
+  ],
+  "schema": "nsjt-p32-route-comparison-1",
+  "selected_engineered_full_route": null
+}

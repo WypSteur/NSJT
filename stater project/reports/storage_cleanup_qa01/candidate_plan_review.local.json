@@ -1,0 +1,26 @@
+{
+  "status": "GO for exact listed duplicate-file cleanup under root stated guards; no cleanup performed by reviewer",
+  "candidate_plan": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\storage_cleanup01\\deletion_candidates.local.json",
+  "candidate_plan_sha256": "81452c4bf2a08b6fc103d64249e34b3980fcbc56c7a01bf6ece384d7acf8419b",
+  "checks": {
+    "exact6075_independently_identified_paths": true,
+    "same4036851412_logical_bytes": true,
+    "protected_plan_current_hash_exact": true,
+    "retained_copies_not_targets": true,
+    "exact_three_whitelisted_generated_roots": true,
+    "every_target_and_keeper_freshhash_and_mtime_match": true,
+    "all_targets_kept_copies_and_ancestors_plain": true,
+    "unique_old_mainLevel_not_target_actualhash_preserved": true
+  },
+  "passed": 8,
+  "total": 8,
+  "failures": [],
+  "conditions": [
+    "Only exact6075 listed files; no recursive directory deletion or broader wildcard.",
+    "Recheck all actual target and retained hashes and ancestor reparse safety before any mutation.",
+    "Preserve all source archives, code, registry, unique mainLevel.lua, metadata, manifests, packages, logs and profiles.",
+    "Record actual deleted files, actual freed capacity, restoration mapping and preserve unchanged active runtime plan/pins.",
+    "No automatic game start; storage cleanup is not runtime evidence or additional approval."
+  ],
+  "recovery": "Each root candidate row retains original path, manifest, size/hash/mtime_ns and an actually hashed kept copy. Rehydrate exact listed files with exclusive create only, verify hash/size, restore original mtime_ns from this ledger. Keep the unique release01 mainLevel.lua untouched; do not replace it from release03. Full independent repeat-tree replay requires rehydration, while current native preflight needs none of the cleaned trees."
+}

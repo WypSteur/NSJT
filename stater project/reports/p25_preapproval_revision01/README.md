@@ -1,0 +1,1 @@
+Pre-approval revision only. No profile/staging/start occurred. runtime01 and p25_preparation are retained unchanged. This folder preserves the original runtime helper/tool sources. New scope is runtime02/preparation02 with Diagnostic2: exact-zero witness assertion; 0.002m tolerance only for translated coordinates. Canonical release03/package unchanged.

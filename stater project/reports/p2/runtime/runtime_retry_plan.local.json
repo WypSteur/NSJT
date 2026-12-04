@@ -1,0 +1,69 @@
+{
+  "status": "Authorized",
+  "authorization_received": true,
+  "reason": "Authorized first bootstrap crashed in installed -windowed argument handler; no map loaded",
+  "additional_launch_budget": 4,
+  "conditions": [
+    "Omit window and renderer overrides; observe defaults",
+    "Canonical effective userpath must stay inside the original stage root",
+    "Only identical-byte global version INI bookkeeping is permitted; stop on config changes/crash",
+    "Do not delete original failed evidence or modify normal settings/install"
+  ],
+  "stages": [
+    {
+      "stage_id": "gameproject_akina_day_dry",
+      "isolation_root": "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG_P2\\akina",
+      "bootstrap_argv": [
+        "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+        "-userpath",
+        "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG_P2\\akina",
+        "-notelemetry",
+        "-nosubmitcrashreport",
+        "-nocmdlistener",
+        "-nosteam"
+      ],
+      "baseline_argv": [
+        "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+        "-userpath",
+        "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG_P2\\akina",
+        "-notelemetry",
+        "-nosubmitcrashreport",
+        "-nocmdlistener",
+        "-nosteam",
+        "-level",
+        "gameproject_akina_day_dry",
+        "-vehicle",
+        "pickup",
+        "-useDefaultPc"
+      ]
+    },
+    {
+      "stage_id": "gameproject_akagi",
+      "isolation_root": "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG_P2\\akagi",
+      "bootstrap_argv": [
+        "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+        "-userpath",
+        "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG_P2\\akagi",
+        "-notelemetry",
+        "-nosubmitcrashreport",
+        "-nocmdlistener",
+        "-nosteam"
+      ],
+      "baseline_argv": [
+        "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+        "-userpath",
+        "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG_P2\\akagi",
+        "-notelemetry",
+        "-nosubmitcrashreport",
+        "-nocmdlistener",
+        "-nosteam",
+        "-level",
+        "gameproject_akagi",
+        "-vehicle",
+        "pickup",
+        "-useDefaultPc"
+      ]
+    }
+  ],
+  "authorization_text": "Approve revised isolated baseline"
+}

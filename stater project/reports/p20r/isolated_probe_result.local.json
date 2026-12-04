@@ -1,0 +1,38 @@
+{
+  "status": "Observed pass: isolated bootstrap only",
+  "user_report": "game quitted normaly",
+  "performed_by": "User; no agent-controlled start",
+  "start_utc": "2026-11-05T23:24:45.2528015Z",
+  "end_utc": "2026-11-05T23:25:29.1227792Z",
+  "pid": 44412,
+  "exit_code": 0,
+  "effective_userpath": "C:\\Users\\WypSteur\\BeamNG_P20R\\probe01\\current",
+  "renderer": "D3D12",
+  "checks": {
+    "approved_native_launch_args_match": true,
+    "native_working_directory_and_backing_path_match": true,
+    "game_exit_zero": true,
+    "effective_isolated_path_logged": true,
+    "menu_and_d3d12_initialized": true,
+    "steam_cloud_inactive": true,
+    "telemetry_and_listener_disabled": true,
+    "no_level_load_or_map_zips": true,
+    "no_error_severity_lines": true,
+    "collected_log_stable_hash_matches": true,
+    "protected_control_bytes_unchanged": true,
+    "only_allowed_global_ini_metadata_changed": true,
+    "executable_hash_unchanged": true,
+    "previous_failed_runtime_evidence_retained": true,
+    "no_remaining_game_process_observed": true,
+    "all_13_source_zip_hashes_unchanged": true
+  },
+  "all_checks_passed": true,
+  "map_baseline_completed": false,
+  "previous_failure_unique_cause": "Unknown; launch context, working directory, path and display arguments differed",
+  "further_game_launch_authorized": false,
+  "limitations": [
+    "No stage rendering/contact/collision/performance result",
+    "No normal direct control or per-variable historical failure reproduction",
+    "No claim of zero OS writes outside protected snapshot scope"
+  ]
+}

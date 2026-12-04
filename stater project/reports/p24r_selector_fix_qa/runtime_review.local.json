@@ -1,0 +1,59 @@
+{
+  "verdict": "Guarded fresh-profile preparation reviewed; explicit renewed authorization still required",
+  "tests": "12/12 passed",
+  "test_exit": 0,
+  "reviewed_code_sha256": {
+    "tools/p24r_selector_runtime.py": "e5673d0df111e81ca315d307c2946ab8eb07f63ea0b6844ae361d51a4f465b9f",
+    "tools/p24r_native_selector.ps1": "62b1c8403cfe37fb4025f7f3820bb6923e4573207ff1b8f53530177046b510ae",
+    "tests/test_p24r_selector_runtime.py": "0683d0c083059d774b029bbf5a2c08cd017d97088b5d3a03f0f78d966dd5b16b"
+  },
+  "data_only_actual_wrapper_fixtures": [
+    {
+      "injected_optional_failure": false,
+      "powershell_exit": 0,
+      "result": {
+        "Status": "Observed process samples",
+        "Scope": "Whole process sampled about once per second; no stage boundary, VRAM or frame-time measurement",
+        "Samples": [
+          {
+            "WorkingSetBytes": 123,
+            "PrivateMemoryBytes": 456
+          },
+          {
+            "WorkingSetBytes": 789,
+            "PrivateMemoryBytes": 900
+          }
+        ],
+        "SampleCount": 2,
+        "MaxWorkingSetBytes": 789,
+        "MaxPrivateMemoryBytes": 900,
+        "ReadErrors": []
+      }
+    },
+    {
+      "injected_optional_failure": true,
+      "powershell_exit": 0,
+      "result": {
+        "Status": "Unknown",
+        "OptionalMeasurementFailure": "injected optional diagnostic failure",
+        "NativeExitEvidencePreserved": true
+      }
+    }
+  ],
+  "findings": [
+    "Only fresh akina02 Bootstrap then conditional Candidate; completed akina01 reuse and existing attempt directories reject.",
+    "Candidate requires actual clean reviewed Bootstrap exit/isolation/log, empty mods and no loose level/Lua overrides.",
+    "Exact installed version, Bin64 CWD, established suppression flags, canonical release03 and existing read-only logger paths are retained.",
+    "Five frozen preparation references require exact source/engine/retention-list inheritance; dropped lists reject.",
+    "Unapproved native wrapper refuses before plan/profile access; explicit phase approval and one-start budget are consumed before staging.",
+    "Native exit record precedes optional process memory summary; actual PS5 data-only summary and injected failure behavior pass.",
+    "Wrong or repeated mission loads and missing/refused captures are test failures, independently from integrity collection errors; no clean-log false acceptance.",
+    "Actual failed West Coast session is classified wrong-mission; complete-stage native acceptance remains Unknown until real observations."
+  ],
+  "limitations": [
+    "No Bootstrap or Candidate launched; no staging, profile/plan/source/installation edits performed.",
+    "Data-only memory fixture values are synthetic regression inputs, not observed game RAM/VRAM/performance.",
+    "Coordinator must finish and review final frozen preparation/plan and record renewed approval separately.",
+    "Static readiness and guard tests do not establish corrected selector success or native stage compatibility."
+  ]
+}

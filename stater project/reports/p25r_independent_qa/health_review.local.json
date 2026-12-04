@@ -1,0 +1,2763 @@
+{
+  "status": "Observed and independently recomputed from retained native logs; no game start",
+  "sessions": {
+    "akina_complete": {
+      "session": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p24r_selector_runtime01\\session_candidate01",
+      "log_sha256": "55ad261d3fe95b846d8213f9e835d27af95a52478b770181613c9f256b8c17a0",
+      "exit": {
+        "Pid": 24456,
+        "ExitCode": 0,
+        "EndUtc": "2026-11-13T14:58:11.2648989Z"
+      },
+      "level_load_records": [
+        {
+          "line": 1176,
+          "seconds_since_start": 79.80338,
+          "component": "GELua.levelLoading",
+          "message": "Level loaded in 29.613s: init 0.003s + datablocks 0.031s + materials 0.009s + objects 28.009s + ai.map 0.000s + decals 0.000s + physics 0.034s + cam 0.000s + player 1.406s + fade 0.121s"
+        }
+      ],
+      "shutdown_records": [
+        {
+          "line": 1418,
+          "seconds_since_start": 648.62449,
+          "component": "engine::MainLoop::shutdown",
+          "message": "*** shutdown ***"
+        }
+      ],
+      "unfreed_allocation_records": [
+        {
+          "line": 1467,
+          "seconds_since_start": 649.18499,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 31318016; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1468,
+          "seconds_since_start": 649.18504,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33484800; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1469,
+          "seconds_since_start": 649.18504,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33464320; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1470,
+          "seconds_since_start": 649.18506,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 184320; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1471,
+          "seconds_since_start": 649.18507,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 61440; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1472,
+          "seconds_since_start": 649.18507,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 40960; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1473,
+          "seconds_since_start": 649.18508,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 16384; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1474,
+          "seconds_since_start": 649.18512,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 28295168; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1475,
+          "seconds_since_start": 649.18513,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33456128; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1476,
+          "seconds_since_start": 649.18514,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33435648; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1477,
+          "seconds_since_start": 649.18514,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33386496; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1478,
+          "seconds_since_start": 649.18515,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33366016; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1479,
+          "seconds_since_start": 649.18515,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 4427776; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1480,
+          "seconds_since_start": 649.18516,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 4407296; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1481,
+          "seconds_since_start": 649.18516,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 4358144; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1482,
+          "seconds_since_start": 649.18517,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 4337664; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1483,
+          "seconds_since_start": 649.18517,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 4317184; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1484,
+          "seconds_since_start": 649.18518,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 4296704; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1485,
+          "seconds_since_start": 649.18518,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 4276224; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1486,
+          "seconds_since_start": 649.18519,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 4255744; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1487,
+          "seconds_since_start": 649.18519,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 4235264; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1488,
+          "seconds_since_start": 649.1852,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 4214784; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1489,
+          "seconds_since_start": 649.1852,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 4194304; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1490,
+          "seconds_since_start": 649.18576,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33546240; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1491,
+          "seconds_since_start": 649.18578,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33525760; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1492,
+          "seconds_since_start": 649.18578,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33521664; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1493,
+          "seconds_since_start": 649.18579,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33505280; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1494,
+          "seconds_since_start": 649.1858,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 23064576; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1495,
+          "seconds_since_start": 649.18581,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 19648512; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1496,
+          "seconds_since_start": 649.18582,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 19628032; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1497,
+          "seconds_since_start": 649.18582,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 19607552; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1498,
+          "seconds_since_start": 649.18583,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 18186240; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1499,
+          "seconds_since_start": 649.18583,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 18178048; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1500,
+          "seconds_since_start": 649.18584,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 18165760; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1501,
+          "seconds_since_start": 649.18584,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 18116608; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1502,
+          "seconds_since_start": 649.18585,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 18096128; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1503,
+          "seconds_since_start": 649.18587,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25477120; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1504,
+          "seconds_since_start": 649.18588,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25427968; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1505,
+          "seconds_since_start": 649.18588,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25407488; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1506,
+          "seconds_since_start": 649.18589,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25387008; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1507,
+          "seconds_since_start": 649.18589,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25337856; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1508,
+          "seconds_since_start": 649.1859,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25317376; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1509,
+          "seconds_since_start": 649.18591,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25296896; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1510,
+          "seconds_since_start": 649.18592,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25276416; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1511,
+          "seconds_since_start": 649.18592,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25227264; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1512,
+          "seconds_since_start": 649.18593,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25206784; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1513,
+          "seconds_since_start": 649.18594,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25157632; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1514,
+          "seconds_since_start": 649.18594,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25137152; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1515,
+          "seconds_since_start": 649.18595,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25116672; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1516,
+          "seconds_since_start": 649.18595,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25096192; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 1517,
+          "seconds_since_start": 649.18596,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25047040; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        }
+      ],
+      "unfreed_allocation_count": 51,
+      "sum_logged_allocation_sizes_bytes": 614400,
+      "logged_size_histogram": {
+        "4096": 42,
+        "49152": 9
+      },
+      "all_allocations_after_shutdown_marker": true,
+      "first_allocation_seconds": 649.18499,
+      "last_allocation_seconds": 649.18596,
+      "transient_pool_count": 10,
+      "transient_pool_time_range": [
+        84.9387,
+        86.44235
+      ],
+      "transient_pool_message_histogram": {
+        "'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope": 10
+      },
+      "other_error_records": [],
+      "sample_count": 641,
+      "max_sampled_working_set_bytes": 3429126144,
+      "max_sampled_private_bytes": 5486833664,
+      "memory_sampler_other_fields": {
+        "Status": "Observed process samples",
+        "Scope": "Whole process sampled about once per second; no stage boundary, VRAM or frame-time measurement",
+        "SampleCount": 641,
+        "MaxWorkingSetBytes": 3429126144,
+        "MaxPrivateMemoryBytes": 5486833664,
+        "ReadErrors": []
+      }
+    },
+    "combined_complete": {
+      "session": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p25_runtime02\\session_candidate01",
+      "log_sha256": "76e53b9ebba342abf4e1294b99d9991ddd18798f2a21f6d99841abe5bcf7f42c",
+      "exit": {
+        "Pid": 5952,
+        "ExitCode": 0,
+        "EndUtc": "2026-11-14T11:32:50.2695483Z"
+      },
+      "level_load_records": [
+        {
+          "line": 1858,
+          "seconds_since_start": 77.78905,
+          "component": "GELua.levelLoading",
+          "message": "Level loaded in 33.419s: init 0.003s + datablocks 0.032s + materials 0.019s + objects 30.741s + ai.map 0.000s + decals 0.000s + physics 0.081s + cam 0.000s + player 2.260s + fade 0.283s"
+        }
+      ],
+      "shutdown_records": [
+        {
+          "line": 2627,
+          "seconds_since_start": 500.26056,
+          "component": "engine::MainLoop::shutdown",
+          "message": "*** shutdown ***"
+        }
+      ],
+      "unfreed_allocation_records": [
+        {
+          "line": 2675,
+          "seconds_since_start": 500.81492,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33550336; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2676,
+          "seconds_since_start": 500.81495,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33308672; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2677,
+          "seconds_since_start": 500.81496,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33218560; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2678,
+          "seconds_since_start": 500.81497,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33185792; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2679,
+          "seconds_since_start": 500.81498,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 4050944; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2680,
+          "seconds_since_start": 500.81498,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 3334144; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2681,
+          "seconds_since_start": 500.81499,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 2256896; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2682,
+          "seconds_since_start": 500.81499,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 2215936; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2683,
+          "seconds_since_start": 500.815,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 2195456; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2684,
+          "seconds_since_start": 500.815,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 2146304; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2685,
+          "seconds_since_start": 500.81501,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 2097152; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2686,
+          "seconds_since_start": 500.81502,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 31899648; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2687,
+          "seconds_since_start": 500.81503,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 31850496; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2688,
+          "seconds_since_start": 500.81503,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 30195712; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2689,
+          "seconds_since_start": 500.81504,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 30146560; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2690,
+          "seconds_since_start": 500.81504,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11960320; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2691,
+          "seconds_since_start": 500.81504,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11857920; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2692,
+          "seconds_since_start": 500.81505,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11640832; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2693,
+          "seconds_since_start": 500.81505,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11550720; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2694,
+          "seconds_since_start": 500.81506,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11501568; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2695,
+          "seconds_since_start": 500.81506,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11452416; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2696,
+          "seconds_since_start": 500.81507,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11403264; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2697,
+          "seconds_since_start": 500.81508,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 32067584; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2698,
+          "seconds_since_start": 500.81508,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 32047104; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2699,
+          "seconds_since_start": 500.81509,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 32026624; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2700,
+          "seconds_since_start": 500.81509,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 31977472; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2701,
+          "seconds_since_start": 500.8151,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 31956992; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2702,
+          "seconds_since_start": 500.8151,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 31936512; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2703,
+          "seconds_since_start": 500.8151,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 31887360; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2704,
+          "seconds_since_start": 500.81511,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 31825920; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2705,
+          "seconds_since_start": 500.81511,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 31797248; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2706,
+          "seconds_since_start": 500.81512,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29929472; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2707,
+          "seconds_since_start": 500.81512,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29908992; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2708,
+          "seconds_since_start": 500.81513,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29859840; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2709,
+          "seconds_since_start": 500.81513,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29839360; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2710,
+          "seconds_since_start": 500.81514,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29818880; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2711,
+          "seconds_since_start": 500.81517,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29769728; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2712,
+          "seconds_since_start": 500.81518,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29749248; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2713,
+          "seconds_since_start": 500.81518,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29728768; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2714,
+          "seconds_since_start": 500.81519,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29679616; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2715,
+          "seconds_since_start": 500.81519,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29659136; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2716,
+          "seconds_since_start": 500.8152,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29638656; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2717,
+          "seconds_since_start": 500.8152,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29589504; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2718,
+          "seconds_since_start": 500.81521,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29569024; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2719,
+          "seconds_since_start": 500.81521,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29548544; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2720,
+          "seconds_since_start": 500.81522,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29528064; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2721,
+          "seconds_since_start": 500.81522,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29507584; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2722,
+          "seconds_since_start": 500.81523,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29458432; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2723,
+          "seconds_since_start": 500.81523,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29409280; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2724,
+          "seconds_since_start": 500.81524,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 27254784; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2725,
+          "seconds_since_start": 500.81526,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33402880; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2726,
+          "seconds_since_start": 500.81527,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33382400; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2727,
+          "seconds_since_start": 500.81527,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33333248; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2728,
+          "seconds_since_start": 500.81528,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33312768; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2729,
+          "seconds_since_start": 500.81528,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33292288; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2730,
+          "seconds_since_start": 500.81529,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33243136; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2731,
+          "seconds_since_start": 500.81529,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33222656; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2732,
+          "seconds_since_start": 500.81529,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33202176; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2733,
+          "seconds_since_start": 500.8153,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33153024; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2734,
+          "seconds_since_start": 500.8153,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33132544; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2735,
+          "seconds_since_start": 500.81531,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33112064; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2736,
+          "seconds_since_start": 500.81531,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33062912; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2737,
+          "seconds_since_start": 500.81532,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33042432; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2738,
+          "seconds_since_start": 500.81532,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 33021952; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2739,
+          "seconds_since_start": 500.81533,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 32972800; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2740,
+          "seconds_since_start": 500.81533,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 30810112; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2741,
+          "seconds_since_start": 500.81534,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 28647424; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2742,
+          "seconds_since_start": 500.81534,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 26484736; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2743,
+          "seconds_since_start": 500.81535,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 24367104; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2744,
+          "seconds_since_start": 500.81535,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 24346624; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2745,
+          "seconds_since_start": 500.81536,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 24326144; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2746,
+          "seconds_since_start": 500.81536,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 14077952; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2747,
+          "seconds_since_start": 500.81536,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 14057472; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2748,
+          "seconds_since_start": 500.81537,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 13565952; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2749,
+          "seconds_since_start": 500.81538,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11784192; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2750,
+          "seconds_since_start": 500.81538,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11763712; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2751,
+          "seconds_since_start": 500.81539,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11698176; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2752,
+          "seconds_since_start": 500.81539,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11681792; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2753,
+          "seconds_since_start": 500.8154,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11673600; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2754,
+          "seconds_since_start": 500.8154,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11587584; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2755,
+          "seconds_since_start": 500.81541,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11558912; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2756,
+          "seconds_since_start": 500.81542,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11538432; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2757,
+          "seconds_since_start": 500.81542,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11063296; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2758,
+          "seconds_since_start": 500.81542,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11038720; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2759,
+          "seconds_since_start": 500.81543,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11018240; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2760,
+          "seconds_since_start": 500.81543,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 10608640; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2761,
+          "seconds_since_start": 500.81544,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29089792; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2762,
+          "seconds_since_start": 500.81545,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 28901376; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2763,
+          "seconds_since_start": 500.81545,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 28852224; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2764,
+          "seconds_since_start": 500.81545,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 28803072; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2765,
+          "seconds_since_start": 500.81546,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 28753920; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2766,
+          "seconds_since_start": 500.81546,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 28704768; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2767,
+          "seconds_since_start": 500.81547,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 27734016; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2768,
+          "seconds_since_start": 500.81547,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 21299200; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2769,
+          "seconds_since_start": 500.81548,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 21069824; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2770,
+          "seconds_since_start": 500.81548,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20955136; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2771,
+          "seconds_since_start": 500.81549,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20942848; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2772,
+          "seconds_since_start": 500.81549,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20905984; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2773,
+          "seconds_since_start": 500.8155,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20594688; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2774,
+          "seconds_since_start": 500.8155,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20590592; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2775,
+          "seconds_since_start": 500.81551,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20508672; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2776,
+          "seconds_since_start": 500.81551,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20488192; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2777,
+          "seconds_since_start": 500.81551,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20439040; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2778,
+          "seconds_since_start": 500.81552,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20418560; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2779,
+          "seconds_since_start": 500.81552,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20414464; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2780,
+          "seconds_since_start": 500.81553,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20398080; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2781,
+          "seconds_since_start": 500.81553,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20348928; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2782,
+          "seconds_since_start": 500.81554,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20328448; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2783,
+          "seconds_since_start": 500.81554,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20307968; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2784,
+          "seconds_since_start": 500.81555,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20258816; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2785,
+          "seconds_since_start": 500.81555,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20238336; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2786,
+          "seconds_since_start": 500.81556,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20230144; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2787,
+          "seconds_since_start": 500.81556,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20226048; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2788,
+          "seconds_since_start": 500.81557,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20217856; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2789,
+          "seconds_since_start": 500.81557,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20168704; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2790,
+          "seconds_since_start": 500.81558,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20119552; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2791,
+          "seconds_since_start": 500.81558,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 7798784; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2792,
+          "seconds_since_start": 500.81559,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1224704; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2793,
+          "seconds_since_start": 500.81559,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1204224; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2794,
+          "seconds_since_start": 500.8156,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1187840; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2795,
+          "seconds_since_start": 500.8156,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1150976; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2796,
+          "seconds_since_start": 500.81561,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1134592; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2797,
+          "seconds_since_start": 500.81562,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1114112; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2798,
+          "seconds_since_start": 500.81562,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 778240; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2799,
+          "seconds_since_start": 500.81562,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 720896; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2800,
+          "seconds_since_start": 500.81563,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 671744; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2801,
+          "seconds_since_start": 500.81563,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 278528; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2802,
+          "seconds_since_start": 500.81565,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25092096; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2803,
+          "seconds_since_start": 500.81565,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25088000; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2804,
+          "seconds_since_start": 500.81566,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25034752; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2805,
+          "seconds_since_start": 500.81566,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20504576; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2806,
+          "seconds_since_start": 500.81566,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20201472; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2807,
+          "seconds_since_start": 500.81567,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20152320; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2808,
+          "seconds_since_start": 500.81567,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20103168; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2809,
+          "seconds_since_start": 500.81568,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 20054016; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2810,
+          "seconds_since_start": 500.81568,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 18415616; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2811,
+          "seconds_since_start": 500.81569,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 13037568; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2812,
+          "seconds_since_start": 500.81569,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 12988416; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2813,
+          "seconds_since_start": 500.8157,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 12922880; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2814,
+          "seconds_since_start": 500.8157,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 12812288; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2815,
+          "seconds_since_start": 500.81571,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 12791808; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2816,
+          "seconds_since_start": 500.81571,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 12734464; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2817,
+          "seconds_since_start": 500.81572,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 12713984; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2818,
+          "seconds_since_start": 500.81572,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 12640256; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2819,
+          "seconds_since_start": 500.81572,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 12500992; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2820,
+          "seconds_since_start": 500.81573,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 12451840; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2821,
+          "seconds_since_start": 500.81573,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 12402688; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2822,
+          "seconds_since_start": 500.81574,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 12353536; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2823,
+          "seconds_since_start": 500.81574,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 12304384; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2824,
+          "seconds_since_start": 500.81575,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 12292096; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2825,
+          "seconds_since_start": 500.81575,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 12230656; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2826,
+          "seconds_since_start": 500.81576,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11988992; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2827,
+          "seconds_since_start": 500.81576,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11964416; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2828,
+          "seconds_since_start": 500.81577,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11911168; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2829,
+          "seconds_since_start": 500.81578,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 11862016; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2830,
+          "seconds_since_start": 500.81578,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8704000; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2831,
+          "seconds_since_start": 500.81579,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8650752; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2832,
+          "seconds_since_start": 500.81579,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8642560; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2833,
+          "seconds_since_start": 500.8158,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8589312; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2834,
+          "seconds_since_start": 500.8158,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8564736; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2835,
+          "seconds_since_start": 500.81581,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8544256; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2836,
+          "seconds_since_start": 500.81581,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8540160; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2837,
+          "seconds_since_start": 500.81582,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8536064; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2838,
+          "seconds_since_start": 500.81583,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8482816; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2839,
+          "seconds_since_start": 500.81583,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8458240; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2840,
+          "seconds_since_start": 500.81584,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8437760; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2841,
+          "seconds_since_start": 500.81584,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8433664; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2842,
+          "seconds_since_start": 500.81584,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8376320; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2843,
+          "seconds_since_start": 500.81585,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8372224; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2844,
+          "seconds_since_start": 500.81585,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8351744; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2845,
+          "seconds_since_start": 500.81586,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8331264; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2846,
+          "seconds_since_start": 500.81586,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8318976; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2847,
+          "seconds_since_start": 500.81587,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8269824; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2848,
+          "seconds_since_start": 500.81587,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8245248; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2849,
+          "seconds_since_start": 500.81588,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8224768; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2850,
+          "seconds_since_start": 500.81588,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 8196096; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2851,
+          "seconds_since_start": 500.81589,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 3981312; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2852,
+          "seconds_since_start": 500.81589,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1884160; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2853,
+          "seconds_since_start": 500.8159,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1835008; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2854,
+          "seconds_since_start": 500.8159,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1556480; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2855,
+          "seconds_since_start": 500.81591,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 466944; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2856,
+          "seconds_since_start": 500.81591,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 446464; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2857,
+          "seconds_since_start": 500.81591,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 425984; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2858,
+          "seconds_since_start": 500.81592,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 405504; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2859,
+          "seconds_since_start": 500.81592,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 397312; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2860,
+          "seconds_since_start": 500.81593,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 385024; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2861,
+          "seconds_since_start": 500.81593,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 335872; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2862,
+          "seconds_since_start": 500.81594,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 315392; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2863,
+          "seconds_since_start": 500.81594,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 299008; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2864,
+          "seconds_since_start": 500.81595,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 294912; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2865,
+          "seconds_since_start": 500.81595,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 245760; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2866,
+          "seconds_since_start": 500.81596,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 225280; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2867,
+          "seconds_since_start": 500.81596,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 176128; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2868,
+          "seconds_since_start": 500.81596,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 155648; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2869,
+          "seconds_since_start": 500.81597,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 147456; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2870,
+          "seconds_since_start": 500.81597,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 98304; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2871,
+          "seconds_since_start": 500.81598,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 49152; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2872,
+          "seconds_since_start": 500.81599,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 0; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2873,
+          "seconds_since_start": 500.81633,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 23121920; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2874,
+          "seconds_since_start": 500.81634,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 23101440; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2875,
+          "seconds_since_start": 500.81634,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 23080960; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2876,
+          "seconds_since_start": 500.81635,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 19578880; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2877,
+          "seconds_since_start": 500.81635,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 19558400; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2878,
+          "seconds_since_start": 500.81636,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 19546112; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2879,
+          "seconds_since_start": 500.81637,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 19537920; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2880,
+          "seconds_since_start": 500.81637,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 18284544; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2881,
+          "seconds_since_start": 500.81638,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 18219008; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2882,
+          "seconds_since_start": 500.81638,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 17940480; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2883,
+          "seconds_since_start": 500.81639,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 17920000; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2884,
+          "seconds_since_start": 500.81639,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 17907712; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2885,
+          "seconds_since_start": 500.8164,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 17899520; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2886,
+          "seconds_since_start": 500.8164,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 17895424; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2887,
+          "seconds_since_start": 500.81641,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 17891328; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2888,
+          "seconds_since_start": 500.81641,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 17854464; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2889,
+          "seconds_since_start": 500.81641,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 17838080; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2890,
+          "seconds_since_start": 500.81642,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 17833984; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2891,
+          "seconds_since_start": 500.81642,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 17784832; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2892,
+          "seconds_since_start": 500.81643,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 17764352; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2893,
+          "seconds_since_start": 500.81644,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 32563200; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2894,
+          "seconds_since_start": 500.81644,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 32550912; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2895,
+          "seconds_since_start": 500.81645,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 32530432; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2896,
+          "seconds_since_start": 500.81645,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 31064064; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2897,
+          "seconds_since_start": 500.81646,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29675520; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2898,
+          "seconds_since_start": 500.81646,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29622272; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2899,
+          "seconds_since_start": 500.81647,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29589504; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2900,
+          "seconds_since_start": 500.81647,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29569024; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2901,
+          "seconds_since_start": 500.81648,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29519872; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2902,
+          "seconds_since_start": 500.81648,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29499392; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2903,
+          "seconds_since_start": 500.81649,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29495296; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2904,
+          "seconds_since_start": 500.81649,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29282304; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2905,
+          "seconds_since_start": 500.81649,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29245440; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2906,
+          "seconds_since_start": 500.8165,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29224960; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2907,
+          "seconds_since_start": 500.8165,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 29163520; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2908,
+          "seconds_since_start": 500.81651,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 28942336; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2909,
+          "seconds_since_start": 500.81651,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 28938240; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2910,
+          "seconds_since_start": 500.81652,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 28921856; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2911,
+          "seconds_since_start": 500.81652,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 28835840; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2912,
+          "seconds_since_start": 500.81653,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 28815360; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2913,
+          "seconds_since_start": 500.81654,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 28811264; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2914,
+          "seconds_since_start": 500.81654,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25554944; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2915,
+          "seconds_since_start": 500.81655,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25550848; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2916,
+          "seconds_since_start": 500.81655,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25534464; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2917,
+          "seconds_since_start": 500.81656,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25423872; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2918,
+          "seconds_since_start": 500.81656,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25403392; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2919,
+          "seconds_since_start": 500.81657,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25391104; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2920,
+          "seconds_since_start": 500.81657,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25370624; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2921,
+          "seconds_since_start": 500.81658,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25341952; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2922,
+          "seconds_since_start": 500.81658,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25321472; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2923,
+          "seconds_since_start": 500.81659,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25300992; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2924,
+          "seconds_since_start": 500.81659,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25284608; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2925,
+          "seconds_since_start": 500.8166,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25276416; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2926,
+          "seconds_since_start": 500.8166,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25264128; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2927,
+          "seconds_since_start": 500.81661,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25260032; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2928,
+          "seconds_since_start": 500.81661,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25165824; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2929,
+          "seconds_since_start": 500.81662,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25153536; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2930,
+          "seconds_since_start": 500.81662,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 25018368; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2931,
+          "seconds_since_start": 500.81663,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 24969216; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2932,
+          "seconds_since_start": 500.81663,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 22970368; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2933,
+          "seconds_since_start": 500.81664,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 18669568; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2934,
+          "seconds_since_start": 500.81664,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 18612224; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 49152,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2935,
+          "seconds_since_start": 500.81664,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 15196160; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2936,
+          "seconds_since_start": 500.81695,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 2002944; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2937,
+          "seconds_since_start": 500.81695,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1998848; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2938,
+          "seconds_since_start": 500.81696,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1982464; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2939,
+          "seconds_since_start": 500.81696,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1970176; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2940,
+          "seconds_since_start": 500.81697,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1961984; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2941,
+          "seconds_since_start": 500.81697,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1941504; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2942,
+          "seconds_since_start": 500.81698,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1929216; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2943,
+          "seconds_since_start": 500.81698,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1908736; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2944,
+          "seconds_since_start": 500.81699,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1437696; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2945,
+          "seconds_since_start": 500.81699,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1417216; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2946,
+          "seconds_since_start": 500.817,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1396736; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        },
+        {
+          "line": 2947,
+          "seconds_since_start": 500.817,
+          "component": "d3d12ma",
+          "message": "UNFREED ALLOCATION; Offset: 1376256; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+          "size_bytes": 4096,
+          "name": "D3D12MA_Empty"
+        }
+      ],
+      "unfreed_allocation_count": 273,
+      "sum_logged_allocation_sizes_bytes": 4857856,
+      "logged_size_histogram": {
+        "4096": 190,
+        "49152": 83
+      },
+      "all_allocations_after_shutdown_marker": true,
+      "first_allocation_seconds": 500.81492,
+      "last_allocation_seconds": 500.817,
+      "transient_pool_count": 62,
+      "transient_pool_time_range": [
+        83.5589,
+        89.71372
+      ],
+      "transient_pool_message_histogram": {
+        "'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope": 62
+      },
+      "other_error_records": [
+        {
+          "line": 313,
+          "seconds_since_start": 44.42968,
+          "component": "bng::json::deserializeLineObjectsRecursive",
+          "message": "Unable to deserialize file /levels/not_so_japan_toge/main/MissionGroup/p25_akagi_a7c8120e32031b651d44/p25_akagi_cd97805fc6d980e003b0/p25_akagi_c311f6c0187efd790aa4/items.level.json: Path not found"
+        }
+      ],
+      "sample_count": 496,
+      "max_sampled_working_set_bytes": 4128931840,
+      "max_sampled_private_bytes": 6514380800,
+      "memory_sampler_other_fields": {
+        "Status": "Observed process samples",
+        "Scope": "Whole process sampled about once per second; no stage boundary, VRAM or frame-time measurement",
+        "SampleCount": 496,
+        "MaxWorkingSetBytes": 4128931840,
+        "MaxPrivateMemoryBytes": 6514380800,
+        "ReadErrors": []
+      }
+    }
+  },
+  "completed_retention": [
+    {
+      "manifest": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p25_candidate_review\\completed_profile_retention.local.json",
+      "manifest_sha256": "523fdeb939173088b21c553dcba3c0b8e5c6ab4897f6fb26d356a77085a84678",
+      "count": 1752,
+      "failures": []
+    },
+    {
+      "manifest": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p25_candidate_review\\completed_sessions_retention.local.json",
+      "manifest_sha256": "7bc87924bca51e715f6991b331c71cb32d2ff11a28934ba2af4341516384ead1",
+      "count": 42,
+      "failures": []
+    }
+  ],
+  "installed_source_pins": [
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\camera.lua",
+      "sha256": "a95a24a1d95c98235d7dfa58978c413778e83f129a3abce1f0bc5a0039c168d0"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\metrics.lua",
+      "sha256": "4af85585d31e9dda8675401f917428aa717d019b7783daee0a1101439be5469c"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\mainMenu.lua",
+      "sha256": "57285b48196a6450f3058965fcd16c4cde663fa589d27f130d18afad67fd0596"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\mcp\\tools\\perf.lua",
+      "sha256": "0676f9ddd681691161d18b5747d8b13676a5a5a371101bd7266b9685d60aeddd"
+    },
+    {
+      "path": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\settings\\inputmaps\\keyboard.json",
+      "sha256": "600dfa415f462f94175c7047b9ebef09ba74f635d6283212a626deceb563eb58"
+    }
+  ],
+  "limits": [
+    "Two different single sessions are not a controlled benchmark.",
+    "Sum of logged sizes is only the sum of reported allocation records; not measured VRAM usage or leaked process memory.",
+    "Shutdown allocation records are not evidence of progressive in-session memory growth; a memory leak is Unknown.",
+    "Whole-process memory samples include menu/loading/gameplay/exit and are not per-region or frame-time/VRAM measurements."
+  ],
+  "recommended_future_health_experiment": {
+    "status": "Proposed, separately scoped only if performance symptoms or growth evidence justify it",
+    "design": "Compare pinned Akina and combined packages with matched graphics, stock vehicle, fixed camera sequence/dwell, empty traffic and cold/warm state explicitly labelled. Record process memory at matched boundaries plus raw supported frame/GPU-memory getter snapshots; compare steady-state deltas and shutdown signatures across repeats. Do not mix into current circle observation or change renderer/settings.",
+    "decision": "Track the changed shutdown signature in the next already-needed visual session; current two samples do not justify extra dedicated starts solely to count allocations."
+  }
+}

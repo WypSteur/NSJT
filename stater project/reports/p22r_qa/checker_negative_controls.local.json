@@ -1,0 +1,38 @@
+[
+  {
+    "pilot": "akina",
+    "negative_case": "declaration_quote_change",
+    "rejected": true,
+    "reason": "Bytes outside approved attribute-value spans differ"
+  },
+  {
+    "pilot": "akina",
+    "negative_case": "protected_numeric_text_whitespace",
+    "rejected": true,
+    "reason": "('Protected text', '/COLLADA/library_geometries[4]/geometry[0]/mesh[0]/source[0]/float_array[0]')"
+  },
+  {
+    "pilot": "akina",
+    "negative_case": "old_prefixed_namespace_serializer",
+    "rejected": true,
+    "reason": "Bytes outside approved attribute-value spans differ"
+  },
+  {
+    "pilot": "akagi",
+    "negative_case": "declaration_quote_change",
+    "rejected": true,
+    "reason": "Bytes outside approved attribute-value spans differ"
+  },
+  {
+    "pilot": "akagi",
+    "negative_case": "protected_numeric_text_whitespace",
+    "rejected": true,
+    "reason": "('Protected text', '/COLLADA/library_geometries[4]/geometry[0]/mesh[0]/source[0]/float_array[0]')"
+  },
+  {
+    "pilot": "akagi",
+    "negative_case": "old_prefixed_namespace_serializer",
+    "rejected": true,
+    "reason": "Bytes outside approved attribute-value spans differ"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "bootstrap_closure_sha256": "99a09918f2712492864864fedc87583f892eead97a4d5e182b43b8456967420a",
+  "bootstrap_log_sha256": "b96fa514b6c880c8d847cda3abf334feb330e67bdfb6896e1a4e248986822c09",
+  "cause": "Data-only Windows PowerShell5.1 reproduction confirms OrderedDictionary Measure-Object property failure at optional memory summary",
+  "fabricated_records": false,
+  "failure_exact": "Impossible de traiter l\u2019argument car la valeur de l\u2019argument \u00ab\u00a0Property\u00a0\u00bb n\u2019est pas valide. Modifiez la valeur de l\u2019argument \u00ab\u00a0Property\u00a0\u00bb et r\u00e9ex\u00e9cutez l\u2019op\u00e9ration.",
+  "independent_qa_sha256": "c639e4059c8fc0dfb7819e917786dabb5604bcdf92d637165bf34e2053f892dd",
+  "memory_evidence": "Unknown; lost in-memory samples not reconstructed",
+  "memory_reproduction_sha256": "67afb3c63c8e608a4c2cb32bd54115aacc48489d3c147fd849ff895289f82f97",
+  "missing_native_records": [
+    "exit.local.json",
+    "process_memory.local.json"
+  ],
+  "native_result": "Observed initialization/shutdown and captured closure ExitCode0; old wrapper closure failed after exit",
+  "next_start_authorized": false,
+  "original_clean_closure_gate": "Blocked; non-null Failure retained verbatim",
+  "postprocessing_failure_preserved": true,
+  "proposed_next_scope": "One previously planned Candidate only after renewed amended-wrapper approval; no Bootstrap repeat",
+  "reviewed_native_bootstrap": true,
+  "reviewed_utc": "2026-11-13T14:08:48.674299+00:00",
+  "schema": "nsjt-p24r-bootstrap-postexit-review-1"
+}

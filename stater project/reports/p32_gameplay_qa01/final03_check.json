@@ -1,0 +1,20 @@
+{
+  "schema": "nsjt-p32-gameplay-independent-final-qa/1",
+  "candidate_count": 108,
+  "same_input_repeat_candidates_exact": true,
+  "context_boundary_policy": "Closed contexts with both one-sided adjacent Hermite pieces conservatively constrained",
+  "independent_context_pass_count": 43,
+  "reported_context_pass_count": 43,
+  "max_absolute_grade_difference": 6.982261990806649e-17,
+  "max_absolute_curvature_difference": 0.0,
+  "false_context_passes": [],
+  "complete_geometries_passed": 0,
+  "report_sha256": "3f86f69a4b6c1ab7a033ff8974f1f68cf2f507a30545c8c818b16b58d5b32547",
+  "code_sha256": {
+    "tools/p32_placement.py": "d2f13246eab0b458b5932ab1def77fefd956c86bc04b3caa1bc44edd196bf12c",
+    "tools/p32_gameplay_relief.py": "a53cd9f00887db4be0951129bb551d3ef69a148b60f63f4dc629983c294c4394",
+    "configs/p32_gameplay_relief.json": "6f0f761ee2c72e81e8579f972388f6d104131598ed4ab5f0cdd8e1356370e263"
+  },
+  "native_status": "Not run",
+  "passed": true
+}

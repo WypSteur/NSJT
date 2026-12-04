@@ -1,0 +1,32 @@
+{
+  "answer": "Approuver bootstrap + Akina complet conditionnel",
+  "approved_phases": [
+    "Bootstrap",
+    "Candidate"
+  ],
+  "automatic_game_launch_authorized": false,
+  "automatic_transition": false,
+  "conditions": {
+    "Bootstrap": "One empty-menu human-operated native start",
+    "Candidate": "One complete Akina start only after coordinator review of actual Bootstrap isolation/exit/renderer/mods/integrity"
+  },
+  "executable": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+  "executable_sha256": "43f546374d820e7249d0307cb44767f1253922c3334b4c03f59585ca93a53aea",
+  "logger": {
+    "destination": "C:\\Users\\WypSteur\\BeamNG_P24R\\akina01\\current\\lua\\ge\\extensions\\nsjtP24rCandidateReference.lua",
+    "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP24rCandidateReference.lua",
+    "sha256": "5ed86d4fddd4f311547c1cd596ea72f77290b03db028a3f13370b7d4b69879f7"
+  },
+  "package": {
+    "destination": "C:\\Users\\WypSteur\\BeamNG_P24R\\akina01\\current\\mods\\not_so_japan_toge.zip",
+    "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p24r_akina\\release01\\not_so_japan_toge.zip",
+    "sha256": "12779e42a98376d5004e3024f0e539447d38cc91812f5357173ff8aed20cf612",
+    "size_bytes": 308943945
+  },
+  "profile": "C:\\Users\\WypSteur\\BeamNG_P24R\\akina01",
+  "question_call_id": "call_eaa11382057a44d0b4461272e56ae80e",
+  "recorded_utc": "2026-11-13T14:03:16.517777+00:00",
+  "retries_authorized": false,
+  "scope_document": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\P2_4R_AKINA_RUNTIME_PROPOSAL.md",
+  "scope_document_sha256": "c1693bc8565a3af5ecd9373cdf04354b47b33de9101f87c21f9c9a20a770e242"
+}

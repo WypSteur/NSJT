@@ -1,0 +1,23 @@
+{
+  "schema": "nsjt-p40r-terrain-config/1",
+  "seed": 4001,
+  "chunk_size_m": 512.0,
+  "boundary_spacing_m": 16.0,
+  "near_spacing_m": 16.0,
+  "middle_spacing_m": 32.0,
+  "far_spacing_m": 96.0,
+  "near_band_m": 80.0,
+  "middle_band_m": 500.0,
+  "reference_relief_factor": 0.30,
+  "source_adaptation_m": 240.0,
+  "road_adaptation_m": 100.0,
+  "close_previous_construction_moat_m": 0.081,
+  "near_error_m": 0.10,
+  "middle_error_m": 0.50,
+  "far_error_m": 2.0,
+  "maximum_refinement_passes": 6,
+  "design_dem_path": "D:/NotSoJapanToge_Geodata/p40r/dem_extension01/dem_extended.tif",
+  "design_dem_manifest": "D:/NotSoJapanToge_Geodata/p40r/dem_extension01/manifest.json",
+  "allow_multisurface_engineering_seed": true,
+  "maximum_triangles": 600000
+}

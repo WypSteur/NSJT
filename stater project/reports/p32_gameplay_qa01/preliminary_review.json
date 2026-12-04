@@ -1,0 +1,51 @@
+{
+  "schema": "nsjt-p32-gameplay-independent-qa/1",
+  "status": "Preliminary independent review; future v2 code/output not yet reviewed",
+  "scope": "No production edits, no BeamNG operations",
+  "evidence": [
+    {
+      "path": "tools/p32_stage.py",
+      "sha256": "0d1832ba1319f246676ca7a6ce4b3ebd920038b10c75119669f5235458494201"
+    },
+    {
+      "path": "tools/p32_routes.py",
+      "sha256": "d8916c607b50a7371cc519989a2d1763043d43c80072432be0ca6bb54d8b19fc"
+    },
+    {
+      "path": "tools/p32_corridor.py",
+      "sha256": "5bac8b4d08686c2234282856c63c962d30b1f6d116e1189f816f999565024826"
+    },
+    {
+      "path": "reports/p32_routes01/final02/compression_candidates.json",
+      "sha256": "855a0d6ad6dcb578df02e52fe54bfd1133afd767d5d855d40b1a3bf7fcacf91f"
+    },
+    {
+      "path": "reports/p30_ports01/catalog.json",
+      "sha256": "7a7999e724f932a48e40e288243fb239f510192f3a7d8431bf001cd72ccebe82"
+    }
+  ],
+  "old_candidates": {
+    "count": 12,
+    "all_rejected_for_grade": true,
+    "all_rejected_for_curvature": true,
+    "conclusion": "Rigid Z translation and generated relief changes invalidate fixed-altitude argument as a permanent blocker but cannot cure retained XY curvature automatically."
+  },
+  "required_v2_acceptance": [
+    "Preserve v1 schema/reports byte-identically",
+    "Finite rigid XYZ translation plus yaw only, scale1; source relative elevations, edge lengths, grades, normal vertical components preserved",
+    "DEM heights retained separately from generated road/terrain design heights with explicit modifications",
+    "Use actual XY arc length for grade and curvature; validate all context boundaries and dense path samples",
+    "Quantify descent, valley prominence and ascent under explicit context-specific profiles; no arbitrary flat default",
+    "Carry measured terminal cross-section/tangent/banking constraints or explicitly retain seam Unknown",
+    "Reject stage/swept-road overlaps; unresolved terrain-yaw and omitted transform defaults remain native-release blockers",
+    "Report generated centerline/road surface feasibility separately from native contact/complete-world readiness",
+    "Explicit bounded optimizer search and shared altitude gauge; no unconstrained trivial global shift",
+    "Reject stale output fingerprints when placement, profile, reference evidence or generator changes"
+  ],
+  "profile_consistency_observation": {
+    "routes_min_vertical_radius_m": 500,
+    "corridor_min_vertical_radius_m": 150,
+    "required_action": "New context profiles must declare chosen constraints rather than silently mix historical module profiles."
+  },
+  "native_status": "Not run"
+}

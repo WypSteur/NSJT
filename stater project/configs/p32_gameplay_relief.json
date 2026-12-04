@@ -1,0 +1,29 @@
+{
+  "schema": "nsjt-gameplay-relief-search-1",
+  "accepted_level": "not_so_japan_toge",
+  "reference_routes": "reports/p32_routes01/final02/real_routes.json",
+  "geographic_stage_proposals": "reports/p32_stages01/road_matching.local.json",
+  "measured_ports": "reports/p30_ports01/catalog.json",
+  "source_port": "nsjt.port.akina.end.v1",
+  "destination_port": "nsjt.port.akagi.end.v1",
+  "target_lengths_m": [5000, 7500, 10000],
+  "start_stage_translation_z_m": 0,
+  "gauge_policy": "Akina world offset0 is a removable world-coordinate gauge, not a DEM altitude requirement",
+  "valley_drop_choices_m": [60, 100, 160, 220],
+  "destination_climb_choices_m": [80, 140, 220],
+  "stage_translation_z_bounds_m": [-1000, 2000],
+  "dense_spacing_m": 2,
+  "road_width_m": 6,
+  "minimum_valley_prominence_m": 40,
+  "landscape_sequence": ["mountain_exit", "foothill_descent", "rural_valley", "hilly_approach", "mountain_entry"],
+  "contexts": {
+    "mountain_exit": {"max_abs_grade": 0.10, "min_vertical_radius_m": 250, "min_horizontal_radius_m": 45},
+    "foothill_descent": {"max_abs_grade": 0.08, "min_vertical_radius_m": 350, "min_horizontal_radius_m": 60},
+    "rural_valley": {"max_abs_grade": 0.035, "min_vertical_radius_m": 600, "min_horizontal_radius_m": 80},
+    "hilly_approach": {"max_abs_grade": 0.08, "min_vertical_radius_m": 350, "min_horizontal_radius_m": 60},
+    "mountain_entry": {"max_abs_grade": 0.12, "min_vertical_radius_m": 250, "min_horizontal_radius_m": 45}
+  },
+  "constraint_status": "Proposed engineering/gameplay profile, not a legal standard, safe speed or native-contact acceptance",
+  "xyz_stage_placements_applied": false,
+  "runtime_ready": false
+}

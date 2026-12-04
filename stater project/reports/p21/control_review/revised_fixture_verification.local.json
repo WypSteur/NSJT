@@ -1,0 +1,58 @@
+{
+  "all_budgets_zero": true,
+  "all_launch_authorization_false": true,
+  "changes": {
+    "control": {
+      "added": [
+        "levels/japan_p21_probe/_preview.png"
+      ],
+      "changed": [
+        "levels/japan_p21_probe/main/MissionGroup/PlayerDropPoints/items.level.json",
+        "levels/japan_p21_probe/mainLevel.lua"
+      ],
+      "removed": [],
+      "static": {
+        "geometry_supported_spawn": true,
+        "ledger": true,
+        "materials": 3,
+        "no_support_floor": true,
+        "roads": 2,
+        "runtime_verified": false,
+        "source_hashes": true
+      }
+    },
+    "pair": {
+      "added": [
+        "levels/japan_p21_probe/_preview.png"
+      ],
+      "changed": [
+        "levels/japan_p21_probe/main/MissionGroup/PlayerDropPoints/items.level.json",
+        "levels/japan_p21_probe/mainLevel.lua"
+      ],
+      "removed": [],
+      "static": {
+        "geometry_supported_spawn": true,
+        "ledger": true,
+        "materials": 7,
+        "no_support_floor": true,
+        "roads": 4,
+        "runtime_verified": false,
+        "source_hashes": true
+      }
+    }
+  },
+  "executed_control_package_unchanged": true,
+  "independent_qa": "Control evidence and correction derivation reviewed; stale historical doc phrases corrected",
+  "next_runtime_guard": "Executable changed",
+  "pair_session_absent": true,
+  "retention_fingerprints_match": 122,
+  "revision_runtime_verified": false,
+  "source_archives_match": 13,
+  "status": "Static revised fixture only; no staging/launch",
+  "tests": {
+    "command": "python -m unittest discover -s tests -v",
+    "duration_s": 11.65,
+    "passed": 71,
+    "skipped": 0
+  }
+}

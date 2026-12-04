@@ -1,0 +1,28 @@
+{
+  "schema": "nsjt-p31s-independent-human-crossing-addendum-1",
+  "verdict": "Passed bounded native loading/registration/integrity and human-observed complete continuous crossing",
+  "reviewed_at_utc": "2026-11-20T09:44:47.071588+00:00",
+  "prior_independent_report": {
+    "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p31s_qa01\\crossing_review.local.json",
+    "sha256": "3d0720bea03264c9d2b28ae97f4ffc2f40702c821ee92761129f7caa1febc8cd",
+    "preserved_without_rewrite": true
+  },
+  "human_evidence": {
+    "source": "Explicit user reply relayed by coordinator after the machine-only report was written",
+    "quote": "Travers\u00e9e compl\u00e8te, route visible et conduite normale",
+    "question_scope_confirmed": "Specified stock car, no F7/teleport, both junctions, support, steering and braking",
+    "classification": "Human-observed; not objective frame-by-frame telemetry or numerical physical equivalence"
+  },
+  "accepted_bounded_results": [
+    "One authored self-contained mission loaded, exit0 and required native integrity gates Passed",
+    "User reports visible connector roadway and full continuous traversal using stock test car",
+    "User reports normal support/steering/braking through both junctions without F7/teleport"
+  ],
+  "preserved_limitations": [
+    "Native isRenderEnabled field and method still report false for both generated objects despite true serialized expectation; discrepancy retained, cause Unknown",
+    "No screenshots collected by this session; independent visual review unavailable",
+    "Actual per-draw material binding and collider attribution not proven by registration alone",
+    "Exact physical equivalence, friction, all forest/scenery details, shell-exclusion appearance and performance acceptance unverified"
+  ],
+  "actions_performed_by_QA": "Read-only evidence inspection and QA reports only; no launch/staging/collect rerun/plan or raw log edits"
+}

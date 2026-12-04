@@ -1,0 +1,28 @@
+{
+  "status": "GO for reviewed exact-file cleanup with root execution guards; reviewer did not execute cleanup",
+  "script": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\prune_generated_duplicates.ps1",
+  "script_sha256": "8cc3453f28e8e01d2d18d974d3d891624f177da2653e0e182a83a58f244927de",
+  "candidate_plan_sha256": "81452c4bf2a08b6fc103d64249e34b3980fcbc56c7a01bf6ece384d7acf8419b",
+  "reviewed_properties": [
+    "Canonical full-path and same expected plan location",
+    "Three explicit target roots; two explicit retained-copy roots; boundary-aware case-insensitive ancestry",
+    "Resolve-Path plus reparse-point attributes for every existing ancestor",
+    "Runtime gates disarmed and frozen runtime-plan SHA retained",
+    "All source/keeper sizes and streaming hashes checked before first mutation; targets unique and not pinned",
+    "Exact total validation, default dry validation and no repeat execution-record overwrite",
+    "Only individual Remove-Item -LiteralPath; no recursive deletion or cross-shell deletion composition",
+    "Postcleanup keeper rehash and execution ledger; no game start or profile mutation"
+  ],
+  "native_ancestor_traversal_observation": [
+    "C:\\Users\\WypSteur\\Desktop",
+    "C:\\Users\\WypSteur",
+    "C:\\Users",
+    "C:\\"
+  ],
+  "native_traversal_scope": "Harmless Windows PowerShell GetDirectoryName traversal only; no cleanup execution",
+  "nonblocking_note": "Unique old mainLevel.lua postcheck inside script is existence-only. Root should rehash its preserved original SHA in separate postcleanup verification.",
+  "limits": [
+    "File races by an external writer are not established by static review; root must recheck exact reviewed candidate list immediately before execution.",
+    "Original sources, unique evidence, current native candidate and accepted baseline trees are outside cleanup roots."
+  ]
+}

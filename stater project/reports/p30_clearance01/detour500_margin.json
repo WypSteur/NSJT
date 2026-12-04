@@ -1,0 +1,382 @@
+{
+  "schema": "nsjt-clearance-1",
+  "status": "Blocked",
+  "method": "Closed triangle/tetrahedron SAT; exceptions only for nominated source triangles touching the exact shared deck edge",
+  "segments": 2436,
+  "broadphase_candidates": 13,
+  "refined_intersections": [
+    {
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:792",
+      "kind": "source_scenery",
+      "segment": 0,
+      "triangle_indices": [
+        54,
+        55,
+        56,
+        78,
+        79,
+        80,
+        209
+      ],
+      "triangle_count": 7
+    },
+    {
+      "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:856",
+      "kind": "source_collision",
+      "segment": 2435,
+      "triangle_indices": [
+        96,
+        97,
+        145,
+        146
+      ],
+      "triangle_count": 4
+    },
+    {
+      "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:1144",
+      "kind": "source_collision",
+      "segment": 2435,
+      "triangle_indices": [
+        99,
+        109,
+        110,
+        113,
+        114,
+        117,
+        118,
+        121
+      ],
+      "triangle_count": 8
+    }
+  ],
+  "unresolved": [],
+  "design_clearances": {
+    "depth_m": 0.35,
+    "vehicle_height_m": 4.5,
+    "lateral_margin_m": 0.0,
+    "numerical_tolerance_m": 1e-07
+  },
+  "limitations": [
+    "Piecewise-linear sampled envelope; caller must bound backend interpolation between samples",
+    "Source triangles across all authored details are conservative scenery protection, not native collision selection",
+    "Static evidence does not establish tire forces, surface friction or native contacts"
+  ],
+  "cross_section_strips": 7,
+  "lateral_margin_m": {
+    "minimum": 0.0,
+    "maximum": 0.5
+  },
+  "lateral_margin_policy": {
+    "design": "Linear ramp from zero at exact source edge to declared margin at transition_length_m; symmetric at destination",
+    "transition_length_m": 80.0,
+    "interior_margin_m": 0.5,
+    "source_geometry_exempted": false
+  },
+  "candidate_id": "conn_5e0e1e56d7608c906504",
+  "coverage": {
+    "source_records": 2448,
+    "forest_placements": 69337,
+    "relevant_records": 14,
+    "relevant_forest": 0,
+    "approved_background_exclusions": 8,
+    "unknown_geometry": [],
+    "terrain_policy": "Declared source flat terrain grid; native contact remains unverified"
+  },
+  "source_obstacle_count": 14,
+  "obstacle_metadata": [
+    {
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:4",
+      "kind": "source_scenery",
+      "bounds": [
+        [
+          -2047887.3751979047,
+          -2047149.260070549,
+          -2046941.7912585367
+        ],
+        [
+          2048116.7751919045,
+          2048855.2565305491,
+          2049061.0163585367
+        ]
+      ],
+      "metadata": {
+        "collisionType": "None",
+        "source_shape": "levels/gameproject_akina_day_dry/art/gameproject/shapes/skybox_246aabee_0970893f.dae",
+        "position_was_omitted": false
+      }
+    },
+    {
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:487",
+      "kind": "source_collision",
+      "bounds": [
+        [
+          1974.74,
+          2103.936,
+          667.7594
+        ],
+        [
+          2078.795,
+          2148.162,
+          678.0728
+        ]
+      ],
+      "metadata": {
+        "collisionType": "Visible Mesh Final",
+        "source_shape": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_ground_59_62bf76b1_26ae76a9.dae",
+        "position_was_omitted": true
+      }
+    },
+    {
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:669",
+      "kind": "source_scenery",
+      "bounds": [
+        [
+          1207.001,
+          1167.106,
+          635.9705
+        ],
+        [
+          2943.49,
+          2135.949,
+          942.7783
+        ]
+      ],
+      "metadata": {
+        "collisionType": "None",
+        "source_shape": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_04_4a7d2283_4f31a85d.dae",
+        "position_was_omitted": true
+      }
+    },
+    {
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:670",
+      "kind": "source_scenery",
+      "bounds": [
+        [
+          103.0362,
+          1167.106,
+          595.1389
+        ],
+        [
+          2076.79,
+          2658.245,
+          1044.377
+        ]
+      ],
+      "metadata": {
+        "collisionType": "None",
+        "source_shape": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_05_4a7d2284_4f31a85d.dae",
+        "position_was_omitted": true
+      }
+    },
+    {
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:671",
+      "kind": "source_scenery",
+      "bounds": [
+        [
+          -12.57105,
+          -14.47158,
+          636.853
+        ],
+        [
+          2076.79,
+          2340.71,
+          1137.002
+        ]
+      ],
+      "metadata": {
+        "collisionType": "None",
+        "source_shape": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_mountain_soko_60221281_4f31a85d.dae",
+        "position_was_omitted": true
+      }
+    },
+    {
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:732",
+      "kind": "source_collision",
+      "bounds": [
+        [
+          1978.275,
+          2120.095,
+          667.7788
+        ],
+        [
+          2074.66,
+          2131.887,
+          668.0419
+        ]
+      ],
+      "metadata": {
+        "collisionType": "Visible Mesh Final",
+        "source_shape": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_59_0a4b6e1d_01ad46b0.dae",
+        "position_was_omitted": true
+      }
+    },
+    {
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:792",
+      "kind": "source_scenery",
+      "bounds": [
+        [
+          1978.24,
+          2119.95,
+          667.7879
+        ],
+        [
+          2074.68,
+          2132.04,
+          668.0528
+        ]
+      ],
+      "metadata": {
+        "collisionType": "None",
+        "source_shape": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_roadline_59_579f594b_588c65e2.dae",
+        "position_was_omitted": true
+      }
+    },
+    {
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:871",
+      "kind": "source_collision",
+      "bounds": [
+        [
+          1978.08,
+          2119.07,
+          667.7749
+        ],
+        [
+          2074.77,
+          2132.79,
+          668.0458
+        ]
+      ],
+      "metadata": {
+        "collisionType": "Visible Mesh Final",
+        "source_shape": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_roadside_59_01dc0d91_6a2d3526.dae",
+        "position_was_omitted": true
+      }
+    },
+    {
+      "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:736",
+      "kind": "source_scenery",
+      "bounds": [
+        [
+          6727.9009,
+          1833.37,
+          453.876
+        ],
+        [
+          6773.7679,
+          1973.83,
+          485.3374
+        ]
+      ],
+      "metadata": {
+        "collisionType": "None",
+        "source_shape": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_foresta_00_47511802_51e561b5.dae",
+        "position_was_omitted": true
+      }
+    },
+    {
+      "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:796",
+      "kind": "source_scenery",
+      "bounds": [
+        [
+          6732.4779,
+          1833.37,
+          453.876
+        ],
+        [
+          6773.7679,
+          1975.78,
+          485.3374
+        ]
+      ],
+      "metadata": {
+        "collisionType": "None",
+        "source_shape": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_forestb_00_4750a3a3_51e561b4.dae",
+        "position_was_omitted": true
+      }
+    },
+    {
+      "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:856",
+      "kind": "source_collision",
+      "bounds": [
+        [
+          6727.899899999999,
+          1833.37,
+          453.876
+        ],
+        [
+          6773.7679,
+          1973.83,
+          475.235
+        ]
+      ],
+      "metadata": {
+        "collisionType": "Visible Mesh Final",
+        "source_shape": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_ground_00_366210f5_51574cb7.dae",
+        "position_was_omitted": true
+      }
+    },
+    {
+      "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:971",
+      "kind": "source_collision",
+      "bounds": [
+        [
+          3967.805,
+          -1186.108,
+          -100.0
+        ],
+        [
+          7547.037899999999,
+          3192.739,
+          651.9347
+        ]
+      ],
+      "metadata": {
+        "collisionType": "Visible Mesh Final",
+        "source_shape": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_mountain_00_4476debf_2b661dcf.dae",
+        "position_was_omitted": true
+      }
+    },
+    {
+      "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:1084",
+      "kind": "source_collision",
+      "bounds": [
+        [
+          6744.5079,
+          1835.29,
+          458.447
+        ],
+        [
+          6762.1079,
+          1972.03,
+          470.046
+        ]
+      ],
+      "metadata": {
+        "collisionType": "Visible Mesh Final",
+        "source_shape": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+        "position_was_omitted": true
+      }
+    },
+    {
+      "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:1144",
+      "kind": "source_collision",
+      "bounds": [
+        [
+          6745.5878999999995,
+          1835.515,
+          458.5122
+        ],
+        [
+          6760.6079,
+          1971.738,
+          470.0469
+        ]
+      ],
+      "metadata": {
+        "collisionType": "Visible Mesh Final",
+        "source_shape": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_roadlinea_00_4d4fb694_1d232bd6.dae",
+        "position_was_omitted": true
+      }
+    }
+  ]
+}

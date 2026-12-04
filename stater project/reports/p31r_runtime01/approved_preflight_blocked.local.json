@@ -1,0 +1,22 @@
+{
+  "schema": "nsjt-p31r-preflight-version-change-1",
+  "observed_at_utc": "2026-11-19T13:56:45.481477+00:00",
+  "preflight_exit_code": 1,
+  "failure": "Reviewed installed executable changed",
+  "installed_file_version": "0.40.6.0.312033",
+  "engine_scope_records": 39,
+  "engine_differences": [
+    {
+      "target": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+      "expected": "43f546374d820e7249d0307cb44767f1253922c3334b4c03f59585ca93a53aea",
+      "observed": "e3d05c05332676aa0b90c869b61002e9ab0aaee020a93611715ae7871a4c929a"
+    }
+  ],
+  "profile_created": false,
+  "session_exists": {
+    "Bootstrap": false,
+    "Crossing": false
+  },
+  "game_launched_by_agent": false,
+  "old_authorization_covers_new_version": false
+}

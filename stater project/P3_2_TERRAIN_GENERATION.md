@@ -1,0 +1,17 @@
+# P3.2 generated terrain and rural environment
+
+**Implemented and verified statically:** real GSI heights feed side-only project-authored COLLADA terrain meshes along a1.073km component. This reuses the proven generated static-mesh backend and avoids assuming rotated TerrainBlock support. The two original TerrainBlocks are retained in the accepted baseline. None is replaced, resampled or used as an invented mountain.
+
+Source height raster is stored in EPSG:3857 solely for tile indexing. Metric route geometry/grades use the explicit local EPSG:6677-derived frame. The effective z14 ground pixel is ~7.683m at the study origin, with5A/10B source mask retained. Nearest-cell elevation is an observed input, not precise road pavement or bridge height. Heights are GSI published elevation metres, not ellipsoidal heights; cell survey/revision lineage remains unresolved. No vertical datum conversion or stage-Z offset is inferred from a horizontal projection.
+
+Generated sides extend to45m from centerline, with samples at roadedge, +1.5,+5,+15 and45m. Within15m of the edge, heights blend toward the generated shoulder; maximum actual adaptation is ~1.100015m. Outer samples retain queried DEM elevations. This is an explicit **generated cutting/shoulder design**, not unchanged DEM. Actual terrain triangle interiors do not overlap the road lane; independent QA checks all688 triangles. End/outer boundaries remain an open engineering component; no claim of crack-free world/stage blending is made.
+
+Land-use classes choose field/forest-floor/other solid material regions. They are broad zoning, not surveyed parcel boundaries. Agricultural parcel fences, crops, settlements, minor-road intersections and water channels are not fabricated from missing fine-scale context. Water and built-up zones are excluded from the forest example. No complex city/highway or new stage is generated.
+
+Forest placement uses deterministic20m cells, bounded jitter, nominal forest zoning, sampled DEM slope≤0.5 and road setback≥12m; seed32 yields51 placements. Type `NSJT_FOREST_TYPE_4e1ee58a14db6ec6ada0465c8ee69acb66e1947fc82464d12117fba5af343bbe` exists in the accepted library. It is a camphora technical reuse example, not a claim about local species/individual trees. All placements have stable external IDs and native pos/rotationMatrix/scale/type/ctxid records. No new Forest manager is emitted and none of the69,337 original placements changes.
+
+**Unknown/unimplemented:** exposure/soil/species suitability; observed vegetation footprints; fine-scale obstacle exclusion; root contact after shoulder adaptation; collision/rendering of this type at new positions; full water crossings. Slope samples use the cached coarse raster and are not an independent ground survey. Generated vegetation must be rechecked against final adapted terrain and protected geometry before integration, rather than treating successful source Forest registration as acceptance here.
+
+The Akagi endpoint's ~977m real-ground versus near-zero original Z mismatch prevents an unchanged-real-DEM junction. Retain both evidence systems. A later generated-only adaptation design must establish full-width geometry and plausible earthworks without touching stage heights. No enormous new viaduct or hidden support floor is inserted as a workaround.
+
+Diagnostic preview: `D:\NotSoJapanToge_Geodata\p32\build\partial02\prototype_diagnostic.png`; vertical display is exaggerated and not a game screenshot. No native performance measurement exists for this output.

@@ -1,0 +1,52 @@
+{
+  "schema": "nsjt-independent-p25-runtime-review-1",
+  "checks": {
+    "version02_separate_from_retained_unapproved_history": true,
+    "no_authorization_no_budget_no_profile_or_sessions": true,
+    "seven_frozen_scope_records_and_exact_source_engine_retention_arrays": true,
+    "canonical_package_same_final_static_zip": true,
+    "new_helper_pin_and_current_native_toolchain_unchanged": true,
+    "exact_origin_assertion_separate_from_two_mm_translated_tolerance": true,
+    "stop_latch_and_mission_guards_no_placement_after_failure": true,
+    "three_whitelisted_once_only_manual_diagnostic_placements": true,
+    "native_budget_consumed_before_staging_start": true,
+    "exit_before_optional_metric_with_pscustomobject_and_nonfatal_unknown": true,
+    "no_overwrite_copies_and_no_retry_transition": true,
+    "negative_wrong_profile_rejected": true,
+    "negative_extra_flag_rejected": true,
+    "negative_wrong_package_destination_rejected": true,
+    "negative_removed_source_scope_rejected": true,
+    "negative_forged_true_without_approval_record_rejected": true,
+    "negative_boolean_budget_rejected": true,
+    "windows_powershell_available": true,
+    "actual_winps_parser_and_optional_memory_data_fixture_passed": true,
+    "review_did_not_mutate_frozen_plan_tools_static_or_repeat_evidence": true,
+    "still_no_profile_sessions_staging_or_launch": true
+  },
+  "passed": 21,
+  "total": 21,
+  "plan": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p25_runtime02\\plan.local.json",
+  "frozen_sha256": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p25_runtime02\\plan.local.json": "8c8319384b37c6693cedb60adace8305452fe82f0f331e213a783719f4e68307",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP25Diagnostic2.lua": "bb78e0b3f3f97fe031f2c43d89c91a95540b3c30bf6d708dd969023fe8030cfd",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p25_runtime.py": "d3438d0ff1c8a2a227abc4aad15d24f4d002c472ce2f13487d3ac575355a40e9",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p25_native.ps1": "12ee2384e22db3107e8bf3c6662bb3b10eb42c327c89c4d8c912460cdb9c3633",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p25_independent_qa\\results_release03.local.json": "0503ed94827b92afcb8e5b894f11dfe5557facb3e7872b58bf738aec846dbe11",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p25_independent_qa\\packaged_repeat_review.local.json": "571c26f88f43b0268011118442192d41421ce58e9af5763193711a72bca35a8d"
+  },
+  "scope_counts": {
+    "source_archives": 13,
+    "engine_code": 29,
+    "retention": 13853,
+    "toolchain": 28,
+    "preparation_records": 7
+  },
+  "verdict": "Prepared for explicit approval request only; no staging or native acceptance",
+  "limits": [
+    "Lua source guards inspected, not executed in native engine",
+    "No game launch, renderer, terrain attachment, omitted-position default, forest placement, per-consumer material rendering or physical contact verified by this review",
+    "Diagnostic source-spawn placement may settle/adjust via installed safeTeleport; actual resulting pose must be observed",
+    "Two millimeter numerical tolerance applies to translated sample coordinates only; origin witness is strict zero",
+    "Native runtime tests and human observations remain mandatory; basic contact cannot prove exact friction equivalence"
+  ]
+}

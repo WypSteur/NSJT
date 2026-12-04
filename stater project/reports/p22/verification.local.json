@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "complete_control": true,
+    "complete_pair": true,
+    "forest_pair": true,
+    "ledger_payload_hashes": true,
+    "no_loadable_scene": true,
+    "no_zip": true,
+    "source_hashes": true
+  },
+  "dedicated_tests": {
+    "command": "python -m unittest discover -s tests -p test_p22_stage_assembly.py -v",
+    "duration_seconds": 18.144,
+    "failed": 0,
+    "passed": 8
+  },
+  "game_started": false,
+  "runtime_ready": false,
+  "status": "Verified by test"
+}

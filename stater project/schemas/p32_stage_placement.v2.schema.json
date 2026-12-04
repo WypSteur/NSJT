@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nsjt:stage-placement:2",
+  "type": "object",
+  "additionalProperties": false,
+  "description": "Rigid stage placement only. Source-local geometry and relative heights immutable; one uniform XYZ offset and yaw permitted. Native class/default gates remain separate.",
+  "required": [
+    "schema",
+    "yaw_degrees",
+    "translation_xyz_m",
+    "scale"
+  ],
+  "properties": {
+    "schema": {
+      "const": "nsjt-geographic-stage-placement/2"
+    },
+    "yaw_degrees": {
+      "type": "number"
+    },
+    "translation_xyz_m": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "source_anchor_xy_m": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "scale": {
+      "const": 1
+    }
+  }
+}

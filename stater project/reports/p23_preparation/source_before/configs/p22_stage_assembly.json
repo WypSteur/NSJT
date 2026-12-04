@@ -1,0 +1,15 @@
+{
+  "schema_version": "p22-stage-preparation-1",
+  "seed": 2201,
+  "level": "japan_p22_stage_probe",
+  "architecture": "one-loaded-level-all-12-stages-continuous-world",
+  "mode": "preparation-only-no-runtime-package",
+  "placements": {
+    "akina": {"translation_m": [0, 0, 0], "yaw_degrees": 0, "stage_scale": 1},
+    "akagi": {"translation_m": [4760.9279, 0, 0], "yaw_degrees": 0, "stage_scale": 1}
+  },
+  "variants": {"control": ["akina"], "pair": ["akina", "akagi"]},
+  "environment_owner_proposal": "akina",
+  "environment_policy_status": "unimplemented-proposal-no-source-records-dropped",
+  "runtime_authorized": false
+}

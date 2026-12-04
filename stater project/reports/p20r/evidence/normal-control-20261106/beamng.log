@@ -1,0 +1,407 @@
+  0.00138|D|logging| -- Log started - v 0.40.4.0 - x64 - build 296339 - 2026-11-06 00:17:21 +0100 -----
+  0.00140|D|logging| -- buildbot 296339 on GitLab
+  0.00140|D|logging| -- Log Format: Time since startup | Message level: D(ebug), I(nfo), W(arning), E(rror), A(lways) | Message
+  0.00253|D|bng::Version::saveStoredVersion| Saving version '0.40.4.0' to ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'
+  0.00516|D|crashrpt| Installing crash reporter on path: C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\current\temp\crashReports
+  0.10341|I|engine| Virtual Filesystem: user path: C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\current\ (Default behaviour)
+  0.10350|I|engine| AMD Ryzen 7 7800X3D 8-Core Processor            ~4.20 GHz [HT,] 1 physical, 8 cores, 16 logical
+  0.10356|D|main| H2 6D081720EA623659E4097C7B12DD6A1E9E66
+  0.10394|D|ScePadInputDeviceSystem| init sce device system
+  0.10978|D|input| Initializing DirectInput...
+  0.12232|D|input| *** DirectInput device enumeration about to begin
+  0.12948|D|input| ** Souris [instance: Souris] detected, created as mouse0 (asynchronous)
+  0.12949|D|input|  - devtype 0x112
+  0.12950|D|input|  - A mouse or mouse-like device (such as a trackball)
+  0.12950|D|input|  + 3 axes
+  0.12951|D|input|  + 8 buttons
+  0.12967|D|input| ** Clavier [instance: Clavier] detected, created as keyboard0 (asynchronous)
+  0.12968|D|input|  - devtype 0x413
+  0.12968|D|input|  - Keyboard or keyboard-like:
+  0.12969|D|input|   - IBM PC Enhanced 101/102-key or Microsoft Natural keyboard.
+  0.12969|D|input|  + 128 buttons
+  0.17522|D|input| ** T500 RS Gear Shift [instance: T500 RS Gear Shift] detected, created as joystick0 (asynchronous)
+  0.17523|D|input|  - devtype 0x10114
+  0.17523|D|input|  - Joystick:
+  0.17524|D|input|   - limited (Joystick that does not provide the minimum number of device objects for action mapping.)
+  0.17524|D|input|  + 2 axes
+  0.17525|D|input|  + 10 buttons
+  0.17530|D|input| devName: joystick0, index:   0: New control: inst: 256, type: 2, wUsagePage: 0x9, wUsage: 0x0001, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 0', input control name: 'button0'
+  0.17531|D|input| devName: joystick0, index:   1: New control: inst: 257, type: 2, wUsagePage: 0x9, wUsage: 0x0002, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 1', input control name: 'button1'
+  0.17531|D|input| devName: joystick0, index:   2: New control: inst: 258, type: 2, wUsagePage: 0x9, wUsage: 0x0003, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 2', input control name: 'button2'
+  0.17532|D|input| devName: joystick0, index:   3: New control: inst: 259, type: 2, wUsagePage: 0x9, wUsage: 0x0004, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 3', input control name: 'button3'
+  0.17532|D|input| devName: joystick0, index:   4: New control: inst: 260, type: 2, wUsagePage: 0x9, wUsage: 0x0005, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 4', input control name: 'button4'
+  0.17533|D|input| devName: joystick0, index:   5: New control: inst: 261, type: 2, wUsagePage: 0x9, wUsage: 0x0006, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 5', input control name: 'button5'
+  0.17533|D|input| devName: joystick0, index:   6: New control: inst: 262, type: 2, wUsagePage: 0x9, wUsage: 0x0007, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 6', input control name: 'button6'
+  0.17534|D|input| devName: joystick0, index:   7: New control: inst: 263, type: 2, wUsagePage: 0x9, wUsage: 0x0008, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 7', input control name: 'button7'
+  0.17534|D|input| devName: joystick0, index:   8: New control: inst: 264, type: 2, wUsagePage: 0x9, wUsage: 0x0009, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 8', input control name: 'button8'
+  0.17535|D|input| devName: joystick0, index:   9: New control: inst: 265, type: 2, wUsagePage: 0x9, wUsage: 0x000A, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 9', input control name: 'button9'
+  0.17535|D|input| devName: joystick0, index:  10: New control: inst: 513, type: 4, wUsagePage: 0x1, wUsage: 0x0031, guid data1: 0xA36D02E1, flags:  256, tszName: 'Axe Y', input control name: 'yaxis'
+  0.17536|D|input| devName: joystick0, index:  11: New control: inst: 512, type: 4, wUsagePage: 0x1, wUsage: 0x0030, guid data1: 0xA36D02E0, flags:  256, tszName: 'Axe X', input control name: 'xaxis'
+  0.17549|D|input| devName: joystick0, 12 controls present:
+  0.17549|D|input|  - 2 axes
+  0.17550|D|input|  - 10 buttons
+  0.25577|D|input| * DirectInput device enumeration log messages:
+  0.25578|D|input|   >                Arctis Nova Pro - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.25579|D|input|   > Controller (Wooting Two HE (ARM)) - Direct Input device not registering, since its an XInput compatible device: 'Controller (Wooting Two HE (ARM))'
+  0.25580|D|input|   >                HyperX Quadcast - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.25581|D|input|   >         G502 HERO Gaming Mouse - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.25581|D|input|   >                      USB Audio - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.25582|D|input|   >           Wooting Two HE (ARM) - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.25626|D|input| *** DirectInput device enumeration finished after 0.134s: DirectInput code: 133ms, BeamNG code: 1ms
+  0.25627|D|ScePadInputDeviceSystem| reset sce device system
+  0.25632|D|platform| AMD Ryzen 7 7800X3D 8-Core Processor AuthenticAMD x64
+  0.25639|D|platform| Microsoft Windows 11 23H2 Pro (v10.0) (build 22631), 64-bit
+  0.25665|D|platform| Physical memory: 31.10 GB
+  0.25666|D|platform| Battery: online
+  0.25667|D|platform| Process Priority: Normal (0x20)
+  0.25698|D|engine| initializing 136 modules (only displaying anything above 0.1 s)...
+  0.30890|D|Steam|  - Steam Account logged in: yes
+  0.30891|D|Steam|  - Steam Account ID: 76561198175819885
+  0.30893|D|Steam|  - Steam App ID: 284160
+  0.30895|D|Steam|  - Battery Status: AC power
+  0.30903|D|Steam|  - BeamNG installed: yes
+  0.30905|D|Steam|  - Steam subscribed
+  0.30912|D|Steam|  - current game language: french
+  0.30914|D|Steam|  - available game languages: english,german,french,italian,koreana,spanish,schinese,tchinese,russian,thai,japanese,portuguese,polish,danish,dutch,finnish,norwegian,swedish,hungarian,czech,romanian,turkish,arabic,brazilian,bulgarian,greek,ukrainian,latam,vietnamese
+  0.30919|D|Steam|  - install path: 'D:\SteamLibrary\steamapps\common\BeamNG.drive'
+  0.30924|D|Steam|  - player name: 'WypSteur'
+  0.30925|D|Steam| Initialization done.
+  0.30927|I|OnlineServiceProvider| Using online service provider: Steam (Primary)
+  0.30930|D|gfx| GFX Init:
+  0.30931|D|gfx|    Null device found
+  0.35193|D|fmod| FMOD API version: 2.03.14
+  0.37155|I|HTTP| curl version: 8.22.0-DEV, SSL: LibreSSL/4.3.1 (Schannel)
+  0.37170|D|sfx| Using default audio device: SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)
+  0.38016|D|engine::SFXFMODDevice::_init| SFXFMODDevice FMOD Driver info:
+  0.38017|D|engine::SFXFMODDevice::_init|  - id: 0
+  0.38018|D|engine::SFXFMODDevice::_init|  - name: SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)
+  0.38018|D|engine::SFXFMODDevice::_init|  - systemrate: 96000
+  0.38018|D|engine::SFXFMODDevice::_init|  - speakermode: '7.1' (internal id=7)
+  0.38019|D|engine::SFXFMODDevice::_init|  - speakermodechannels: 8
+  0.42745|D|sfx| Created FMOD device 'SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)'
+  0.42747|D|sfx|   CAPS_VoiceManagement
+  0.42748|D|sfx|   CAPS_MultiListener
+  0.42752|D|sfx|    Provider: FMOD
+  0.42753|D|sfx|    Hardware: false
+  0.42754|D|sfx|    Buffers: 16
+  0.44026|I|GELua.| ============== GELUA VM loading ===============
+  0.45550|D|GELua.| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+  0.59135|I|GELua.lua.utils| {
+  args = {},
+  defaultParseArgs = <function 1>
+}
+  0.59776|I|GELua.core_locales.core_locales| Locale files loaded from: /locales/translations/en-US/
+  0.59783|D|GELua.core_versionUpdate.| Current version: '"0.40.4.0.296339"' ('"0.40"'), last version: '"0.40.4.0.296339"' ('"0.40"'), newInstall: 'false'
+  0.59783|D|GELua.core_versionUpdate.| Folder cleanup skipped
+  0.59796|D|GELua.util_richPresence.Rich Presence| Rich Presence is enabled. internal=false settings=true
+  0.59813|D|GELua.gameplay_missions_progress.| Loaded 0 condition types from 0 files.
+  0.60056|D|GELua.gameplay_missions_missions.| Loaded 2 procedural Mission Generators from 2 files.
+  0.60399|D|GELua.gameplay_missions_unlocks.| Loaded 10 condition types from 4 files.
+  0.60401|I|GELua.gameplay_statistic.onExtensionLoaded| loading data
+  0.60610|I|GELua.ui_multiseat_assignmentCache.multiseatAssignmentCache| initialized with manual unload mode
+  0.62210|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=false, setting=
+  0.62211|D|GELua.core_modmanager.getModsDisabledAfterUpdate| Checking if mods should be disabled after update. updatedFromVersion: ''
+  0.62211|D|GELua.core_modmanager.getModsDisabledAfterUpdate| No need to disable mods: no version update detected
+  0.62242|D|engine|  - GameEngineLua in 0.19 seconds
+  0.62245|D|engine| ... all modules loaded in 0.365 seconds
+  0.62271|D|engine::Platform::CloudSaveData::fullSync| Sync started...
+  0.62274|D|engine::Platform::CloudSaveData::loadKnownFiles| Loading entries from: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\current\knownFiles.json'
+  0.62291|D|engine::Platform::CloudSaveData::loadKnownFiles|  - Loaded knownFile: 'settings/cloud/game-state.json'
+  0.62295|D|engine::Platform::CloudSaveData::loadKnownFiles|  - Loaded knownFile: 'settings/cloud/gameplay_stat.json'
+  0.62299|D|engine::Platform::CloudSaveData::loadKnownFiles|  - Loaded knownFile: 'settings/cloud/settings.json'
+  0.62304|D|engine::Platform::CloudSaveData::loadKnownFiles|  - Loaded knownFile: 'settings/cloud/speedTrapLeaderboards/west_coast_usa.json'
+  0.62305|D|engine::Platform::CloudSaveData::loadKnownFiles| Loaded 4 entries from: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\current\knownFiles.json'
+  0.62306|D|engine::Platform::CloudSaveData::loadDeletedFiles| Loading entries from: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.cloud\deletedFiles.json'
+  0.62313|D|engine::Platform::CloudSaveData::loadDeletedFiles|  - Loaded deletedFile: 2026-11-05T21:23:57Z 'settings/cloud/gameplay_stat.json.tmp'
+  0.62314|D|engine::Platform::CloudSaveData::loadDeletedFiles| Loaded 1 entries from: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.cloud\deletedFiles.json'
+  0.62315|D|engine::Platform::CloudSaveData::fullSync0_restoreMissingLocalFiles| Step 0: Restore cloud files missing in local
+  0.62802|D|engine::Platform::CloudSaveData::fullSync1_migrateLegacyCloudFilenames| Step 1: Migrate legacy cloud filenames to their encoded form
+  0.62819|D|engine::Platform::CloudSaveData::fullSync2_sanitizeCloud| Step 2: Sanitize cloud contents
+  0.62835|D|engine::Platform::CloudSaveData::fullSync3_conciliateLocal| Step 3: Conciliate local contents
+  0.63162|D|engine::Platform::CloudSaveData::fullSync4_cleanupOldEntries| Step 4: Cleanup old entries
+  0.63163|D|engine::Platform::CloudSaveData::fullSync5_conciliateCloudLocalEntries| Step 5: Conciliate cloud+local+deletedFiles
+  0.63508|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings/cloud/gameplay_stat.json'
+  0.63595|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings/cloud/settings.json'
+  0.63663|D|engine::Platform::CloudSaveData::saveKnownFiles| Saved 4 entries to 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\current\knownFiles.json'
+  0.63680|D|engine::Platform::CloudSaveData::saveDeletedFiles| Saved 1 entries to 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.cloud\deletedFiles.json'
+  0.63684|D|engine::Platform::CloudSaveData::fullSync| Sync completed. Time spent 14ms: loadKnownFiles: 0ms, loadDeletedFiles: 0ms, fullSync0_restoreMissingLocalFiles: 5ms, startTransaction: 0ms, fullSync1_migrateLegacyCloudFilenames: 0ms, fullSync2_sanitizeCloud: 0ms, fullSync3_conciliateLocal: 3ms, fullSync4_cleanupOldEntries: 0ms, fullSync5_conciliateCloudLocalEntries: 5ms, saveFiles: 0ms, endTransaction: 0ms
+  0.63689|D|engine::MainLoop::init| SaveData cloud sync status: active
+  0.64144|I|gfx.gpuInfo| Loading optional GPU type detector from System32: dxcore.dll
+  0.64166|D|gfx.gpuInfo| Creating DXCore adapter factory
+  0.64188|I|gfx.gpuInfo| DXCore GPU type detector initialized successfully
+  0.64190|I|gfx.defaultApi| Looking up the DirectX 12 runtime already loaded in this process: d3d12.dll
+  0.64191|I|gfx.defaultApi| d3d12.dll loaded from 'C:\Windows\SYSTEM32\d3d12.dll'
+  0.64191|D|gfx.defaultApi| Resolving D3D12CreateDevice
+  0.64193|I|gfx.defaultApi| DirectX 12 capability probe initialized successfully
+  0.64193|I|gfx.defaultApi| Graphics cards detected:
+  0.64234|I|gfx.defaultApi|   GPU 0: NVIDIA GeForce RTX 4080 SUPER
+  0.64235|I|gfx.defaultApi|     PCI IDs: vendor 0x10DE, device 0x2702
+  0.64235|I|gfx.defaultApi|     Memory:
+  0.64236|I|gfx.defaultApi|       Dedicated VRAM: 16824401920 bytes (16045 MB / 15.67 GB)
+  0.64236|I|gfx.defaultApi|       Dedicated system RAM: 0 bytes (0 MB / 0.00 GB)
+  0.64237|I|gfx.defaultApi|       Shared system RAM: 16698562560 bytes (15924 MB / 15.55 GB)
+  0.64238|I|gfx.defaultApi|     Type: dedicated
+  0.64239|D|gfx.defaultApi| Creating a throwaway DirectX 12 device on this GPU
+  0.77601|D|gfx.defaultApi| DirectX 12 device created, releasing it again
+  0.80211|D|gfx.defaultApi| Throwaway DirectX 12 device released
+  0.80213|I|gfx.defaultApi|     DirectX 12: supported
+  0.80257|I|gfx.defaultApi|   GPU 1: AMD Radeon(TM) Graphics
+  0.80258|I|gfx.defaultApi|     PCI IDs: vendor 0x1002, device 0x164E
+  0.80258|I|gfx.defaultApi|     Memory:
+  0.80259|I|gfx.defaultApi|       Dedicated VRAM: 509444096 bytes (485 MB / 0.47 GB)
+  0.80259|I|gfx.defaultApi|       Dedicated system RAM: 0 bytes (0 MB / 0.00 GB)
+  0.80260|I|gfx.defaultApi|       Shared system RAM: 16698562560 bytes (15924 MB / 15.55 GB)
+  0.80261|I|gfx.defaultApi|     Type: integrated
+  0.80262|D|gfx.defaultApi| Creating a throwaway DirectX 12 device on this GPU
+  0.83592|D|gfx.defaultApi| DirectX 12 device created, releasing it again
+  0.84187|D|gfx.defaultApi| Throwaway DirectX 12 device released
+  0.84189|I|gfx.defaultApi|     DirectX 12: supported
+  0.84232|D|gfx.defaultApi| Software renderer ignored: 'Microsoft Basic Render Driver'
+  0.84234|I|gfx.defaultApi| Using GPU 0 (dedicated) with the most dedicated VRAM among the 2 DirectX 12 capable GPUs: 15.67 GB
+  0.84289|I|gfx.defaultApi| Graphics API: DirectX 12 (15.67 GB VRAM meets the 5.50 GB minimum)
+  0.84292|I|engine::MainLoop::handleCommandLine| --supportLaunchTokenId=f11ebd8a-13ca-4b08-a3ac-95274c1ef2c7
+  0.99418|D|gfx| Available adapters: 2
+  0.99420|D|gfx|  - name:NVIDIA GeForce RTX 4080 SUPER (D3D12), outputName:\\.\DISPLAY1, gfx:D3D12, gpu:NVIDIA GeForce RTX 4080 SUPER
+  0.99420|D|gfx|  - name:GFX Null Device, outputName:, gfx:, gpu:
+  0.99421|D|gfx| Attempting to create GFX device 0: NVIDIA GeForce RTX 4080 SUPER (D3D12) [with output \\.\DISPLAY1]
+  0.99421|D|gfx| shader model: 6.6 , available video modes: 206
+  0.99426|D|gfx| Device created, setting adapter and enumerating modes
+  1.09712|I|d3d12| runtime D3D12SDKVersion 619 (requested 619) from D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\D3D12\D3D12Core.dll
+  1.09714|I|d3d12| bindless enabled (resourceBindingTier2=true sm60=true)
+  1.09715|I|d3d12| GPU-driven multi-draw enabled (-nogfxgpudriven=false)
+  1.09715|I|d3d12| bindless cbv array enabled (resourceBindingTier3=true)
+  1.09716|I|d3d12| bindless primitive cbv array enabled (materialCbvArray=true)
+  1.09717|I|d3d12| indirect draw constants: enabled=true commandStride=52 prefixBytes=20 requiredRootDwords=5
+  1.09717|I|d3d12| shaderFloat16 enabled (native16BitOps=true sm62=true)
+  1.09719|I|d3d12| memory segments: local budget 15277 MB, non local budget 15156 MB
+  1.09720|I|d3d12| GPU upload heap (ReBAR) not supported: volatile ring budget 128 MB
+  1.15140|W|d3d12| swap chain init: hwnd client extent 1904x970 differs from target extent 1280x720, using client extent
+  1.15142|D|d3d12| GFXd3d12WindowTarget::init begin: size=1904x970 vsync=false usesSwapChain=true
+  1.15912|D|d3d12| GFXd3d12WindowTarget::init done
+  1.15915|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureWidth' to 8192.
+  1.15916|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureHeight' to 8192.
+  1.15917|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureSize' to 8192.
+  1.15918|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'autoMipMapLevel' to 1.
+  1.15918|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'lerpDetailBlend' to 1.
+  1.15919|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'fourStageDetailBlend' to 1.
+  1.15999|I|d3d12| D3D12 device: NVIDIA GeForce RTX 4080 SUPER
+  1.16000|I|d3d12| Vendor: NVIDIA (0x10de)
+  1.16001|I|d3d12| Device id: 0x2702, subsys id: 0x51101462, revision: 161
+  1.16002|I|d3d12| Driver version: 32.0.15.9636
+  1.16002|I|d3d12| Dedicated video memory: 16045 MB
+  1.16003|I|d3d12| Dedicated system memory: 0 MB
+  1.16003|I|d3d12| Shared system memory: 15924 MB
+  1.22527|I|DLSS| upscaler created
+  1.91088|I|DLSS| upscaler destroyed
+  1.91091|I|FSR| upscaler created (FSR 3)
+  1.91318|I|FSR| provider 0: '3.1.5' (FSR 3)
+  1.91320|I|FSR| provider 1: '2.3.4' (FSR 2)
+  1.91320|I|FSR| upscaler destroyed (FSR 3)
+  1.91321|I|FSR| upscaler created (FSR 4)
+  1.91321|I|FSR| upscaler destroyed (FSR 4)
+  1.91322|I|XeSS| upscaler created
+  1.95241|I|XeSS| context destroyed
+  1.95243|I|XeSS| upscaler destroyed
+  1.95244|I|fsrCustom| upscaler created
+  1.95246|I|fsrCustom| upscaler destroyed
+  1.95261|D|engine::ShaderGen::initShaderGen| Failed to remove file /temp/shaders/procedural/autogenConditioners.h
+  1.96275|I|bindless| descriptor ring: 5 sets x 65808 srv descriptors plus 8192 material cbvs and 8192 primitive cbvs
+  1.96608|I|bindless| arenas resident 320 MiB of at most 5120 MiB, page sizes byte 256 MiB / index 64 MiB, 16 pages each, 65536 texture and 256 cubemap slots
+  1.96851|D|engine::GFXd3d12Device::init| d3d12 render initialized
+  1.96915|I|d3d12| Crash diagnostics v2 enabled=false: buffer lifetime history (32768 events), draw/dispatch bindings and indirect snapshots; capture gaps are reported explicitly
+  1.97034|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 144, Resolution: 1920x1009, wideScreen: false
+  1.97790|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+  1.97791|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+  1.97792|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1920 1001: Passed.
+  1.97969|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+  1.97970|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+  1.97971|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1920 1009: Passed.
+  1.98355|D|imgui| Loading 12 imgui fonts...
+  1.98363|D|imgui| Adding fonts to imgui:
+  1.98398|D|imgui| 	'cairo_bold'->'ui/common/Cairo-Bold.ttf' Scale: 1.3  RangeCount: 3
+  1.98422|D|imgui| 	'cairo_regular'->'ui/common/Cairo-Regular.ttf' Scale: 1.3  RangeCount: 3
+  1.98439|D|imgui| 	'cairo_regular_medium'->'ui/common/Cairo-Regular.ttf' Scale: 1.8  RangeCount: 3
+  1.98454|D|imgui| 	'cairo_semibold_large'->'ui/common/Cairo-SemiBold.ttf' Scale: 2  RangeCount: 3
+  1.98485|D|imgui| 	'icons'->'ui/common/fa-solid-900.ttf' Scale: 3  RangeCount: 1
+  1.98592|D|imgui| 	'notosans_jp_regular'->'ui/common/Noto_Sans_JP/static/NotoSansJP-Regular.ttf' Scale: 1  RangeCount: 3004
+  1.98694|D|imgui| 	'notosans_kr_regular'->'ui/common/Noto_Sans_KR/static/NotoSansKR-Regular.ttf' Scale: 1  RangeCount: 3
+  1.98873|D|imgui| 	'notosans_sc_regular'->'ui/common/Noto_Sans_SC/static/NotoSansSC-Regular.ttf' Scale: 1  RangeCount: 2506
+  1.99007|D|imgui| 	'notosans_tc_regular'->'ui/common/Noto_Sans_TC/static/NotoSansTC-Regular.ttf' Scale: 1  RangeCount: 7
+  1.99020|D|imgui| 	'opensans_regular'->'ui/common/Open_Sans/static/OpenSans-Regular.ttf' Scale: 1  RangeCount: 4
+  1.99037|D|imgui| 	'prompt_regular'->'ui/common/Prompt-Regular.ttf' Scale: 1  RangeCount: 3
+  1.99052|D|imgui| 	'robotomono_regular'->'ui/common/Roboto_Mono/static/RobotoMono-Regular.ttf' Scale: 1  RangeCount: 4
+  1.99053|D|imgui| font atlas contains 12 fonts
+  1.99054|D|imgui|  - cairo_bold           [24.3 px]
+  1.99055|D|imgui|  - cairo_regular        [24.3 px]
+  1.99055|D|imgui|  - cairo_regular_medium [33.7 px]
+  1.99056|D|imgui|  - cairo_semibold_large [37.4 px]
+  1.99056|D|imgui|  - icons                [56.1 px]
+  1.99057|D|imgui|  - notosans_jp_regular  [18.7 px]
+  1.99057|D|imgui|  - notosans_kr_regular  [18.7 px]
+  1.99058|D|imgui|  - notosans_sc_regular  [18.7 px]
+  1.99058|D|imgui|  - notosans_tc_regular  [18.7 px]
+  1.99059|D|imgui|  - opensans_regular     [18.7 px]
+  1.99059|D|imgui|  - prompt_regular       [18.7 px]
+  1.99059|D|imgui|  - robotomono_regular   [18.7 px]
+  2.00185|D|engine::Material::_mapMaterial| [Material::mapMaterial] - Cannot map unnamed Material - 
+  2.26851|I|GELua.| ============== GELUA VM loaded ================
+  2.34335|D|engine::run| Started up in 2.35 seconds: fs: 7ms, crashrpt: 27ms, fs: 73ms, platform: 153ms, modules: 366ms, SaveData: 14ms, TScmdline: 1633ms, cef2: 73ms
+  2.34380|I|input| Trying to acquire device 'mouse0' (attempt 1)
+  2.34382|D|input| Successfully set device 'mouse0' cooperative level scope=background, access=non-exclusive
+  2.34720|D|input| Successfully acquired device 'mouse0' with requested cooperative level scope=background, access=non-exclusive
+  2.34728|I|input| Trying to acquire device 'keyboard0' (attempt 1)
+  2.34742|D|input| Successfully set device 'keyboard0' cooperative level scope=background, access=non-exclusive
+  2.34782|D|input| Successfully acquired device 'keyboard0' with requested cooperative level scope=background, access=non-exclusive
+  2.34785|I|input| Trying to acquire device 'joystick0' (attempt 1)
+  2.34832|D|input| Successfully set device 'joystick0' cooperative level scope=background, access=exclusive
+  2.34842|D|input| Successfully acquired device 'joystick0' with requested cooperative level scope=background, access=exclusive
+  2.53128|D|Steam| auth ticket valid
+  2.61605|D|fmod| Opened project 'main_preload' in 0.041 seconds. [Preload sample data]
+  3.09704|D|fmod| Opened project 'vehicle_preload' in 0.041 seconds. [Preload sample data]
+  3.25904|D|fmod| Opened project 'vehicle' in 0.122 seconds. 
+  3.36698|D|fmod| Opened project 'music' in 0.041 seconds. 
+  3.46796|D|fmod| Opened project 'ambient_maps' in 0.061 seconds. 
+  3.53718|D|fmod| Opened project 'ui' in 0.040 seconds. 
+  3.63810|D|fmod| Opened project 'speech' in 0.061 seconds. 
+  3.67214|I|GELua.core_input_bindings.bindings| Device connected: XBox Controller 1 (xinput0/0xXIDevice)
+  3.67217|I|GELua.core_input_bindings.bindings| Device connected: T500 RS Gear Shift (joystick0/0xB660044F)
+  3.67922|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 36 in file /settings/inputmaps/keyboard.json: { action = "launch_optick", control = "ctrl alt o" }
+  3.67929|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 37 in file /settings/inputmaps/keyboard.json: { action = "optick_rolling_capture", control = "ctrl alt shift o" }
+  3.68503|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 36 in file /settings/inputmaps/keyboard.json: { action = "launch_optick", control = "ctrl alt o" }
+  3.68510|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 37 in file /settings/inputmaps/keyboard.json: { action = "optick_rolling_capture", control = "ctrl alt shift o" }
+  3.69295|D|GELua.core_input_actions.bindings| Ignoring deprecated action: cui_advanced
+  3.69299|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 14 in file /settings/inputmaps/xidevice.json: { action = "cui_advanced", control = "btn_start" }
+  3.69423|D|GELua.core_input_actions.bindings| Ignoring deprecated action: cui_advanced
+  3.69426|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 14 in file /settings/inputmaps/xidevice.json: { action = "cui_advanced", control = "btn_start" }
+  3.69566|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+  3.69790|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+  3.69805|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+  3.69857|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+  3.70124|D|sfx| Using default audio device: SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)
+  3.70134|I|GELua.core_settings_graphic.settings_graphic| GraphicUpscalingSharpness 0.25
+  3.70140|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 1
+  3.70141|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 2
+  3.70141|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 3
+  3.70142|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 4
+  3.70143|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 5
+  3.70143|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 6
+  3.70144|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 7
+  3.70144|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 8
+  3.70159|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 9
+  3.70160|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 10
+  3.70161|D|engine::GFXDevice::updateVsyncMode| Windows desktop composition is already performing vsync. Consider disabling game-side vsync to decrease graphics lag
+  3.70221|D|GELua.core_settings_settings.| refreshLanguages(): oldLanguage = ""  appliedLanguage = "" userLanguage = ""
+  3.70222|D|GELua.core_settings_settings.|        switching language.
+  3.73644|D|engine::tryLoadLanguage| Loaded language 'fr' (short fallback 'fr_FR') from directory '/locales/translations/fr_FR'
+  3.73646|D|engine::reloadLanguages| Switched to Steam language: '' -> 'french' aka 'fr' ('fr_FR')
+  3.73728|D|GELua.core_settings_settings.| set font: opensans_regular
+  3.73794|D|GELua.core_settings_graphic.graphic| Applying graphic settings: \\.\DISPLAY1, Window, 1920 x 1009 144 Hz
+  3.73796|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 144, Resolution: 1920x1009, wideScreen: false
+  3.73983|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+  3.73985|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+  3.73986|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1920 1001: Passed.
+  3.74193|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+  3.74195|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+  3.74198|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1920 1009: Passed.
+  3.74461|D|GELua.core_settings_graphic.graphic| Resizing window to 1920 x 1009 via placement: 0 1 -1 -1 -1 -1 -8 -8 1040 1928
+  3.74689|D|GELua.core_settings_graphic.graphic| Available Video Modes : { "1920 1080", "1680 1050", "1600 1024", "1600 900", "1440 1080", "1440 900", "1366 768", "1360 768", "1280 1024", "1280 960", "1280 800", "1280 768", "1280 720", "1176 664", "1152 864", "1024 768", "800 600", "720 576", "720 480", "640 480" }
+  3.74693|D|sfx| Using default audio device: SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)
+  3.75050|I|GELua.telemetry_core.telemetry| Enabling telemetry
+  3.75069|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+  3.75070|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+  3.75105|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+  3.75121|D|GELua.core_modmanager.initDB| Notification : took 0.0026000000001858ms to reorganise 0 files
+  3.75123|D|GELua.core_modmanager.initDB| Notification : took 0.019500000000061ms to callback
+  3.76222|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 11
+  3.77017|I|upscale| velocity dynamic mask on, rebuilding materials
+  3.77019|I|DLSS| upscaler created
+  3.77150|I|DLSS| create flags 0xb
+  3.81271|I|DLSS| feature created 1920x1009 -> 1920x1009 (scale 1.00)
+  3.81411|I|upscale| view 'main' allocated sceneDepth 0x175664c0c80 1920x1009 sceneColor 1920x1009
+  3.83827|I|upscale| history reset, jitter -0.375,-0.056
+  3.84065|I|upscaleSharpen| sharpening 1920x1009 at 0.25
+  3.87107|D|GELua.core_versionUpdate.| Saving lastVersion to disk: "0.40.4.0.296339"
+  3.89069|I|d3d12| compute dispatch command signature created, sig=0x17566693830
+  4.07795|I|GELua.core_locales.core_locales| Locale files loaded from: /locales/translations/fr_FR/
+  4.09163|I|GELua.telemetry_core.telemetry| Enabling telemetry
+  4.09180|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+  4.09181|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+  4.09763|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+  4.09926|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+  4.09938|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+  4.09979|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+  4.10981|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+  4.11338|I|GpuCull| registry: 64 instances, 1 groups, 1 cmds, 1 batches, 11 KiB scene + 0 KiB per view
+  4.14317|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+  8.09267|I|CEF.MainGEUI#local://local/ui/ui-vue/dist/runtime.js:798| [runtime-sfc] static cache: mode=base base=418 total=418
+  8.94064|D|GELua.util_richPresence.Rich Presence| Playing
+  8.94069|I|GELua.util_richPresence.Rich Presence| Setting activity to main_menu
+  9.04290|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+  9.30608|D|GELua.util_richPresence.Rich Presence| Playing
+ 10.34995|D|GELua.core_gamestate.gamestate| show main menu (true)
+ 10.35002|D|GELua.util_richPresence.Rich Presence| Playing
+ 10.35007|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 10.35758|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu (transition_1_7b98843d-13eb-4361-9d8d-3a6a4bdfa4e7)
+ 10.42096|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 10.42099|D|GELua.core_gamestate.gamestate| ui finished loading
+ 10.48858|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: menu after 0.05s
+ 10.58345|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+ 10.60011|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_1_7b98843d-13eb-4361-9d8d-3a6a4bdfa4e7
+ 20.11673|D|ScePadInputDeviceSystem| removing unused sce devices
+ 72.40093|D|engine::MainLoop::shutdown| *** shutdown ***
+ 72.40105|I|GELua.|      136 bytes   0.0111 ms TOTAL onPreExit()
+ 72.40106|I|GELua.|      136 bytes   0.0111 ms[++++++++++] extensions.onPreExit
+ 72.40400|D|vfs| Empty path will be resolved to root but should not be used: '' -> ''
+ 72.40560|I|GELua.telemetry_core.telemetry| Enabling telemetry
+ 72.40574|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+ 72.40575|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+ 72.40602|I|GELua.|    21668 bytes   4.7835 ms TOTAL onExit()
+ 72.40603|I|GELua.|     1656 bytes   1.1640 ms[++++++    ] extensions.onExit
+ 72.40604|I|GELua.|        0 bytes   0.0013 ms[          ] disconnectWrapper.bool
+ 72.40605|I|GELua.|      160 bytes   0.0019 ms[          ] disconnectActual.physicsStopSimulation
+ 72.40605|I|GELua.|        0 bytes   0.0012 ms[          ] disconnectActual.findCanvas
+ 72.40606|I|GELua.|        0 bytes   0.0048 ms[          ] disconnectActual.hideMouse
+ 72.40607|I|GELua.|        0 bytes   0.0035 ms[          ] disconnectActual.setVars
+ 72.40607|I|GELua.|        0 bytes   0.0026 ms[          ] server.destroy.setvar (x2)
+ 72.40610|I|GELua.|        0 bytes   0.0035 ms[          ] endMission.clearLogs
+ 72.40611|I|GELua.|        0 bytes   0.0009 ms[          ] endMission.finalSet
+ 72.40614|I|GELua.|        0 bytes   0.0002 ms[          ] server.destroy.endMission
+ 72.40615|I|GELua.|        0 bytes   0.0025 ms[          ] server.destroy.physics
+ 72.40616|I|GELua.|        0 bytes   1.6881 ms[++++++++  ] server.destroy.datablocks
+ 72.40616|I|GELua.|        0 bytes   0.0026 ms[          ] server.destroy.sessioncount
+ 72.40617|I|GELua.|        0 bytes   0.0007 ms[          ] server.destroy.rawsets
+ 72.40617|I|GELua.|        0 bytes   0.0002 ms[          ] disconnectActual.server
+ 72.40618|I|GELua.|        0 bytes   0.0141 ms[          ] disconnectActual.filename
+ 72.40619|I|GELua.|        0 bytes   0.0002 ms[          ] disconnectActual.requestExitLoadingScreen
+ 72.40619|I|GELua.|        0 bytes   0.0004 ms[          ] disconnectActual.callback
+ 72.40620|I|GELua.|        0 bytes   0.0002 ms[          ] disconnectWrapper.help
+ 72.40621|I|GELua.|        0 bytes   0.0003 ms[          ] noLoadingScreenDisconnect
+ 72.40621|I|GELua.|        0 bytes   0.0010 ms[          ] PhysicsPlugin
+ 72.40622|I|GELua.|        0 bytes   0.0002 ms[          ] ParentOnExit
+ 72.40622|I|GELua.|        0 bytes   0.0032 ms[          ] MainEventManager.find
+ 72.40623|I|GELua.|        0 bytes   0.0037 ms[          ] MainEventManager.onExit
+ 72.40624|I|GELua.|    19852 bytes   1.8822 ms[++++++++++] settings
+ 72.40624|I|PlayerActionLog| Last 5 player actions (oldest first, consecutive repeats merged):
+ 72.40625|I|PlayerActionLog|  -     0.636s (    1x) cloud sync: begin
+ 72.40625|I|PlayerActionLog|  -     0.641s (    1x) cloud sync: starting transaction
+ 72.40626|I|PlayerActionLog|  -     0.650s (    1x) cloud sync: transaction finished
+ 72.40626|I|PlayerActionLog|  -     3.751s (    1x) apply video mode \\.\DISPLAY1, Window, 1920 x 1009 144 Hz
+ 72.40627|I|PlayerActionLog|  -     3.884s (    1x) change setting folderCleanupRequested
+ 72.40631|D|input| Succesfully unacquired directinput device mouse0
+ 72.40636|D|input| Succesfully unacquired directinput device keyboard0
+ 72.40638|D|input| Succesfully unacquired directinput device joystick0
+ 72.40711|D|engine::Platform::CloudSaveData::transactionThreadUpdate| Thread for transactionThreadUpdate exiting now
+ 72.40723|D|engine::Platform::CloudSaveData::~CloudSaveData| File sync stopped
+ 72.41975|D|engine::DiscordIntegration::shutdown| Discord shutting down ...
+ 72.41980|D|Steam| Shutting down ...
+ 72.42179|D|Steam| Shut down.
+ 72.42221|D|fmod| main_preload: Closing project
+ 72.42688|D|fmod| vehicle_preload: Closing project
+ 72.42919|D|fmod| vehicle: Closing project
+ 72.47325|D|fmod| music: Closing project
+ 72.47333|D|fmod| ambient_maps: Closing project
+ 72.47400|D|fmod| ui: Closing project
+ 72.47446|D|fmod| speech: Closing project
+ 72.94475|I|DLSS| feature released
+ 72.94477|I|DLSS| upscaler destroyed
+ 73.36956|I|engine::MainLoop::shutdown| This part of shutdown procedure took 0.97 seconds. These are the sub-stages that took more than 10ms to shutdown: ModuleManager.shutdown.GameEngineLua: 12ms, ModuleManager.shutdown.SFXModule: 216ms, ModuleManager.shutdown.ModuleCEF: 28ms, ModuleManager.shutdown.BBEF_SHUT:GFXModule: 98ms, ModuleManager.shutdown.BBEF_SHUT:GFXModule: 59ms, ModuleManager.shutdown.BBEF_SHUT:MaterialManagerModule: 67ms, ModuleManager.shutdown.GFXModule: 189ms, Platform: 280ms

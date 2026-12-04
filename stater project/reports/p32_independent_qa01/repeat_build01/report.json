@@ -1,0 +1,128 @@
+{
+  "accepted_library_materialized": false,
+  "classification": "PARTIAL GIS-derived engineering geometry; NOT a complete stage connection or runtime package",
+  "forest": {
+    "count": 51,
+    "merge_policy": "Append only to existing unified Forest after protected-stage clearance; partial prototype is not staged",
+    "new_forest_managers": 0,
+    "status": "Generated design placements conditioned on observed zoning/DEM",
+    "unknown_cells_skipped": 0
+  },
+  "frame_id": "p32_true_EN_at_139_36.48",
+  "geometry": {
+    "road": {
+      "triangles": 524,
+      "vertices": 264
+    },
+    "terrain_agriculture": {
+      "triangles": 452,
+      "vertices": 310
+    },
+    "terrain_forest": {
+      "triangles": 177,
+      "vertices": 134
+    },
+    "terrain_other": {
+      "triangles": 59,
+      "vertices": 54
+    }
+  },
+  "identity": "d09305a677cb31315e74011e",
+  "material_draw_binding": "Unknown until native verification",
+  "metrics": {
+    "ascent_m": 17.329986572265625,
+    "descent_m": 3.1099853515625,
+    "feasible_sampled_alignment": true,
+    "length_3d_m": 1073.2289939806437,
+    "length_horizontal_m": 1072.9150592706094,
+    "max_abs_grade": 0.06282434836867885,
+    "max_curvature_per_m": 0.019456276259296763,
+    "max_vertical_curvature_per_m": 0.00141841138969659,
+    "min_radius_m": 51.397296516190835,
+    "sampling_limitation": "Discrete sample screening, not continuous proof or native vehicle acceptance",
+    "violations": []
+  },
+  "native_status": "Unknown; no staging or launch",
+  "new_level_identifiers": [],
+  "origin_world_m": [
+    6704.800157127985,
+    2819.8254307446705,
+    483.83
+  ],
+  "original_terrain_edits": false,
+  "original_zip_runtime_dependencies": [],
+  "profile": {
+    "crown_fraction": 0.02,
+    "deck_depth_m": 0.3,
+    "id": "rural_two_lane_engineering_v1",
+    "max_abs_grade": 0.08,
+    "max_vertical_curvature_per_m": 0.006666666666666667,
+    "min_horizontal_radius_m": 45.0,
+    "road_lift_above_dem_m": 0.08,
+    "status": "Declared engineering design profile; not a legal or safe-speed standard",
+    "terrain_adaptation_width_m": 15.0,
+    "terrain_half_width_m": 45.0,
+    "tree_max_slope": 0.5,
+    "tree_road_setback_m": 12.0,
+    "width_m": 6.0
+  },
+  "protected_clearance": "Unknown until complete proposed stage transforms accepted and all-source checks run",
+  "provenance": {
+    "build_key": "86c3c9a457c02f31431a403f2c5f23bf2bc07739a9a1b486b321b6337106aa2e",
+    "canonical_baseline_sha256": "77fd6c91836803652e8bdb70140bb14896c12e0c1f79af3785c39beeac1d5de3",
+    "dataset_hashes": {
+      "dem": "5c24bec5a97d8d801455ab2aab446f0be9702a06a459ccf592415a4c17e7e1f1",
+      "landuse": "209cedcf97a21592e5b433cff604f1edab103127ce360b0a7b7b07aee1e92fbe",
+      "partial_route": "db0288048c97cb8bcdb33f86cccc1864cb34c94b72278e06d6f54bc76fbf2725",
+      "stage_matching": "147e43f4f24f8b08ef24dbc302e5fa52e3c9af752b639b16a9f66755499af8e1"
+    },
+    "route_partial": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p32_routes01\\final02\\rural_partial.json",
+    "sample_index_range": [
+      802,
+      845
+    ],
+    "source_route": "haruna_akagi_1",
+    "vertical": "GSI observed elevation retained; no stage-Z calibration or vertical datum conversion"
+  },
+  "registered_generated_assets": [
+    {
+      "canonical_id": "res_039f20711834ea37580d9e16edefa5acf4d9f0a5a1771fa7e67fa0e7badf7641",
+      "path": "levels/not_so_japan_toge/art/generated/p32_geo/d09305a677cb31315e74011e/road.dae"
+    },
+    {
+      "canonical_id": "res_34c25bc2b31fc331f9cfb63752a57e15746f1f0a2e0e424af5aba83bf582eb0d",
+      "path": "levels/not_so_japan_toge/art/generated/p32_geo/d09305a677cb31315e74011e/terrain_agriculture.dae"
+    },
+    {
+      "canonical_id": "res_3ec84b8b9a4bb1059db63d483f5adeb46bb5c3de20f0763aa78a31621138bf85",
+      "path": "levels/not_so_japan_toge/art/generated/p32_geo/d09305a677cb31315e74011e/terrain_forest.dae"
+    },
+    {
+      "canonical_id": "res_e70861544ac0dc01ce8e81ebb2a5b5a9eb419eba194ad8a2c899910f48e9459b",
+      "path": "levels/not_so_japan_toge/art/generated/p32_geo/d09305a677cb31315e74011e/terrain_other.dae"
+    }
+  ],
+  "registry_existing_ids_unchanged": true,
+  "road_height_status": "Generated design: source DEM sample plus declared road lift/crown",
+  "road_top_triangles": 172,
+  "runtime_ready": false,
+  "schema": "nsjt-p32-gis-corridor-1",
+  "seed": 32,
+  "source_endpoint_seams": "Not attached in this partial geographic component; no seam-preservation claim",
+  "source_stage_edits": false,
+  "stage_join_status": "BLOCKED: original-stage layout/matching/terrain contracts not approved or verified",
+  "terrain": {
+    "adaptation_status": "Generated-only shoulder/cutting design, not unchanged DEM",
+    "max_generated_height_adaptation_m": 1.1000146484374795,
+    "road_lane_excluded": true,
+    "source_dem_modified": false,
+    "terrain_collision": "Visible Mesh Final outside lane only",
+    "terrain_material": "DIRT",
+    "zoning_policy": "Nominal100m land-use zoning, not measured field parcels",
+    "zoning_triangle_counts": {
+      "agriculture": 452,
+      "forest": 177,
+      "other": 59
+    }
+  }
+}

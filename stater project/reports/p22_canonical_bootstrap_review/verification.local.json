@@ -1,0 +1,57 @@
+{
+  "checks": {
+    "13_source_archives_unchanged": true,
+    "21_installed_fingerprints_match": true,
+    "35_protected_contents_sizes_registry_match": true,
+    "82_toolchain_build_fingerprints_match": true,
+    "992_retained_fingerprints_match": true,
+    "bootstrap_start_consumed": true,
+    "effective_userpath_exact": true,
+    "empty_mods_and_no_loose_level": true,
+    "exit0_clean_collection": true,
+    "frozen_current_log_match": true,
+    "native_context_matches_plan": true,
+    "native_integrity_closure_pass": true,
+    "no_error_severity_lines": true,
+    "no_game_process": true,
+    "no_level_loaded": true,
+    "only_allowed_identical_byte_ini_timestamp_change": true,
+    "original_user_approval_exists": true,
+    "prototype_not_started": true,
+    "steam_cloud_listener_suppressed": true,
+    "target_version_renderer": true
+  },
+  "client_date": "2026-11-08 Europe/Paris",
+  "errors": [],
+  "exit": {
+    "EndUtc": "2026-11-07T23:29:09.8939577Z",
+    "ExitCode": 0,
+    "Pid": 19444
+  },
+  "launch": {
+    "Args": [
+      "-userpath",
+      "C:\\Users\\WypSteur\\BeamNG_P22\\canonical01",
+      "-nosteam",
+      "-notelemetry",
+      "-nosubmitcrashreport",
+      "-nocmdlistener"
+    ],
+    "Executable": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+    "Phase": "Bootstrap",
+    "StartUtc": "2026-11-07T23:28:42.0017317Z",
+    "WorkingDirectory": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64"
+  },
+  "log_bytes": 57341,
+  "log_sha256": "6555c66e7c635a82f02f566b8a8b9593728921e4d554f1e57d917d96a399d494",
+  "material_binding": "Unknown; prototype not yet started",
+  "protected_mtime_changes": [
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini"
+  ],
+  "source_zip_staging": false,
+  "status": "Verified runtime empty-menu bootstrap only",
+  "warnings": [
+    "  1.07802|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent",
+    " 24.63027|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments."
+  ]
+}

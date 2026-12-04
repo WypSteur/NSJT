@@ -1,0 +1,35 @@
+{
+  "status": "No blocking final documentation inconsistency; native gate remains unapproved",
+  "checks": {
+    "plan_unapproved_budgets_zero": true,
+    "fresh_visual_profile_absent": true,
+    "helper_matches_final_independent_pin": true,
+    "plan_matches_final_independent_pin": true,
+    "package_matches_final_independent_pin": true,
+    "visual_only_no_placements_in_actual_plan": true,
+    "proposed_source_zip_dependency_absent": true,
+    "expected_frozen_scope_counts": true,
+    "proposal_native_scope_manually_reviewed": true,
+    "native_visual_and_physical_limits_manually_reviewed": true,
+    "allfive_docs_accepted_source_preservation_manually_reviewed": true,
+    "actual23tests_evidence_passed": true
+  },
+  "passed": 12,
+  "total": 12,
+  "failures": [],
+  "reviewed_documents": {
+    "P2_5R_RUNTIME_PROPOSAL.md": "9b14aca0221bb05351c1b3b28582e25f8332e7048afeccbe470b8518867327ce",
+    "P2_5R_VERIFICATION.md": "762f3b9b56a73885d0588fe13763e0ff0f2303b17f421c25558e8931eeb96eb2",
+    "CURRENT_STATUS.md": "acc9b71b3af0a79cdd3f677902ac0f19fcc149259b648cd1a57c4507a0788638",
+    "P2_5R_SCENE_PACKAGING_FIX.md": "a3bcd3f46d29b0cf5fdd90961c8c0739b9dcf3d833afe57b5e822e43d41c0b56",
+    "P2_5R_CIRCLE_INVESTIGATION.md": "f2dbdb4e6b62b96975788f9534c156592d28ead8c1362b73fd8ec46baff8d939"
+  },
+  "nonblocking_editorial_notes": [
+    "Opening source-controller phrase normally swap should describe conditional code, since original execution remains unverified.",
+    "Remove stale logger may pin review01 sentence; actual final01 pin is stated immediately afterward."
+  ],
+  "limits": [
+    "No launch/staging/profile creation. No pinned artifact modified.",
+    "Manual document consistency review is separate from original automated/static/native checks."
+  ]
+}

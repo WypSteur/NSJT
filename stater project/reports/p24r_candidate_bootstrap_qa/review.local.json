@@ -1,0 +1,60 @@
+{
+  "scope": "Independent read-only canonical Bootstrap review; own QA artifacts only",
+  "game_bootstrap": "Initialization and shutdown corroborated; exit0 recorded in original closure",
+  "wrapper_completion": "Failed after exit; original non-null Failure and missing exit/memory records retained",
+  "clean_closure_gate": "Blocked; do not bypass original failure predicate",
+  "verdict": "Game bootstrap technically supported; wrapper completion failed; Candidate remains locked",
+  "checks": {
+    "closure_exit0_launched_not_staged": true,
+    "wrapper_failure_preserved": true,
+    "exit_and_memory_records_missing": true,
+    "collection_errors_empty": true,
+    "no_game_running_discovery": true,
+    "frozen_log_hash": true,
+    "current_log_matches_frozen": true,
+    "effective_userpath": true,
+    "version_build": true,
+    "d3d12_initialized": true,
+    "steam_cloud_inactive": true,
+    "command_listener_disabled": true,
+    "no_level_loading": true,
+    "shutdown_sequence_completed": true,
+    "no_active_archive": true,
+    "empty_mod_database": true,
+    "no_loose_mod_content": true,
+    "no_lua_override": true,
+    "engine_records_verified": true,
+    "all_13_sources_unchanged": true,
+    "toolchain_hashes_verified": true,
+    "historical_retention_hashes_verified": true,
+    "protected_reference_before_after_current_verified": true,
+    "no_error_severity": true,
+    "wrapper_integrity_closure": true,
+    "native_medium_integrity_token": true,
+    "original_clean_closure_gate_remains_locked": true
+  },
+  "passed": 27,
+  "frozen_log_sha256": "b96fa514b6c880c8d847cda3abf334feb330e67bdfb6896e1a4e248986822c09",
+  "frozen_log_bytes": 59435,
+  "severity_counts": {
+    "D": 339,
+    "I": 101,
+    "W": 2
+  },
+  "source_archive_count": 13,
+  "protected_file_count": 66,
+  "retention_file_count": 9905,
+  "toolchain_file_count": 55,
+  "engine_record_count": 27,
+  "closure_sha256": "99a09918f2712492864864fedc87583f892eead97a4d5e182b43b8456967420a",
+  "warnings": [
+    "  1.16120|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent",
+    " 42.51092|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments."
+  ],
+  "limitations": [
+    "No visual menu correctness, native stage load, terrain or material acceptance established.",
+    "No dedicated exit.local.json was written; no reconstructed replacement created.",
+    "No process memory measurements survived; no RAM/VRAM/frame-time claims.",
+    "No Candidate staging or launch, plan/profile/tool edits, failure clearing or approval bypass performed."
+  ]
+}

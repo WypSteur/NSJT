@@ -1,0 +1,39 @@
+{
+  "status": "Resolved: separately built corrected observation fixture verified; original misleading preparation artifact retained",
+  "findings": [
+    {
+      "path": "build\\p22s_binding\\release01\\reference_observed\\manifest.json",
+      "variant": "diagnostic",
+      "source_equivalent": false,
+      "finding": "Folder label reference_observed contained tinted diagnostic output; root notified; not a runtime regression"
+    }
+  ],
+  "correction": "build\\p22s_binding\\release02\\reference_observed",
+  "corrected_package_sha256": "f61bcb7c3b9efd79b0fa59d417327e6bad476c10aee2dec8420ffa6798ffbc78",
+  "retained_rejected_artifact_files": {
+    "base_game_dependencies.json": "1409ef6e4fd9682738d972fd3df03ad5dac9dabc79a2fd4220790bc3ed6a705d",
+    "dependency_report.json": "c6c9dc341d425851c7695f559dc1001594f8eade0c5cc368fbb1346baa4500de",
+    "files.sha256.json": "6e3a9c98a8d9305fb0c97bbba5f1a88fbba8cc52c9b21ac9da32a4d0483be161",
+    "japan_p22_canonical.zip": "37bd17484161fbe9bb2982a57ecd345ab5584ad1123747fdbf6c26334c66f53d",
+    "manifest.json": "d8feb67e90e3369b28beab3a4fbffd0034e37587b126258a63a66fb1234647fc",
+    "registry.json": "9fb802cfc543e3c39a540de9a7fad25ceb5d8d030c2cb4966d99d002faf2cb9d",
+    "levels/japan_p22_canonical/info.json": "113d6ceacf4f8e215f1d3addfaedfd258a76c1a5cf30240076b2cdc56957e16a",
+    "levels/japan_p22_canonical/mainLevel.lua": "58cc4d5dcfd6166d41fbef9453f8fa23adf69b7d66b579c5bf13c1d0ca6461d9",
+    "levels/japan_p22_canonical/art/diagnostic_floor.materials.json": "ae1404e634b9daa11771de5daf5e3e498858bc171d84884fa37e8cba0b779512",
+    "levels/japan_p22_canonical/main/items.level.json": "c05932d76088b952cd149dba98955217fc835b248c1b29ab5ac2f623d1eb7f11",
+    "levels/japan_p22_canonical/main/MissionGroup/items.level.json": "15de8accd13cb3dbf2d3a729e10266bdfc71dc49f106b577b81eae6e3b2f40e9",
+    "levels/japan_p22_canonical/main/MissionGroup/nsjt_environment/items.level.json": "dff3240352ec5e38fb7e4392c9af6e5a3af0e652f33d4ada31750bece8d7e38e",
+    "levels/japan_p22_canonical/main/MissionGroup/nsjt_props/items.level.json": "e3372a2929da69fce89fb6379c400e7f024fc2d1ec1bd8b26dc8c45d816aa4d1",
+    "levels/japan_p22_canonical/main/MissionGroup/PlayerDropPoints/items.level.json": "8b70b48460d2f151946c38624e7b359e39566fffbb6f30adf99f0bb1b26536e4",
+    "levels/japan_p22_canonical/art/diagnostic_source_control/akina_UNMODIFIED_SOURCE.dae": "fdad7aa0945b1f4d1faa442a1b185baa03dbb66178746b565dcff1b2c07216cc",
+    "levels/japan_p22_canonical/art/diagnostic_source_control/source_equivalent.materials.json": "864fbd661815f1265fcede8f027b7140e451a21e393ec4a3910a5a7e27c99fc4",
+    "levels/japan_p22_canonical/art/canonical/material/03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab.materials.json": "ed7a6b9b92b2eb41d7ed62e972148db4a3555c2f119f1f39f21132da4482974c",
+    "levels/japan_p22_canonical/art/canonical/material/9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9.materials.json": "56761e524ee354a8359cc69cd19fd5e85ef442facc21a9fb83ddf110a5ea5411",
+    "levels/japan_p22_canonical/art/canonical/mesh/2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.dae": "c2b95f311ba2e7ac170ad2d9f138935019ebe63197e787ccf76f04f42554ed42",
+    "levels/japan_p22_canonical/art/canonical/mesh/7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.dae": "935c86c805d8a80346949dee245ae060779e4400a86956c5a4dd628b94939230",
+    "levels/japan_p22_canonical/art/canonical/texture/0f6823be61cbb71fb2527f270c3470bc25b1d823db841de2d0cf04974429b8f4.normal.dds": "fda1e52cc003c7dd3882c79e279472327bf6f255a549e1c037b216b7ca8f129e",
+    "levels/japan_p22_canonical/art/canonical/texture/5f84377a37c6307870dfe475c9d16dec54e093f1891048b2132f97c6a593dd74.data.dds": "de64bbd2e537cda1fdcb2f3a7e75fd9970129507442077007646b9fa6d87ad07",
+    "levels/japan_p22_canonical/art/canonical/texture/c09bbe5f55eab91c557c23bf4d29dc5f95eda088c1e05b070b3c7f61812ec21f.data.dds": "832457ed355cf1ec479f00084b737bc703449d3429386b1263f1548001c18d4c",
+    "levels/japan_p22_canonical/art/canonical/texture/d98f66e16322cf1f3b72358c16cabb7d70dd626ce82d76faa2bfb5e82939850b.color.dds": "2aa7ab97616bfe80af908342906f6c076f75b9019fe9dd4670895d3f7e3df4c3"
+  }
+}

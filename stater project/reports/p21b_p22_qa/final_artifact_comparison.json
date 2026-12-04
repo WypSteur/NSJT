@@ -1,0 +1,51 @@
+{
+  "status": "Final source-preserving preparation verified statically; runtime Unknown",
+  "checks": {
+    "control/prepared_scene.jsonl": true,
+    "control/prepared_forest.jsonl": true,
+    "control/prepared_forest_types.json": true,
+    "pair/prepared_scene.jsonl": true,
+    "pair/prepared_forest.jsonl": true,
+    "pair/prepared_forest_types.json": true,
+    "final_p22_ledger_matches": true,
+    "p22_final_still_unstageable": true,
+    "p21b_all_static_verified": true
+  },
+  "p21b": {
+    "order_ab": {
+      "status": "Verified by static tests only",
+      "props": 4,
+      "source_material_definitions": 2,
+      "diagnostic_support_materials": 1,
+      "runtime_verified": false,
+      "source_hashes": true,
+      "immutable_slots": true,
+      "original_rotations_preserved": true,
+      "labelled_diagnostic_support": true
+    },
+    "order_ba": {
+      "status": "Verified by static tests only",
+      "props": 4,
+      "source_material_definitions": 2,
+      "diagnostic_support_materials": 1,
+      "runtime_verified": false,
+      "source_hashes": true,
+      "immutable_slots": true,
+      "original_rotations_preserved": true,
+      "labelled_diagnostic_support": true
+    },
+    "skin": {
+      "status": "Verified by static tests only",
+      "props": 4,
+      "source_material_definitions": 2,
+      "diagnostic_support_materials": 1,
+      "runtime_verified": false,
+      "source_hashes": true,
+      "immutable_slots": true,
+      "original_rotations_preserved": true,
+      "labelled_diagnostic_support": true
+    }
+  },
+  "p22_final_ledger_files": 38,
+  "p22_core_evidence": "Final prepared scene/forest/type files byte-identical to independent18-check source comparison of preparation01"
+}

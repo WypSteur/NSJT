@@ -1,0 +1,74 @@
+{
+  "verdict": "NSJT selection/load blocked; complete Akina runtime acceptance remains Unknown, no retry authorized",
+  "checks": {
+    "native_exit0_recorded": true,
+    "wrapper_failure_null_collection_failure_preserved": true,
+    "missing_capture_preserved": true,
+    "frozen_log_copy_hash": true,
+    "current_log_matches_frozen": true,
+    "isolated_userpath": true,
+    "version_renderer_suppression": true,
+    "only_west_coast_loaded_twice": true,
+    "nsjt_not_loaded": true,
+    "original_source_mission_not_loaded": true,
+    "candidate_capture_absent": true,
+    "only_pinned_self_contained_zip_active": true,
+    "source_and_staged_package_same": true,
+    "logger_source_staged_pinned": true,
+    "mod_database_single_active_package": true,
+    "all_inherited_pin_lists_retained": true,
+    "all_retention_hashes_match": true,
+    "new_toolchain_hashes_match": true,
+    "old_toolchain_hashes_match": true,
+    "engine_records_match": true,
+    "all13_source_archives_unchanged": true,
+    "all66_protected_files_match": true,
+    "all_launch_budgets_consumed": true,
+    "original_bootstrap_failed_closure_preserved": true,
+    "session_screenshots_empty": true,
+    "d3d12ma_errors_only_after_shutdown": true
+  },
+  "passed": 26,
+  "check_count": 26,
+  "loaded_missions": [
+    "/levels/west_coast_usa/main.level.json",
+    "/levels/west_coast_usa/main.level.json"
+  ],
+  "loading_events": [
+    "'/levels/west_coast_usa/'...",
+    "'/levels/west_coast_usa/'..."
+  ],
+  "log_sha256": "362b6bc1f70ce5ae8a9da5821039ef3c7d491419c806747e9f794f64844c403c",
+  "log_bytes": 139441,
+  "severity_counts": {
+    "D": 706,
+    "I": 377,
+    "W": 37,
+    "E": 86
+  },
+  "error_groups": {
+    "nsjt_selector_image_requests": 32,
+    "cef_image_load_errors": 16,
+    "d3d12ma_shutdown_diagnostics": 38
+  },
+  "retention_count": 10173,
+  "source_count": 13,
+  "engine_count": 27,
+  "old_toolchain_count": 55,
+  "new_toolchain_count": 3,
+  "protected_count": 66,
+  "selector_observations": {
+    "spawnpoint_validation_failures": 16,
+    "setSpawnPoint_signature_warnings": 17,
+    "missing_default_preview_requests": 10,
+    "double_prefixed_image_requests": 6
+  },
+  "limitations": [
+    "No NSJT canonical mission was loaded; no Akina mesh, forest, terrain, material, collision, driving, contact or physical acceptance can be inferred.",
+    "Both actual level loads were stock West Coast USA. Mission frames and process measurements belong to this wrong-level session, not complete Akina.",
+    "D3D12 allocation diagnostics occurred during shutdown after the stock-map session. This does not establish an Akina-specific defect or prove the diagnostics harmless.",
+    "No collected Ctrl+P PNG exists. No visual screenshot acceptance is claimed.",
+    "Exit0 does not satisfy the complete-stage gate: required logger/candidate observations are absent and collection failure remains recorded.",
+    "No profile, plan, source, tool or installation edits; no staging, launch, retry, reconstructed record or approval bypass performed by reviewer."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "status": "Observed pass: normal Steam/launcher startup and exit only",
+  "authorization_text": "Approve; I\u2019ll perform the control",
+  "user_report": "Game launched and quitted",
+  "performed_by": "User; no automated launch",
+  "launcher_start_cet": "2026-11-06T00:17:15+01:00",
+  "game_log_start_cet": "2026-11-06T00:17:21+01:00",
+  "approximate_game_exit_cet": "2026-11-06T00:18:34+01:00",
+  "launcher_parent_steam": true,
+  "game_exit_code": 0,
+  "renderer": "D3D12",
+  "main_menu_log_event": true,
+  "stage_level_load_events": false,
+  "error_severity_count": 0,
+  "steam_cloud_transaction_observed": true,
+  "protected_content_changed": [
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\current\\beamng-launcher.log",
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\current\\beamng.log",
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\current\\settings\\cloud\\gameplay_stat.json",
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\current\\settings\\game-settings.json",
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\current\\settings\\settings.json"
+  ],
+  "protected_metadata_only_changed": [
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini",
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\current\\knownFiles.json",
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\current\\settings\\cloud\\settings.json",
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\current\\settings\\imgui.ini"
+  ],
+  "protected_added": [
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\current\\beamng-launcher.1.log",
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\current\\beamng.1.log"
+  ],
+  "registry_observation_changed": false,
+  "settings_field_changes": "Unknown: earlier snapshot retained hashes, not prior file contents. Log records video mode application and folderCleanupRequested change; not proof of every changed field.",
+  "automatic_revert_attempted": false,
+  "isolated_bootstrap_completed": false,
+  "map_baseline_completed": false,
+  "new_automated_launch_authorized": false,
+  "next_proposal": "One user-performed native PowerShell isolated probe, explicit Bin64 CWD and non-AppData fresh root, retain -nosteam and telemetry/upload/listener suppression; separate approval required"
+}

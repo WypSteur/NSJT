@@ -1,0 +1,54 @@
+{
+  "status": "Observed runtime diagnostics; no source edits",
+  "error_severity_lines": 29,
+  "warning_severity_lines": 39,
+  "groups": [
+    {
+      "kind": "Deprecated API",
+      "count": 2,
+      "source_member": "levels/gameproject_akina_day_dry/mainlevel.lua",
+      "source_lines": [
+        196,
+        198
+      ],
+      "runtime_log_lines": [
+        1340,
+        1361
+      ],
+      "physical_effect": "Unknown; level loaded"
+    },
+    {
+      "kind": "E-severity stack headers",
+      "count": 2,
+      "note": "Part of the two deprecation traces, not two independent defects"
+    },
+    {
+      "kind": "TerrainMaterial ASPHALT internal name collision",
+      "count": 1,
+      "runtime_log_line": 479,
+      "winning_definition_and_physical_effect": "Unknown"
+    },
+    {
+      "kind": "D3D12MA shutdown UNFREED ALLOCATION",
+      "count": 25,
+      "runtime_log_lines_start": 1760,
+      "cause_and_persistent_leak": "Unknown; exit0"
+    },
+    {
+      "kind": "Cloud compressed-noise cache fallback",
+      "count": 1,
+      "runtime_log_line": 1409,
+      "effect": "Procedural fallback logged; visual defect not reported"
+    },
+    {
+      "kind": "Selector spawnpoint signature mismatch",
+      "count": 4
+    },
+    {
+      "kind": "Transient render target lifetime warning",
+      "count": 10
+    }
+  ],
+  "reported_visual_or_collision_defect": "None reported by user; no exact sample or image evidence",
+  "fixes_performed": false
+}

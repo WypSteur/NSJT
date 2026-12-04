@@ -1,0 +1,13 @@
+# P3.3 — XY alignment optimizer
+
+2026-11-22. **Verified by static tests:** a working bounded optimizer replaces proportional OSM compression. **Unknown:** native driving/contact. No game was launched or staged.
+
+`tools/p33_alignment.py` optimizes internal waypoint XY, destination XY and both tangent parameter speeds. A degree-five interpolating B-spline fixes the measured source heading at each end and zero generated endpoint second derivatives. Interior continuity is C4; this does not establish source-road curvature continuity. Variables use relative coordinates for conditioning. SLSQP evaluates length, departure from the generalized geographic scaffold and curvature. Internal and destination coordinates have finite bounds of ±0.12 target length about the scaffold; tangent speeds are 0.25–1.8 target length per parameter unit. Seeds 3301/3302 perturb the initial internal points, not the original stages.
+
+The finite search is three actual reference itineraries × four length bands (5, 6, 7.5, 10 km) × two seeds: 24 alignments. Each receives 12 generated-relief combinations. No global optimum or exhaustive minimum feasible length is claimed. Hard feasibility outranks the soft distance objective. A local optimizer status alone does not pass a candidate: final geometry is checked independently.
+
+The optimization grid reserves 12% curvature margin. Final verification additionally finds stationary roots of the piecewise-polynomial curvature expression, checks endpoints, and cross-checks densely. The reported radius is the inside edge radius after subtracting the maximum source half-width plus 0.5 m clearance. An 80 m minimum is applied throughout, at least as restrictive as the current context-specific 45/60/80 m horizontal values. These are engineering design settings, not legal standards or safe-speed claims. Numeric roots are not a formal interval-arithmetic proof.
+
+Sampled full-width nonlocal intersections use a KD-tree broad phase and segment distances; neighboring arc intervals alone are excluded. A valid buffered polygon is insufficient. Source-scene triangle/forest/terrain clearance is a separate final gate; failed source clearance is never overruled by optimizer success. Actual negative tests reject an impossible 50 km minimum radius on the 5 km itinerary and excessive generated relief.
+
+Frozen search: `D:\NotSoJapanToge_Geodata\p33\engineering02\manifest.json`. Incrementally repaired, materialized roads: `D:\NotSoJapanToge_Geodata\p33\engineering03`. The 24 XY/Z optimizations were not repeated for the lattice correction. See `P3_3_RURAL_CORRIDOR_CANDIDATES.md` and `P3_3_VERIFICATION.md` for current gate results.

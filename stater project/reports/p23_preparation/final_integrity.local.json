@@ -1,0 +1,40 @@
+{
+  "authorization": {
+    "Bootstrap": false,
+    "Control": false,
+    "Pair": false
+  },
+  "engine_fingerprints": 21,
+  "independent_qa": "reports/p23_qa/REVIEW.md",
+  "launch_budget": {
+    "Bootstrap": 1,
+    "Control": 1,
+    "Pair": 1
+  },
+  "preflight": {
+    "approval": false,
+    "phase": "Bootstrap",
+    "runtime_acceptance": "Unknown",
+    "status": "Read-only preflight passed; no staging/launch"
+  },
+  "profile_exists": false,
+  "protected_files": 35,
+  "retained_files": 2441,
+  "source_archives": 13,
+  "status": "Verified static preparation; no staging/launch",
+  "stock_vehicle": {
+    "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\vehicles\\vivace.zip",
+    "archive_sha256": "6495efae3597925b0141caf050b329e646b889981f18255918148eac1e6c3498",
+    "configuration": "vehicles/vivace/ardente_S_410Q_DCT.pc",
+    "member": "vehicles/vivace/ardente_S_410Q_DCT.pc",
+    "model": "vivace",
+    "sha256": "a3ab0caa01acd64c1b6396eb43b659230a901a846a25af666441ffebdef176e6"
+  },
+  "tests": {
+    "failures": 0,
+    "run": 212,
+    "seconds": 96.752,
+    "skipped": 0
+  },
+  "toolchain": 173
+}

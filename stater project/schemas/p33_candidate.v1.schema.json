@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:nsjt:p33:coupled-candidate:1",
+  "title": "Offline generated rural corridor with explicit source preservation",
+  "type": "object",
+  "required": ["schema", "id", "reference_route", "target_length_m", "xy", "vertical", "placements", "frames", "surface", "source_ports", "terrain_plan", "planning_geometry_passed", "runtime_ready", "accepted_world_modified"],
+  "properties": {
+    "schema": {"const": "nsjt-p33-coupled-candidate-1"},
+    "id": {"type": "string", "minLength": 1},
+    "reference_route": {"type": "string", "minLength": 1},
+    "target_length_m": {"type": "number", "exclusiveMinimum": 0},
+    "geographic_yaw_deviation_degrees": {"const": 0},
+    "placements": {"type": "object", "required": ["akina", "akagi"], "additionalProperties": {"$ref": "p32_stage_placement.v2.schema.json"}},
+    "xy": {"type": "object", "required": ["passed", "violations", "curvature", "length_m"]},
+    "vertical": {"type": "object", "required": ["passed", "violations", "contexts", "coefficients"]},
+    "surface": {"type": "object", "required": ["passed", "violations", "joints"]},
+    "frames": {"type": "array", "minItems": 2, "items": {"type": "object", "required": ["position", "tangent", "normal", "width", "distance_m", "cross_section", "cross_section_fractions"], "properties": {
+      "position": {"$ref": "#/$defs/vector3"}, "tangent": {"$ref": "#/$defs/vector3"}, "normal": {"$ref": "#/$defs/vector3"},
+      "width": {"type": "number", "exclusiveMinimum": 0}, "distance_m": {"type": "number", "minimum": 0},
+      "cross_section": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/vector3"}},
+      "cross_section_fractions": {"type": "array", "minItems": 2, "items": {"type": "number", "minimum": 0, "maximum": 1}}
+    }}},
+    "source_ports": {"type": "object", "required": ["start", "end"]},
+    "terrain_plan": {"type": "object"},
+    "planning_geometry_passed": {"type": "boolean"},
+    "runtime_ready": {"const": false},
+    "accepted_world_modified": {"const": false}
+  },
+  "$defs": {"vector3": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "number"}}}
+}

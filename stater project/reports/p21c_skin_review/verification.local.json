@@ -1,0 +1,75 @@
+{
+  "additional_evidence": "reports\\p21c_skin_review\\additional_evidence_manifest.local.json",
+  "effective_binding": "Unknown; no exclusive renderer-focus captures",
+  "end_utc": "2026-11-07T22:27:33.9843853Z",
+  "evidence_checks": {
+    "6screens_source_copy_match": true,
+    "8props6definitions_complete": true,
+    "akagi_independent_registered_fields_correct": true,
+    "akina_independent_registered_fields_correct": true,
+    "crash_and_generated_metadata_copies_match": true,
+    "current_game_closed": true,
+    "exit1_failure_recorded": true,
+    "native_collection_clean": true,
+    "protected_contents_registry_current_match": true,
+    "raw_crash_and_preview_stack_recorded": true,
+    "snapshot_source_frozen_hashes_match": true,
+    "source13_retention657_tool14_engine21": true
+  },
+  "evidence_checks_verified": 12,
+  "exit_code": 1,
+  "log_sha256": "a1e187ca12209bad72a3efebfa358ef4a429033d2c1ab28e112a938999ab8b08",
+  "note": "Checks establish failed-session evidence/integrity, not runtime success",
+  "pid": 20344,
+  "reviewed_utc": "2026-11-07T22:32:02.015729+00:00",
+  "root_cause": "Unknown; crash stack context includes Material Editor preview renderWorld; user action association retained",
+  "screenshots": [
+    {
+      "copy": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p21c_runtime01\\session_skin01\\screenshots\\f3eeed225ca24fc73b455e83c99b71af7193c93abec30f5aa944841230d6511c.png",
+      "copy_sha256": "f3eeed225ca24fc73b455e83c99b71af7193c93abec30f5aa944841230d6511c",
+      "sha256": "f3eeed225ca24fc73b455e83c99b71af7193c93abec30f5aa944841230d6511c",
+      "source": "C:\\Users\\WypSteur\\BeamNG_P21C\\skin01\\current\\screenshots\\2026-11\\screenshot_2026-11-07_23-25-47.png"
+    },
+    {
+      "copy": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p21c_runtime01\\session_skin01\\screenshots\\45020174e81f2555b2d1956dbaac66c11019be79aafc53f6c8a8483bbaf6f840.png",
+      "copy_sha256": "45020174e81f2555b2d1956dbaac66c11019be79aafc53f6c8a8483bbaf6f840",
+      "sha256": "45020174e81f2555b2d1956dbaac66c11019be79aafc53f6c8a8483bbaf6f840",
+      "source": "C:\\Users\\WypSteur\\BeamNG_P21C\\skin01\\current\\screenshots\\2026-11\\screenshot_2026-11-07_23-25-59.png"
+    },
+    {
+      "copy": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p21c_runtime01\\session_skin01\\screenshots\\7d63442219a0636db11a41602f24f6e0d1527258488942c244fb17e692fad5d3.png",
+      "copy_sha256": "7d63442219a0636db11a41602f24f6e0d1527258488942c244fb17e692fad5d3",
+      "sha256": "7d63442219a0636db11a41602f24f6e0d1527258488942c244fb17e692fad5d3",
+      "source": "C:\\Users\\WypSteur\\BeamNG_P21C\\skin01\\current\\screenshots\\2026-11\\screenshot_2026-11-07_23-26-03.png"
+    },
+    {
+      "copy": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p21c_runtime01\\session_skin01\\screenshots\\995339c1e914af4a5a8b2126c7df14651786a577887fe33866b38e93e6eeb468.png",
+      "copy_sha256": "995339c1e914af4a5a8b2126c7df14651786a577887fe33866b38e93e6eeb468",
+      "sha256": "995339c1e914af4a5a8b2126c7df14651786a577887fe33866b38e93e6eeb468",
+      "source": "C:\\Users\\WypSteur\\BeamNG_P21C\\skin01\\current\\screenshots\\2026-11\\screenshot_2026-11-07_23-26-09.png"
+    },
+    {
+      "copy": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p21c_runtime01\\session_skin01\\screenshots\\40249a6ed560df2984a7a633b29feb12cb57c786c0fc6df88c627d521bcfa0bb.png",
+      "copy_sha256": "40249a6ed560df2984a7a633b29feb12cb57c786c0fc6df88c627d521bcfa0bb",
+      "sha256": "40249a6ed560df2984a7a633b29feb12cb57c786c0fc6df88c627d521bcfa0bb",
+      "source": "C:\\Users\\WypSteur\\BeamNG_P21C\\skin01\\current\\screenshots\\2026-11\\screenshot_2026-11-07_23-26-24.png"
+    },
+    {
+      "copy": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p21c_runtime01\\session_skin01\\screenshots\\24b453734671f8d7ff02eac978423b7de8289379abe21a0c93aba97845606e0a.png",
+      "copy_sha256": "24b453734671f8d7ff02eac978423b7de8289379abe21a0c93aba97845606e0a",
+      "sha256": "24b453734671f8d7ff02eac978423b7de8289379abe21a0c93aba97845606e0a",
+      "source": "C:\\Users\\WypSteur\\BeamNG_P21C\\skin01\\current\\screenshots\\2026-11\\screenshot_2026-11-07_23-26-31.png"
+    }
+  ],
+  "severity_counts": {
+    "D": 345,
+    "E": 14,
+    "I": 158,
+    "W": 25,
+    "unparsed": 41
+  },
+  "start_utc": "2026-11-07T22:24:24.5840987Z",
+  "status": "Runtime attempt Failed; isolation verdict Unknown; candidate not accepted",
+  "user_report": "game froze when Enabled Highlight In Scene on p21b_akagi_MI_Comn_car_A_00; game crash btw",
+  "visual_observation": "Pre-editor captures show orange/red Akina and flat-white Akagi, loss of source-equivalent detail; stippling recurs with apparent distance"
+}

@@ -1,0 +1,59 @@
+{
+  "verdict": "Passed clean technical Bootstrap gate; coordinator review still required before conditional Candidate",
+  "checks": {
+    "clean_final_closure": true,
+    "dedicated_exit0_record": true,
+    "integrity_closure_clean": true,
+    "frozen_log_hash": true,
+    "current_log_matches_frozen": true,
+    "exact_akina02_userpath": true,
+    "version0_40_5_build302427": true,
+    "d3d12_initialized": true,
+    "steam_cloud_inactive": true,
+    "command_listener_disabled": true,
+    "no_level_load": true,
+    "shutdown_sequence_complete": true,
+    "mods_only_empty_database": true,
+    "no_active_package": true,
+    "no_lua_or_level_override": true,
+    "five_frozen_preparation_records_match": true,
+    "revised_release03_package_pinned": true,
+    "logger_source_still_pinned": true,
+    "source13_unchanged": true,
+    "engine28_unchanged": true,
+    "toolchain61_unchanged": true,
+    "retention12810_unchanged": true,
+    "no_game_running": true,
+    "protected66_prep_before_after_current_match": true,
+    "native_non_elevated_medium_token": true,
+    "optional_memory_summary_exists_and_consistent": true,
+    "bootstrap_budget_consumed": true,
+    "no_error_severity": true
+  },
+  "checks_passed": 28,
+  "checks_total": 28,
+  "log_sha256": "9bdefb8a7327f88dfae17a532c9b49f646fc80d53f520607c11deb240810e0e6",
+  "log_bytes": 59632,
+  "severity_counts": {
+    "D": 340,
+    "I": 101,
+    "W": 2
+  },
+  "counts": {
+    "source_archives": 13,
+    "engine_records": 28,
+    "toolchain": 61,
+    "retention": 12810,
+    "protected": 66,
+    "preparation_records": 5
+  },
+  "warnings": [
+    "  1.15030|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent",
+    " 26.11113|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments."
+  ],
+  "limitations": [
+    "No visual menu correctness or canonical Akina loading/rendering/material/terrain/forest/contact acceptance inferred.",
+    "Memory summary verifies wrapper collection only; it is empty-bootstrap whole-process data, not stage RAM/VRAM/frame-time evidence.",
+    "No profile/plan/source/code/installation edits, staging, game launch or automatic gate transition performed by reviewer."
+  ]
+}

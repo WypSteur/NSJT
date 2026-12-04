@@ -1,0 +1,30 @@
+{
+  "artifact": {
+    "path": "D:\\NotSoJapanToge_Geodata\\p34\\terrain_contract01\\contract.json",
+    "sha256": "51a89ab68f94654d9c294aace7336b2b3872290fa3aae56a5e9ac075b36df197"
+  },
+  "code": [
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tests\\test_p34_terrain_contract.py",
+      "sha256": "a3023e1933551d16130f457bd0e5093dd066d62f9be71e4134a1785bf675b2c2"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p34_terrain_contract.py",
+      "sha256": "cd2880086dfa2a92000dee83a8faa56c905b43975748e429b10633c664414a24"
+    }
+  ],
+  "correction": "Reconstruct complete contract from five fixed evidence paths and require exact equality. Added three negative regression tests.",
+  "independent_checks": [
+    "All 20 P34 tests rerun",
+    "Prior bypass now rejects",
+    "Actual P33 placements rejected without mutation",
+    "Zero yaw remains transform-only/full-world not ready"
+  ],
+  "initial_finding": "Supplied empty inputs and substituted stage list could bypass the pilot-only gate. Whole-world readiness remained false.",
+  "native_started_or_staged": false,
+  "reviewer": "/root/p34_result_review",
+  "schema": "nsjt-p34-terrain-contract-qa/1",
+  "tests_passed": 20,
+  "tests_skipped": 0,
+  "verdict": "Passed after correction"
+}

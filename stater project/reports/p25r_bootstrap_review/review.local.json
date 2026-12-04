@@ -1,0 +1,62 @@
+{
+  "schema": "nsjt-p25r-bootstrap-root-review-1",
+  "checks": {
+    "exit_zero": true,
+    "closure_clean": true,
+    "launched_not_staged": true,
+    "normal_native_context": true,
+    "isolated_log": true,
+    "no_map_load": true,
+    "d3d12_0405": true,
+    "suppression": true,
+    "log_copy_matches_current": true,
+    "no_native_errors": true,
+    "mods_empty": true,
+    "no_loose_overrides": true,
+    "protected_prep_before_after_current_66": true,
+    "not_running": true,
+    "no_registry_override": true,
+    "only_bootstrap_consumed": true
+  },
+  "passed": 16,
+  "total": 16,
+  "log_sha256": "4f2789a64c6779d3670dcea8eaff85b9d24cf82af4f2d0344e06447f7058aa3b",
+  "warnings": [
+    "  2.43007|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_manager: 154.51 ms",
+    "  2.43934|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_camera: 188.13 ms",
+    "  2.84072|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal career_career: 69.40 ms",
+    "  2.95860|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_markerInteraction: 62.16 ms",
+    "  2.95862|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_missions_missionScreen: 68.19 ms",
+    "  3.07626|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_vehicleSelector_general: 70.60 ms",
+    "  3.15041|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_tiles: 60.61 ms",
+    "  3.15042|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_general: 67.60 ms",
+    "  3.19415|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gridSelector: 195.34 ms",
+    "  3.43963|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_router: 186.81 ms",
+    "  3.46833|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_uiStateManager: 222.54 ms",
+    "  5.23515|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent",
+    " 23.43300|W|GELua.ui_apps.| getUIAppsData() took too long: 416 ms. This probably needs optimization.",
+    " 81.81164|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments."
+  ],
+  "errors": [],
+  "session": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p25r_runtime01\\session_bootstrap01",
+  "native_exit": {
+    "Pid": 62276,
+    "ExitCode": 0,
+    "EndUtc": "2026-11-17T18:59:39.0163238Z"
+  },
+  "launch": {
+    "Phase": "Bootstrap",
+    "Executable": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+    "Args": [
+      "-userpath",
+      "C:\\Users\\WypSteur\\BeamNG_P25R\\visual01",
+      "-nosteam",
+      "-notelemetry",
+      "-nosubmitcrashreport",
+      "-nocmdlistener"
+    ],
+    "WorkingDirectory": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64",
+    "StartUtc": "2026-11-17T18:58:13.0798270Z"
+  },
+  "limits": "Empty-menu isolation only; no scene/map-view/circle/packaging acceptance"
+}

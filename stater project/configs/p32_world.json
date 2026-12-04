@@ -1,0 +1,20 @@
+{
+  "schema": "nsjt-p32-world-config-1",
+  "seed": 32,
+  "authored_level": "not_so_japan_toge",
+  "accepted_package_sha256": "77fd6c91836803652e8bdb70140bb14896c12e0c1f79af3785c39beeac1d5de3",
+  "geographic_frame": {"epsg": 6677, "origin_lonlat": [139.0, 36.48], "world_axes": ["East at origin", "North at origin", "Up"], "vertical_stage_translation": false},
+  "source_policy": {"scale": 1, "yaw_only": true, "translation_axes": ["X", "Y"], "original_Z": "immutable", "TerrainBlock_yaw": "BLOCKED until source-equivalent native semantics verified"},
+  "stages": [
+    {"id": "akina", "archive": "gameproject_akina_day_dry.zip", "accepted_yaw_degrees": 0, "accepted_translation_xy_m": [0, 0]},
+    {"id": "akagi", "archive": "gameproject_akagi.zip", "accepted_yaw_degrees": 0, "accepted_translation_xy_m": [4760.9279, 0]}
+  ],
+  "geographic_stage_proposals": "reports/p32_stages01/road_matching.local.json",
+  "route_bundle": "reports/p32_routes01/final02/real_routes.json",
+  "partial_route": "reports/p32_routes01/final02/rural_partial.json",
+  "compression_candidates": "reports/p32_routes01/final02/compression_candidates.json",
+  "design": {"road_category": "rural_two_lane", "target_connector_length_m": [5000, 10000], "target_length_is_soft": true, "scale_original_stages": false, "final_layout_approved": false},
+  "forest_example_type": "NSJT_FOREST_TYPE_4e1ee58a14db6ec6ada0465c8ee69acb66e1947fc82464d12117fba5af343bbe",
+  "scenery_species_claim": "Existing camphora mesh reused as technical example; no measured tree species or individual-tree location claim",
+  "runtime_ready": false
+}

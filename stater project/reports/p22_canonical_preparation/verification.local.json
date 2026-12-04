@@ -1,0 +1,72 @@
+{
+  "candidate": {
+    "counts": {
+      "canonical_material_variants": 2,
+      "canonical_meshes": 2,
+      "level_file_count": 16,
+      "package_bytes": 2897591,
+      "packaged_texture_bytes": 16777888,
+      "runtime_RAM_VRAM_FPS": "Unknown",
+      "source_material_variants": 2,
+      "source_meshes": 2,
+      "source_texture_bytes_including_repeated_uses": 30759412,
+      "source_texture_references": 7,
+      "texture_bytes_saved": 13981524,
+      "unique_texture_payloads": 4
+    },
+    "original_source_zip_runtime_dependencies": 0,
+    "package_sha256": "7e3f996d550e11464442b6435253f247f9cdf61068ea0eb55ae15222bed02964",
+    "required_unresolved_references": 0,
+    "runtime_status": "Unknown; no launch or staging",
+    "source_archive_hashes_unchanged": true,
+    "source_geometry_verified": true,
+    "status": "Verified by static test only"
+  },
+  "checks": {
+    "153_unit_tests_passed": true,
+    "82_toolchain_build_fingerprints_match": true,
+    "all_13_source_hashes_sizes_mtimes_unchanged": true,
+    "all_21_installed_fingerprints_unchanged": true,
+    "all_992_retained_history_profile_files_unchanged": true,
+    "all_authorization_false": true,
+    "bootstrap_preflight_without_launch": true,
+    "identical_package_with_persisted_registry": true,
+    "identical_persistent_registry": true,
+    "independent_actual_xml_material_dds_references_repeat_passed": true,
+    "no_game_process": true,
+    "no_protected_timestamp_changes": true,
+    "no_sessions_or_staging": true,
+    "no_source_zip_runtime_dependencies": true,
+    "protected_contents_sizes_registry_unchanged": true,
+    "runtime_profile_not_created": true
+  },
+  "commands": [
+    "python -m unittest discover -s tests -v",
+    "python tools/p22_import.py verify build/p22_canonical/prototype02",
+    "python reports/p22_canonical_qa/verify_prototype.py build/p22_canonical/prototype02 --repeat build/p22_canonical/prototype03",
+    "python tools/p22_canonical_runtime.py preflight reports/p22_canonical_runtime01/plan.local.json Bootstrap"
+  ],
+  "date": "2026-11-08 Europe/Paris",
+  "failed_build_history": "prototype01 retained; dependency report ordering fixed for fresh prototype02/03",
+  "independent_qa": "reports/p22_canonical_qa/QA.md",
+  "known_limitations": [
+    "No renderer-facing effective binding proof; source opacity all white",
+    "Only carG conversion, not full-stage importer",
+    "Automatic canonical split migration not implemented",
+    "Nonzero yaw and unfamiliar DAE features rejected",
+    "Source rights remain Unknown/local experiment only"
+  ],
+  "protected_files": 35,
+  "retained_files": 992,
+  "runtime": "Unknown; no profile creation, staging or launch",
+  "runtime_plan": "reports\\p22_canonical_runtime01\\plan.local.json",
+  "status": "Verified by static test only",
+  "unit_tests": {
+    "count": 153,
+    "log": "reports/p22_canonical_preparation/full_tests.txt",
+    "passed": 153,
+    "seconds": 58.883,
+    "sha256": "d5252aac732b8fbdc45590e450278e7ebb7d61f216f2808c949f59a89993b23a",
+    "skipped": 0
+  }
+}

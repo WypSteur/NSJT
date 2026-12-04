@@ -1,0 +1,1209 @@
+  0.00079|D|logging| -- Log started - v 0.40.5.0 - x64 - build 302427 - 2026-11-13 15:18:26 +0100 -----
+  0.00080|D|logging| -- buildbot 302427 on GitLab
+  0.00081|D|logging| -- Log Format: Time since startup | Message level: D(ebug), I(nfo), W(arning), E(rror), A(lways) | Message
+  0.00188|D|bng::Version::saveStoredVersion| Saving version '0.40.5.0' to ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'
+  0.00362|D|crashrpt| Installing crash reporter on path: C:\Users\WypSteur\BeamNG_P24R\akina01\current\temp\crashReports
+  0.08867|I|engine| Virtual Filesystem: user path: C:\Users\WypSteur\BeamNG_P24R\akina01\current\ (Command line argument (-userpath))
+  0.08876|I|engine| AMD Ryzen 7 7800X3D 8-Core Processor            ~4.20 GHz [HT,] 1 physical, 8 cores, 16 logical
+  0.08881|D|main| H2 6D081720EA623659E4097C7B12DD6A1E9E66
+  0.08915|D|ScePadInputDeviceSystem| init sce device system
+  0.09209|D|input| Initializing DirectInput...
+  0.10133|D|input| *** DirectInput device enumeration about to begin
+  0.10840|D|input| ** Souris [instance: Souris] detected, created as mouse0 (asynchronous)
+  0.10841|D|input|  - devtype 0x112
+  0.10842|D|input|  - A mouse or mouse-like device (such as a trackball)
+  0.10843|D|input|  + 3 axes
+  0.10843|D|input|  + 8 buttons
+  0.10850|D|input| ** Clavier [instance: Clavier] detected, created as keyboard0 (asynchronous)
+  0.10851|D|input|  - devtype 0x413
+  0.10851|D|input|  - Keyboard or keyboard-like:
+  0.10852|D|input|   - IBM PC Enhanced 101/102-key or Microsoft Natural keyboard.
+  0.10852|D|input|  + 128 buttons
+  0.15334|D|input| ** T500 RS Gear Shift [instance: T500 RS Gear Shift] detected, created as joystick0 (asynchronous)
+  0.15335|D|input|  - devtype 0x10114
+  0.15336|D|input|  - Joystick:
+  0.15336|D|input|   - limited (Joystick that does not provide the minimum number of device objects for action mapping.)
+  0.15337|D|input|  + 2 axes
+  0.15337|D|input|  + 10 buttons
+  0.15343|D|input| devName: joystick0, index:   0: New control: inst: 256, type: 2, wUsagePage: 0x9, wUsage: 0x0001, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 0', input control name: 'button0'
+  0.15343|D|input| devName: joystick0, index:   1: New control: inst: 257, type: 2, wUsagePage: 0x9, wUsage: 0x0002, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 1', input control name: 'button1'
+  0.15344|D|input| devName: joystick0, index:   2: New control: inst: 258, type: 2, wUsagePage: 0x9, wUsage: 0x0003, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 2', input control name: 'button2'
+  0.15344|D|input| devName: joystick0, index:   3: New control: inst: 259, type: 2, wUsagePage: 0x9, wUsage: 0x0004, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 3', input control name: 'button3'
+  0.15345|D|input| devName: joystick0, index:   4: New control: inst: 260, type: 2, wUsagePage: 0x9, wUsage: 0x0005, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 4', input control name: 'button4'
+  0.15345|D|input| devName: joystick0, index:   5: New control: inst: 261, type: 2, wUsagePage: 0x9, wUsage: 0x0006, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 5', input control name: 'button5'
+  0.15346|D|input| devName: joystick0, index:   6: New control: inst: 262, type: 2, wUsagePage: 0x9, wUsage: 0x0007, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 6', input control name: 'button6'
+  0.15346|D|input| devName: joystick0, index:   7: New control: inst: 263, type: 2, wUsagePage: 0x9, wUsage: 0x0008, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 7', input control name: 'button7'
+  0.15347|D|input| devName: joystick0, index:   8: New control: inst: 264, type: 2, wUsagePage: 0x9, wUsage: 0x0009, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 8', input control name: 'button8'
+  0.15347|D|input| devName: joystick0, index:   9: New control: inst: 265, type: 2, wUsagePage: 0x9, wUsage: 0x000A, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 9', input control name: 'button9'
+  0.15348|D|input| devName: joystick0, index:  10: New control: inst: 513, type: 4, wUsagePage: 0x1, wUsage: 0x0031, guid data1: 0xA36D02E1, flags:  256, tszName: 'Axe Y', input control name: 'yaxis'
+  0.15348|D|input| devName: joystick0, index:  11: New control: inst: 512, type: 4, wUsagePage: 0x1, wUsage: 0x0030, guid data1: 0xA36D02E0, flags:  256, tszName: 'Axe X', input control name: 'xaxis'
+  0.15393|D|input| devName: joystick0, 12 controls present:
+  0.15393|D|input|  - 2 axes
+  0.15394|D|input|  - 10 buttons
+  0.22773|D|input| * DirectInput device enumeration log messages:
+  0.22775|D|input|   >                Arctis Nova Pro - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.22776|D|input|   > Controller (Wooting Two HE (ARM)) - Direct Input device not registering, since its an XInput compatible device: 'Controller (Wooting Two HE (ARM))'
+  0.22776|D|input|   >                HyperX Quadcast - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.22777|D|input|   >         G502 HERO Gaming Mouse - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.22778|D|input|   >                      USB Audio - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.22778|D|input|   >           Wooting Two HE (ARM) - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  0.22819|D|input| *** DirectInput device enumeration finished after 0.127s: DirectInput code: 125ms, BeamNG code: 2ms
+  0.22820|D|ScePadInputDeviceSystem| reset sce device system
+  0.22826|D|platform| AMD Ryzen 7 7800X3D 8-Core Processor AuthenticAMD x64
+  0.22832|D|platform| Microsoft Windows 11 23H2 Pro (v10.0) (build 22631), 64-bit
+  0.22840|D|platform| Physical memory: 31.10 GB
+  0.22841|D|platform| Battery: online
+  0.22841|D|platform| Process Priority: Normal (0x20)
+  0.22872|D|engine| initializing 136 modules (only displaying anything above 0.1 s)...
+  0.22875|D|gfx| GFX Init:
+  0.22876|D|gfx|    Null device found
+  0.23520|D|fmod| FMOD API version: 2.03.14
+  0.25351|I|HTTP| curl version: 8.22.0-DEV, SSL: LibreSSL/4.3.1 (Schannel)
+  0.25366|D|sfx| Using default audio device: G27FC (NVIDIA High Definition Audio)
+  0.26124|D|engine::SFXFMODDevice::_init| SFXFMODDevice FMOD Driver info:
+  0.26125|D|engine::SFXFMODDevice::_init|  - id: 0
+  0.26126|D|engine::SFXFMODDevice::_init|  - name: G27FC (NVIDIA High Definition Audio)
+  0.26126|D|engine::SFXFMODDevice::_init|  - systemrate: 48000
+  0.26127|D|engine::SFXFMODDevice::_init|  - speakermode: 'Stereo' (internal id=3)
+  0.26127|D|engine::SFXFMODDevice::_init|  - speakermodechannels: 2
+  0.30762|D|sfx| Created FMOD device 'G27FC (NVIDIA High Definition Audio)'
+  0.30763|D|sfx|   CAPS_VoiceManagement
+  0.30764|D|sfx|   CAPS_MultiListener
+  0.30787|D|sfx|    Provider: FMOD
+  0.30788|D|sfx|    Hardware: false
+  0.30789|D|sfx|    Buffers: 16
+  0.32058|I|GELua.| ============== GELUA VM loading ===============
+  0.33501|D|GELua.| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+  0.46765|I|GELua.lua.utils| {
+  args = {},
+  defaultParseArgs = <function 1>
+}
+  0.47411|I|GELua.core_locales.core_locales| Locale files loaded from: /locales/translations/en-US/
+  0.47417|D|GELua.core_versionUpdate.| Current version: '"0.40.5.0.302427"' ('"0.40"'), last version: '"0.40.5.0.302427"' ('"0.40"'), newInstall: 'false'
+  0.47418|D|GELua.core_versionUpdate.| Folder cleanup skipped
+  0.47425|D|GELua.util_richPresence.Rich Presence| Rich Presence is enabled. internal=false settings=true
+  0.47432|D|GELua.gameplay_missions_progress.| Loaded 0 condition types from 0 files.
+  0.47667|D|GELua.gameplay_missions_missions.| Loaded 2 procedural Mission Generators from 2 files.
+  0.47990|D|GELua.gameplay_missions_unlocks.| Loaded 10 condition types from 4 files.
+  0.47991|I|GELua.gameplay_statistic.onExtensionLoaded| loading data
+  0.48183|I|GELua.ui_multiseat_assignmentCache.multiseatAssignmentCache| initialized with manual unload mode
+  0.49716|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=false, setting=
+  0.49717|D|GELua.core_modmanager.getModsDisabledAfterUpdate| Checking if mods should be disabled after update. updatedFromVersion: ''
+  0.49718|D|GELua.core_modmanager.getModsDisabledAfterUpdate| No need to disable mods: no version update detected
+  0.49742|D|engine|  - GameEngineLua in 0.19 seconds
+  0.49749|D|engine| ... all modules loaded in 0.269 seconds
+  0.49754|D|CommandListener| Command listener disabled
+  0.49756|D|engine::Platform::SteamSaveData::initSteamSDK| Steam not in use, Steam SaveData backend unavailable
+  0.49757|D|engine::Platform::EosSaveData::initPlatform| EOS not in use, EOS SaveData backend unavailable
+  0.49758|D|engine::MainLoop::init| SaveData cloud sync status: inactive
+  0.67167|D|gfx| Available adapters: 2
+  0.67169|D|gfx|  - name:NVIDIA GeForce RTX 4080 SUPER (D3D12), outputName:\\.\DISPLAY1, gfx:D3D12, gpu:NVIDIA GeForce RTX 4080 SUPER
+  0.67170|D|gfx|  - name:GFX Null Device, outputName:, gfx:, gpu:
+  0.67170|D|gfx| Attempting to create GFX device 0: NVIDIA GeForce RTX 4080 SUPER (D3D12) [with output \\.\DISPLAY1]
+  0.67171|D|gfx| shader model: 6.6 , available video modes: 206
+  0.67176|D|gfx| Device created, setting adapter and enumerating modes
+  0.75494|I|d3d12| runtime D3D12SDKVersion 619 (requested 619) from D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\D3D12\D3D12Core.dll
+  0.75496|I|d3d12| bindless enabled (resourceBindingTier2=true sm60=true)
+  0.75497|I|d3d12| GPU-driven multi-draw enabled (-nogfxgpudriven=false)
+  0.75498|I|d3d12| bindless cbv array enabled (resourceBindingTier3=true)
+  0.75499|I|d3d12| bindless primitive cbv array enabled (materialCbvArray=true)
+  0.75499|I|d3d12| indirect draw constants: enabled=true commandStride=52 prefixBytes=20 requiredRootDwords=5
+  0.75500|I|d3d12| shaderFloat16 enabled (native16BitOps=true sm62=true)
+  0.75502|I|d3d12| memory segments: local budget 15277 MB, non local budget 15156 MB
+  0.75503|I|d3d12| GPU upload heap (ReBAR) not supported: volatile ring budget 128 MB
+  0.80854|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent
+  0.80856|D|d3d12| GFXd3d12WindowTarget::init begin: size=1264x681 vsync=false usesSwapChain=true
+  0.81160|D|d3d12| GFXd3d12WindowTarget::init done
+  0.81163|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureWidth' to 8192.
+  0.81164|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureHeight' to 8192.
+  0.81165|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureSize' to 8192.
+  0.81165|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'autoMipMapLevel' to 1.
+  0.81166|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'lerpDetailBlend' to 1.
+  0.81166|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'fourStageDetailBlend' to 1.
+  0.81199|I|d3d12| D3D12 device: NVIDIA GeForce RTX 4080 SUPER
+  0.81200|I|d3d12| Vendor: NVIDIA (0x10de)
+  0.81201|I|d3d12| Device id: 0x2702, subsys id: 0x51101462, revision: 161
+  0.81202|I|d3d12| Driver version: 32.0.15.9636
+  0.81202|I|d3d12| Dedicated video memory: 16045 MB
+  0.81203|I|d3d12| Dedicated system memory: 0 MB
+  0.81203|I|d3d12| Shared system memory: 15924 MB
+  0.82264|I|DLSS| upscaler created
+  1.48004|I|DLSS| upscaler destroyed
+  1.48007|I|FSR| upscaler created (FSR 3)
+  1.48078|I|FSR| provider 0: '3.1.5' (FSR 3)
+  1.48079|I|FSR| provider 1: '2.3.4' (FSR 2)
+  1.48080|I|FSR| upscaler destroyed (FSR 3)
+  1.48080|I|FSR| upscaler created (FSR 4)
+  1.48081|I|FSR| upscaler destroyed (FSR 4)
+  1.48081|I|XeSS| upscaler created
+  1.51417|I|XeSS| context destroyed
+  1.51419|I|XeSS| upscaler destroyed
+  1.51420|I|fsrCustom| upscaler created
+  1.51421|I|fsrCustom| upscaler destroyed
+  1.51437|D|engine::ShaderGen::initShaderGen| Failed to remove file /temp/shaders/procedural/autogenConditioners.h
+  1.52611|I|bindless| descriptor ring: 5 sets x 65808 srv descriptors plus 8192 material cbvs and 8192 primitive cbvs
+  1.52967|I|bindless| arenas resident 320 MiB of at most 5120 MiB, page sizes byte 256 MiB / index 64 MiB, 16 pages each, 65536 texture and 256 cubemap slots
+  1.53160|D|engine::GFXd3d12Device::init| d3d12 render initialized
+  1.53220|I|d3d12| Crash diagnostics v2 enabled=false: buffer lifetime history (32768 events), draw/dispatch bindings and indirect snapshots; capture gaps are reported explicitly
+  1.53294|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false
+  1.53578|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+  1.53579|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+  1.53580|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1280 720: Passed.
+  1.54118|D|imgui| Loading 12 imgui fonts...
+  1.54122|D|imgui| Adding fonts to imgui:
+  1.54141|D|imgui| 	'cairo_bold'->'ui/common/Cairo-Bold.ttf' Scale: 1.3  RangeCount: 3
+  1.54153|D|imgui| 	'cairo_regular'->'ui/common/Cairo-Regular.ttf' Scale: 1.3  RangeCount: 3
+  1.54163|D|imgui| 	'cairo_regular_medium'->'ui/common/Cairo-Regular.ttf' Scale: 1.8  RangeCount: 3
+  1.54174|D|imgui| 	'cairo_semibold_large'->'ui/common/Cairo-SemiBold.ttf' Scale: 2  RangeCount: 3
+  1.54191|D|imgui| 	'icons'->'ui/common/fa-solid-900.ttf' Scale: 3  RangeCount: 1
+  1.54268|D|imgui| 	'notosans_jp_regular'->'ui/common/Noto_Sans_JP/static/NotoSansJP-Regular.ttf' Scale: 1  RangeCount: 3004
+  1.54354|D|imgui| 	'notosans_kr_regular'->'ui/common/Noto_Sans_KR/static/NotoSansKR-Regular.ttf' Scale: 1  RangeCount: 3
+  1.54498|D|imgui| 	'notosans_sc_regular'->'ui/common/Noto_Sans_SC/static/NotoSansSC-Regular.ttf' Scale: 1  RangeCount: 2506
+  1.54597|D|imgui| 	'notosans_tc_regular'->'ui/common/Noto_Sans_TC/static/NotoSansTC-Regular.ttf' Scale: 1  RangeCount: 7
+  1.54609|D|imgui| 	'opensans_regular'->'ui/common/Open_Sans/static/OpenSans-Regular.ttf' Scale: 1  RangeCount: 4
+  1.54620|D|imgui| 	'prompt_regular'->'ui/common/Prompt-Regular.ttf' Scale: 1  RangeCount: 3
+  1.54630|D|imgui| 	'robotomono_regular'->'ui/common/Roboto_Mono/static/RobotoMono-Regular.ttf' Scale: 1  RangeCount: 4
+  1.54630|D|imgui| font atlas contains 12 fonts
+  1.54631|D|imgui|  - cairo_bold           [24.3 px]
+  1.54631|D|imgui|  - cairo_regular        [24.3 px]
+  1.54632|D|imgui|  - cairo_regular_medium [33.7 px]
+  1.54634|D|imgui|  - cairo_semibold_large [37.4 px]
+  1.54634|D|imgui|  - icons                [56.1 px]
+  1.54635|D|imgui|  - notosans_jp_regular  [18.7 px]
+  1.54635|D|imgui|  - notosans_kr_regular  [18.7 px]
+  1.54636|D|imgui|  - notosans_sc_regular  [18.7 px]
+  1.54636|D|imgui|  - notosans_tc_regular  [18.7 px]
+  1.54637|D|imgui|  - opensans_regular     [18.7 px]
+  1.54637|D|imgui|  - prompt_regular       [18.7 px]
+  1.54638|D|imgui|  - robotomono_regular   [18.7 px]
+  1.55665|D|engine::Material::_mapMaterial| [Material::mapMaterial] - Cannot map unnamed Material - 
+  1.75810|I|GELua.| ============== GELUA VM loaded ================
+  1.80948|D|engine::run| Started up in 1.81 seconds: fs: 5ms, crashrpt: 13ms, fs: 73ms, platform: 139ms, modules: 269ms, TScmdline: 1262ms, cef2: 50ms
+  1.80979|I|input| Trying to acquire device 'mouse0' (attempt 1)
+  1.80985|D|input| Successfully set device 'mouse0' cooperative level scope=background, access=non-exclusive
+  1.81183|D|input| Successfully acquired device 'mouse0' with requested cooperative level scope=background, access=non-exclusive
+  1.81184|I|input| Trying to acquire device 'keyboard0' (attempt 1)
+  1.81185|D|input| Successfully set device 'keyboard0' cooperative level scope=background, access=non-exclusive
+  1.81192|D|input| Successfully acquired device 'keyboard0' with requested cooperative level scope=background, access=non-exclusive
+  1.81192|I|input| Trying to acquire device 'joystick0' (attempt 1)
+  1.81194|D|input| Successfully set device 'joystick0' cooperative level scope=background, access=exclusive
+  1.81203|D|input| Successfully acquired device 'joystick0' with requested cooperative level scope=background, access=exclusive
+  2.03706|D|fmod| Opened project 'main_preload' in 0.042 seconds. [Preload sample data]
+  2.45315|D|fmod| Opened project 'vehicle_preload' in 0.041 seconds. [Preload sample data]
+  2.57844|D|fmod| Opened project 'vehicle' in 0.102 seconds. 
+  2.68862|D|fmod| Opened project 'music' in 0.061 seconds. 
+  2.75850|D|fmod| Opened project 'ambient_maps' in 0.041 seconds. 
+  2.85782|D|fmod| Opened project 'ui' in 0.060 seconds. 
+  2.92879|D|fmod| Opened project 'speech' in 0.040 seconds. 
+  2.97260|I|GELua.core_input_bindings.bindings| Device connected: XBox Controller 1 (xinput0/0xXIDevice)
+  2.97264|I|GELua.core_input_bindings.bindings| Device connected: T500 RS Gear Shift (joystick0/0xB660044F)
+  2.97945|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 36 in file /settings/inputmaps/keyboard.json: { action = "launch_optick", control = "ctrl alt o" }
+  2.97952|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 37 in file /settings/inputmaps/keyboard.json: { action = "optick_rolling_capture", control = "ctrl alt shift o" }
+  2.98558|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 36 in file /settings/inputmaps/keyboard.json: { action = "launch_optick", control = "ctrl alt o" }
+  2.98564|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 37 in file /settings/inputmaps/keyboard.json: { action = "optick_rolling_capture", control = "ctrl alt shift o" }
+  2.99390|D|GELua.core_input_actions.bindings| Ignoring deprecated action: cui_advanced
+  2.99395|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 14 in file /settings/inputmaps/xidevice.json: { action = "cui_advanced", control = "btn_start" }
+  2.99525|D|GELua.core_input_actions.bindings| Ignoring deprecated action: cui_advanced
+  2.99531|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 14 in file /settings/inputmaps/xidevice.json: { action = "cui_advanced", control = "btn_start" }
+  2.99676|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+  2.99897|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+  2.99911|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+  2.99961|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+  3.00180|D|sfx| Using default audio device: G27FC (NVIDIA High Definition Audio)
+  3.00189|I|GELua.core_settings_graphic.settings_graphic| GraphicUpscalingSharpness 0.25
+  3.00195|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 1
+  3.00195|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 2
+  3.00196|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 3
+  3.00196|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 4
+  3.00197|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 5
+  3.00197|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 6
+  3.00198|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 7
+  3.00198|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 8
+  3.00214|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 9
+  3.00214|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 10
+  3.00287|D|GELua.core_settings_settings.| refreshLanguages(): oldLanguage = ""  appliedLanguage = "" userLanguage = ""
+  3.00288|D|GELua.core_settings_settings.|        switching language.
+  3.03545|D|engine::tryLoadLanguage| Loaded language 'fr-FR' (short fallback 'fr_FR') from directory '/locales/translations/fr_FR'
+  3.03547|D|engine::reloadLanguages| Switched to OS language: '' -> 'fr-FR' ('fr_FR')
+  3.03611|D|GELua.core_settings_settings.| set font: opensans_regular
+  3.03686|D|GELua.core_settings_graphic.graphic| Applying graphic settings: \\.\DISPLAY1, Window, 1280 x 720 165 Hz
+  3.03691|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false
+  3.04136|D|GELua.core_settings_graphic.graphic| Resizing window to 1280 x 720 via placement: 0 1 -1 -1 -1 -1 312 137 896 1608
+  3.04366|D|GELua.core_settings_graphic.graphic| Available Video Modes : { "1920 1080", "1680 1050", "1600 1024", "1600 900", "1440 1080", "1440 900", "1366 768", "1360 768", "1280 1024", "1280 960", "1280 800", "1280 768", "1280 720", "1176 664", "1152 864", "1024 768", "800 600", "720 576", "720 480", "640 480" }
+  3.04370|D|sfx| Using default audio device: G27FC (NVIDIA High Definition Audio)
+  3.04716|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+  3.04717|I|GELua.telemetry_core.telemetry| Telemetry disabled via settings - operating in no-op mode
+  3.04748|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+  3.05609|D|GELua.core_modmanager.initDB| mountEntry -- /mods/not_so_japan_toge.zip:  : not_so_japan_toge
+  3.08876|D|GELua.core_modmanager.initDB| Notification : took 0.72439999999974ms to reorganise 1104 files
+  3.09592|D|GELua.core_modmanager.initDB| Notification : took 7.1649000000003ms to callback
+  3.10173|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 11
+  3.10215|D|GELua.core_versionUpdate.| Saving lastVersion to disk: "0.40.5.0.302427"
+  3.46225|I|GELua.core_locales.core_locales| Locale files loaded from: /locales/translations/fr_FR/
+  3.47839|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+  3.48279|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+  3.48440|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+  3.48451|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+  3.48492|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+  3.49410|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+  3.49764|I|GpuCull| registry: 64 instances, 1 groups, 1 cmds, 1 batches, 11 KiB scene + 0 KiB per view
+  7.74610|I|CEF.MainGEUI#local://local/ui/ui-vue/dist/runtime.js:798| [runtime-sfc] static cache: mode=base base=418 total=418
+  8.60105|D|GELua.util_richPresence.Rich Presence| Playing
+  8.60108|I|GELua.util_richPresence.Rich Presence| Setting activity to main_menu
+  8.68970|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+  9.02618|D|GELua.util_richPresence.Rich Presence| Playing
+ 11.10306|D|GELua.core_gamestate.gamestate| show main menu (true)
+ 11.10309|D|GELua.util_richPresence.Rich Presence| Playing
+ 11.10312|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 11.10886|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu (transition_1_eae08406-be7a-458a-ba44-eb789c22d424)
+ 11.12879|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 11.12881|D|GELua.core_gamestate.gamestate| ui finished loading
+ 11.21229|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: menu after 0.07s
+ 11.26326|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+ 11.26331|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: menu after 0.03s
+ 11.33342|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_1_eae08406-be7a-458a-ba44-eb789c22d424
+ 11.83013|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+ 12.84685|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+ 14.11238|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| No existing configuration file found: settings/freeroamConfigurator.json
+ 14.11241|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=west_coast_usa, spawnPointName=spawns_industrial
+ 14.11262|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchVehicleTile: model=pickup, config=d15_4wd_A
+ 14.38989|I|GELua.core_vehiclePaints.| Found 260 paints, 52 paint collections, 59 multiPaintSetups in 4 paint libraries, 1 same-name paint names
+ 14.39079|I|GELua.ui_vehicleSelector_general.| Display data updated to version 11
+ 14.39307|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Saved configuration to settings/freeroamConfigurator.json
+ 14.39318|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu.freeroamLevels (transition_2_08f74f81-611b-4261-bcf5-b9ec6c343ab5)
+ 14.44067|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: menu.freeroamLevels after 0.03s
+ 14.56478|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: menu.freeroamLevels after 0.02s
+ 14.61559|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_2_08f74f81-611b-4261-bcf5-b9ec6c343ab5
+ 14.63140|I|GELua.ui_freeroamSelector_general.| Reloading gameplay data for gameplay selector
+ 14.63260|I|GELua.ui_freeroamSelector_general.| Freeroam selector display data updated to version 13
+ 14.70345|E|cef_local| request_fail | reason=NOT_FOUND url=levels/not_so_japan_toge//levels/not_so_japan_toge/art/canonical/image/36c8ef4bc631a78645fb9bf68257dc5a5abbf34a7ddadaa6379e18ef78e2b91d.jpg
+ 14.70415|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/not_so_japan_toge//levels/not_so_japan_toge/art/canonical/image/36c8ef4bc631a78645fb9bf68257dc5a5abbf34a7ddadaa6379e18ef78e2b91d.jpg | response: 404 - Not Found
+ 14.73242|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+ 19.84864|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+ 19.86478|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p24_akina_9201b54c2117dea49c7c
+ 19.91480|W|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Spawnpoint validation failed, fetching tile
+ 19.94829|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu.freeroamLevels.level (transition_3_92de863c-b7f4-4a16-98e2-43256588083e)
+ 19.99807|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: menu.freeroamLevels.level after 0.03s
+ 20.08147|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_3_92de863c-b7f4-4a16-98e2-43256588083e
+ 20.09803|D|ScePadInputDeviceSystem| removing unused sce devices
+ 20.12677|E|cef_local| request_fail | reason=NOT_FOUND url=levels/not_so_japan_toge/_preview.png
+ 20.12684|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/not_so_japan_toge/_preview.png | response: 404 - Not Found
+ 20.13227|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+ 20.13229|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+ 22.31555|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+ 22.33150|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p24_akina_9201b54c2117dea49c7c
+ 22.35453|E|cef_local| request_fail | reason=NOT_FOUND url=levels/not_so_japan_toge/_preview.png
+ 22.35465|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/not_so_japan_toge/_preview.png | response: 404 - Not Found
+ 22.38145|W|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Spawnpoint validation failed, fetching tile
+ 26.83199|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+ 26.84812|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p24_akina_9201b54c2117dea49c7c
+ 26.89816|W|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Spawnpoint validation failed, fetching tile
+ 26.93162|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu.freeroamLevels.vehicles (transition_4_deebe346-f64d-44ee-868f-c5b3da6701ef)
+ 27.01475|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: menu.freeroamLevels.vehicles after 0.05s
+ 27.06481|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_4_deebe346-f64d-44ee-868f-c5b3da6701ef
+ 27.08146|I|GELua.ui_vehicleSelector_general.| Reloading vehicle data for vehicle selector
+ 27.08171|I|GELua.ui_vehicleSelector_general.| Display data updated to version 11
+ 27.31931|I|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:40959| Freeroam vehicle selector took 479 ms to show (13 thumbnails)
+ 30.31870|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchVehicleTile: model=vivace, config=ardente_S_410Q_DCT
+ 30.40232|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu.freeroamLevels.vehicles.vehicle (transition_5_71856489-36d0-4384-8c79-865f181be0d8)
+ 30.45200|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: menu.freeroamLevels.vehicles.vehicle after 0.03s
+ 30.53579|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_5_71856489-36d0-4384-8c79-865f181be0d8
+ 35.06868|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+ 35.07062|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Saved configuration to settings/freeroamConfigurator.json
+ 35.07074|D|GELua.core_gamestate.gamestate| loading screen request from: freeroam; value before was: nil; first = true; loadingActive = true
+ 35.07076|D|GELua.core_gamestate.gamestate| sending show loading screen
+ 35.07078|D|GELua.core_gamestate.gamestate| exec fun direct
+ 35.13345|D|GELua.ge_extensions_gameplay_crawl_boundary.crawl_boundary| Reset boundary objects tracking
+ 35.13347|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 12
+ 35.13369|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Created crawl trails save directory: settings/cloud/crawlTrails/
+ 35.13435|D|GELua.core_gamestate.gamestate| loading screen request from: levels; value before was: nil; first = false; loadingActive = true
+ 35.13437|D|GELua.core_gamestate.gamestate| exec fun direct
+ 35.13440|D|GELua.core_gamestate.gamestate| loading screen request from: server.lua; value before was: nil; first = false; loadingActive = true
+ 35.13440|D|GELua.core_gamestate.gamestate| exec fun direct
+ 35.13441|I|GELua.levelLoading| Level loading: '/levels/west_coast_usa/'...
+ 35.23742|D|LoadingManager| Starting to load objects for /levels/west_coast_usa/main/
+ 35.39430|D|LoadingManager| Loaded   712x engine.loading.stage.Base::PointLight           in 0.019s (0.000s each; 0.030s total so far in this category)
+ 35.41630|D|LoadingManager| Loaded   843x engine.loading.stage.Base::BeamNGWaypoint       in 0.020s (0.000s each; 0.052s total so far in this category)
+ 35.46711|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/0B2D31053D04A85D.dds
+ 35.82761|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/0B2D31053D04A85D.dds] started importing
+ 39.69736|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/0B2D31053D04A85D.dds] imported in 3.9 secs
+ 39.71323|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/11DD7CED92EF9943.dds
+ 39.74429|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/11DD7CED92EF9943.dds] started importing
+ 39.84797|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/11DD7CED92EF9943.dds] imported in 0.1 secs
+ 39.85273|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/38D27C30E305F4E3.dds
+ 39.88260|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/38D27C30E305F4E3.dds] started importing
+ 39.97508|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/38D27C30E305F4E3.dds] imported in 0.092 secs
+ 39.97946|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/5B65CBCE5A696F02.dds
+ 40.29317|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/5B65CBCE5A696F02.dds] started importing
+ 41.29041|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/5B65CBCE5A696F02.dds] imported in 1 secs
+ 41.30138|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/DCBB34E4249EBBF0.dds
+ 41.32380|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/DCBB34E4249EBBF0.dds] started importing
+ 41.41497|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/DCBB34E4249EBBF0.dds] imported in 0.091 secs
+ 41.41955|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/C4DF7E466103A1F4.dds
+ 41.44117|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/C4DF7E466103A1F4.dds] started importing
+ 41.52709|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/C4DF7E466103A1F4.dds] imported in 0.086 secs
+ 41.53199|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/B197BBA9EDADEA12.dds
+ 41.56005|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/B197BBA9EDADEA12.dds] started importing
+ 41.64439|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/B197BBA9EDADEA12.dds] imported in 0.084 secs
+ 41.64905|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/20F3FB5BC7827469.dds
+ 41.67943|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/20F3FB5BC7827469.dds] started importing
+ 41.76815|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/20F3FB5BC7827469.dds] imported in 0.089 secs
+ 41.77289|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/09AF1F94BA860083.dds
+ 41.79602|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/09AF1F94BA860083.dds] started importing
+ 41.88392|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/09AF1F94BA860083.dds] imported in 0.088 secs
+ 41.88874|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/C76DA458E09AEE1D.dds
+ 41.92080|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/C76DA458E09AEE1D.dds] started importing
+ 42.00523|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/C76DA458E09AEE1D.dds] imported in 0.084 secs
+ 42.00924|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/90534F636B9B7789.dds
+ 42.03663|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/90534F636B9B7789.dds] started importing
+ 42.12166|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/90534F636B9B7789.dds] imported in 0.085 secs
+ 42.12629|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/DD4482359124A74A.dds
+ 42.14619|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/DD4482359124A74A.dds] started importing
+ 42.24204|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/DD4482359124A74A.dds] imported in 0.096 secs
+ 42.24659|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/2A0C3A3977C5EDC1.dds
+ 42.26976|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/2A0C3A3977C5EDC1.dds] started importing
+ 42.35727|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/2A0C3A3977C5EDC1.dds] imported in 0.087 secs
+ 42.36252|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/B9FA3020062D1FA9.dds
+ 42.39504|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/B9FA3020062D1FA9.dds] started importing
+ 42.48104|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/B9FA3020062D1FA9.dds] imported in 0.086 secs
+ 42.48528|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/AA4F63F1F4D3B951.dds
+ 42.51823|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/AA4F63F1F4D3B951.dds] started importing
+ 42.60163|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/AA4F63F1F4D3B951.dds] imported in 0.083 secs
+ 42.60610|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/32CA4F5695E6C889.dds
+ 42.62673|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/32CA4F5695E6C889.dds] started importing
+ 42.71217|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/32CA4F5695E6C889.dds] imported in 0.085 secs
+ 42.71747|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/D63C6796C1FC3815.dds
+ 42.74320|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/D63C6796C1FC3815.dds] started importing
+ 42.82787|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/D63C6796C1FC3815.dds] imported in 0.085 secs
+ 42.83216|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/567B8BE4C60EDF3B.dds
+ 42.85995|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/567B8BE4C60EDF3B.dds] started importing
+ 42.94268|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/567B8BE4C60EDF3B.dds] imported in 0.083 secs
+ 42.95005|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/054D8347267DB3F4.dds
+ 42.97535|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/054D8347267DB3F4.dds] started importing
+ 43.05966|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/054D8347267DB3F4.dds] imported in 0.084 secs
+ 43.06420|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/049D454107C50320.dds
+ 43.08168|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/049D454107C50320.dds] started importing
+ 43.16668|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/049D454107C50320.dds] imported in 0.085 secs
+ 43.17088|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/8F28D619089AE890.dds
+ 43.19585|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/8F28D619089AE890.dds] started importing
+ 43.28591|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/8F28D619089AE890.dds] imported in 0.09 secs
+ 43.29114|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/76177DF678A1927E.dds
+ 43.32348|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/76177DF678A1927E.dds] started importing
+ 43.40988|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/76177DF678A1927E.dds] imported in 0.086 secs
+ 43.41438|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/22186546D40F9BDB.dds
+ 43.44005|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/22186546D40F9BDB.dds] started importing
+ 43.52610|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/22186546D40F9BDB.dds] imported in 0.086 secs
+ 43.53135|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/C488D1B1B99081FB.dds
+ 43.55830|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/C488D1B1B99081FB.dds] started importing
+ 43.64544|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/C488D1B1B99081FB.dds] imported in 0.087 secs
+ 43.65025|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/7C4B5335BE6FB875.dds
+ 43.67840|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/7C4B5335BE6FB875.dds] started importing
+ 43.76525|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/7C4B5335BE6FB875.dds] imported in 0.087 secs
+ 43.76993|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/0C0313B833261ADC.dds
+ 43.78953|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/0C0313B833261ADC.dds] started importing
+ 43.87779|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/0C0313B833261ADC.dds] imported in 0.088 secs
+ 43.88193|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/64D684AC2327279A.dds
+ 43.90791|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/64D684AC2327279A.dds] started importing
+ 43.99883|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/64D684AC2327279A.dds] imported in 0.091 secs
+ 44.00391|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/7C7E9476171F7017.dds
+ 44.03636|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/7C7E9476171F7017.dds] started importing
+ 44.12121|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/7C7E9476171F7017.dds] imported in 0.085 secs
+ 44.12539|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/6ADE7F678DF8E2A3.dds
+ 44.15761|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/6ADE7F678DF8E2A3.dds] started importing
+ 44.24185|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/6ADE7F678DF8E2A3.dds] imported in 0.084 secs
+ 44.24715|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/236BE8605DA43D22.dds
+ 44.26763|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/236BE8605DA43D22.dds] started importing
+ 44.35072|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/236BE8605DA43D22.dds] imported in 0.083 secs
+ 44.35551|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/F9B84FF6AD6F6C0A.dds
+ 44.37683|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/F9B84FF6AD6F6C0A.dds] started importing
+ 44.45862|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/F9B84FF6AD6F6C0A.dds] imported in 0.082 secs
+ 44.46303|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/E3EDD6221E99B0BC.dds
+ 44.49419|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/E3EDD6221E99B0BC.dds] started importing
+ 44.58084|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/E3EDD6221E99B0BC.dds] imported in 0.087 secs
+ 44.58552|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/2FCD12E08D206DDC.dds
+ 44.61851|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/2FCD12E08D206DDC.dds] started importing
+ 44.70731|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/2FCD12E08D206DDC.dds] imported in 0.089 secs
+ 44.71154|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/16B3397155C56876.dds
+ 44.73215|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/16B3397155C56876.dds] started importing
+ 44.82347|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/16B3397155C56876.dds] imported in 0.091 secs
+ 44.82814|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/FDD6C1EF6C5597E7.dds
+ 44.84931|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/FDD6C1EF6C5597E7.dds] started importing
+ 44.94074|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/FDD6C1EF6C5597E7.dds] imported in 0.091 secs
+ 44.94489|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/784E5F390D2DC005.dds
+ 44.97660|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/784E5F390D2DC005.dds] started importing
+ 45.06182|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/784E5F390D2DC005.dds] imported in 0.085 secs
+ 45.06604|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/1745B0B194B08E8F.dds
+ 45.09626|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/1745B0B194B08E8F.dds] started importing
+ 45.18086|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/1745B0B194B08E8F.dds] imported in 0.085 secs
+ 45.18571|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/F5819E581AC966A8.dds
+ 45.20959|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/F5819E581AC966A8.dds] started importing
+ 45.29508|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/F5819E581AC966A8.dds] imported in 0.085 secs
+ 45.47448|D|LoadingManager| Loaded     1x engine.loading.stage.Terrain::TerrainBlock         in 10.056s (10.056s each; 10.056s total so far in this category)
+ 46.53773|D|LoadingManager| Loaded     1x engine.loading.stage.Environment::CloudLayer           in 1.063s (1.063s each; 1.063s total so far in this category)
+ 46.56703|I|ScatterSky| coordinate grid VB ready: 760 segments
+ 46.56734|I|ScatterSky| equatorial grid VB ready: 816 segments
+ 46.56757|I|ScatterSky| meridian VB ready: 76 segments
+ 46.56778|I|ScatterSky| moon path VB ready: 72 segments
+ 46.56792|I|ScatterSky| loaded 743 constellation segments
+ 46.57441|I|ScatterSky| loaded 8404 stars (mag <= 6.5)
+ 46.57456|I|ScatterSky| star VB ready: 8404 stars, 16808 tris
+ 46.57478|I|ScatterSky| constellation VB ready: 743 segments
+ 46.57488|I|ScatterSky| loaded 88 constellation labels
+ 46.57516|D|LoadingManager| Loaded     1x engine.loading.stage.Environment::ScatterSky           in 0.037s (0.037s each; 1.101s total so far in this category)
+ 46.61574|D|LoadingManager| Loaded    14x engine.loading.stage.Environment::GroundCover          in 0.025s (0.002s each; 1.141s total so far in this category)
+ 46.81814|D|forest| Read 133231 forest items split into 143 different types
+ 47.98577|D|LoadingManager| Loaded     1x engine.loading.stage.Forest::Forest               in 1.370s (1.370s each; 1.370s total so far in this category)
+ 48.68232|I|collada| Importing COLLADA: s_precast_block.dae ...
+ 52.16546|D|LoadingManager| Loaded 22256x engine.loading.stage.Meshes::TSStatic             in 4.180s (0.000s each; 4.180s total so far in this category)
+ 52.72858|D|LoadingManager| Loaded   610x engine.loading.stage.Prefabs::Prefab               in 0.563s (0.001s each; 0.563s total so far in this category)
+ 53.17814|D|LoadingManager| Loaded 12731x engine.loading.stage.Roads::DecalRoad            in 0.450s (0.000s each; 0.450s total so far in this category)
+ 53.19526|D|LoadingManager| Loaded   372x engine.loading.stage.Audio::SFXSpace             in 0.012s (0.000s each; 0.015s total so far in this category)
+ 53.36131|D|LoadingManager| Loaded  3925x engine.loading.stage.Other::SpotLight            in 0.160s (0.000s each; 0.166s total so far in this category)
+ 53.40831|I|engine::SceneStaticManagerRender::_onObjectsReady| *** Built static data in 0.039s
+ 53.41366|I|GELua.levelLoading| Level loaded: /levels/west_coast_usa/main.level.json
+ 54.31458|I|PhysicsPlugin| Physics collision reloading...
+ 54.58823|I|libbeamng.engine.staticCollision| *** Loaded Static Collision in 0.105s, Verts: 2513874, Tris: 3813389, Memory: 152.20MB
+ 54.58831|I|collisionCache| shared mesh cache: 2015 unique meshes, 99096 instances
+ 54.58831|I|collisionCache|   unique 37.78mb, total (no sharing) 131.02mb, saved by sharing 93.24mb
+ 54.58855|I|PhysicsPlugin| Physics collision reloaded in 0.274s (99096 instances generated in 0.168s, using 131.02mb)
+ 54.58957|I|GELua.spawn.lua| spawning vivace at initial position (-712.762329,105.044785,118.779999)
+ 54.58967|D|GELua.spawn.lua| Spawning vehicle 'vivace', available memory: 14.636 GB free
+ 54.58974|I|spawn| Spawning object 'vivace' with config: vehicles/vivace/ardente_S_410Q_DCT.pc
+ 54.70824|D|GELua.core_vehicle_manager.vehicleLoader| partConfigData [string] = "vehicles/vivace/ardente_S_410Q_DCT.pc"
+ 55.20437|I|flexPaint| loaded 3 atlas fonts from art/sktemplates/fonts.json
+ 55.31389|I|collada|  # Mesh Cache rebuilt summary: 7 of 186 files freshly loaded, 0 files already in cache
+ 55.31392|I|collada| 768 of 3807 meshes loaded -> 20.17 % 
+ 55.36867|D|GELua.core_vehicle_manager.loader| GE load time: 0.6604365 s
+ 55.38711|I|vehicleOverrideMat| shape built, bindless partData=551725120 velocity=551735728
+ 55.72756|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=551725120 velocity=551735728 flexVisibility=false
+ 55.84097|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=551725120 velocity=551735728 flexVisibility=false
+ 55.95450|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=551725120 velocity=551735728 flexVisibility=false
+ 56.05181|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=551725120 velocity=551735728 flexVisibility=false
+ 56.13838|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+ 56.13902|D|GELua.core_camera.| Camera switched to "orbit"
+ 56.14039|D|GELua.util_richPresence.Rich Presence| Playing with Cherrier FCV
+ 56.14086|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+ 56.14087|I|inputRegistry| Created ffbid 0, ptr 0x2659875df00, on device xinput0 with axis id=0
+ 56.14093|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerr', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 56.14093|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerr' (abandoning search on this device)
+ 56.14094|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'up' (abandoning search on this device)
+ 56.14095|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 56.14095|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 56.14096|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+ 56.14098|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 56.14098|D|inputHelper|           Failed to assign any FFB interface for action "accelerate" in vehicle 'vivace', vehicle ID 74107. Dumping the 2 binding candidates that were considered:
+ 56.14099|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerr"
+ 56.14099|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "up"
+ 56.14100|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+ 56.14100|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x263905c4c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+ 56.14101|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerl', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 56.14101|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerl' (abandoning search on this device)
+ 56.14102|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'down' (abandoning search on this device)
+ 56.14103|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 56.14103|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 56.14104|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+ 56.14104|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 56.14105|D|inputHelper|           Failed to assign any FFB interface for action "brake" in vehicle 'vivace', vehicle ID 74107. Dumping the 2 binding candidates that were considered:
+ 56.14105|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerl"
+ 56.14105|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "down"
+ 56.14106|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+ 56.14106|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x263905c4c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+ 56.14108|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+ 56.14622|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+ 56.14881|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+ 56.14895|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+ 56.14948|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+ 56.14949|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+ 56.14954|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerr', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 56.14955|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerr' (abandoning search on this device)
+ 56.14955|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'up' (abandoning search on this device)
+ 56.14956|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 56.14957|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 56.14957|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+ 56.14957|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 56.14959|D|inputHelper|           Failed to assign any FFB interface for action "accelerate" in vehicle 'vivace', vehicle ID 74107. Dumping the 2 binding candidates that were considered:
+ 56.14959|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerr"
+ 56.14960|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "up"
+ 56.14960|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+ 56.14961|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x263905c4c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+ 56.14962|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerl', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 56.14962|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerl' (abandoning search on this device)
+ 56.14962|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'down' (abandoning search on this device)
+ 56.14963|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 56.14964|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 56.14964|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+ 56.14965|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 56.14965|D|inputHelper|           Failed to assign any FFB interface for action "brake" in vehicle 'vivace', vehicle ID 74107. Dumping the 2 binding candidates that were considered:
+ 56.14966|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerl"
+ 56.14966|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "down"
+ 56.14966|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+ 56.14967|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x263905c4c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+ 56.14969|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+ 56.19288|D|libbeamng.:74107| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+ 56.19487|D|libbeamng.default.init:74107| spawning vehicle /vehicles/vivace/
+ 56.25983|D|libbeamng.loader:74107| Vehicle loading took: 5.8849999999993 ms
+ 56.28301|D|libbeamng.controller.init:74107| Using relocated controller controller 'vehicleController' at '/vehicleController/vehicleController.lua', original file path: '/vehicleController.lua'
+ 56.28303|D|libbeamng.controller.init:74107| Using relocated controller controller 'adaptiveBrakeLights' at '/braking/adaptiveBrakeLights.lua', original file path: '/adaptiveBrakeLights.lua'
+ 56.28304|D|libbeamng.controller.init:74107| Using relocated controller controller 'postCrashBrake' at '/braking/postCrashBrake.lua', original file path: '/postCrashBrake.lua'
+ 56.33778|D|GELua.util_richPresence.Rich Presence| Playing Freeroam with Cherrier FCV
+ 56.33782|I|GELua.util_richPresence.Rich Presence| Setting activity to level_generic
+ 56.33790|D|GELua.util_richPresence.Rich Presence| Playing Freeroam on West Coast Usa with Cherrier FCV
+ 56.69905|I|GELua.freeroam_freeroam.freeroam| Setting environment date to: 2026-06-20
+ 56.72315|D|GELua.clientStartMission| starting levelPath: /levels/west_coast_usa/main.level.json
+ 56.72584|D|GELua.core_paths.core_paths.loadPath| 11 Camera Path(s) loaded.
+ 56.72586|W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive
+ 56.72653|D|GELua.freeroam_specialTriggers.specialTriggers| Created 4 special triggers
+ 56.78255|D|GELua.core_trafficSignals.trafficSignals| Waiting for navgraph to load before finalizing traffic signals system
+ 56.78257|I|GELua.core_trafficSignals.trafficSignals| Traffic signals loaded (334 instances, 9 controllers, 7 sequences)
+ 56.79104|D|GELua.freeroam_facilities.| Loaded facilities on level west_coast_usa (3 garages, 10 gasStations, 6 dealerships)
+ 56.79119|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_garage"	"diesel"	1.5331774784299
+ 56.79158|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_garage"	"gasoline"	1.3720017902377
+ 56.79411|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_garage_KEVee"	"electricEnergy"	0.56042223896137
+ 56.79412|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_city"	"diesel"	1.5319085043635
+ 56.79445|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_city"	"gasoline"	1.3887413287148
+ 56.79541|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_city_KEVee"	"electricEnergy"	0.84430231670435
+ 56.79542|D|GELua.freeroam_facilities_fuelPrice.price| "apex"	"diesel"	1.6002080338738
+ 56.79577|D|GELua.freeroam_facilities_fuelPrice.price| "apex"	"gasoline"	1.4058096670456
+ 56.79672|D|GELua.freeroam_facilities_fuelPrice.price| "nodeoline"	"diesel"	1.5218428690129
+ 56.79705|D|GELua.freeroam_facilities_fuelPrice.price| "nodeoline"	"gasoline"	1.3829726674532
+ 56.79803|D|GELua.freeroam_facilities_fuelPrice.price| "tyranos_island"	"diesel"	1.5064417994933
+ 56.79835|D|GELua.freeroam_facilities_fuelPrice.price| "tyranos_island"	"gasoline"	1.3588568662776
+ 56.80057|D|GELua.freeroam_facilities_fuelPrice.price| "tyranos_island_KEVee"	"electricEnergy"	0.72607865871839
+ 56.80059|D|GELua.freeroam_facilities_fuelPrice.price| "apex_commercial"	"diesel"	1.4889386714271
+ 56.80092|D|GELua.freeroam_facilities_fuelPrice.price| "apex_commercial"	"gasoline"	1.2034374801407
+ 56.80188|D|GELua.freeroam_facilities_fuelPrice.price| "apex_commercial_KEVee"	"electricEnergy"	0.58090060407736
+ 56.91362|I|GELua.core_environment.environment.nightLights| Registered 3253 night lights, 1741 night emissive TSStatics and 1109 day/night intensity lights
+ 57.27496|D|GELua.core_trafficSignals.trafficSignals| Navgraph loaded successfully, traffic signals are now active
+ 57.28038|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: play (transition_6_0d6139ac-121d-4b37-910c-424faf07953e)
+ 57.28041|I|GELua.levelLoading| Loading screen disabled after 22.146s
+ 57.28042|I|GELua.levelLoading| Level loaded in 22.146s: init 0.000s + datablocks 0.018s + materials 0.084s + objects 18.247s + ai.map 0.000s + decals 0.830s + physics 0.274s + cam 0.000s + player 1.743s + fade 0.948s
+ 57.28042|D|GELua.core_gamestate.gamestate| loading screen request from: worldReadyState; value before was: nil; first = false; loadingActive = true
+ 57.28045|D|GELua.core_gamestate.gamestate| exec fun direct
+ 57.28165|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Source
+ 57.28166|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Taille de la carte
+ 57.28167|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Région
+ 57.28479|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+ 57.31634|D|GELua.serverConnection| Everything should be loaded setting worldReadyState to 1
+ 57.31636|I|GELua.util_richPresence.Rich Presence| Setting activity to level_west_coast_usa
+ 57.35059|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 12
+ 57.35497|D|libbeamng.hydros.init:74107| FFB update rate heuristics: potentially supported freq:   0.0, clamped freq:  30.0, safe freq:  30.0
+ 57.35499|D|libbeamng.hydros.init:74107| FFB settings: requested freq: 0.000, rate selection mode: auto, final used frequency: 30.000
+ 57.35501|D|libbeamng.hydros.init:74107| FFB summary: vehicle: "/vehicles/vivace/" (id 74107), type: 'steering', strength: 100.000, smoothing: 14.000
+ 57.35512|D|libbeamng.hydros.init:74107| FFB update rate heuristics: potentially supported freq:   0.0, clamped freq:  30.0, safe freq:  30.0
+ 57.35514|D|libbeamng.hydros.init:74107| FFB settings: requested freq: 0.000, rate selection mode: auto, final used frequency: 30.000
+ 57.35516|D|libbeamng.hydros.init:74107| FFB summary: vehicle: "/vehicles/vivace/" (id 74107), type: 'steering', strength: 100.000, smoothing: 14.000
+ 57.41467|D|GELua.gameplay_missions_missions.| Found 544 file-based missions.
+ 57.43908|D|GELua._lua_ge_extensions_gameplay_missions_proceduralMissionGenerators_timeTrialMissions.| Hid 0 prodecural TimeTrials missions because they were hidden by real missions.
+ 57.43910|D|GELua.gameplay_missions_missions.| Found 11 procedural missions for level west_coast_usa.
+ 58.38964|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+ 58.48282|I|GpuCull| registry: 5888 instances, 138 groups, 113 cmds, 10 batches, 1024 KiB scene + 58 KiB per view
+ 58.86516|W|clouds| VRT compressed noise requested but files are missing. Expected '/temp/art/clouds/volCloudNoise_BC5_mips.dds' and '/temp/art/clouds/volCloudDetail_BC4_mips.dds'. Falling back to procedural generation.
+ 59.02783|I|clouds| Exported cloud volume DDS '/temp/art/clouds/volCloudNoise_BC5_mips.dds': 128x128x128, src 'GFXFormatA8L8', dst 'BC5', 2396932 bytes
+ 59.03431|I|clouds| Exported cloud volume DDS '/temp/art/clouds/volCloudDetail_BC4_mips.dds': 32x32x32, src 'GFXFormatR8', dst 'BC4', 18892 bytes
+ 59.10582|I|GpuCull| more than 4 culled views in one frame, the pool wraps and the reused views get a barrier first
+ 59.56173|I|StarDbg| initStarShader ok: cbufferSize=208
+ 60.75577|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Clearing all locked filters
+ 60.77489|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: play after 0.03s
+ 67.97012|I|GpuCull| registry: 254848 instances, 4117 groups, 9851 cmds, 145 batches, 44496 KiB scene + 4009 KiB per view
+ 69.10485|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+ 69.10793|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_6_0d6139ac-121d-4b37-910c-424faf07953e
+ 69.20975|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+ 69.29735|D|GELua.gamestate| Checking material finished loading
+ 69.29737|D|GELua.core_gamestate.gamestate| show main menu (false)
+ 69.29738|D|GELua.core_gamestate.gamestate| sending hide loading screen; showing main menu (false)
+ 71.53898|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+ 71.61268|I|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:51703| Loading Screen: deactivating (false)
+ 71.62131|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 1
+ 71.74182|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+ 73.77111|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 2
+ 73.78679|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.58062, 0.22187, 0.39444
+ 73.78698|I|GELua.ui_apps_minimap_minimap.| Canvas Pos and size valid again: 320, 168, 1280, 720
+ 73.78708|I|GELua.ui_apps_minimap_minimap.| Window Pos and size: 320, 536.046875, 359.953125, 351.953125
+ 78.70403|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+ 78.70406|D|GELua.simTimeAuthority| pushPauseRequest id: ui_pause_home_tab, pauseCounter: 1
+ 78.70416|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause (transition_7_874c72cd-ea8b-46d9-964d-7164fe69aa8d)
+ 78.74247|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause after 0.01s
+ 78.77587|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause after 0.00s
+ 78.82118|I|GELua.freeroam_vueBigMap.| Generating cache data for bigmap...
+ 78.82120|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 13
+ 78.82232|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+ 78.86392|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 14
+ 78.86426|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+ 78.86524|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+ 78.86532|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_7_874c72cd-ea8b-46d9-964d-7164fe69aa8d
+ 78.86597|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+ 78.87706|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 14
+ 81.22516|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 15
+ 81.23273|D|GELua.simTimeAuthority| pushPauseRequest id: bigMap, pauseCounter: 2
+ 81.23322|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+ 81.24086|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.bigmap (transition_8_ca27f18b-5bed-4947-8c13-8a867c595057)
+ 81.24208|D|GELua.freeroam_bigMapMarkers.| Bigmap markers cleared. New Generation: 15
+ 81.24271|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+ 81.25356|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 15
+ 81.31880|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause.bigmap after 0.02s
+ 81.33574|I|GELua.freeroam_vueBigMap.| Generating cache data for bigmap...
+ 81.33576|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 16
+ 81.33628|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+ 81.37515|D|GELua.freeroam_bigMapMarkers.| Bigmap markers cleared. New Generation: 16
+ 81.37690|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+ 81.38739|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 16
+ 81.41028|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause.bigmap after 0.01s
+ 81.77727|I|CEF.MainGEUI#/ui/ui-vue/src/modules/bigmap/components/BigMap.vue:392| sidebarFraction: 0.3125, infobarFraction: 0.06443142361111111, inforbarHeight: 46.390625
+ 81.87988|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_8_ca27f18b-5bed-4947-8c13-8a867c595057
+ 99.80479|D|GELua.core_camera.| Camera switched to "orbit"
+ 99.80485|D|GELua.simTimeAuthority| popPauseRequest id: bigMap, pauseCounter: 1
+ 99.80571|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 17
+ 99.80575|D|GELua.simTimeAuthority| popPauseRequest id: ui_pause_home_tab, pauseCounter: 0
+ 99.80581|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: play (transition_9_e6f77916-10ed-4670-8961-8c75e1b0f89b)
+ 99.80679|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+ 99.81752|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 17
+ 99.81793|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+ 99.88827|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: play after 0.01s
+ 99.93543|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_9_e6f77916-10ed-4670-8961-8c75e1b0f89b
+ 99.96981|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+100.00313|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.53396, 0.22187, 0.39444
+100.00330|I|GELua.ui_apps_minimap_minimap.| Canvas Pos and size valid again: 320, 168, 1280, 720
+100.00332|I|GELua.ui_apps_minimap_minimap.| Window Pos and size: 320, 502.453125, 359.953125, 384
+100.46441|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+100.46444|D|GELua.simTimeAuthority| pushPauseRequest id: ui_pause_home_tab, pauseCounter: 1
+100.46453|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause (transition_10_93651317-2583-4b51-b466-e273a7c85787)
+100.52618|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: pause after 0.01s
+100.54590|I|GELua.freeroam_vueBigMap.| Generating cache data for bigmap...
+100.54592|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 18
+100.54640|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+100.58642|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 19
+100.58670|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+100.58721|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+100.58729|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_10_93651317-2583-4b51-b466-e273a7c85787
+100.58751|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+100.59804|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 19
+102.57046|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 20
+102.57059|D|GELua.simTimeAuthority| pushPauseRequest id: bigMap, pauseCounter: 2
+102.57111|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+102.57642|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.bigmap (transition_11_97f17b4d-22dd-4292-bfc6-691df94fa3a5)
+102.57747|D|GELua.freeroam_bigMapMarkers.| Bigmap markers cleared. New Generation: 20
+102.57929|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+102.59008|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 20
+102.61836|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause.bigmap after 0.01s
+102.65834|I|GELua.freeroam_vueBigMap.| Generating cache data for bigmap...
+102.65836|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 21
+102.65871|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+102.69841|D|GELua.freeroam_bigMapMarkers.| Bigmap markers cleared. New Generation: 21
+102.70045|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+102.71016|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 21
+102.73322|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause.bigmap after 0.02s
+103.12826|I|CEF.MainGEUI#/ui/ui-vue/src/modules/bigmap/components/BigMap.vue:392| sidebarFraction: 0.3125, infobarFraction: 0.06443142361111111, inforbarHeight: 46.390625
+103.12859|I|GELua.freeroam_bigMapMode.bigMapMode| Framing bigmap to route, zoom factor 0.90
+103.24929|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_11_97f17b4d-22dd-4292-bfc6-691df94fa3a5
+104.37161|D|GELua.core_camera.| Camera switched to "orbit"
+104.37169|D|GELua.simTimeAuthority| popPauseRequest id: bigMap, pauseCounter: 1
+104.37342|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 22
+104.37347|D|GELua.simTimeAuthority| popPauseRequest id: ui_pause_home_tab, pauseCounter: 0
+104.37359|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: play (transition_12_836a3cbb-84ca-4df8-80f5-3105cab27c59)
+104.37447|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+104.38574|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 22
+104.38681|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+104.45713|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: play after 0.02s
+104.48107|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: play after 0.01s
+104.50249|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_12_836a3cbb-84ca-4df8-80f5-3105cab27c59
+104.53364|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+104.56424|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.53396, 0.22187, 0.39444
+104.56446|I|GELua.ui_apps_minimap_minimap.| Canvas Pos and size valid again: 320, 168, 1280, 720
+104.56454|I|GELua.ui_apps_minimap_minimap.| Window Pos and size: 320, 502.453125, 359.953125, 384
+104.95079|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+104.95084|D|GELua.simTimeAuthority| pushPauseRequest id: ui_pause_home_tab, pauseCounter: 1
+104.95102|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause (transition_13_88a6a88c-ded1-47cc-ae56-48c05fa2e52f)
+104.99217|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause after 0.01s
+105.00872|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause after 0.00s
+105.01659|I|GELua.freeroam_vueBigMap.| Generating cache data for bigmap...
+105.01661|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 23
+105.01761|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+105.04674|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 24
+105.04705|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+105.04762|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+105.04771|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_13_88a6a88c-ded1-47cc-ae56-48c05fa2e52f
+105.04789|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+105.05812|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 24
+107.77952|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.freeroamLevels (transition_14_0bc6c5fd-a670-4df0-8c7c-e6003b71ec28)
+107.81673|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause.freeroamLevels after 0.01s
+107.96858|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause.freeroamLevels after 0.01s
+108.02394|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_14_0bc6c5fd-a670-4df0-8c7c-e6003b71ec28
+108.02928|I|GELua.ui_freeroamSelector_general.| Reloading gameplay data for gameplay selector
+108.06704|E|cef_local| request_fail | reason=NOT_FOUND url=levels/not_so_japan_toge//levels/not_so_japan_toge/art/canonical/image/36c8ef4bc631a78645fb9bf68257dc5a5abbf34a7ddadaa6379e18ef78e2b91d.jpg
+108.06747|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/not_so_japan_toge//levels/not_so_japan_toge/art/canonical/image/36c8ef4bc631a78645fb9bf68257dc5a5abbf34a7ddadaa6379e18ef78e2b91d.jpg | response: 404 - Not Found
+108.08375|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+111.16409|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+111.16423|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p24_akina_9201b54c2117dea49c7c
+111.20032|W|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Spawnpoint validation failed, fetching tile
+111.23584|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.freeroamLevels.level (transition_15_da74c66c-3e11-4dd5-8cd2-d9d07d88ea74)
+111.28486|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: pause.freeroamLevels.level after 0.01s
+111.32106|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_15_da74c66c-3e11-4dd5-8cd2-d9d07d88ea74
+111.35975|E|cef_local| request_fail | reason=NOT_FOUND url=levels/not_so_japan_toge/_preview.png
+111.35982|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/not_so_japan_toge/_preview.png | response: 404 - Not Found
+111.37528|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+111.37530|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+113.68249|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+113.68266|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p24_akina_9201b54c2117dea49c7c
+113.74317|E|cef_local| request_fail | reason=NOT_FOUND url=levels/not_so_japan_toge/_preview.png
+113.74324|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/not_so_japan_toge/_preview.png | response: 404 - Not Found
+113.75181|W|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Spawnpoint validation failed, fetching tile
+115.30036|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+115.30050|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p24_akina_9201b54c2117dea49c7c
+115.33359|W|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Spawnpoint validation failed, fetching tile
+115.35201|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.freeroamLevels.vehicles (transition_16_ec2f5a48-95f7-4b1b-ab73-6e6038933397)
+115.39167|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause.freeroamLevels.vehicles after 0.01s
+115.42976|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause.freeroamLevels.vehicles after 0.01s
+115.47659|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_16_ec2f5a48-95f7-4b1b-ab73-6e6038933397
+115.60510|I|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:40959| Freeroam vehicle selector took 305 ms to show (14 thumbnails)
+119.38186|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+119.38382|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Saved configuration to settings/freeroamConfigurator.json
+119.38391|D|GELua.core_gamestate.gamestate| loading screen request from: freeroam; value before was: false; first = true; loadingActive = true
+119.38391|D|GELua.core_gamestate.gamestate| sending show loading screen
+119.38394|D|GELua.core_gamestate.gamestate| exec fun direct
+119.38395|D|GELua.freeroam_freeroam.freeroam| Delaying start of freeroam until current level is unloaded...
+119.38397|D|GELua.core_gamestate.gamestate| loading screen request from: serverConnection; value before was: nil; first = false; loadingActive = true
+119.38398|D|GELua.core_gamestate.gamestate| exec fun direct
+119.38400|I|GELua.server.lua| *** Level ended: /levels/west_coast_usa/main.level.json
+119.38487|I|GELua.gameplay_speedTrapLeaderboards.| Saving leaderboards to settings/cloud/speedTrapLeaderboards/
+119.39404|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+119.41036|D|GELua.util_richPresence.Rich Presence| Playing Freeroam on West Coast Usa
+119.41186|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+119.41427|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+119.41444|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+119.41500|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+119.81200|D|vfs| Empty path will be resolved to root but should not be used: '' -> ''
+119.81227|I|GELua.ui_photomode_shared.ui_pause_photomode| [Photomode] session end ignored (already inactive)
+119.81236|I|GELua.util_richPresence.Rich Presence| Setting activity to main_menu
+119.81402|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Source
+119.81404|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Taille de la carte
+119.81407|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Resetting set filter: Région
+120.01320|D|GELua.freeroam| Triggering a delayed start of freeroam...
+120.01325|D|GELua.core_gamestate.gamestate| loading screen request from: freeroam; value before was: true; first = false; loadingActive = true
+120.01326|D|GELua.core_gamestate.gamestate| trying to enter state we are already in: freeroam
+120.01327|D|GELua.core_gamestate.gamestate| exec fun direct
+120.07888|D|GELua.ge_extensions_gameplay_crawl_boundary.crawl_boundary| Reset boundary objects tracking
+120.07891|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 25
+120.07973|D|GELua.core_gamestate.gamestate| loading screen request from: levels; value before was: false; first = false; loadingActive = true
+120.07974|D|GELua.core_gamestate.gamestate| exec fun direct
+120.07978|D|GELua.core_gamestate.gamestate| loading screen request from: server.lua; value before was: false; first = false; loadingActive = true
+120.07979|D|GELua.core_gamestate.gamestate| exec fun direct
+120.07979|I|GELua.levelLoading| Level loading: '/levels/west_coast_usa/'...
+120.25008|D|LoadingManager| Starting to load objects for /levels/west_coast_usa/main/
+120.42742|D|LoadingManager| Loaded   712x engine.loading.stage.Base::PointLight           in 0.029s (0.000s each; 0.043s total so far in this category)
+120.47128|D|LoadingManager| Loaded   843x engine.loading.stage.Base::BeamNGWaypoint       in 0.041s (0.000s each; 0.087s total so far in this category)
+120.63579|D|LoadingManager| Loaded     1x engine.loading.stage.Terrain::TerrainBlock         in 0.162s (0.162s each; 0.162s total so far in this category)
+120.66012|D|LoadingManager| Loaded     1x engine.loading.stage.Environment::CloudLayer           in 0.024s (0.024s each; 0.024s total so far in this category)
+120.69069|I|ScatterSky| coordinate grid VB ready: 760 segments
+120.69094|I|ScatterSky| equatorial grid VB ready: 816 segments
+120.69111|I|ScatterSky| meridian VB ready: 76 segments
+120.69130|I|ScatterSky| moon path VB ready: 72 segments
+120.69144|I|ScatterSky| loaded 743 constellation segments
+120.69795|I|ScatterSky| loaded 8404 stars (mag <= 6.5)
+120.69807|I|ScatterSky| star VB ready: 8404 stars, 16808 tris
+120.69825|I|ScatterSky| constellation VB ready: 743 segments
+120.69835|I|ScatterSky| loaded 88 constellation labels
+120.69867|D|LoadingManager| Loaded     1x engine.loading.stage.Environment::ScatterSky           in 0.039s (0.039s each; 0.063s total so far in this category)
+120.87855|D|forest| Read 133231 forest items split into 143 different types
+121.24568|D|LoadingManager| Loaded     1x engine.loading.stage.Forest::Forest               in 0.536s (0.536s each; 0.536s total so far in this category)
+127.27007|D|LoadingManager| Loaded 22256x engine.loading.stage.Meshes::TSStatic             in 6.024s (0.000s each; 6.024s total so far in this category)
+127.92661|D|LoadingManager| Loaded   610x engine.loading.stage.Prefabs::Prefab               in 0.657s (0.001s each; 0.657s total so far in this category)
+128.35012|D|LoadingManager| Loaded 12731x engine.loading.stage.Roads::DecalRoad            in 0.423s (0.000s each; 0.423s total so far in this category)
+128.46273|D|LoadingManager| Loaded  3925x engine.loading.stage.Other::SpotLight            in 0.093s (0.000s each; 0.099s total so far in this category)
+128.77607|I|engine::SceneStaticManagerRender::_onObjectsReady| *** Built static data in 0.306s
+128.77925|I|GELua.levelLoading| Level loaded: /levels/west_coast_usa/main.level.json
+129.63692|I|PhysicsPlugin| Physics collision reloading...
+129.88761|I|libbeamng.engine.staticCollision| *** Loaded Static Collision in 0.089s, Verts: 2513874, Tris: 3813389, Memory: 152.20MB
+129.88768|I|collisionCache| shared mesh cache: 2015 unique meshes, 99096 instances
+129.88769|I|collisionCache|   unique 37.78mb, total (no sharing) 131.02mb, saved by sharing 93.24mb
+129.88795|I|PhysicsPlugin| Physics collision reloaded in 0.251s (99096 instances generated in 0.162s, using 131.02mb)
+129.88870|I|GELua.spawn.lua| spawning vivace at initial position (-712.762329,105.044785,118.779999)
+129.88876|D|GELua.spawn.lua| Spawning vehicle 'vivace', available memory: 13.543 GB free
+129.88888|I|spawn| Spawning object 'vivace' with config: vehicles/vivace/ardente_S_410Q_DCT.pc
+129.94331|D|GELua.core_vehicle_manager.vehicleLoader| partConfigData [string] = "vehicles/vivace/ardente_S_410Q_DCT.pc"
+130.19777|I|collada|  # Mesh Cache rebuilt summary: 2 of 186 files freshly loaded, 5 files already in cache
+130.19779|I|collada| 690 of 3729 meshes loaded -> 18.50 % 
+130.24745|D|GELua.core_vehicle_manager.loader| GE load time: 0.3041407 s
+130.25308|I|vehicleOverrideMat| shape built, bindless partData=290996560 velocity=291007168
+130.37336|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=290996560 velocity=291007168 flexVisibility=false
+130.37404|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=290996560 velocity=291007168 flexVisibility=false
+130.37461|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=290996560 velocity=291007168 flexVisibility=false
+130.37512|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=290996560 velocity=291007168 flexVisibility=false
+130.45789|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+130.45817|D|GELua.core_camera.| Camera switched to "orbit"
+130.46065|D|GELua.util_richPresence.Rich Presence| Playing Freeroam on West Coast Usa with Cherrier FCV
+130.46102|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+130.46107|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerr', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+130.46108|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerr' (abandoning search on this device)
+130.46108|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'up' (abandoning search on this device)
+130.46110|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+130.46110|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+130.46111|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+130.46113|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+130.46113|D|inputHelper|           Failed to assign any FFB interface for action "accelerate" in vehicle 'vivace', vehicle ID 131776. Dumping the 2 binding candidates that were considered:
+130.46114|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerr"
+130.46114|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "up"
+130.46115|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+130.46115|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x263905c4c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+130.46116|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerl', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+130.46116|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerl' (abandoning search on this device)
+130.46117|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'down' (abandoning search on this device)
+130.46118|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+130.46119|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+130.46119|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+130.46120|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+130.46120|D|inputHelper|           Failed to assign any FFB interface for action "brake" in vehicle 'vivace', vehicle ID 131776. Dumping the 2 binding candidates that were considered:
+130.46121|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerl"
+130.46121|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "down"
+130.46121|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+130.46122|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x263905c4c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+130.46124|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+130.46383|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+130.46622|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+130.46641|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+130.46707|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+130.46709|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+130.46713|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerr', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+130.46714|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerr' (abandoning search on this device)
+130.46715|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'up' (abandoning search on this device)
+130.46716|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+130.46716|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+130.46716|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+130.46717|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+130.46719|D|inputHelper|           Failed to assign any FFB interface for action "accelerate" in vehicle 'vivace', vehicle ID 131776. Dumping the 2 binding candidates that were considered:
+130.46720|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerr"
+130.46720|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "up"
+130.46721|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+130.46721|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x263905c4c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+130.46722|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerl', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+130.46722|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerl' (abandoning search on this device)
+130.46723|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'down' (abandoning search on this device)
+130.46724|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+130.46726|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+130.46727|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+130.46727|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+130.46727|D|inputHelper|           Failed to assign any FFB interface for action "brake" in vehicle 'vivace', vehicle ID 131776. Dumping the 2 binding candidates that were considered:
+130.46728|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerl"
+130.46729|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "down"
+130.46729|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+130.46730|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x263905c4c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+130.46732|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+130.50890|D|libbeamng.:131776| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+130.51063|D|libbeamng.default.init:131776| spawning vehicle /vehicles/vivace/
+130.58482|D|libbeamng.loader:131776| Vehicle loading took: 8.4402999999895 ms
+130.60676|D|libbeamng.controller.init:131776| Using relocated controller controller 'vehicleController' at '/vehicleController/vehicleController.lua', original file path: '/vehicleController.lua'
+130.60678|D|libbeamng.controller.init:131776| Using relocated controller controller 'adaptiveBrakeLights' at '/braking/adaptiveBrakeLights.lua', original file path: '/adaptiveBrakeLights.lua'
+130.60679|D|libbeamng.controller.init:131776| Using relocated controller controller 'postCrashBrake' at '/braking/postCrashBrake.lua', original file path: '/postCrashBrake.lua'
+130.66601|D|GELua.util_richPresence.Rich Presence| Playing Freeroam on West Coast Usa with Cherrier FCV
+130.66608|I|GELua.util_richPresence.Rich Presence| Setting activity to level_generic
+130.66623|D|GELua.util_richPresence.Rich Presence| Playing Freeroam on West Coast Usa with Cherrier FCV
+130.86606|I|GELua.freeroam_freeroam.freeroam| Setting environment date to: 2026-06-20
+131.06293|D|GELua.clientStartMission| starting levelPath: /levels/west_coast_usa/main.level.json
+131.06408|D|GELua.core_paths.core_paths.loadPath| 11 Camera Path(s) loaded.
+131.06409|W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive
+131.12092|D|GELua.core_trafficSignals.trafficSignals| Waiting for navgraph to load before finalizing traffic signals system
+131.12096|I|GELua.core_trafficSignals.trafficSignals| Traffic signals loaded (334 instances, 9 controllers, 7 sequences)
+131.12136|D|GELua.freeroam_specialTriggers.specialTriggers| Created 4 special triggers
+131.12636|D|GELua.freeroam_facilities.| Loaded facilities on level west_coast_usa (3 garages, 10 gasStations, 6 dealerships)
+131.12643|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_garage"	"diesel"	1.5704692967963
+131.12775|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_garage"	"gasoline"	1.4180620596664
+131.12896|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_garage_KEVee"	"electricEnergy"	0.73480623369626
+131.12898|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_city"	"diesel"	1.5406726147424
+131.12906|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_city"	"gasoline"	1.3706143996742
+131.12929|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_city_KEVee"	"electricEnergy"	0.85256766642647
+131.12930|D|GELua.freeroam_facilities_fuelPrice.price| "apex"	"diesel"	1.5744813227242
+131.12939|D|GELua.freeroam_facilities_fuelPrice.price| "apex"	"gasoline"	1.431571114167
+131.12962|D|GELua.freeroam_facilities_fuelPrice.price| "nodeoline"	"diesel"	1.5780032217401
+131.12970|D|GELua.freeroam_facilities_fuelPrice.price| "nodeoline"	"gasoline"	1.4244223582934
+131.12992|D|GELua.freeroam_facilities_fuelPrice.price| "tyranos_island"	"diesel"	1.5080619369553
+131.13000|D|GELua.freeroam_facilities_fuelPrice.price| "tyranos_island"	"gasoline"	1.4080652833094
+131.13023|D|GELua.freeroam_facilities_fuelPrice.price| "tyranos_island_KEVee"	"electricEnergy"	0.68679223607955
+131.13024|D|GELua.freeroam_facilities_fuelPrice.price| "apex_commercial"	"diesel"	1.4226127735644
+131.13033|D|GELua.freeroam_facilities_fuelPrice.price| "apex_commercial"	"gasoline"	1.1798578959412
+131.13055|D|GELua.freeroam_facilities_fuelPrice.price| "apex_commercial_KEVee"	"electricEnergy"	0.75053136983029
+131.24791|I|GELua.core_environment.environment.nightLights| Registered 3253 night lights, 1741 night emissive TSStatics and 1109 day/night intensity lights
+131.60728|D|GELua.core_trafficSignals.trafficSignals| Navgraph loaded successfully, traffic signals are now active
+131.61722|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: play (transition_17_00cf59e5-15e3-4f87-b7a4-27b27680391e)
+131.61725|I|GELua.levelLoading| Loading screen disabled after 11.435s
+131.61725|I|GELua.levelLoading| Level loaded in 11.537s: init 0.001s + datablocks 0.006s + materials 0.061s + objects 8.565s + ai.map 0.000s + decals 0.822s + physics 0.251s + cam 0.000s + player 0.768s + fade 0.961s
+131.61726|D|GELua.core_gamestate.gamestate| loading screen request from: worldReadyState; value before was: false; first = false; loadingActive = true
+131.61727|D|GELua.core_gamestate.gamestate| exec fun direct
+131.61736|D|GELua.serverConnection| Everything should be loaded setting worldReadyState to 1
+131.61737|I|GELua.util_richPresence.Rich Presence| Setting activity to level_west_coast_usa
+131.65093|D|libbeamng.hydros.init:131776| FFB update rate heuristics: potentially supported freq:   0.0, clamped freq:  30.0, safe freq:  30.0
+131.65095|D|libbeamng.hydros.init:131776| FFB settings: requested freq: 0.000, rate selection mode: auto, final used frequency: 30.000
+131.65097|D|libbeamng.hydros.init:131776| FFB summary: vehicle: "/vehicles/vivace/" (id 131776), type: 'steering', strength: 100.000, smoothing: 14.000
+131.65105|D|libbeamng.hydros.init:131776| FFB update rate heuristics: potentially supported freq:   0.0, clamped freq:  30.0, safe freq:  30.0
+131.65106|D|libbeamng.hydros.init:131776| FFB settings: requested freq: 0.000, rate selection mode: auto, final used frequency: 30.000
+131.65108|D|libbeamng.hydros.init:131776| FFB summary: vehicle: "/vehicles/vivace/" (id 131776), type: 'steering', strength: 100.000, smoothing: 14.000
+131.73851|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 25
+131.73897|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+131.74803|D|GELua.gamestate| Checking material finished loading
+131.74804|D|GELua.core_gamestate.gamestate| show main menu (false)
+131.74805|D|GELua.core_gamestate.gamestate| sending hide loading screen; showing main menu (false)
+132.05478|I|StarDbg| initStarShader ok: cbufferSize=208
+132.10520|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+132.29040|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+132.29061|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Clearing all locked filters
+132.29565|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: play after 0.10s
+132.31982|I|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:51703| Loading Screen: deactivating (false)
+132.33534|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 1
+134.63906|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+134.83350|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_17_00cf59e5-15e3-4f87-b7a4-27b27680391e
+134.99241|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+136.73347|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 2
+136.73352|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.58062, 0.22187, 0.39444
+136.73369|I|GELua.ui_apps_minimap_minimap.| Canvas Pos and size valid again: 320, 168, 1280, 720
+136.73372|I|GELua.ui_apps_minimap_minimap.| Window Pos and size: 320, 536.046875, 359.953125, 351.953125
+142.75639|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+142.75648|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause (transition_18_79c96032-561a-40be-a17a-6f62304b67e1)
+142.79432|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: pause after 0.01s
+142.84272|I|GELua.freeroam_vueBigMap.| Generating cache data for bigmap...
+142.84275|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 26
+142.84322|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+142.89126|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 27
+142.89276|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+142.89692|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+142.89709|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_18_79c96032-561a-40be-a17a-6f62304b67e1
+142.89801|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+142.90878|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 27
+144.89850|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.freeroamLevels (transition_19_dcfab83d-1ebe-4e9b-b245-bd1bc584554c)
+144.93829|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause.freeroamLevels after 0.01s
+145.08256|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause.freeroamLevels after 0.02s
+145.12980|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_19_dcfab83d-1ebe-4e9b-b245-bd1bc584554c
+145.16981|E|cef_local| request_fail | reason=NOT_FOUND url=levels/not_so_japan_toge//levels/not_so_japan_toge/art/canonical/image/36c8ef4bc631a78645fb9bf68257dc5a5abbf34a7ddadaa6379e18ef78e2b91d.jpg
+145.17049|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/not_so_japan_toge//levels/not_so_japan_toge/art/canonical/image/36c8ef4bc631a78645fb9bf68257dc5a5abbf34a7ddadaa6379e18ef78e2b91d.jpg | response: 404 - Not Found
+145.17876|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+147.62348|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+147.62367|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p24_akina_9201b54c2117dea49c7c
+147.65435|W|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Spawnpoint validation failed, fetching tile
+147.68541|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.freeroamLevels.level (transition_20_23d09da1-effe-4598-bcf1-5ecb133cb2e7)
+147.73960|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: pause.freeroamLevels.level after 0.01s
+147.78551|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_20_23d09da1-effe-4598-bcf1-5ecb133cb2e7
+147.81559|E|cef_local| request_fail | reason=NOT_FOUND url=levels/not_so_japan_toge/_preview.png
+147.81567|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/not_so_japan_toge/_preview.png | response: 404 - Not Found
+147.81786|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+147.81788|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+148.71370|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+148.71390|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p24_akina_27288423006793eedb93
+148.73749|E|cef_local| request_fail | reason=NOT_FOUND url=levels/not_so_japan_toge/_preview.png
+148.73754|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/not_so_japan_toge/_preview.png | response: 404 - Not Found
+148.75015|W|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Spawnpoint validation failed, fetching tile
+150.45020|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+150.45039|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p24_akina_9201b54c2117dea49c7c
+150.46544|W|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Spawnpoint validation failed, fetching tile
+150.66172|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+150.66175|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+150.66211|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p24_akina_9201b54c2117dea49c7c
+150.66218|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p24_akina_9201b54c2117dea49c7c
+150.74591|W|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Spawnpoint validation failed, fetching tile
+150.77648|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.freeroamLevels.vehicles (transition_21_8217e4b5-1d5b-4b6c-ac29-92878e3eae9e)
+150.82191|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause.freeroamLevels.vehicles after 0.01s
+150.85783|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause.freeroamLevels.vehicles after 0.01s
+150.91778|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_21_8217e4b5-1d5b-4b6c-ac29-92878e3eae9e
+152.31843|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchVehicleTile: model=vivace, config=ardente_S_410Q_DCT
+152.38356|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.freeroamLevels.vehicles.options (transition_22_833c5412-bea0-404d-918b-964a62552b6e)
+152.50385|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Clearing all locked filters
+152.50419|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: pause.freeroamLevels.vehicles.options after 0.01s
+152.57954|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_22_833c5412-bea0-404d-918b-964a62552b6e
+155.40910|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.freeroamLevels (transition_23_3d76f92d-595a-4c91-925c-1d1fae8e8a62)
+155.46646|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause.freeroamLevels after 0.01s
+155.47195|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause.freeroamLevels after 0.00s
+155.50383|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_23_3d76f92d-595a-4c91-925c-1d1fae8e8a62
+155.56459|E|cef_local| request_fail | reason=NOT_FOUND url=levels/not_so_japan_toge//levels/not_so_japan_toge/art/canonical/image/36c8ef4bc631a78645fb9bf68257dc5a5abbf34a7ddadaa6379e18ef78e2b91d.jpg
+155.56531|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/not_so_japan_toge//levels/not_so_japan_toge/art/canonical/image/36c8ef4bc631a78645fb9bf68257dc5a5abbf34a7ddadaa6379e18ef78e2b91d.jpg | response: 404 - Not Found
+155.58542|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+164.10638|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+164.10656|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p24_akina_9201b54c2117dea49c7c
+164.12445|W|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Spawnpoint validation failed, fetching tile
+164.16123|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.freeroamLevels.level (transition_24_5055ccfe-78cb-48d2-8c90-e3b53b78ddbd)
+164.19518|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: pause.freeroamLevels.level after 0.01s
+164.25893|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_24_5055ccfe-78cb-48d2-8c90-e3b53b78ddbd
+164.29060|E|cef_local| request_fail | reason=NOT_FOUND url=levels/not_so_japan_toge/_preview.png
+164.29069|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/not_so_japan_toge/_preview.png | response: 404 - Not Found
+164.29539|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+164.29541|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+165.84384|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+165.84404|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p24_akina_27288423006793eedb93
+165.87126|E|cef_local| request_fail | reason=NOT_FOUND url=levels/not_so_japan_toge/_preview.png
+165.87132|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/not_so_japan_toge/_preview.png | response: 404 - Not Found
+165.87709|W|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Spawnpoint validation failed, fetching tile
+167.60119|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+167.60138|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p24_akina_27288423006793eedb93
+167.63496|W|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Spawnpoint validation failed, fetching tile
+167.65359|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.freeroamLevels.vehicles (transition_25_2c9d5860-0942-4a65-9266-a7e4ecbe06d0)
+167.71736|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause.freeroamLevels.vehicles after 0.01s
+167.74994|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause.freeroamLevels.vehicles after 0.01s
+167.79925|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_25_2c9d5860-0942-4a65-9266-a7e4ecbe06d0
+167.93090|I|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:40959| Freeroam vehicle selector took 318 ms to show (14 thumbnails)
+171.55120|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchVehicleTile: model=vivace, config=ardente_S_410Q_DCT
+171.61760|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.freeroamLevels.vehicles.options (transition_26_2e48f7af-2757-4e18-8bf5-577324ac22fe)
+171.79189|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Clearing all locked filters
+171.79222|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: pause.freeroamLevels.vehicles.options after 0.01s
+171.80579|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition cancelled: transition_26_2e48f7af-2757-4e18-8bf5-577324ac22fe reason: navigation_replaced
+171.80596|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.freeroamLevels (transition_27_107a79eb-8716-4dc1-b978-e8347fe5bb0f)
+171.88697|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: pause.freeroamLevels after 0.02s
+171.92812|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_27_107a79eb-8716-4dc1-b978-e8347fe5bb0f
+171.98239|E|cef_local| request_fail | reason=NOT_FOUND url=levels/not_so_japan_toge//levels/not_so_japan_toge/art/canonical/image/36c8ef4bc631a78645fb9bf68257dc5a5abbf34a7ddadaa6379e18ef78e2b91d.jpg
+171.98290|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/not_so_japan_toge//levels/not_so_japan_toge/art/canonical/image/36c8ef4bc631a78645fb9bf68257dc5a5abbf34a7ddadaa6379e18ef78e2b91d.jpg | response: 404 - Not Found
+171.99124|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+176.26820|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+176.26837|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p24_akina_9201b54c2117dea49c7c
+176.31553|W|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Spawnpoint validation failed, fetching tile
+176.34835|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.freeroamLevels.level (transition_28_9e9b5b47-fa47-4350-863b-d8f587ec5d32)
+176.38967|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: pause.freeroamLevels.level after 0.01s
+176.44607|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_28_9e9b5b47-fa47-4350-863b-d8f587ec5d32
+176.47564|E|cef_local| request_fail | reason=NOT_FOUND url=levels/not_so_japan_toge/_preview.png
+176.47570|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/not_so_japan_toge/_preview.png | response: 404 - Not Found
+176.47783|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+176.47785|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+177.08232|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+177.08249|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p24_akina_9201b54c2117dea49c7c
+177.10941|E|cef_local| request_fail | reason=NOT_FOUND url=levels/not_so_japan_toge/_preview.png
+177.10949|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/not_so_japan_toge/_preview.png | response: 404 - Not Found
+177.11864|W|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Spawnpoint validation failed, fetching tile
+178.65266|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.
+178.65291|I|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| fetchSpawnPointTile: levelName=not_so_japan_toge, spawnPointName=p24_akina_9201b54c2117dea49c7c
+178.66783|W|GELua.freeroam_freeroamConfigurator.freeroamConfigurator| Spawnpoint validation failed, fetching tile
+178.70132|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.freeroamLevels.vehicles (transition_29_775bbb80-dd77-4d15-8470-efe5593a2f36)
+178.75148|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause.freeroamLevels.vehicles after 0.02s
+178.78748|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause.freeroamLevels.vehicles after 0.01s
+178.84437|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_29_775bbb80-dd77-4d15-8470-efe5593a2f36
+178.97808|I|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:40959| Freeroam vehicle selector took 323 ms to show (14 thumbnails)
+180.07818|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.freeroamLevels (transition_30_38757a5d-0fe3-4ded-8d14-716de0926cb1)
+180.11214|D|GELua.ge_extensions_ui_gridSelectorUtils_filterModule.| Clearing all locked filters
+180.11231|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause.freeroamLevels after 0.01s
+180.12943|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause.freeroamLevels after 0.01s
+180.21177|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_30_38757a5d-0fe3-4ded-8d14-716de0926cb1
+180.25766|E|cef_local| request_fail | reason=NOT_FOUND url=levels/not_so_japan_toge//levels/not_so_japan_toge/art/canonical/image/36c8ef4bc631a78645fb9bf68257dc5a5abbf34a7ddadaa6379e18ef78e2b91d.jpg
+180.25787|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/not_so_japan_toge//levels/not_so_japan_toge/art/canonical/image/36c8ef4bc631a78645fb9bf68257dc5a5abbf34a7ddadaa6379e18ef78e2b91d.jpg | response: 404 - Not Found
+180.27535|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image
+183.14915|D|GELua.simTimeAuthority| popPauseRequest id: ui_pause_home_tab, pauseCounter: 0
+183.14925|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: play (transition_31_26f2114f-7880-406c-98f1-a2e91e47d9cd)
+183.19591|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: play after 0.01s
+183.22977|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: play after 0.01s
+183.24543|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+183.27629|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_31_26f2114f-7880-406c-98f1-a2e91e47d9cd
+183.30992|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.58062, 0.22187, 0.39444
+183.31009|I|GELua.ui_apps_minimap_minimap.| Canvas Pos and size valid again: 320, 168, 1280, 720
+183.31011|I|GELua.ui_apps_minimap_minimap.| Window Pos and size: 320, 536.046875, 359.953125, 351.953125
+183.68383|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+183.68386|D|GELua.simTimeAuthority| pushPauseRequest id: ui_pause_home_tab, pauseCounter: 1
+183.68394|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause (transition_32_1395986b-83ca-430a-aff5-07f5112a78e5)
+183.71676|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause after 0.01s
+183.73640|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause after 0.01s
+183.74819|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 28
+183.74874|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+183.74951|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=1 isMultiseatActive=false
+183.74960|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_32_1395986b-83ca-430a-aff5-07f5112a78e5
+183.74976|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+183.76026|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 28
+188.87982|D|GELua.core_gamestate.gamestate| loading screen request from: serverConnection; value before was: false; first = true; loadingActive = true
+188.87984|D|GELua.core_gamestate.gamestate| sending show loading screen
+188.87985|D|GELua.core_gamestate.gamestate| exec fun direct
+188.87987|I|GELua.server.lua| *** Level ended: /levels/west_coast_usa/main.level.json
+188.88097|I|GELua.gameplay_speedTrapLeaderboards.| Saving leaderboards to settings/cloud/speedTrapLeaderboards/
+188.89729|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+188.91462|D|GELua.util_richPresence.Rich Presence| Playing Freeroam on West Coast Usa
+188.91618|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+188.91864|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+188.91883|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+188.91943|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+189.34511|D|vfs| Empty path will be resolved to root but should not be used: '' -> ''
+189.34514|D|GELua.core_gamestate.gamestate| show main menu (true)
+189.34516|D|GELua.core_gamestate.gamestate| sending hide loading screen; showing main menu (true)
+189.34543|I|GELua.ui_photomode_shared.ui_pause_photomode| [Photomode] session end ignored (already inactive)
+189.34554|I|GELua.util_richPresence.Rich Presence| Setting activity to main_menu
+189.34581|D|GELua.util_richPresence.Rich Presence| Playing on West Coast Usa
+189.48545|D|GELua.simTimeAuthority| popPauseRequest id: ui_pause_home_tab, pauseCounter: 0
+189.48555|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu (transition_33_a15b2118-ad86-4742-826d-279e500fdab8)
+189.55250|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: menu after 0.02s
+189.58486|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_33_a15b2118-ad86-4742-826d-279e500fdab8
+192.32338|D|engine::MainLoop::shutdown| *** shutdown ***
+192.32349|I|GELua.|      136 bytes   0.0092 ms TOTAL onPreExit()
+192.32350|I|GELua.|      136 bytes   0.0092 ms[++++++++++] extensions.onPreExit
+192.34301|D|vfs| Empty path will be resolved to root but should not be used: '' -> ''
+192.34461|I|GELua.telemetry_core.telemetry| Telemetry disabled due to -notelemetry argument.
+192.34526|I|GELua.|      224 bytes  21.1993 ms TOTAL onExit()
+192.34529|I|GELua.|    -2756 bytes   0.9276 ms[          ] extensions.onExit
+192.34529|I|GELua.|        0 bytes   0.0017 ms[          ] disconnectWrapper.bool
+192.34530|I|GELua.|      160 bytes   0.0024 ms[          ] disconnectActual.physicsStopSimulation
+192.34531|I|GELua.|        0 bytes   0.0036 ms[          ] disconnectActual.findCanvas
+192.34532|I|GELua.|        0 bytes   0.0057 ms[          ] disconnectActual.hideMouse
+192.34533|I|GELua.|        0 bytes   0.0039 ms[          ] disconnectActual.setVars
+192.34534|I|GELua.|        0 bytes   0.0030 ms[          ] server.destroy.setvar (x2)
+192.34535|I|GELua.|        0 bytes   0.0045 ms[          ] endMission.clearLogs
+192.34535|I|GELua.|        0 bytes   0.0013 ms[          ] endMission.finalSet
+192.34536|I|GELua.|        0 bytes   0.0002 ms[          ] server.destroy.endMission
+192.34537|I|GELua.|        0 bytes   0.0032 ms[          ] server.destroy.physics
+192.34538|I|GELua.|        0 bytes  18.4627 ms[++++++++++] server.destroy.datablocks
+192.34538|I|GELua.|        0 bytes   0.0030 ms[          ] server.destroy.sessioncount
+192.34539|I|GELua.|        0 bytes   0.0008 ms[          ] server.destroy.rawsets
+192.34540|I|GELua.|        0 bytes   0.0003 ms[          ] disconnectActual.server
+192.34541|I|GELua.|        0 bytes   0.0164 ms[          ] disconnectActual.filename
+192.34541|I|GELua.|        0 bytes   0.0001 ms[          ] disconnectActual.requestExitLoadingScreen
+192.34542|I|GELua.|        0 bytes   0.0003 ms[          ] disconnectActual.callback
+192.34543|I|GELua.|        0 bytes   0.0004 ms[          ] disconnectWrapper.help
+192.34546|I|GELua.|        0 bytes   0.0004 ms[          ] noLoadingScreenDisconnect
+192.34547|I|GELua.|        0 bytes   0.0014 ms[          ] PhysicsPlugin
+192.34548|I|GELua.|        0 bytes   0.0002 ms[          ] ParentOnExit
+192.34548|I|GELua.|       64 bytes   0.0031 ms[          ] MainEventManager.find
+192.34550|I|GELua.|        0 bytes   0.0037 ms[          ] MainEventManager.onExit
+192.34550|I|GELua.|   -48916 bytes   1.7494 ms[          ] settings
+192.34551|I|PlayerActionLog| Last 7 player actions (oldest first, consecutive repeats merged):
+192.34552|I|PlayerActionLog|  -     3.049s (    1x) apply video mode \\.\DISPLAY1, Window, 1280 x 720 165 Hz
+192.34552|I|PlayerActionLog|  -     3.114s (    1x) change setting folderCleanupRequested
+192.34552|I|PlayerActionLog|  -    35.147s (    1x) load level /levels/west_coast_usa/main.level.json
+192.34553|I|PlayerActionLog|  -    54.602s (    1x) spawn vehicle 'vivace' config 'vehicles/vivace/ardente_S_410Q_DCT.pc'
+192.34553|I|PlayerActionLog|  -    56.151s (    1x) change setting cameraConfig
+192.34554|I|PlayerActionLog|  -   120.194s (    1x) load level /levels/west_coast_usa/main.level.json
+192.34554|I|PlayerActionLog|  -   129.901s (    1x) spawn vehicle 'vivace' config 'vehicles/vivace/ardente_S_410Q_DCT.pc'
+192.34559|D|input| Succesfully unacquired directinput device mouse0
+192.34562|D|input| Succesfully unacquired directinput device keyboard0
+192.34564|D|input| Succesfully unacquired directinput device joystick0
+192.41902|D|engine::DiscordIntegration::shutdown| Discord shutting down ...
+192.41953|D|fmod| main_preload: Closing project
+192.42396|D|fmod| vehicle_preload: Closing project
+192.42631|D|fmod| vehicle: Closing project
+192.47099|D|fmod| music: Closing project
+192.47107|D|fmod| ambient_maps: Closing project
+192.47180|D|fmod| ui: Closing project
+192.47228|D|fmod| speech: Closing project
+193.04334|E|d3d12ma| UNFREED ALLOCATION; Offset: 33095680; Size: 65536; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04357|E|d3d12ma| UNFREED ALLOCATION; Offset: 8192000; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04358|E|d3d12ma| UNFREED ALLOCATION; Offset: 6750208; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04358|E|d3d12ma| UNFREED ALLOCATION; Offset: 5308416; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04359|E|d3d12ma| UNFREED ALLOCATION; Offset: 2883584; Size: 2424832; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04360|E|d3d12ma| UNFREED ALLOCATION; Offset: 1441792; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04360|E|d3d12ma| UNFREED ALLOCATION; Offset: 0; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04362|E|d3d12ma| UNFREED ALLOCATION; Offset: 31064064; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04362|E|d3d12ma| UNFREED ALLOCATION; Offset: 29622272; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04363|E|d3d12ma| UNFREED ALLOCATION; Offset: 28180480; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04363|E|d3d12ma| UNFREED ALLOCATION; Offset: 26738688; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04364|E|d3d12ma| UNFREED ALLOCATION; Offset: 25296896; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04365|E|d3d12ma| UNFREED ALLOCATION; Offset: 23855104; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04366|E|d3d12ma| UNFREED ALLOCATION; Offset: 22413312; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04366|E|d3d12ma| UNFREED ALLOCATION; Offset: 20971520; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04392|E|d3d12ma| UNFREED ALLOCATION; Offset: 31719424; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04395|E|d3d12ma| UNFREED ALLOCATION; Offset: 30277632; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04396|E|d3d12ma| UNFREED ALLOCATION; Offset: 28835840; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04397|E|d3d12ma| UNFREED ALLOCATION; Offset: 27394048; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04397|E|d3d12ma| UNFREED ALLOCATION; Offset: 25952256; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04398|E|d3d12ma| UNFREED ALLOCATION; Offset: 24510464; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04399|E|d3d12ma| UNFREED ALLOCATION; Offset: 23068672; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04399|E|d3d12ma| UNFREED ALLOCATION; Offset: 21626880; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04400|E|d3d12ma| UNFREED ALLOCATION; Offset: 20185088; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04401|E|d3d12ma| UNFREED ALLOCATION; Offset: 18743296; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04401|E|d3d12ma| UNFREED ALLOCATION; Offset: 17301504; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04402|E|d3d12ma| UNFREED ALLOCATION; Offset: 15859712; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04403|E|d3d12ma| UNFREED ALLOCATION; Offset: 14417920; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04404|E|d3d12ma| UNFREED ALLOCATION; Offset: 12976128; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04404|E|d3d12ma| UNFREED ALLOCATION; Offset: 11534336; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04405|E|d3d12ma| UNFREED ALLOCATION; Offset: 10092544; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04406|E|d3d12ma| UNFREED ALLOCATION; Offset: 8650752; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04406|E|d3d12ma| UNFREED ALLOCATION; Offset: 7208960; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04407|E|d3d12ma| UNFREED ALLOCATION; Offset: 5767168; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04411|E|d3d12ma| UNFREED ALLOCATION; Offset: 4325376; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04411|E|d3d12ma| UNFREED ALLOCATION; Offset: 2883584; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04412|E|d3d12ma| UNFREED ALLOCATION; Offset: 1441792; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.04413|E|d3d12ma| UNFREED ALLOCATION; Offset: 0; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+193.50517|I|engine::MainLoop::shutdown| This part of shutdown procedure took 1.18 seconds. These are the sub-stages that took more than 10ms to shutdown: LUA.onExit: 22ms, ModuleManager.shutdown.GameEngineLua: 73ms, ModuleManager.shutdown.SFXModule: 181ms, ModuleManager.shutdown.Sim: 10ms, ModuleManager.shutdown.ModuleCEF: 24ms, ModuleManager.shutdown.BBEF_SHUT:GFXModule: 105ms, ModuleManager.shutdown.BBEF_SHUT:GFXModule: 65ms, ModuleManager.shutdown.BBEF_SHUT:MaterialManagerModule: 78ms, ModuleManager.shutdown.GFXModule: 156ms, Platform: 460ms

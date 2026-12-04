@@ -1,0 +1,308 @@
+{
+  "candidates": [
+    {
+      "measures": {
+        "candidate": "haruna_akagi_1_5000_3301",
+        "contexts": {
+          "foothill_descent": {
+            "centerline_abs_grade_percentiles_50_90_100": [
+              4.5103165682234945,
+              6.072434042771241,
+              6.143647489620715
+            ],
+            "declared_chainage_interval_m": [
+              399.9439740632871,
+              1708.9417452530529
+            ],
+            "sampled_3D_length_m": 1309.2769198870192,
+            "sampled_horizontal_length_m": 1308.0002827208396,
+            "scenic_quality": "Unknown; no native observation or artistic acceptance",
+            "travel_time": "Unknown; no speed model or human timing"
+          },
+          "hilly_approach": {
+            "centerline_abs_grade_percentiles_50_90_100": [
+              3.1716484351144136,
+              4.463224653294604,
+              4.484137501283969
+            ],
+            "declared_chainage_interval_m": [
+              2508.829693379627,
+              4399.383714696158
+            ],
+            "sampled_3D_length_m": 1892.9579681815308,
+            "sampled_horizontal_length_m": 1892.0006822037499,
+            "scenic_quality": "Unknown; no native observation or artistic acceptance",
+            "travel_time": "Unknown; no speed model or human timing"
+          },
+          "mountain_entry": {
+            "centerline_abs_grade_percentiles_50_90_100": [
+              4.032069356698435,
+              4.314024206714414,
+              4.372125450547068
+            ],
+            "declared_chainage_interval_m": [
+              4399.383714696158,
+              4999.299675791089
+            ],
+            "sampled_3D_length_m": 599.7921269588335,
+            "sampled_horizontal_length_m": 599.2994806317724,
+            "scenic_quality": "Unknown; no native observation or artistic acceptance",
+            "travel_time": "Unknown; no speed model or human timing"
+          },
+          "mountain_exit": {
+            "centerline_abs_grade_percentiles_50_90_100": [
+              1.0862753985525004,
+              2.722631150870654,
+              3.156481794439128
+            ],
+            "declared_chainage_interval_m": [
+              0.0,
+              399.9439740632871
+            ],
+            "sampled_3D_length_m": 400.0502106780418,
+            "sampled_horizontal_length_m": 399.9998414834099,
+            "scenic_quality": "Unknown; no native observation or artistic acceptance",
+            "travel_time": "Unknown; no speed model or human timing"
+          },
+          "rural_valley": {
+            "centerline_abs_grade_percentiles_50_90_100": [
+              0.1375189459034465,
+              0.1970946060292139,
+              0.20000426209707098
+            ],
+            "declared_chainage_interval_m": [
+              1708.9417452530529,
+              2508.829693379627
+            ],
+            "sampled_3D_length_m": 800.0001408011335,
+            "sampled_horizontal_length_m": 799.9993635468506,
+            "scenic_quality": "Unknown; no native observation or artistic acceptance",
+            "travel_time": "Unknown; no speed model or human timing"
+          }
+        },
+        "curvature_policy": "Discrete frame heading changes; continuous-piece hard extrema are recorded separately in candidate.xy",
+        "horizontal_chainage_m": 4999.299675791089,
+        "max_adjacent_frame_normal_angle_degrees": 0.020865467566910604,
+        "native_handling_and_numerical_physics": "Unknown",
+        "net_heading_change_degrees": 56.29419457740313,
+        "sampled_3D_deck_centerline_length_m": 5002.077366506558,
+        "sampled_ascent_m": 77.49992702530074,
+        "sampled_descent_m": 57.4999270252996,
+        "sampled_finite_center_radius_percentiles_0_10_50_90_m": [
+          223.9199036500023,
+          427.9508307976863,
+          836.261907642733,
+          2594.056666852446
+        ],
+        "sampled_max_bank_rate_radians_per_m": 0.00010177798579387724,
+        "schema": "nsjt-p33-sampled-driving-measures/1",
+        "total_absolute_heading_change_degrees": 388.3513621500319
+      },
+      "sha256": "f6a021dbb39c734547ce8198e506e7235d3528ce22e32c04f2ba6097ab71a94f",
+      "source": "D:\\NotSoJapanToge_Geodata\\p33\\engineering03\\haruna_akagi_1_5000_3301\\candidate.json"
+    },
+    {
+      "measures": {
+        "candidate": "haruna_akagi_2_5000_3301",
+        "contexts": {
+          "foothill_descent": {
+            "centerline_abs_grade_percentiles_50_90_100": [
+              3.9665443670330633,
+              5.446823698616312,
+              5.51505688834706
+            ],
+            "declared_chainage_interval_m": [
+              399.9614554189883,
+              1899.9479622098595
+            ],
+            "sampled_3D_length_m": 1501.1619904463591,
+            "sampled_horizontal_length_m": 1500.0007064642027,
+            "scenic_quality": "Unknown; no native observation or artistic acceptance",
+            "travel_time": "Unknown; no speed model or human timing"
+          },
+          "hilly_approach": {
+            "centerline_abs_grade_percentiles_50_90_100": [
+              3.502325771780679,
+              4.856974078054129,
+              4.883434602009087
+            ],
+            "declared_chainage_interval_m": [
+              2699.870873047836,
+              4399.576009608871
+            ],
+            "sampled_3D_length_m": 1701.0301473612808,
+            "sampled_horizontal_length_m": 1699.9995746625139,
+            "scenic_quality": "Unknown; no native observation or artistic acceptance",
+            "travel_time": "Unknown; no speed model or human timing"
+          },
+          "mountain_entry": {
+            "centerline_abs_grade_percentiles_50_90_100": [
+              4.16063204355627,
+              4.605976759900188,
+              4.698813181814048
+            ],
+            "declared_chainage_interval_m": [
+              4399.576009608871,
+              4999.518192737353
+            ],
+            "sampled_3D_length_m": 600.0470129954965,
+            "sampled_horizontal_length_m": 599.5182610468981,
+            "scenic_quality": "Unknown; no native observation or artistic acceptance",
+            "travel_time": "Unknown; no speed model or human timing"
+          },
+          "mountain_exit": {
+            "centerline_abs_grade_percentiles_50_90_100": [
+              0.8221072670551401,
+              2.092759271705368,
+              2.4423776374674513
+            ],
+            "declared_chainage_interval_m": [
+              0.0,
+              399.9614554189883
+            ],
+            "sampled_3D_length_m": 400.02909132305314,
+            "sampled_horizontal_length_m": 399.9995420093867,
+            "scenic_quality": "Unknown; no native observation or artistic acceptance",
+            "travel_time": "Unknown; no speed model or human timing"
+          },
+          "rural_valley": {
+            "centerline_abs_grade_percentiles_50_90_100": [
+              0.13751116324048893,
+              0.19700594990130696,
+              0.19999773205228127
+            ],
+            "declared_chainage_interval_m": [
+              1899.9479622098595,
+              2699.870873047836
+            ],
+            "sampled_3D_length_m": 800.0005592866027,
+            "sampled_horizontal_length_m": 799.9997820689827,
+            "scenic_quality": "Unknown; no native observation or artistic acceptance",
+            "travel_time": "Unknown; no speed model or human timing"
+          }
+        },
+        "curvature_policy": "Discrete frame heading changes; continuous-piece hard extrema are recorded separately in candidate.xy",
+        "horizontal_chainage_m": 4999.518192737353,
+        "max_adjacent_frame_normal_angle_degrees": 0.03222404566000878,
+        "native_handling_and_numerical_physics": "Unknown",
+        "net_heading_change_degrees": 56.29522855836569,
+        "sampled_3D_deck_centerline_length_m": 5002.268801412792,
+        "sampled_ascent_m": 77.49995178850656,
+        "sampled_descent_m": 57.499951788502244,
+        "sampled_finite_center_radius_percentiles_0_10_50_90_m": [
+          172.4074424106858,
+          356.5209943800583,
+          828.9310930821758,
+          4859.531125862198
+        ],
+        "sampled_max_bank_rate_radians_per_m": 0.00010177798579387703,
+        "schema": "nsjt-p33-sampled-driving-measures/1",
+        "total_absolute_heading_change_degrees": 415.0611226259742
+      },
+      "sha256": "8aa0535e4198d99bcf298e740a1fdd9991bf7d5781462e3481cd5a4463e50e8e",
+      "source": "D:\\NotSoJapanToge_Geodata\\p33\\engineering03\\haruna_akagi_2_5000_3301\\candidate.json"
+    },
+    {
+      "measures": {
+        "candidate": "haruna_akagi_3_7500_3301",
+        "contexts": {
+          "foothill_descent": {
+            "centerline_abs_grade_percentiles_50_90_100": [
+              4.891896961242424,
+              6.402385132768967,
+              6.453834451938577
+            ],
+            "declared_chainage_interval_m": [
+              600.041833307042,
+              1628.2911617459085
+            ],
+            "sampled_3D_length_m": 1029.112467687742,
+            "sampled_horizontal_length_m": 1028.0005578520186,
+            "scenic_quality": "Unknown; no native observation or artistic acceptance",
+            "travel_time": "Unknown; no speed model or human timing"
+          },
+          "hilly_approach": {
+            "centerline_abs_grade_percentiles_50_90_100": [
+              0.8679663206293459,
+              2.724541757775019,
+              3.2006995104176506
+            ],
+            "declared_chainage_interval_m": [
+              2828.374828359993,
+              6600.460166377462
+            ],
+            "sampled_3D_length_m": 3772.435314305523,
+            "sampled_horizontal_length_m": 3772.000860946863,
+            "scenic_quality": "Unknown; no native observation or artistic acceptance",
+            "travel_time": "Unknown; no speed model or human timing"
+          },
+          "mountain_entry": {
+            "centerline_abs_grade_percentiles_50_90_100": [
+              3.636151698543186,
+              3.8042918854390955,
+              3.8119681714251223
+            ],
+            "declared_chainage_interval_m": [
+              6600.460166377462,
+              7500.522916338025
+            ],
+            "sampled_3D_length_m": 901.1061075274878,
+            "sampled_horizontal_length_m": 900.5234268750672,
+            "scenic_quality": "Unknown; no native observation or artistic acceptance",
+            "travel_time": "Unknown; no speed model or human timing"
+          },
+          "mountain_exit": {
+            "centerline_abs_grade_percentiles_50_90_100": [
+              2.352307460248426,
+              5.058069072539972,
+              5.570291928127843
+            ],
+            "declared_chainage_interval_m": [
+              0.0,
+              600.041833307042
+            ],
+            "sampled_3D_length_m": 600.2820963723077,
+            "sampled_horizontal_length_m": 599.999924856548,
+            "scenic_quality": "Unknown; no native observation or artistic acceptance",
+            "travel_time": "Unknown; no speed model or human timing"
+          },
+          "rural_valley": {
+            "centerline_abs_grade_percentiles_50_90_100": [
+              0.13749743871795428,
+              0.1970846353371311,
+              0.20003003250549317
+            ],
+            "declared_chainage_interval_m": [
+              1628.2911617459085,
+              2828.374828359993
+            ],
+            "sampled_3D_length_m": 1200.0021857621225,
+            "sampled_horizontal_length_m": 1200.001020138353,
+            "scenic_quality": "Unknown; no native observation or artistic acceptance",
+            "travel_time": "Unknown; no speed model or human timing"
+          }
+        },
+        "curvature_policy": "Discrete frame heading changes; continuous-piece hard extrema are recorded separately in candidate.xy",
+        "horizontal_chainage_m": 7500.522916338025,
+        "max_adjacent_frame_normal_angle_degrees": 0.016393171351517872,
+        "native_handling_and_numerical_physics": "Unknown",
+        "net_heading_change_degrees": 56.294201099141624,
+        "sampled_3D_deck_centerline_length_m": 7502.938171655183,
+        "sampled_ascent_m": 77.75005201444014,
+        "sampled_descent_m": 57.75005201443912,
+        "sampled_finite_center_radius_percentiles_0_10_50_90_m": [
+          241.67020552705185,
+          389.8609161993698,
+          1119.4012631786775,
+          6799.751417562045
+        ],
+        "sampled_max_bank_rate_radians_per_m": 0.00010177798579387724,
+        "schema": "nsjt-p33-sampled-driving-measures/1",
+        "total_absolute_heading_change_degrees": 486.71283844592097
+      },
+      "sha256": "b65191d1196b2cdcf2418ead46e4a4b2aa6d438d04f38226564420a63a10d93f",
+      "source": "D:\\NotSoJapanToge_Geodata\\p33\\engineering03\\haruna_akagi_3_7500_3301\\candidate.json"
+    }
+  ],
+  "native_run": false
+}

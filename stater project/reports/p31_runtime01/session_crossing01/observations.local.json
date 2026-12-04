@@ -1,0 +1,190 @@
+[
+  {
+    "camera": {
+      "activeName": "orbit",
+      "fovDeg": 65.000166993161,
+      "position": [
+        1824.8298526328,
+        2005.0835344127,
+        667.05729016509
+      ]
+    },
+    "forestCount": 1,
+    "label": "start",
+    "materials": {
+      "NSJT_P30_ASPHALT_V1": {
+        "fileName": "/levels/not_so_japan_toge/art/generated/connectors/main.materials.json",
+        "groundType": "ASPHALT_OLD",
+        "mapTo": "NSJT_P30_ASPHALT_V1"
+      },
+      "NSJT_P30_CONCRETE_V1": {
+        "fileName": "/levels/not_so_japan_toge/art/generated/connectors/main.materials.json",
+        "groundType": "CONCRETE",
+        "mapTo": "NSJT_P30_CONCRETE_V1"
+      },
+      "NSJT_P30_EARTH_V1": {
+        "fileName": "/levels/not_so_japan_toge/art/generated/connectors/main.materials.json",
+        "groundType": "DIRT",
+        "mapTo": "NSJT_P30_EARTH_V1"
+      }
+    },
+    "mission": "/levels/not_so_japan_toge/main.level.json",
+    "objects": {
+      "p30_conn_5e0e1e56d7608c906504_deck": {
+        "bounds": {
+          "max": [
+            6752.7680664062,
+            2552.8564453125,
+            668.02917480469
+          ],
+          "min": [
+            2073.919921875,
+            1970.3900146484,
+            469.60260009766
+          ]
+        },
+        "collisionType": "Visible Mesh Final",
+        "found": true,
+        "isRenderEnabled": "false",
+        "position": [
+          2074.2900390625,
+          2126.0200195312,
+          668.01684570312
+        ],
+        "shapeName": "/levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/deck.dae"
+      },
+      "p30_conn_5e0e1e56d7608c906504_viaduct_support": {
+        "bounds": {
+          "max": [
+            6747.0190429688,
+            2551.7065429688,
+            667.63342285156
+          ],
+          "min": [
+            2093.8813476562,
+            1991.1307373047,
+            0
+          ]
+        },
+        "collisionType": "None",
+        "found": true,
+        "isRenderEnabled": "false",
+        "position": [
+          2074.2900390625,
+          2126.0200195312,
+          668.01684570312
+        ],
+        "shapeName": "/levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/viaduct_support.dae"
+      }
+    },
+    "schema": "nsjt-p31-observation-1",
+    "scope": "Read-only object/field observations; not proof of material draw binding, tire support or continuous crossing",
+    "terrainCount": 2,
+    "vehicle": {
+      "expectedSelection": "stock Cherrier Ardente S 410Q Frisson (DCT)",
+      "id": 22184,
+      "jbeam": "vivace",
+      "partConfig": "vehicles/vivace/ardente_S_410Q_DCT.pc",
+      "position": [
+        1826.7165527344,
+        2009.8055419922,
+        665.21527099609
+      ],
+      "selectionAcceptance": "Unknown until recorded model/config and human selection are reviewed; no automatic stock-config pass"
+    }
+  },
+  {
+    "camera": {
+      "activeName": "orbit",
+      "fovDeg": 65.000175628434,
+      "position": [
+        2143.9878096424,
+        2120.6944661804,
+        670.85327914957
+      ]
+    },
+    "forestCount": 1,
+    "label": "final",
+    "materials": {
+      "NSJT_P30_ASPHALT_V1": {
+        "fileName": "/levels/not_so_japan_toge/art/generated/connectors/main.materials.json",
+        "groundType": "ASPHALT_OLD",
+        "mapTo": "NSJT_P30_ASPHALT_V1"
+      },
+      "NSJT_P30_CONCRETE_V1": {
+        "fileName": "/levels/not_so_japan_toge/art/generated/connectors/main.materials.json",
+        "groundType": "CONCRETE",
+        "mapTo": "NSJT_P30_CONCRETE_V1"
+      },
+      "NSJT_P30_EARTH_V1": {
+        "fileName": "/levels/not_so_japan_toge/art/generated/connectors/main.materials.json",
+        "groundType": "DIRT",
+        "mapTo": "NSJT_P30_EARTH_V1"
+      }
+    },
+    "mission": "/levels/not_so_japan_toge/main.level.json",
+    "objects": {
+      "p30_conn_5e0e1e56d7608c906504_deck": {
+        "bounds": {
+          "max": [
+            6752.7680664062,
+            2552.8564453125,
+            668.02917480469
+          ],
+          "min": [
+            2073.919921875,
+            1970.3900146484,
+            469.60260009766
+          ]
+        },
+        "collisionType": "Visible Mesh Final",
+        "found": true,
+        "isRenderEnabled": "false",
+        "position": [
+          2074.2900390625,
+          2126.0200195312,
+          668.01684570312
+        ],
+        "shapeName": "/levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/deck.dae"
+      },
+      "p30_conn_5e0e1e56d7608c906504_viaduct_support": {
+        "bounds": {
+          "max": [
+            6747.0190429688,
+            2551.7065429688,
+            667.63342285156
+          ],
+          "min": [
+            2093.8813476562,
+            1991.1307373047,
+            0
+          ]
+        },
+        "collisionType": "None",
+        "found": true,
+        "isRenderEnabled": "false",
+        "position": [
+          2074.2900390625,
+          2126.0200195312,
+          668.01684570312
+        ],
+        "shapeName": "/levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/viaduct_support.dae"
+      }
+    },
+    "schema": "nsjt-p31-observation-1",
+    "scope": "Read-only object/field observations; not proof of material draw binding, tire support or continuous crossing",
+    "terrainCount": 2,
+    "vehicle": {
+      "expectedSelection": "stock Cherrier Ardente S 410Q Frisson (DCT)",
+      "id": 22184,
+      "jbeam": "vivace",
+      "partConfig": "vehicles/vivace/ardente_S_410Q_DCT.pc",
+      "position": [
+        2147.8835449219,
+        2118.1616210938,
+        667.91131591797
+      ],
+      "selectionAcceptance": "Unknown until recorded model/config and human selection are reviewed; no automatic stock-config pass"
+    }
+  }
+]

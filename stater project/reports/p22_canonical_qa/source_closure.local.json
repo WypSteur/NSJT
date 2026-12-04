@@ -1,0 +1,522 @@
+{
+  "stages": {
+    "gameproject_akagi": {
+      "archive": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_akagi.zip",
+      "archive_sha256": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "asset": "<ns0:asset xmlns:ns0=\"http://www.collada.org/2005/11/COLLADASchema\">\n    <ns0:contributor>\n      <ns0:author>Blender User</ns0:author>\n      <ns0:authoring_tool>Blender 3.6.14 commit date:2024-07-15, commit time:09:00, hash:e480a2c4465b</ns0:authoring_tool>\n    </ns0:contributor>\n    <ns0:created>2024-08-15T14:35:12</ns0:created>\n    <ns0:modified>2024-08-15T14:35:12</ns0:modified>\n    <ns0:unit name=\"meter\" meter=\"1\" />\n    <ns0:up_axis>Z_UP</ns0:up_axis>\n  </ns0:asset>\n  ",
+      "casefold_collisions": {},
+      "effects": [
+        "<ns0:effect xmlns:ns0=\"http://www.collada.org/2005/11/COLLADASchema\" id=\"MI_Comn_car_A_00-effect\">\n      <ns0:profile_COMMON>\n        <ns0:technique sid=\"common\">\n          <ns0:lambert>\n            <ns0:emission>\n              <ns0:color sid=\"emission\">0 0 0 1</ns0:color>\n            </ns0:emission>\n            <ns0:diffuse>\n              <ns0:color sid=\"diffuse\">0.8 0.8 0.8 1</ns0:color>\n            </ns0:diffuse>\n            <ns0:reflectivity>\n              <ns0:float sid=\"specular\">1</ns0:float>\n            </ns0:reflectivity>\n            <ns0:index_of_refraction>\n              <ns0:float sid=\"ior\">1.5</ns0:float>\n            </ns0:index_of_refraction>\n          </ns0:lambert>\n        </ns0:technique>\n      </ns0:profile_COMMON>\n    </ns0:effect>\n  "
+      ],
+      "element_counts": {
+        "COLLADA": 1,
+        "accessor": 5,
+        "asset": 1,
+        "author": 1,
+        "authoring_tool": 1,
+        "bind_material": 1,
+        "bind_vertex_input": 2,
+        "color": 2,
+        "contributor": 1,
+        "created": 1,
+        "diffuse": 1,
+        "effect": 1,
+        "emission": 1,
+        "float": 2,
+        "float_array": 5,
+        "geometry": 1,
+        "index_of_refraction": 1,
+        "input": 6,
+        "instance_effect": 1,
+        "instance_geometry": 1,
+        "instance_material": 1,
+        "instance_visual_scene": 1,
+        "lambert": 1,
+        "library_effects": 1,
+        "library_geometries": 1,
+        "library_images": 1,
+        "library_materials": 1,
+        "library_visual_scenes": 1,
+        "material": 1,
+        "matrix": 4,
+        "mesh": 1,
+        "modified": 1,
+        "node": 4,
+        "p": 1,
+        "param": 14,
+        "profile_COMMON": 1,
+        "reflectivity": 1,
+        "scene": 1,
+        "source": 5,
+        "technique": 1,
+        "technique_common": 6,
+        "triangles": 1,
+        "unit": 1,
+        "up_axis": 1,
+        "vertices": 1,
+        "visual_scene": 1
+      },
+      "images": [],
+      "material": {
+        "Stages": [
+          {
+            "baseColorMap": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.png",
+            "normalMap": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.png",
+            "roughnessMap": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.png"
+          },
+          {},
+          {},
+          {}
+        ],
+        "class": "Material",
+        "mapTo": "MI_Comn_car_A_00",
+        "materialTag0": "unrealEngine",
+        "materialTag1": "car_killer",
+        "materialTag2": "unrealConv",
+        "name": "MI_Comn_car_A_00",
+        "translucentBlendOp": "None",
+        "version": 1.5
+      },
+      "material_member": "levels/gameproject_akagi/art/gameproject/unrealengine.materials.json",
+      "materials": [
+        "<ns0:material xmlns:ns0=\"http://www.collada.org/2005/11/COLLADASchema\" id=\"MI_Comn_car_A_00-material\" name=\"MI_Comn_car_A_00\">\n      <ns0:instance_effect url=\"#MI_Comn_car_A_00-effect\" />\n    </ns0:material>\n  "
+      ],
+      "protected_array_structure_sha256": "53ad261b57f07cad05ca54b5a934743d2e75456bcb0745726aa21b9e5e99f17e",
+      "references": [
+        {
+          "attribute": "url",
+          "tag": "instance_effect",
+          "value": "#MI_Comn_car_A_00-effect"
+        },
+        {
+          "attribute": "source",
+          "tag": "accessor",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-positions-array"
+        },
+        {
+          "attribute": "source",
+          "tag": "accessor",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-normals-array"
+        },
+        {
+          "attribute": "source",
+          "tag": "accessor",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-map-0-array"
+        },
+        {
+          "attribute": "source",
+          "tag": "accessor",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-map-1-array"
+        },
+        {
+          "attribute": "source",
+          "tag": "accessor",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-colors-Col-array"
+        },
+        {
+          "attribute": "source",
+          "tag": "input",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-positions"
+        },
+        {
+          "attribute": "source",
+          "tag": "input",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-vertices"
+        },
+        {
+          "attribute": "source",
+          "tag": "input",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-normals"
+        },
+        {
+          "attribute": "source",
+          "tag": "input",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-map-0"
+        },
+        {
+          "attribute": "source",
+          "tag": "input",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-map-1"
+        },
+        {
+          "attribute": "source",
+          "tag": "input",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-colors-Col"
+        },
+        {
+          "attribute": "url",
+          "tag": "instance_geometry",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh"
+        },
+        {
+          "attribute": "target",
+          "tag": "instance_material",
+          "value": "#MI_Comn_car_A_00-material"
+        },
+        {
+          "attribute": "url",
+          "tag": "instance_visual_scene",
+          "value": "#Scene"
+        }
+      ],
+      "root_attributes": {
+        "version": "1.4.1"
+      },
+      "scenes": [
+        {
+          "line": 1347,
+          "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+          "object": {
+            "__parent": "exported",
+            "class": "TSStatic",
+            "collisionType": "None",
+            "decalType": "None",
+            "isRenderEnabled": false,
+            "locked": true,
+            "playAmbient": false,
+            "position": [
+              1783.43945,
+              1551.84265,
+              437.471527
+            ],
+            "rotationMatrix": [
+              0.0804956257,
+              0.996593475,
+              -0.017941827,
+              -0.986610889,
+              0.0771019757,
+              -0.143716201,
+              -0.141843274,
+              0.0292701311,
+              0.989456296
+            ],
+            "shapeName": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_comn_carG_00_47539089_31c6f84c.dae",
+            "useInstanceRenderData": true
+          }
+        }
+      ],
+      "shape_bytes": 124354,
+      "shape_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_comn_carg_00_47539089_31c6f84c.dae",
+      "shape_sha256": "9f18fd23e13dcff00258ad47c60bf81192802b554c68d78b4d1c2dc494037ce9",
+      "textures": [
+        {
+          "actual_extension": ".dds",
+          "bytes": 5592580,
+          "field": "baseColorMap",
+          "fourcc": "DX10",
+          "height": 2048,
+          "layer": 0,
+          "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/comn/texture/t_car_a_00_d_d.color.dds",
+          "mipmap_count": 12,
+          "resolution": "compiled-dds",
+          "sha256": "2aa7ab97616bfe80af908342906f6c076f75b9019fe9dd4670895d3f7e3df4c3",
+          "source_reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.png",
+          "width": 2048
+        },
+        {
+          "actual_extension": ".dds",
+          "bytes": 5592580,
+          "field": "normalMap",
+          "fourcc": "DX10",
+          "height": 2048,
+          "layer": 0,
+          "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/comn/texture/t_car_a_00_n_n.normal.dds",
+          "mipmap_count": 12,
+          "resolution": "compiled-dds",
+          "sha256": "fda1e52cc003c7dd3882c79e279472327bf6f255a549e1c037b216b7ca8f129e",
+          "source_reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.png",
+          "width": 2048
+        },
+        {
+          "actual_extension": ".dds",
+          "bytes": 2796364,
+          "field": "roughnessMap",
+          "fourcc": "DX10",
+          "height": 2048,
+          "layer": 0,
+          "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/comn/texture/t_car_a_00_c_r.data.dds",
+          "mipmap_count": 12,
+          "resolution": "compiled-dds",
+          "sha256": "832457ed355cf1ec479f00084b737bc703449d3429386b1263f1548001c18d4c",
+          "source_reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.png",
+          "width": 2048
+        }
+      ]
+    },
+    "gameproject_akina_day_dry": {
+      "archive": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_akina_day_dry.zip",
+      "archive_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "asset": "<ns0:asset xmlns:ns0=\"http://www.collada.org/2005/11/COLLADASchema\">\n    <ns0:contributor>\n      <ns0:author>Blender User</ns0:author>\n      <ns0:authoring_tool>Blender 3.6.14 commit date:2024-07-15, commit time:09:00, hash:e480a2c4465b</ns0:authoring_tool>\n    </ns0:contributor>\n    <ns0:created>2024-08-16T15:42:44</ns0:created>\n    <ns0:modified>2024-08-16T15:42:44</ns0:modified>\n    <ns0:unit name=\"meter\" meter=\"1\" />\n    <ns0:up_axis>Z_UP</ns0:up_axis>\n  </ns0:asset>\n  ",
+      "casefold_collisions": {},
+      "effects": [
+        "<ns0:effect xmlns:ns0=\"http://www.collada.org/2005/11/COLLADASchema\" id=\"MI_Comn_car_A_00-effect\">\n      <ns0:profile_COMMON>\n        <ns0:technique sid=\"common\">\n          <ns0:lambert>\n            <ns0:emission>\n              <ns0:color sid=\"emission\">0 0 0 1</ns0:color>\n            </ns0:emission>\n            <ns0:diffuse>\n              <ns0:color sid=\"diffuse\">0.8 0.8 0.8 1</ns0:color>\n            </ns0:diffuse>\n            <ns0:reflectivity>\n              <ns0:float sid=\"specular\">1</ns0:float>\n            </ns0:reflectivity>\n            <ns0:index_of_refraction>\n              <ns0:float sid=\"ior\">1.5</ns0:float>\n            </ns0:index_of_refraction>\n          </ns0:lambert>\n        </ns0:technique>\n      </ns0:profile_COMMON>\n    </ns0:effect>\n  "
+      ],
+      "element_counts": {
+        "COLLADA": 1,
+        "accessor": 5,
+        "asset": 1,
+        "author": 1,
+        "authoring_tool": 1,
+        "bind_material": 1,
+        "bind_vertex_input": 2,
+        "color": 2,
+        "contributor": 1,
+        "created": 1,
+        "diffuse": 1,
+        "effect": 1,
+        "emission": 1,
+        "float": 2,
+        "float_array": 5,
+        "geometry": 1,
+        "index_of_refraction": 1,
+        "input": 6,
+        "instance_effect": 1,
+        "instance_geometry": 1,
+        "instance_material": 1,
+        "instance_visual_scene": 1,
+        "lambert": 1,
+        "library_effects": 1,
+        "library_geometries": 1,
+        "library_images": 1,
+        "library_materials": 1,
+        "library_visual_scenes": 1,
+        "material": 1,
+        "matrix": 4,
+        "mesh": 1,
+        "modified": 1,
+        "node": 4,
+        "p": 1,
+        "param": 14,
+        "profile_COMMON": 1,
+        "reflectivity": 1,
+        "scene": 1,
+        "source": 5,
+        "technique": 1,
+        "technique_common": 6,
+        "triangles": 1,
+        "unit": 1,
+        "up_axis": 1,
+        "vertices": 1,
+        "visual_scene": 1
+      },
+      "images": [],
+      "material": {
+        "Stages": [
+          {
+            "baseColorMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.png",
+            "normalMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.png",
+            "opacityMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_o.data.png",
+            "roughnessMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.png"
+          },
+          {},
+          {},
+          {}
+        ],
+        "class": "Material",
+        "mapTo": "MI_Comn_car_A_00",
+        "materialTag0": "unrealEngine",
+        "materialTag1": "car_killer",
+        "materialTag2": "unrealConv",
+        "name": "MI_Comn_car_A_00",
+        "translucentBlendOp": "None",
+        "version": 1.5
+      },
+      "material_member": "levels/gameproject_akina_day_dry/art/gameproject/unrealengine.materials.json",
+      "materials": [
+        "<ns0:material xmlns:ns0=\"http://www.collada.org/2005/11/COLLADASchema\" id=\"MI_Comn_car_A_00-material\" name=\"MI_Comn_car_A_00\">\n      <ns0:instance_effect url=\"#MI_Comn_car_A_00-effect\" />\n    </ns0:material>\n  "
+      ],
+      "protected_array_structure_sha256": "53ad261b57f07cad05ca54b5a934743d2e75456bcb0745726aa21b9e5e99f17e",
+      "references": [
+        {
+          "attribute": "url",
+          "tag": "instance_effect",
+          "value": "#MI_Comn_car_A_00-effect"
+        },
+        {
+          "attribute": "source",
+          "tag": "accessor",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-positions-array"
+        },
+        {
+          "attribute": "source",
+          "tag": "accessor",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-normals-array"
+        },
+        {
+          "attribute": "source",
+          "tag": "accessor",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-map-0-array"
+        },
+        {
+          "attribute": "source",
+          "tag": "accessor",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-map-1-array"
+        },
+        {
+          "attribute": "source",
+          "tag": "accessor",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-colors-Col-array"
+        },
+        {
+          "attribute": "source",
+          "tag": "input",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-positions"
+        },
+        {
+          "attribute": "source",
+          "tag": "input",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-vertices"
+        },
+        {
+          "attribute": "source",
+          "tag": "input",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-normals"
+        },
+        {
+          "attribute": "source",
+          "tag": "input",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-map-0"
+        },
+        {
+          "attribute": "source",
+          "tag": "input",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-map-1"
+        },
+        {
+          "attribute": "source",
+          "tag": "input",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh-colors-Col"
+        },
+        {
+          "attribute": "url",
+          "tag": "instance_geometry",
+          "value": "#SM_comn_carG_00_47539089_31c6f84c-mesh"
+        },
+        {
+          "attribute": "target",
+          "tag": "instance_material",
+          "value": "#MI_Comn_car_A_00-material"
+        },
+        {
+          "attribute": "url",
+          "tag": "instance_visual_scene",
+          "value": "#Scene"
+        }
+      ],
+      "root_attributes": {
+        "version": "1.4.1"
+      },
+      "scenes": [
+        {
+          "line": 998,
+          "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+          "object": {
+            "__parent": "exported",
+            "class": "TSStatic",
+            "collisionType": "None",
+            "decalType": "None",
+            "isRenderEnabled": false,
+            "playAmbient": false,
+            "position": [
+              951.70813,
+              2270.22876,
+              766.462524
+            ],
+            "rotationMatrix": [
+              -0.996549547,
+              -0.0307269972,
+              -0.0771025643,
+              0.0302888621,
+              -0.999517739,
+              0.00684577087,
+              -0.0772757307,
+              0.0044868011,
+              0.996999681
+            ],
+            "shapeName": "/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_comn_carG_00_47539089_31c6f84c.dae",
+            "useInstanceRenderData": true
+          }
+        }
+      ],
+      "shape_bytes": 124354,
+      "shape_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_comn_carg_00_47539089_31c6f84c.dae",
+      "shape_sha256": "fdad7aa0945b1f4d1faa442a1b185baa03dbb66178746b565dcff1b2c07216cc",
+      "textures": [
+        {
+          "actual_extension": ".dds",
+          "bytes": 5592580,
+          "field": "baseColorMap",
+          "fourcc": "DX10",
+          "height": 2048,
+          "layer": 0,
+          "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/comn/texture/t_car_a_00_d_d.color.dds",
+          "mipmap_count": 12,
+          "resolution": "compiled-dds",
+          "sha256": "2aa7ab97616bfe80af908342906f6c076f75b9019fe9dd4670895d3f7e3df4c3",
+          "source_reference": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.png",
+          "width": 2048
+        },
+        {
+          "actual_extension": ".dds",
+          "bytes": 5592580,
+          "field": "normalMap",
+          "fourcc": "DX10",
+          "height": 2048,
+          "layer": 0,
+          "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/comn/texture/t_car_a_00_n_n.normal.dds",
+          "mipmap_count": 12,
+          "resolution": "compiled-dds",
+          "sha256": "fda1e52cc003c7dd3882c79e279472327bf6f255a549e1c037b216b7ca8f129e",
+          "source_reference": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.png",
+          "width": 2048
+        },
+        {
+          "actual_extension": ".dds",
+          "bytes": 2796364,
+          "field": "opacityMap",
+          "fourcc": "DX10",
+          "height": 2048,
+          "layer": 0,
+          "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/comn/texture/t_car_a_00_d_o.data.dds",
+          "mipmap_count": 12,
+          "resolution": "compiled-dds",
+          "sha256": "de64bbd2e537cda1fdcb2f3a7e75fd9970129507442077007646b9fa6d87ad07",
+          "source_reference": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_o.data.png",
+          "width": 2048
+        },
+        {
+          "actual_extension": ".dds",
+          "bytes": 2796364,
+          "field": "roughnessMap",
+          "fourcc": "DX10",
+          "height": 2048,
+          "layer": 0,
+          "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/comn/texture/t_car_a_00_c_r.data.dds",
+          "mipmap_count": 12,
+          "resolution": "compiled-dds",
+          "sha256": "832457ed355cf1ec479f00084b737bc703449d3429386b1263f1548001c18d4c",
+          "source_reference": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.png",
+          "width": 2048
+        }
+      ]
+    }
+  },
+  "status": "Observed static source closure; no runtime validation",
+  "texture_hash_groups": {
+    "2aa7ab97616bfe80af908342906f6c076f75b9019fe9dd4670895d3f7e3df4c3": [
+      "gameproject_akina_day_dry:baseColorMap",
+      "gameproject_akagi:baseColorMap"
+    ],
+    "832457ed355cf1ec479f00084b737bc703449d3429386b1263f1548001c18d4c": [
+      "gameproject_akina_day_dry:roughnessMap",
+      "gameproject_akagi:roughnessMap"
+    ],
+    "de64bbd2e537cda1fdcb2f3a7e75fd9970129507442077007646b9fa6d87ad07": [
+      "gameproject_akina_day_dry:opacityMap"
+    ],
+    "fda1e52cc003c7dd3882c79e279472327bf6f255a549e1c037b216b7ca8f129e": [
+      "gameproject_akina_day_dry:normalMap",
+      "gameproject_akagi:normalMap"
+    ]
+  }
+}

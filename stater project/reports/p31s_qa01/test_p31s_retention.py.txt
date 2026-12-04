@@ -1,0 +1,29 @@
+test_all_actual_dematerialized_payloads (test_p31s_retention.ActualFrozenCleanupTests.test_all_actual_dematerialized_payloads) ... skipped 'Explicit actual archive I/O opt-in'
+test_all_independently_pinned_documents_reject_changes (test_p31s_retention.RetentionResolutionTests.test_all_independently_pinned_documents_reject_changes) ... ok
+test_ambiguous_duplicate_json_fields_rejected (test_p31s_retention.RetentionResolutionTests.test_ambiguous_duplicate_json_fields_rejected) ... ok
+test_authorized_absent_original_resolves_without_writes (test_p31s_retention.RetentionResolutionTests.test_authorized_absent_original_resolves_without_writes) ... ok
+test_changed_archive_rejected (test_p31s_retention.RetentionResolutionTests.test_changed_archive_rejected) ... ok
+test_changed_existing_original_never_falls_back (test_p31s_retention.RetentionResolutionTests.test_changed_existing_original_never_falls_back) ... ok
+test_changed_keeper_rejected (test_p31s_retention.RetentionResolutionTests.test_changed_keeper_rejected) ... ok
+test_changed_postcheck_rejected_even_with_unchanged_resolution (test_p31s_retention.RetentionResolutionTests.test_changed_postcheck_rejected_even_with_unchanged_resolution) ... ok
+test_changed_resolution_pin_rejected (test_p31s_retention.RetentionResolutionTests.test_changed_resolution_pin_rejected) ... ok
+test_dotdot_alias_rejected (test_p31s_retention.RetentionResolutionTests.test_dotdot_alias_rejected) ... ok
+test_duplicate_input_rows_rejected (test_p31s_retention.RetentionResolutionTests.test_duplicate_input_rows_rejected) ... ok
+test_duplicate_resolution_mapping_rejected (test_p31s_retention.RetentionResolutionTests.test_duplicate_resolution_mapping_rejected) ... ok
+test_existing_correct_original_uses_original (test_p31s_retention.RetentionResolutionTests.test_existing_correct_original_uses_original) ... ok
+test_failed_cleanup_execution_rejected_at_inspection (test_p31s_retention.RetentionResolutionTests.test_failed_cleanup_execution_rejected_at_inspection) ... ok
+test_hardlink_alias_rejected (test_p31s_retention.RetentionResolutionTests.test_hardlink_alias_rejected) ... ok
+test_incomplete_pins_rejected (test_p31s_retention.RetentionResolutionTests.test_incomplete_pins_rejected) ... ok
+test_missing_archive_rejected (test_p31s_retention.RetentionResolutionTests.test_missing_archive_rejected) ... ok
+test_missing_execution_mapping_rejected (test_p31s_retention.RetentionResolutionTests.test_missing_execution_mapping_rejected) ... ok
+test_reparse_ancestor_rejected (test_p31s_retention.RetentionResolutionTests.test_reparse_ancestor_rejected) ... ok
+test_same_length_corruption_is_detected_by_hash (test_p31s_retention.RetentionResolutionTests.test_same_length_corruption_is_detected_by_hash) ... ok
+test_size_field_is_checked (test_p31s_retention.RetentionResolutionTests.test_size_field_is_checked) ... ok
+test_source_and_resolution_files_unchanged_on_failure (test_p31s_retention.RetentionResolutionTests.test_source_and_resolution_files_unchanged_on_failure) ... ok
+test_unmapped_missing_original_rejected (test_p31s_retention.RetentionResolutionTests.test_unmapped_missing_original_rejected) ... ok
+test_wrong_historical_hash_rejected (test_p31s_retention.RetentionResolutionTests.test_wrong_historical_hash_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 1.449s
+
+OK (skipped=1)

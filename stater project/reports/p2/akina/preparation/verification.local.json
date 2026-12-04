@@ -1,0 +1,30 @@
+{
+  "status": "Verified by test: preparation only",
+  "checks": {
+    "source_archive_matches_p0_hash": true,
+    "executable_matches_proven_hash": true,
+    "bootstrap_log_still_matches_success": true,
+    "bootstrap_copy_hash_and_stability": true,
+    "no_zip_staged": true,
+    "only_empty_mod_database": true,
+    "no_level_overrides": true,
+    "no_session_created": true,
+    "approval_pending": true,
+    "same_flags_as_successful_probe": true,
+    "five_samples_honestly_unrun": true,
+    "protected_snapshot_unchanged_during_preparation": true,
+    "p20r_evidence_preserved": true
+  },
+  "all_checks_passed": true,
+  "powershell_7_validation": "Passed actual -ValidateOnly",
+  "windows_powershell_5_validation": "Passed actual -ValidateOnly",
+  "powershell_parser": "Passed",
+  "unapproved_invocation": "Refused before staging/launch",
+  "runtime_tool_test_command": "python -m unittest discover -s tests -p test_p2_runtime.py -v",
+  "runtime_tool_tests": 6,
+  "runtime_tool_result": "Passed",
+  "game_launches_this_preparation": 0,
+  "source_map_staged": false,
+  "map_compatibility": "Unknown",
+  "script_sha256": "3e5baa1b4b32facd6e19fa6069ef2f12f580925672a7f4b8bda047ed796ff5fe"
+}

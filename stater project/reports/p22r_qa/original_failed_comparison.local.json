@@ -1,0 +1,189 @@
+{
+  "pairs": [
+    {
+      "pilot": "akina",
+      "source_sha256": "fdad7aa0945b1f4d1faa442a1b185baa03dbb66178746b565dcff1b2c07216cc",
+      "failed_sha256": "321924b3dd72833c33d97c33fbe2254733ee7b368cbafabb12c39be8d5186d06",
+      "source_bytes": 124354,
+      "failed_bytes": 125380,
+      "parsed_attribute_changes": [
+        {
+          "path": "/COLLADA/library_effects[1]/effect[0]",
+          "attribute": "id",
+          "source": "MI_Comn_car_A_00-effect",
+          "failed": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-effect"
+        },
+        {
+          "path": "/COLLADA/library_materials[3]/material[0]",
+          "attribute": "id",
+          "source": "MI_Comn_car_A_00-material",
+          "failed": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-material"
+        },
+        {
+          "path": "/COLLADA/library_materials[3]/material[0]",
+          "attribute": "name",
+          "source": "MI_Comn_car_A_00",
+          "failed": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab"
+        },
+        {
+          "path": "/COLLADA/library_materials[3]/material[0]/instance_effect[0]",
+          "attribute": "url",
+          "source": "#MI_Comn_car_A_00-effect",
+          "failed": "#NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-effect"
+        },
+        {
+          "path": "/COLLADA/library_geometries[4]/geometry[0]/mesh[0]/triangles[6]",
+          "attribute": "material",
+          "source": "MI_Comn_car_A_00-material",
+          "failed": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-material"
+        },
+        {
+          "path": "/COLLADA/library_visual_scenes[5]/visual_scene[0]/node[0]/node[1]/node[1]/instance_geometry[1]/bind_material[0]/technique_common[0]/instance_material[0]",
+          "attribute": "symbol",
+          "source": "MI_Comn_car_A_00-material",
+          "failed": "NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-material"
+        },
+        {
+          "path": "/COLLADA/library_visual_scenes[5]/visual_scene[0]/node[0]/node[1]/node[1]/instance_geometry[1]/bind_material[0]/technique_common[0]/instance_material[0]",
+          "attribute": "target",
+          "source": "#MI_Comn_car_A_00-material",
+          "failed": "#NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab-material"
+        }
+      ],
+      "parsed_attribute_change_count": 7,
+      "protected_tree_equal_after_identity_restoration": true,
+      "source_declaration": "<?xml version=\"1.0\" encoding=\"utf-8\"?>",
+      "failed_declaration": "<?xml version='1.0' encoding='utf-8'?>",
+      "source_root_lexical": "<COLLADA xmlns=\"http://www.collada.org/2005/11/COLLADASchema\" version=\"1.4.1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">",
+      "failed_root_lexical": "<ns0:COLLADA xmlns:ns0=\"http://www.collada.org/2005/11/COLLADASchema\" version=\"1.4.1\">",
+      "well_formed_XML": true,
+      "namespace_uri_equivalent": true,
+      "source_line_count": 136,
+      "failed_line_count": 136,
+      "source_BOM": false,
+      "failed_BOM": false
+    },
+    {
+      "pilot": "akagi",
+      "source_sha256": "9f18fd23e13dcff00258ad47c60bf81192802b554c68d78b4d1c2dc494037ce9",
+      "failed_sha256": "bae3933c1c701db7a9a26d8031bfcc0be2510997929c838cea57a71c57945ad1",
+      "source_bytes": 124354,
+      "failed_bytes": 125380,
+      "parsed_attribute_changes": [
+        {
+          "path": "/COLLADA/library_effects[1]/effect[0]",
+          "attribute": "id",
+          "source": "MI_Comn_car_A_00-effect",
+          "failed": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-effect"
+        },
+        {
+          "path": "/COLLADA/library_materials[3]/material[0]",
+          "attribute": "id",
+          "source": "MI_Comn_car_A_00-material",
+          "failed": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-material"
+        },
+        {
+          "path": "/COLLADA/library_materials[3]/material[0]",
+          "attribute": "name",
+          "source": "MI_Comn_car_A_00",
+          "failed": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9"
+        },
+        {
+          "path": "/COLLADA/library_materials[3]/material[0]/instance_effect[0]",
+          "attribute": "url",
+          "source": "#MI_Comn_car_A_00-effect",
+          "failed": "#NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-effect"
+        },
+        {
+          "path": "/COLLADA/library_geometries[4]/geometry[0]/mesh[0]/triangles[6]",
+          "attribute": "material",
+          "source": "MI_Comn_car_A_00-material",
+          "failed": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-material"
+        },
+        {
+          "path": "/COLLADA/library_visual_scenes[5]/visual_scene[0]/node[0]/node[1]/node[1]/instance_geometry[1]/bind_material[0]/technique_common[0]/instance_material[0]",
+          "attribute": "symbol",
+          "source": "MI_Comn_car_A_00-material",
+          "failed": "NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-material"
+        },
+        {
+          "path": "/COLLADA/library_visual_scenes[5]/visual_scene[0]/node[0]/node[1]/node[1]/instance_geometry[1]/bind_material[0]/technique_common[0]/instance_material[0]",
+          "attribute": "target",
+          "source": "#MI_Comn_car_A_00-material",
+          "failed": "#NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9-material"
+        }
+      ],
+      "parsed_attribute_change_count": 7,
+      "protected_tree_equal_after_identity_restoration": true,
+      "source_declaration": "<?xml version=\"1.0\" encoding=\"utf-8\"?>",
+      "failed_declaration": "<?xml version='1.0' encoding='utf-8'?>",
+      "source_root_lexical": "<COLLADA xmlns=\"http://www.collada.org/2005/11/COLLADASchema\" version=\"1.4.1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">",
+      "failed_root_lexical": "<ns0:COLLADA xmlns:ns0=\"http://www.collada.org/2005/11/COLLADASchema\" version=\"1.4.1\">",
+      "well_formed_XML": true,
+      "namespace_uri_equivalent": true,
+      "source_line_count": 136,
+      "failed_line_count": 136,
+      "source_BOM": false,
+      "failed_BOM": false
+    }
+  ],
+  "native_log_sha256": "97389a77e6f31ee7d0095ab76721b569ba81f3ea68adc28c606759f9d415a050",
+  "native_relevant_lines": [
+    {
+      "line": 312,
+      "text": " 26.78405|E|engine::ColladaErrorHandler::handleError| /levels/japan_p22_canonical/art/canonical/mesh/7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.dae - Collada Shape error: Failed to load XML document from memory"
+    },
+    {
+      "line": 313,
+      "text": " 26.78406|E|engine::ColladaErrorHandler::handleError| /levels/japan_p22_canonical/art/canonical/mesh/7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.dae - Collada Shape error: Could not parse /levels/japan_p22_canonical/art/canonical/mesh/7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.dae"
+    },
+    {
+      "line": 316,
+      "text": " 26.78650|E|engine::ColladaErrorHandler::handleError| /levels/japan_p22_canonical/art/canonical/mesh/7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.dae - Collada Shape error: Failed to load XML document from memory"
+    },
+    {
+      "line": 317,
+      "text": " 26.78651|E|engine::ColladaErrorHandler::handleError| /levels/japan_p22_canonical/art/canonical/mesh/7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.dae - Collada Shape error: Could not parse /levels/japan_p22_canonical/art/canonical/mesh/7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.dae"
+    },
+    {
+      "line": 320,
+      "text": " 26.78851|E|engine::ColladaErrorHandler::handleError| /levels/japan_p22_canonical/art/canonical/mesh/2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.dae - Collada Shape error: Failed to load XML document from memory"
+    },
+    {
+      "line": 321,
+      "text": " 26.78852|E|engine::ColladaErrorHandler::handleError| /levels/japan_p22_canonical/art/canonical/mesh/2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.dae - Collada Shape error: Could not parse /levels/japan_p22_canonical/art/canonical/mesh/2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.dae"
+    },
+    {
+      "line": 324,
+      "text": " 26.79033|E|engine::ColladaErrorHandler::handleError| /levels/japan_p22_canonical/art/canonical/mesh/2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.dae - Collada Shape error: Failed to load XML document from memory"
+    },
+    {
+      "line": 325,
+      "text": " 26.79034|E|engine::ColladaErrorHandler::handleError| /levels/japan_p22_canonical/art/canonical/mesh/2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.dae - Collada Shape error: Could not parse /levels/japan_p22_canonical/art/canonical/mesh/2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.dae"
+    },
+    {
+      "line": 454,
+      "text": " 32.91089|I|GELua.P22_CANONICAL_CONSUMER| {\"skin\":\"\",\"name\":\"nsjt_akina_original_flags\",\"targets\":[\"NoMesh\"],\"renderEnabled\":false,\"shapeName\":\"/levels/japan_p22_canonical/art/canonical/mesh/7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.dae\",\"collisionType\":\"None\",\"materials\":[{\"name\":\"NoMesh\",\"mapTo\":\"NoMesh\",\"groundType\":\"\",\"definitionFile\":\"/core/art/shapes/main.materials.json\",\"autoGenerated\":false,\"layers\":{\"3\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}},\"0\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}},\"2\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}},\"1\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}}}}],\"status\":\"Observed\"}"
+    },
+    {
+      "line": 455,
+      "text": " 32.91095|I|GELua.P22_CANONICAL_CONSUMER| {\"skin\":\"\",\"name\":\"nsjt_akina_visibility_diagnostic\",\"targets\":[\"NoMesh\"],\"renderEnabled\":false,\"shapeName\":\"/levels/japan_p22_canonical/art/canonical/mesh/7e1e2fb7a9759bd1a551ee3f901cf085db01df8ea566bf629f55d5f5d32bf4dc.dae\",\"collisionType\":\"None\",\"materials\":[{\"name\":\"NoMesh\",\"mapTo\":\"NoMesh\",\"groundType\":\"\",\"definitionFile\":\"/core/art/shapes/main.materials.json\",\"autoGenerated\":false,\"layers\":{\"3\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}},\"0\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}},\"2\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}},\"1\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}}}}],\"status\":\"Observed\"}"
+    },
+    {
+      "line": 456,
+      "text": " 32.91100|I|GELua.P22_CANONICAL_CONSUMER| {\"skin\":\"\",\"name\":\"nsjt_akagi_original_flags\",\"targets\":[\"NoMesh\"],\"renderEnabled\":false,\"shapeName\":\"/levels/japan_p22_canonical/art/canonical/mesh/2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.dae\",\"collisionType\":\"None\",\"materials\":[{\"name\":\"NoMesh\",\"mapTo\":\"NoMesh\",\"groundType\":\"\",\"definitionFile\":\"/core/art/shapes/main.materials.json\",\"autoGenerated\":false,\"layers\":{\"3\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}},\"0\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}},\"2\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}},\"1\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}}}}],\"status\":\"Observed\"}"
+    },
+    {
+      "line": 457,
+      "text": " 32.91104|I|GELua.P22_CANONICAL_CONSUMER| {\"skin\":\"\",\"name\":\"nsjt_akagi_visibility_diagnostic\",\"targets\":[\"NoMesh\"],\"renderEnabled\":false,\"shapeName\":\"/levels/japan_p22_canonical/art/canonical/mesh/2aa9f0622872273b9cdc282ab68542a47ee22d037fda314785953ae1ddcf5da8.dae\",\"collisionType\":\"None\",\"materials\":[{\"name\":\"NoMesh\",\"mapTo\":\"NoMesh\",\"groundType\":\"\",\"definitionFile\":\"/core/art/shapes/main.materials.json\",\"autoGenerated\":false,\"layers\":{\"3\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}},\"0\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}},\"2\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}},\"1\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}}}}],\"status\":\"Observed\"}"
+    },
+    {
+      "line": 458,
+      "text": " 32.91117|I|GELua.P22_CANONICAL_DEFINITION| {\"name\":\"NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab\",\"mapTo\":\"NSJT_MATERIAL_03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab\",\"groundType\":\"\",\"definitionFile\":\"/levels/japan_p22_canonical/art/canonical/material/03cee2451c279c5fbdb09450985e351c3c945299654e1694b8006fdf5da7f7ab.materials.json\",\"autoGenerated\":false,\"layers\":{\"3\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}},\"0\":{\"normalMap\":{\"compiledExists\":true,\"compiledCandidate\":\"/levels/japan_p22_canonical/art/canonical/texture/0f6823be61cbb71fb2527f270c3470bc25b1d823db841de2d0cf04974429b8f4.normal.dds\",\"reference\":\"/levels/japan_p22_canonical/art/canonical/texture/0f6823be61cbb71fb2527f270c3470bc25b1d823db841de2d0cf04974429b8f4.normal.png\"},\"roughnessMap\":{\"compiledExists\":true,\"compiledCandidate\":\"/levels/japan_p22_canonical/art/canonical/texture/c09bbe5f55eab91c557c23bf4d29dc5f95eda088c1e05b070b3c7f61812ec21f.data.dds\",\"reference\":\"/levels/japan_p22_canonical/art/canonical/texture/c09bbe5f55eab91c557c23bf4d29dc5f95eda088c1e05b070b3c7f61812ec21f.data.png\"},\"baseColorMap\":{\"compiledExists\":true,\"compiledCandidate\":\"/levels/japan_p22_canonical/art/canonical/texture/d98f66e16322cf1f3b72358c16cabb7d70dd626ce82d76faa2bfb5e82939850b.color.dds\",\"reference\":\"/levels/japan_p22_canonical/art/canonical/texture/d98f66e16322cf1f3b72358c16cabb7d70dd626ce82d76faa2bfb5e82939850b.color.png\"},\"opacityMap\":{\"compiledExists\":true,\"compiledCandidate\":\"/levels/japan_p22_canonical/art/canonical/texture/5f84377a37c6307870dfe475c9d16dec54e093f1891048b2132f97c6a593dd74.data.dds\",\"reference\":\"/levels/japan_p22_canonical/art/canonical/texture/5f84377a37c6307870dfe475c9d16dec54e093f1891048b2132f97c6a593dd74.data.png\"}},\"2\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}},\"1\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}}}}"
+    },
+    {
+      "line": 459,
+      "text": " 32.91126|I|GELua.P22_CANONICAL_DEFINITION| {\"name\":\"NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9\",\"mapTo\":\"NSJT_MATERIAL_9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9\",\"groundType\":\"\",\"definitionFile\":\"/levels/japan_p22_canonical/art/canonical/material/9428bf72070e82779ee0daac714d9452dd78ec5f1c4e3902aa12adf9978a18f9.materials.json\",\"autoGenerated\":false,\"layers\":{\"3\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}},\"0\":{\"normalMap\":{\"compiledExists\":true,\"compiledCandidate\":\"/levels/japan_p22_canonical/art/canonical/texture/0f6823be61cbb71fb2527f270c3470bc25b1d823db841de2d0cf04974429b8f4.normal.dds\",\"reference\":\"/levels/japan_p22_canonical/art/canonical/texture/0f6823be61cbb71fb2527f270c3470bc25b1d823db841de2d0cf04974429b8f4.normal.png\"},\"roughnessMap\":{\"compiledExists\":true,\"compiledCandidate\":\"/levels/japan_p22_canonical/art/canonical/texture/c09bbe5f55eab91c557c23bf4d29dc5f95eda088c1e05b070b3c7f61812ec21f.data.dds\",\"reference\":\"/levels/japan_p22_canonical/art/canonical/texture/c09bbe5f55eab91c557c23bf4d29dc5f95eda088c1e05b070b3c7f61812ec21f.data.png\"},\"baseColorMap\":{\"compiledExists\":true,\"compiledCandidate\":\"/levels/japan_p22_canonical/art/canonical/texture/d98f66e16322cf1f3b72358c16cabb7d70dd626ce82d76faa2bfb5e82939850b.color.dds\",\"reference\":\"/levels/japan_p22_canonical/art/canonical/texture/d98f66e16322cf1f3b72358c16cabb7d70dd626ce82d76faa2bfb5e82939850b.color.png\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}},\"2\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}},\"1\":{\"normalMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"roughnessMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"baseColorMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"},\"opacityMap\":{\"compiledExists\":false,\"compiledCandidate\":\"\",\"reference\":\"\"}}}}"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "coordinate_frame": {
+      "axis": "Source meters Z-up, full COLLADA and scene transforms retained",
+      "scale": 1
+    },
+    "native_source_stage_acceptance": "Accepted bounded P2.4R/P2.5; connector junction native acceptance Unknown",
+    "ports": [
+      "nsjt.port.akina.start.v1",
+      "nsjt.port.akina.end.v1"
+    ],
+    "protected_geometry": {
+      "catalog": "reports/p1/pilot_geometry_catalog.json",
+      "collision_and_scenery_policy": "All original active geometry and forests; only approved eight distant shells excluded",
+      "stage": "gameproject_akina_day_dry"
+    },
+    "road_graph": {
+      "navigation_support": "AI nodes are supporting evidence only",
+      "surface_catalog": "reports/p1/pilot_geometry_catalog.json"
+    },
+    "schema": "nsjt-stage-definition-1",
+    "source_identity": {
+      "sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "source_stage_id": "gameproject_akina_day_dry"
+    },
+    "spawn_route_metadata": {
+      "scene_manifest": "build/p25r_background/release01/manifest.json",
+      "source_qualified": true
+    },
+    "stage_id": "akina",
+    "world_transform": {
+      "scale": 1,
+      "translation_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw_degrees": 0
+    }
+  },
+  {
+    "coordinate_frame": {
+      "axis": "Source meters Z-up, full COLLADA and scene transforms retained",
+      "scale": 1
+    },
+    "native_source_stage_acceptance": "Accepted bounded P2.4R/P2.5; connector junction native acceptance Unknown",
+    "ports": [
+      "nsjt.port.akagi.start.v1",
+      "nsjt.port.akagi.end.v1"
+    ],
+    "protected_geometry": {
+      "catalog": "reports/p1/pilot_geometry_catalog.json",
+      "collision_and_scenery_policy": "All original active geometry and forests; only approved eight distant shells excluded",
+      "stage": "gameproject_akagi"
+    },
+    "road_graph": {
+      "navigation_support": "AI nodes are supporting evidence only",
+      "surface_catalog": "reports/p1/pilot_geometry_catalog.json"
+    },
+    "schema": "nsjt-stage-definition-1",
+    "source_identity": {
+      "sha256": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "source_stage_id": "gameproject_akagi"
+    },
+    "spawn_route_metadata": {
+      "scene_manifest": "build/p25r_background/release01/manifest.json",
+      "source_qualified": true
+    },
+    "stage_id": "akagi",
+    "world_transform": {
+      "scale": 1,
+      "translation_m": [
+        4760.9279,
+        0.0,
+        0.0
+      ],
+      "yaw_degrees": 0
+    }
+  }
+]

@@ -1,0 +1,258 @@
+{
+  "checks": [
+    {
+      "id": "haruna_akagi_1_5000_3301",
+      "planning_geometry_passed": true,
+      "topology": {
+        "all_edges_valence2": true,
+        "minimum_double_area_m2": 7.612075909129539e-08,
+        "triangles": 70024,
+        "vertices": 35014
+      }
+    },
+    {
+      "id": "haruna_akagi_1_5000_3302",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_1_6000_3301",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_1_6000_3302",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_1_7500_3301",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_1_7500_3302",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_1_10000_3301",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_1_10000_3302",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_2_5000_3301",
+      "planning_geometry_passed": true,
+      "topology": {
+        "all_edges_valence2": true,
+        "minimum_double_area_m2": 7.612075909129539e-08,
+        "triangles": 70024,
+        "vertices": 35014
+      }
+    },
+    {
+      "id": "haruna_akagi_2_5000_3302",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_2_6000_3301",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_2_6000_3302",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_2_7500_3301",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_2_7500_3302",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_2_10000_3301",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_2_10000_3302",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_3_5000_3301",
+      "planning_geometry_passed": false,
+      "topology": {
+        "all_edges_valence2": true,
+        "minimum_double_area_m2": 2.4834751826283168e-08,
+        "triangles": 70052,
+        "vertices": 35028
+      }
+    },
+    {
+      "id": "haruna_akagi_3_5000_3302",
+      "planning_geometry_passed": false,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_3_6000_3301",
+      "planning_geometry_passed": false,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_3_6000_3302",
+      "planning_geometry_passed": false,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_3_7500_3301",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_3_7500_3302",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_3_10000_3301",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    },
+    {
+      "id": "haruna_akagi_3_10000_3302",
+      "planning_geometry_passed": true,
+      "topology": {
+        "materialized": false
+      }
+    }
+  ],
+  "code": {
+    "tools\\p33_alignment.py": "288c508382df43d48d20bf54494c9f89384f6b8b0509bac534fecccac3e44d76",
+    "tools\\p33_geometry.py": "c70c3649604202d2f6ad7e6c89e78760416f21f35def12f70c3e4f3d8506741d",
+    "tools\\p33_pipeline.py": "8f5301cedfee0717ee52c6fc8886acefb950bb0d8fb590a3c4d50124119b7d9d",
+    "tools\\p33_vertical.py": "c2effc1ecf4e5c542efca2710043a07d618618ced623ca0ee555f243f7968b91"
+  },
+  "directory": "D:\\NotSoJapanToge_Geodata\\p33\\engineering02",
+  "files": {
+    "candidate_comparison.png": "3754a2299d37c1181c36fd228136ae7facb53310fe602403cf591f2939adc901",
+    "haruna_akagi_1_10000_3301\\candidate.json": "4c9e490149117392378b9ad3e3dbb42bdbb0c8c452b364d59e46ab42694d60ec",
+    "haruna_akagi_1_10000_3301\\placements.json": "9275a96b6eb156a334bd5e0759bd48dcdf7912e0deb84b11a05eb793be8b40b6",
+    "haruna_akagi_1_10000_3302\\candidate.json": "4240d795a2dcc2eefc259bf99efc57aaf2f56fa2c2ce99452a444a0276280e19",
+    "haruna_akagi_1_10000_3302\\placements.json": "6f7935c8bbec67073a72c215363d2b52dde3fb16dce16986cb330c2fa0b6c28d",
+    "haruna_akagi_1_5000_3301\\candidate.json": "be872080e30f3517f3cad9eefe5000cb509a99b802330aeac4c234686d2c50ea",
+    "haruna_akagi_1_5000_3301\\geometry.npz": "30f42b506419576f9f051a824f55d600a65de3779fddd32482a2567a68c50c93",
+    "haruna_akagi_1_5000_3301\\placements.json": "3f244a42d90f83446d8833e3f681792aeb50d4544e15064a4727f00838f0aab6",
+    "haruna_akagi_1_5000_3301\\road.dae": "f0cf078ee40d3bb01be0d8d33d57355db96dbba9342ec8b1bc406ec0e1dd6a45",
+    "haruna_akagi_1_5000_3301\\scene_patch.json": "616e42caafe4487fdcfc9b424550fc66059057ddaf0497cf38e23ecb30a3a3e2",
+    "haruna_akagi_1_5000_3302\\candidate.json": "c3695affd0f2b8894569801c016a90e26c1b1df40b9d898c563076b2b1e29629",
+    "haruna_akagi_1_5000_3302\\placements.json": "2ca5e1b0a5b8852274cc4ef5bdee45ce611f89e4308eecffc8c7cec7ba7f47fa",
+    "haruna_akagi_1_6000_3301\\candidate.json": "49dbbffe8043634c47981396fb8505598428f5a6b18937df6895a44e6bf5a3f3",
+    "haruna_akagi_1_6000_3301\\placements.json": "5bf000e68d10c068cbb8300db44c567beb532b783ac7828a7d099eff318615e1",
+    "haruna_akagi_1_6000_3302\\candidate.json": "5b3591f37f6019e8e99f5e7fb8f7335f0e5b6dd826b2e24174bc9e97ae5ccf4f",
+    "haruna_akagi_1_6000_3302\\placements.json": "358a605112180d046cd7e36d84bde53d50ab3f262e8322c842a0321ffe395265",
+    "haruna_akagi_1_7500_3301\\candidate.json": "447be1ad9741efac1556a60b19785c3659cde80ab2896c3e7f52a14fa29f70cd",
+    "haruna_akagi_1_7500_3301\\placements.json": "d219ad12398f441a59fb957c45bb249e42fd420109f3d2720f4ce960e7ca32bd",
+    "haruna_akagi_1_7500_3302\\candidate.json": "668e41b151dc0675b1f6dc26ed06b5c2eee3556870ff5f044bad3d04f0026c1e",
+    "haruna_akagi_1_7500_3302\\placements.json": "5ef144c0554d0657af6eb31a046d137a72b2a76ea033a68d9c2ebdae6db6c0a8",
+    "haruna_akagi_2_10000_3301\\candidate.json": "3d14fb8d90c6bf24de747b0524cdc5a9f138de9f4ec2b5e39163e42ab9dd75fe",
+    "haruna_akagi_2_10000_3301\\placements.json": "56b1008b0b42a2993f92714d6a6469220aca04516a7fee90546eae1e77237b5c",
+    "haruna_akagi_2_10000_3302\\candidate.json": "2f59bcca8367fd8ab48a6c65546d8cbe5507c9e8ae1bb7aede6a48a12f014466",
+    "haruna_akagi_2_10000_3302\\placements.json": "0dabced55bf3eece24e9e8edf8cb5fa545f7d12e1d7291e562762b77cb835f2b",
+    "haruna_akagi_2_5000_3301\\candidate.json": "dbd299eb826b1933f872347be248a00225c4ba57ea712bf372bccabb127727c9",
+    "haruna_akagi_2_5000_3301\\geometry.npz": "0c4c678dca34fdcebaae7c4dda2989e0965c1448c70274a9ff2ad93cabd3d4ff",
+    "haruna_akagi_2_5000_3301\\placements.json": "aad9454d6b029dcbfb01dcf57410ec9d63839f7de84d416232bc94fedc747d0a",
+    "haruna_akagi_2_5000_3301\\road.dae": "bd22257b53888cdd985dc9bf045f819017b27fcc39db48dbdf1e1c6cf69d59d1",
+    "haruna_akagi_2_5000_3301\\scene_patch.json": "f38202e3b18b71c86974126331f0e6cb4b374ecf069614f7bccf0347ce385dc6",
+    "haruna_akagi_2_5000_3302\\candidate.json": "235fe984b48dca1e732473350b7006e6527e2e979b0f0389a5a8214bbfbe5703",
+    "haruna_akagi_2_5000_3302\\placements.json": "18d03a853eac153d9d6caebb223e1004d3ce0ca14e05587dab0ef2251fd488a5",
+    "haruna_akagi_2_6000_3301\\candidate.json": "e156bb0fa682b73def9e44958085668a95fede2d496144fe7f7f2a8642b0d4d5",
+    "haruna_akagi_2_6000_3301\\placements.json": "981c91d4a2d38d536872f946468d90b64437d872dc013b4c8d1fadeac82948f2",
+    "haruna_akagi_2_6000_3302\\candidate.json": "028a1b414729fd08e009d537b063787fc18f83a2aae57d5ccc336fe426217a60",
+    "haruna_akagi_2_6000_3302\\placements.json": "610391ee6634319f77a8cdbe0715a94e915141fa0303ab7ce439f62bcf9d556b",
+    "haruna_akagi_2_7500_3301\\candidate.json": "fd2ca9f29de352edb1960412a2204edf5fa16f6d4b444bf921f4d7289daa2c72",
+    "haruna_akagi_2_7500_3301\\placements.json": "c3f2277de73ad16f925569c8490665c586dfcbe88ecfbfa3aaf4f31be0a62e65",
+    "haruna_akagi_2_7500_3302\\candidate.json": "1614b8969a22cfaf4bca939994ea1a3c7477ab0e37d368ca3d4ff0cd26e6e8ff",
+    "haruna_akagi_2_7500_3302\\placements.json": "321d25f354048d8d8c00924745e5b6259d9c9c1e8167bec64726a71a6c9e3645",
+    "haruna_akagi_3_10000_3301\\candidate.json": "50d2ae7486a601083c55d877832d7dd210ff0a98173dc980d0203adba077eb94",
+    "haruna_akagi_3_10000_3301\\placements.json": "c638a755835594402f1bedbb1867a672350f17c2fb84b83db6a3ff674b0e7179",
+    "haruna_akagi_3_10000_3302\\candidate.json": "4efe5a9d7aa0e4912bade3c28539611dbb5b04174a7d9b2aa4214fdacc6aeb70",
+    "haruna_akagi_3_10000_3302\\placements.json": "1119354a07a40c89eda2673a3996e712f8b4b93822a74258c1c8d554c07465d2",
+    "haruna_akagi_3_5000_3301\\candidate.json": "057d43cdd2f381015e3ddb9f59aa9daa7021a7b2bcb6c9a505662429a2d24039",
+    "haruna_akagi_3_5000_3301\\geometry.npz": "63ad7823b18000e23ac666c87a5686020edd8d65825b207ad24038107dde99aa",
+    "haruna_akagi_3_5000_3301\\placements.json": "38b21be34a6a5644b5665e708afc613ddb21a1ed9f5da5c8eb638845a3771652",
+    "haruna_akagi_3_5000_3301\\road.dae": "8970f208a1a4b0107dd2dd06c92275fc49ce91426eddc8a990926de7e0f9bf1f",
+    "haruna_akagi_3_5000_3301\\scene_patch.json": "4d7545703cf86a1be560c7bbcd78aecf524edb9c6fd80ac06562fae48b6c1fdc",
+    "haruna_akagi_3_5000_3302\\candidate.json": "f660109fa8dc89b45d121ff808504d63918cd99bd8057bc25f6a4f41a8742ee4",
+    "haruna_akagi_3_5000_3302\\placements.json": "6ecac96f580c2af5d84b3adf85f2b39bb4237ec23fa7d806bc0de8d6f5f1e881",
+    "haruna_akagi_3_6000_3301\\candidate.json": "f6b6260264a67ede1359f0f46a04a33ded43841b59cb61a0739036192194c567",
+    "haruna_akagi_3_6000_3301\\placements.json": "f3fe883fe40049d9db0d55a2048435ee2e8d8b7c42f6814e04c437ed3d38eb54",
+    "haruna_akagi_3_6000_3302\\candidate.json": "53b6bc301438301cd42f774cdaf59ddd87f1c248d31e1db15f9ab421e65dabf5",
+    "haruna_akagi_3_6000_3302\\placements.json": "e7f914dfa41a2db94776511bc6f83784e6abe4c6743f4ac2f6c7515536d45dd8",
+    "haruna_akagi_3_7500_3301\\candidate.json": "12a950e17531df2316abff03e9014745deb648b1002ca702dd781e676a961419",
+    "haruna_akagi_3_7500_3301\\placements.json": "4835309d293a870dc3e357afc3601124d628d9529e2d6dd7e1907f7148a6002e",
+    "haruna_akagi_3_7500_3302\\candidate.json": "5d39a1ee346c1363566d94bfee2b866c365fcfeb97ef60537c585f163e45554f",
+    "haruna_akagi_3_7500_3302\\placements.json": "b27e0ac09994494234dd9174b42a4a7e3bd3f8a4676bd7b1755cd0b8af1ce4ce",
+    "manifest.json": "23cb1436707e602ddee327cc07af24b2299c5133b5bef49e8b0548b378a0a847"
+  },
+  "inputs": {
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\configs\\p32_gameplay_relief.json": "6f0f761ee2c72e81e8579f972388f6d104131598ed4ab5f0cdd8e1356370e263",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\configs\\p33_rural.json": "91d2fc9388d238bea76502d518b3686fe01b257502628bf3700621f3f26a5b7c",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p30_ports01\\catalog.json": "7a7999e724f932a48e40e288243fb239f510192f3a7d8431bf001cd72ccebe82",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p32_routes01\\final02\\real_routes.json": "5da4abd6f31c67f8e4bd1082c4e642f0810b7d728d1fdd8322104363ed051b77",
+    "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p32_stages01\\road_matching.local.json": "147e43f4f24f8b08ef24dbc302e5fa52e3c9af752b639b16a9f66755499af8e1"
+  },
+  "runtime_ready": false,
+  "schema": "nsjt-p33-static-index-1"
+}

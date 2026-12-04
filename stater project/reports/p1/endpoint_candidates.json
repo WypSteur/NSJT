@@ -1,0 +1,1193 @@
+{
+  "schema_version": "p1-endpoints-1",
+  "status": "Observed",
+  "in_game_verified": false,
+  "stages": [
+    {
+      "stage_id": "gameproject_akina_day_dry",
+      "source_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "coordinate_frame": {
+        "frame_id": "gameproject_akina_day_dry:source-scene-metres-zup",
+        "unit": "metre",
+        "up_axis": "+Z",
+        "handedness": "right-handed analysis convention per COLLADA; installed import unverified",
+        "north_reference": null,
+        "forward_axis": "route varies; no single global road heading",
+        "composition": "p_scene = T_scene @ R_scene @ S_scene @ M_DAE_parent @ M_DAE_local @ p_mesh; column vectors; matrices serialized row by row",
+        "scene_parent_policy": "SimGroup organizational; no recursive parent transforms applied; no pilot SimGroup has transform fields",
+        "omitted_transform_fields": "analysis assumes position=0, rotation=I, scale=1; road/collision geometry overlap and primary BeamNG docs support convention; installed default behavior unverified",
+        "dae_unit_axis_counts": [
+          {
+            "unit_meter": 1.0,
+            "up_axis": "Z_UP",
+            "count": 744
+          }
+        ],
+        "engine_verified": false
+      },
+      "endpoints": [
+        {
+          "status": "Observed",
+          "candidate_zone": "start",
+          "external_connection_status": "Unknown: terminal-zone surface sample; not an approved connection boundary",
+          "ai_seed_index": 0,
+          "ai_seed_xyz": [
+            39.9220695,
+            33.096756,
+            1130.0
+          ],
+          "ai_vertical_offset_m": 0.0,
+          "position_m": [
+            39.65856448086687,
+            33.40953658945087,
+            1130.0
+          ],
+          "outward_tangent_unit": [
+            -0.7647776529811704,
+            -0.6442942972746326,
+            -0.0
+          ],
+          "surface_normal_unit": [
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "outward_bearing_degrees_from_source_x": -139.8872150954876,
+          "grade_radians": -0.0,
+          "grade_percent": -0.0,
+          "crossfall_radians": 0.0,
+          "crossfall_percent": 0.0,
+          "semantic_surface_horizontal_width_m": 5.599459920291597,
+          "semantic_surface_chord_width_m": 5.599459920291597,
+          "drivable_width_m": null,
+          "left_edge_m": [
+            41.46241452809774,
+            31.2683656815495,
+            1130.0
+          ],
+          "right_edge_m": [
+            37.854714433636,
+            35.55070749735224,
+            1130.0
+          ],
+          "support_triangle_index": 37,
+          "support_barycentric": [
+            0.00040725372017569317,
+            0.48194396107652054,
+            0.5176487852033037
+          ],
+          "support_plane_residual_m": 0.0,
+          "geometry_tangent_evidence": {
+            "boundary_segment_count": 8,
+            "axis_eigenvalue_ratio": 219155748001.7162,
+            "angle_from_ai_hint_degrees": 1.0065082603405187,
+            "radius_m": 30,
+            "weld_precision_m": 0.0001
+          },
+          "estimator_sensitivity_not_survey_error": [
+            {
+              "radius_m": 15,
+              "supported": true,
+              "angle_from_ai_hint_degrees": 1.0065125450733232,
+              "horizontal_width_m": 5.599459920291354
+            },
+            {
+              "radius_m": 45,
+              "supported": true,
+              "angle_from_ai_hint_degrees": 0.9885296681057825,
+              "horizontal_width_m": 5.5994601970484545
+            }
+          ],
+          "geometric_boundary_probe": {
+            "boundary_edge_index": 2,
+            "position_m": [
+              36.709945980429374,
+              30.92544454352765,
+              1130.0
+            ],
+            "distance_along_outward_xy_m": 3.8555238753950523,
+            "edge_direction_alignment_with_outward": 1.2615496990143579e-05,
+            "classification": "transverse geometric boundary candidate",
+            "plane_height_delta_m": 0.0,
+            "external_clearance_verified": false,
+            "note": "First selected-surface boundary intersection; topology/seam/barrier/other-surface checks still required"
+          },
+          "cross_section_triangle_indices": [
+            36,
+            37,
+            38,
+            39
+          ],
+          "vertical_hit_count": 1,
+          "disconnected_span_count": 1,
+          "validation": {
+            "in_game_verified": false,
+            "artistic_acceptance": null,
+            "position_uncertainty_m": null,
+            "angular_uncertainty_radians": null,
+            "static_candidate_checks_passed": true
+          },
+          "method": "AI terminal seed -> vertical triangle intersection -> local boundary-edge direction tensor (AI selects longitudinal family/sign) -> lateral connected triangle slice -> midpoint surface support; grade from central triangle plane; normal flipped upward",
+          "unknowns": [
+            "Physical contact and effective drivable width",
+            "External corridor, barriers and safe clearance",
+            "Runtime import/LOD/default-transform equivalence",
+            "Survey error is not calibrated; numerical settings are not accuracy claims"
+          ],
+          "endpoint_id": "gameproject_akina_day_dry:ai-start",
+          "frame_id": "gameproject_akina_day_dry:source-scene-metres-zup",
+          "ai_scene": {
+            "member": "levels/gameproject_akina_day_dry/main/missiongroup/airoads/items.level.json",
+            "line": 1,
+            "name": null,
+            "persistentId": "1a8a2d46-eb0d-40dd-9f7a-5f6f846d53cf"
+          },
+          "support_origin": {
+            "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+            "scene": {
+              "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+              "line": 673,
+              "name": null,
+              "persistentId": null
+            },
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "geometry_id": "SM_akina_dry_road_00_0a4b6d79_01ad46b0-mesh",
+            "primitive_index": 0,
+            "material_slot": "MI_akina_dry_road_00",
+            "collisionType": "Visible Mesh Final",
+            "isRenderEnabled": false,
+            "triangle_index": 37
+          },
+          "cross_section_origins": [
+            {
+              "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+              "scene": {
+                "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+                "line": 673,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akina_dry_road_00_0a4b6d79_01ad46b0-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akina_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 36
+            },
+            {
+              "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+              "scene": {
+                "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+                "line": 673,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akina_dry_road_00_0a4b6d79_01ad46b0-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akina_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 37
+            },
+            {
+              "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+              "scene": {
+                "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+                "line": 673,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akina_dry_road_00_0a4b6d79_01ad46b0-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akina_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 38
+            },
+            {
+              "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+              "scene": {
+                "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+                "line": 673,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akina_dry_road_00_0a4b6d79_01ad46b0-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akina_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 39
+            }
+          ],
+          "dedicated_collision_hits": [],
+          "additional_asphalt_material_hit_count": 0
+        },
+        {
+          "status": "Observed",
+          "candidate_zone": "end",
+          "external_connection_status": "Unknown: terminal-zone surface sample; not an approved connection boundary",
+          "ai_seed_index": 477,
+          "ai_seed_xyz": [
+            2073.35889,
+            2126.42065,
+            668.018616
+          ],
+          "ai_vertical_offset_m": -2.911628166657465e-05,
+          "position_m": [
+            2073.3252116092117,
+            2126.1397069755785,
+            668.0172619534104
+          ],
+          "outward_tangent_unit": [
+            0.9928913062125108,
+            -0.11902406720906039,
+            -0.0003542211556817885
+          ],
+          "surface_normal_unit": [
+            -0.0001686356339511917,
+            -0.004382765735334146,
+            0.9999903814170075
+          ],
+          "outward_bearing_degrees_from_source_x": -6.8357825149397105,
+          "grade_radians": -0.00035422116308929873,
+          "grade_percent": -0.03542211779043201,
+          "crossfall_radians": 0.0044374183001071035,
+          "crossfall_percent": 0.4437447425599493,
+          "semantic_surface_horizontal_width_m": 5.680648404884996,
+          "semantic_surface_chord_width_m": 5.680704333262148,
+          "drivable_width_m": null,
+          "left_edge_m": [
+            2073.663278569188,
+            2128.9598403599334,
+            668.029825452705
+          ],
+          "right_edge_m": [
+            2072.9871446492357,
+            2123.3195735912236,
+            668.004617874065
+          ],
+          "support_triangle_index": 7961,
+          "support_barycentric": [
+            0.7567939586901222,
+            0.24300059875101818,
+            0.00020544255885955094
+          ],
+          "support_plane_residual_m": 3.162861707594017e-14,
+          "geometry_tangent_evidence": {
+            "boundary_segment_count": 16,
+            "axis_eigenvalue_ratio": 5635.699880683315,
+            "angle_from_ai_hint_degrees": 6.293625876645273,
+            "radius_m": 30,
+            "weld_precision_m": 0.0001
+          },
+          "estimator_sensitivity_not_survey_error": [
+            {
+              "radius_m": 15,
+              "supported": true,
+              "angle_from_ai_hint_degrees": 6.449169274148825,
+              "horizontal_width_m": 5.680606135796511
+            },
+            {
+              "radius_m": 45,
+              "supported": true,
+              "angle_from_ai_hint_degrees": 6.179663311100491,
+              "horizontal_width_m": 5.6807059490150795
+            }
+          ],
+          "geometric_boundary_probe": {
+            "boundary_edge_index": 4250,
+            "position_m": [
+              2074.290524299709,
+              2126.0239889288673,
+              668.0169174294227
+            ],
+            "distance_along_outward_xy_m": 0.9722238717341751,
+            "edge_direction_alignment_with_outward": 0.011382396134336873,
+            "classification": "transverse geometric boundary candidate",
+            "plane_height_delta_m": -1.4170268514135387e-07,
+            "external_clearance_verified": false,
+            "note": "First selected-surface boundary intersection; topology/seam/barrier/other-surface checks still required"
+          },
+          "cross_section_triangle_indices": [
+            7959,
+            7960,
+            7961,
+            7962
+          ],
+          "vertical_hit_count": 1,
+          "disconnected_span_count": 1,
+          "validation": {
+            "in_game_verified": false,
+            "artistic_acceptance": null,
+            "position_uncertainty_m": null,
+            "angular_uncertainty_radians": null,
+            "static_candidate_checks_passed": true
+          },
+          "method": "AI terminal seed -> vertical triangle intersection -> local boundary-edge direction tensor (AI selects longitudinal family/sign) -> lateral connected triangle slice -> midpoint surface support; grade from central triangle plane; normal flipped upward",
+          "unknowns": [
+            "Physical contact and effective drivable width",
+            "External corridor, barriers and safe clearance",
+            "Runtime import/LOD/default-transform equivalence",
+            "Survey error is not calibrated; numerical settings are not accuracy claims"
+          ],
+          "endpoint_id": "gameproject_akina_day_dry:ai-end",
+          "frame_id": "gameproject_akina_day_dry:source-scene-metres-zup",
+          "ai_scene": {
+            "member": "levels/gameproject_akina_day_dry/main/missiongroup/airoads/items.level.json",
+            "line": 1,
+            "name": null,
+            "persistentId": "1a8a2d46-eb0d-40dd-9f7a-5f6f846d53cf"
+          },
+          "support_origin": {
+            "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_59_0a4b6e1d_01ad46b0.dae",
+            "scene": {
+              "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+              "line": 732,
+              "name": null,
+              "persistentId": null
+            },
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "geometry_id": "SM_akina_dry_road_59_0a4b6e1d_01ad46b0-mesh",
+            "primitive_index": 0,
+            "material_slot": "MI_akina_dry_road_00",
+            "collisionType": "Visible Mesh Final",
+            "isRenderEnabled": false,
+            "triangle_index": 90
+          },
+          "cross_section_origins": [
+            {
+              "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_59_0a4b6e1d_01ad46b0.dae",
+              "scene": {
+                "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+                "line": 732,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akina_dry_road_59_0a4b6e1d_01ad46b0-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akina_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 88
+            },
+            {
+              "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_59_0a4b6e1d_01ad46b0.dae",
+              "scene": {
+                "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+                "line": 732,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akina_dry_road_59_0a4b6e1d_01ad46b0-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akina_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 89
+            },
+            {
+              "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_59_0a4b6e1d_01ad46b0.dae",
+              "scene": {
+                "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+                "line": 732,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akina_dry_road_59_0a4b6e1d_01ad46b0-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akina_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 90
+            },
+            {
+              "asset_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_59_0a4b6e1d_01ad46b0.dae",
+              "scene": {
+                "member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+                "line": 732,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akina_dry_road_59_0a4b6e1d_01ad46b0-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akina_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 91
+            }
+          ],
+          "dedicated_collision_hits": [],
+          "additional_asphalt_material_hit_count": 0
+        }
+      ]
+    },
+    {
+      "stage_id": "gameproject_akagi",
+      "source_sha256": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "coordinate_frame": {
+        "frame_id": "gameproject_akagi:source-scene-metres-zup",
+        "unit": "metre",
+        "up_axis": "+Z",
+        "handedness": "right-handed analysis convention per COLLADA; installed import unverified",
+        "north_reference": null,
+        "forward_axis": "route varies; no single global road heading",
+        "composition": "p_scene = T_scene @ R_scene @ S_scene @ M_DAE_parent @ M_DAE_local @ p_mesh; column vectors; matrices serialized row by row",
+        "scene_parent_policy": "SimGroup organizational; no recursive parent transforms applied; no pilot SimGroup has transform fields",
+        "omitted_transform_fields": "analysis assumes position=0, rotation=I, scale=1; road/collision geometry overlap and primary BeamNG docs support convention; installed default behavior unverified",
+        "dae_unit_axis_counts": [
+          {
+            "unit_meter": 1.0,
+            "up_axis": "Z_UP",
+            "count": 611
+          }
+        ],
+        "engine_verified": false
+      },
+      "endpoints": [
+        {
+          "status": "Observed",
+          "candidate_zone": "start",
+          "external_connection_status": "Unknown: terminal-zone surface sample; not an approved connection boundary",
+          "ai_seed_index": 0,
+          "ai_seed_xyz": [
+            1987.93115,
+            1969.85388,
+            469.890442
+          ],
+          "ai_vertical_offset_m": -4.7923731472110376e-06,
+          "position_m": [
+            1987.970253493123,
+            1969.861182178291,
+            469.89064650789015
+          ],
+          "outward_tangent_unit": [
+            -0.18275562973584442,
+            0.9786646156181434,
+            0.0938932901588087
+          ],
+          "surface_normal_unit": [
+            0.012086243915036848,
+            -0.09325808004966761,
+            0.9955686079891611
+          ],
+          "outward_bearing_degrees_from_source_x": 100.5775722319285,
+          "grade_radians": 0.09403180011663202,
+          "grade_percent": 9.430992624650552,
+          "crossfall_radians": -0.008243948999503712,
+          "crossfall_percent": -0.8244135764911721,
+          "semantic_surface_horizontal_width_m": 8.418971664900837,
+          "semantic_surface_chord_width_m": 8.419257761004626,
+          "drivable_width_m": null,
+          "left_edge_m": [
+            1983.83229827702,
+            1969.0884612693412,
+            469.8249843526419
+          ],
+          "right_edge_m": [
+            1992.1082087092257,
+            1970.6339030872412,
+            469.89439149804826
+          ],
+          "support_triangle_index": 5673,
+          "support_barycentric": [
+            0.3130069830668277,
+            0.6233248346640314,
+            0.06366818226914085
+          ],
+          "support_plane_residual_m": 8.640522956372214e-15,
+          "geometry_tangent_evidence": {
+            "boundary_segment_count": 31,
+            "axis_eigenvalue_ratio": 7076.047206421812,
+            "angle_from_ai_hint_degrees": 2.1133488063706167,
+            "radius_m": 30,
+            "weld_precision_m": 0.0001
+          },
+          "estimator_sensitivity_not_survey_error": [
+            {
+              "radius_m": 15,
+              "supported": true,
+              "angle_from_ai_hint_degrees": 2.2824101433940385,
+              "horizontal_width_m": 8.418858701913802
+            },
+            {
+              "radius_m": 45,
+              "supported": true,
+              "angle_from_ai_hint_degrees": 1.965143424271392,
+              "horizontal_width_m": 8.419130990588435
+            }
+          ],
+          "geometric_boundary_probe": {
+            "boundary_edge_index": 8509,
+            "position_m": [
+              1987.718122194872,
+              1971.2113566185797,
+              470.0201315411676
+            ],
+            "distance_along_outward_xy_m": 1.373514182950545,
+            "edge_direction_alignment_with_outward": 0.01137518552925551,
+            "classification": "transverse geometric boundary candidate",
+            "plane_height_delta_m": -5.098801517533502e-05,
+            "external_clearance_verified": false,
+            "note": "First selected-surface boundary intersection; topology/seam/barrier/other-surface checks still required"
+          },
+          "cross_section_triangle_indices": [
+            5670,
+            5671,
+            5672,
+            5673,
+            5984,
+            5985,
+            6088,
+            6089,
+            6266,
+            6267,
+            6462,
+            6463
+          ],
+          "vertical_hit_count": 1,
+          "disconnected_span_count": 1,
+          "validation": {
+            "in_game_verified": false,
+            "artistic_acceptance": null,
+            "position_uncertainty_m": null,
+            "angular_uncertainty_radians": null,
+            "static_candidate_checks_passed": true
+          },
+          "method": "AI terminal seed -> vertical triangle intersection -> local boundary-edge direction tensor (AI selects longitudinal family/sign) -> lateral connected triangle slice -> midpoint surface support; grade from central triangle plane; normal flipped upward",
+          "unknowns": [
+            "Physical contact and effective drivable width",
+            "External corridor, barriers and safe clearance",
+            "Runtime import/LOD/default-transform equivalence",
+            "Survey error is not calibrated; numerical settings are not accuracy claims"
+          ],
+          "endpoint_id": "gameproject_akagi:ai-start",
+          "frame_id": "gameproject_akagi:source-scene-metres-zup",
+          "ai_scene": {
+            "member": "levels/gameproject_akagi/main/missiongroup/airoads/items.level.json",
+            "line": 1,
+            "name": null,
+            "persistentId": "831a967c-3450-4c7d-bf1b-0d39b1d97f79"
+          },
+          "support_origin": {
+            "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+            "scene": {
+              "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+              "line": 1084,
+              "name": null,
+              "persistentId": null
+            },
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+            "primitive_index": 0,
+            "material_slot": "MI_akagi_dry_road_00",
+            "collisionType": "Visible Mesh Final",
+            "isRenderEnabled": false,
+            "triangle_index": 21
+          },
+          "cross_section_origins": [
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akagi_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 18
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akagi_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 19
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akagi_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 20
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akagi_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 21
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 1,
+              "material_slot": "MI_akagi_dry_road_02",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 60
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 1,
+              "material_slot": "MI_akagi_dry_road_02",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 61
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 1,
+              "material_slot": "MI_akagi_dry_road_02",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 164
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 1,
+              "material_slot": "MI_akagi_dry_road_02",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 165
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 2,
+              "material_slot": "MI_akagi_dry_road_01",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 70
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 2,
+              "material_slot": "MI_akagi_dry_road_01",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 71
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 2,
+              "material_slot": "MI_akagi_dry_road_01",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 266
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1084,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_00_6a158619_61066039-mesh",
+              "primitive_index": 2,
+              "material_slot": "MI_akagi_dry_road_01",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 267
+            }
+          ],
+          "dedicated_collision_hits": [],
+          "additional_asphalt_material_hit_count": 0
+        },
+        {
+          "status": "Observed",
+          "candidate_zone": "end",
+          "external_connection_status": "Unknown: terminal-zone surface sample; not an approved connection boundary",
+          "ai_seed_index": 428,
+          "ai_seed_xyz": [
+            1.34202921,
+            1.39440238,
+            0.0913064554
+          ],
+          "ai_vertical_offset_m": -0.009842799289492637,
+          "position_m": [
+            1.1759013840885186,
+            1.540585015569031,
+            0.08222444292815727
+          ],
+          "outward_tangent_unit": [
+            -0.6601300645283001,
+            -0.7501983529849884,
+            -0.03782497963612145
+          ],
+          "surface_normal_unit": [
+            -0.022253652129598105,
+            -0.03080166177870486,
+            0.9992777554807097
+          ],
+          "outward_bearing_degrees_from_source_x": -131.34586238146898,
+          "grade_radians": -0.037834004997858654,
+          "grade_percent": -3.7852067355222605,
+          "crossfall_radians": -0.003316056659192806,
+          "crossfall_percent": -0.3316068813955461,
+          "semantic_surface_horizontal_width_m": 6.760749135643115,
+          "semantic_surface_chord_width_m": 6.760786307195634,
+          "drivable_width_m": null,
+          "left_edge_m": [
+            3.7136688960467534,
+            -0.6924999075863987,
+            0.07057967217810422
+          ],
+          "right_edge_m": [
+            -1.3618661278697155,
+            3.7736699387244617,
+            0.0929987815457867
+          ],
+          "support_triangle_index": 28776,
+          "support_barycentric": [
+            0.5165104911823029,
+            0.4385702111564062,
+            0.04491929766129086
+          ],
+          "support_plane_residual_m": 1.3958910879771746e-17,
+          "geometry_tangent_evidence": {
+            "boundary_segment_count": 16,
+            "axis_eigenvalue_ratio": 7826.991912259316,
+            "angle_from_ai_hint_degrees": 1.4922408738229485,
+            "radius_m": 30,
+            "weld_precision_m": 0.0001
+          },
+          "estimator_sensitivity_not_survey_error": [
+            {
+              "radius_m": 15,
+              "supported": true,
+              "angle_from_ai_hint_degrees": 1.6385715519433388,
+              "horizontal_width_m": 6.760684419110726
+            },
+            {
+              "radius_m": 45,
+              "supported": true,
+              "angle_from_ai_hint_degrees": 1.3844769795734235,
+              "horizontal_width_m": 6.76082499324168
+            }
+          ],
+          "geometric_boundary_probe": {
+            "boundary_edge_index": 2,
+            "position_m": [
+              -0.10228045332583324,
+              0.08800777243323576,
+              0.00889085327969906
+            ],
+            "distance_along_outward_xy_m": 1.9348719484172376,
+            "edge_direction_alignment_with_outward": 0.011583035163500514,
+            "classification": "transverse geometric boundary candidate",
+            "plane_height_delta_m": -9.468633323812814e-05,
+            "external_clearance_verified": false,
+            "note": "First selected-surface boundary intersection; topology/seam/barrier/other-surface checks still required"
+          },
+          "cross_section_triangle_indices": [
+            28773,
+            28774,
+            28775,
+            28776,
+            28957,
+            28958,
+            29009,
+            29010
+          ],
+          "vertical_hit_count": 1,
+          "disconnected_span_count": 1,
+          "validation": {
+            "in_game_verified": false,
+            "artistic_acceptance": null,
+            "position_uncertainty_m": null,
+            "angular_uncertainty_radians": null,
+            "static_candidate_checks_passed": true
+          },
+          "method": "AI terminal seed -> vertical triangle intersection -> local boundary-edge direction tensor (AI selects longitudinal family/sign) -> lateral connected triangle slice -> midpoint surface support; grade from central triangle plane; normal flipped upward",
+          "unknowns": [
+            "Physical contact and effective drivable width",
+            "External corridor, barriers and safe clearance",
+            "Runtime import/LOD/default-transform equivalence",
+            "Survey error is not calibrated; numerical settings are not accuracy claims"
+          ],
+          "endpoint_id": "gameproject_akagi:ai-end",
+          "frame_id": "gameproject_akagi:source-scene-metres-zup",
+          "ai_scene": {
+            "member": "levels/gameproject_akagi/main/missiongroup/airoads/items.level.json",
+            "line": 1,
+            "name": null,
+            "persistentId": "831a967c-3450-4c7d-bf1b-0d39b1d97f79"
+          },
+          "support_origin": {
+            "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+            "scene": {
+              "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+              "line": 1143,
+              "name": null,
+              "persistentId": null
+            },
+            "node_path": [
+              "base00",
+              "start01",
+              "node_a400"
+            ],
+            "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+            "primitive_index": 0,
+            "material_slot": "MI_akagi_dry_road_00",
+            "collisionType": "Visible Mesh Final",
+            "isRenderEnabled": false,
+            "triangle_index": 121
+          },
+          "cross_section_origins": [
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1143,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akagi_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 118
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1143,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akagi_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 119
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1143,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akagi_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 120
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1143,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+              "primitive_index": 0,
+              "material_slot": "MI_akagi_dry_road_00",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 121
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1143,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+              "primitive_index": 1,
+              "material_slot": "MI_akagi_dry_road_02",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 50
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1143,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+              "primitive_index": 1,
+              "material_slot": "MI_akagi_dry_road_02",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 51
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1143,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+              "primitive_index": 1,
+              "material_slot": "MI_akagi_dry_road_02",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 102
+            },
+            {
+              "asset_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_59_6a1586bd_09a1aadd.dae",
+              "scene": {
+                "member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+                "line": 1143,
+                "name": null,
+                "persistentId": null
+              },
+              "node_path": [
+                "base00",
+                "start01",
+                "node_a400"
+              ],
+              "geometry_id": "SM_akagi_dry_road_59_6a1586bd_09a1aadd-mesh",
+              "primitive_index": 1,
+              "material_slot": "MI_akagi_dry_road_02",
+              "collisionType": "Visible Mesh Final",
+              "isRenderEnabled": false,
+              "triangle_index": 103
+            }
+          ],
+          "dedicated_collision_hits": [],
+          "additional_asphalt_material_hit_count": 0
+        }
+      ]
+    }
+  ]
+}

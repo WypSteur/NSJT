@@ -1,0 +1,204 @@
+{
+  "acceptance": "Unknown: manual contextual assessment required",
+  "count_changes": {
+    "D|inputHelper|           Failed to assign any FFB interface for action \"accelerate\" in vehicle 'pickup', vehicle ID 18237. Dumping the 2 binding candidates that were considered:": {
+      "after": 2,
+      "before": 0
+    },
+    "D|inputHelper|           Failed to assign any FFB interface for action \"brake\" in vehicle 'pickup', vehicle ID 18237. Dumping the 2 binding candidates that were considered:": {
+      "after": 2,
+      "before": 0
+    },
+    "E|Crashreport| *** A crash has happened in C++ code on main thread \"===>>> BeamNGMain <<<===\". To fix it, please provide a programmer with the crash report (ZIP file when available, or DMP file otherwise).": {
+      "after": 1,
+      "before": 0
+    },
+    "E|Crashreport| *** For context, this is the current GELUA callstack (which may or may NOT have called the buggy C++ code):": {
+      "after": 1,
+      "before": 0
+    },
+    "E|Crashreport| *** If the previous log lines are timestamped milliseconds away from this line, they might be related to the crash. Otherwise, the logs are likely unrelated.": {
+      "after": 1,
+      "before": 0
+    },
+    "E|GELua.editor_terrainEditor.| No TerrainBlock object present": {
+      "after": 1,
+      "before": 0
+    },
+    "E|GELua.main_static_crashrpt| ": {
+      "after": 1,
+      "before": 0
+    },
+    "E|MaterialList.mapMaterials| [NO-MATERIAL] Unable to find material mapping to: MI_Comn_car_A_00 in unknown": {
+      "after": 1,
+      "before": 0
+    },
+    "E|PlayerActionLog|  -     3.117s (    1x) apply video mode \\\\.\\DISPLAY1, Window, 1280 x 720 165 Hz": {
+      "after": 1,
+      "before": 0
+    },
+    "E|PlayerActionLog|  -     3.192s (    1x) change setting folderCleanupRequested": {
+      "after": 1,
+      "before": 0
+    },
+    "E|PlayerActionLog|  -    47.912s (    1x) load level /levels/japan_p21b_material/main.level.json": {
+      "after": 1,
+      "before": 0
+    },
+    "E|PlayerActionLog|  -    48.005s (    1x) spawn vehicle 'pickup' config 'vehicles/pickup/d15_4wd_A.pc'": {
+      "after": 1,
+      "before": 0
+    },
+    "E|PlayerActionLog|  -    49.156s (    1x) change setting cameraConfig": {
+      "after": 1,
+      "before": 0
+    },
+    "E|PlayerActionLog|  -    82.968s (    6x) take screenshot": {
+      "after": 1,
+      "before": 0
+    },
+    "E|PlayerActionLog|  -   133.205s (    1x) change setting BeamNGWaypointDrawDebug": {
+      "after": 1,
+      "before": 0
+    },
+    "E|PlayerActionLog| Last 7 player actions (oldest first, consecutive repeats merged):": {
+      "after": 1,
+      "before": 0
+    },
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments.": {
+      "after": 0,
+      "before": 1
+    },
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.": {
+      "after": 2,
+      "before": 0
+    },
+    "W|GELua.core_licensePlateDesign.licensePlateDesign| could not find vehicles/common/licenseplates/japan_p21b_material/licensePlate-default.sktemplate.json": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.editor_forestEditor.| There's no ForestBrushGroup object.": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.editor_forestEditor.| There's no forest brushes file.": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.editor_main.editor| Deprecated preferences file format, using default values.": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.editor_main.editor| Editor windows state file 'settings/editor/windowsState.json' format version mismatch. Expected: 2 File: nil, will upgrade.": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_assemblySpline: 181.53 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_dynamicDecalsTool: 179.45 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_ezObjectSelect: 134.94 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_heroRoadEditor: 122.64 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_masterSpline: 94.55 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_rallyEditor: 252.29 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_roadArchitect: 95.72 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|d3d12| swap chain init: hwnd client extent 562x158 differs from target extent 1280x720, using client extent": {
+      "after": 1,
+      "before": 0
+    },
+    "W|engine::MaterialManager::mapMaterial| Warning, duplicate material. Overwriting. Old: /vehicles/autobello/main.materials.json / autobello_lightglass_on / mapTo = autobello_lightglass_on vs new: /vehicles/autobello/main.materials.json / autobello_lightglass_on / mapTo = autobello_lightglass_on": {
+      "after": 1,
+      "before": 0
+    },
+    "W|engine::SimNameDictionary::insert| Warning! You have a duplicate datablock name of autobello_lightglass_on. This can cause problems. You should rename one of them. ID (this object) 20393 and 20391 are conflicting.": {
+      "after": 1,
+      "before": 0
+    },
+    "W|libbeamng.:18237| [This extension is quite slow and should be optimized] extensionLoadInternal core_quickAccess: 86.37 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|libbeamng.:18237| [This extension is quite slow and should be optimized] extensionLoadInternal gameplayInterfaceModules_interactBeamstate: 254.38 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|libbeamng.:18237| [This extension is quite slow and should be optimized] extensionLoadInternal gameplayInterfaceModules_interactCargoContainers: 443.05 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|libbeamng.:18237| [This extension is quite slow and should be optimized] onExtensionLoaded gameplayInterface: 2357.76 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|transientPool| 'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope": {
+      "after": 2,
+      "before": 0
+    }
+  },
+  "new_issue_signatures": [
+    "D|inputHelper|           Failed to assign any FFB interface for action \"accelerate\" in vehicle 'pickup', vehicle ID 18237. Dumping the 2 binding candidates that were considered:",
+    "D|inputHelper|           Failed to assign any FFB interface for action \"brake\" in vehicle 'pickup', vehicle ID 18237. Dumping the 2 binding candidates that were considered:",
+    "E|Crashreport| *** A crash has happened in C++ code on main thread \"===>>> BeamNGMain <<<===\". To fix it, please provide a programmer with the crash report (ZIP file when available, or DMP file otherwise).",
+    "E|Crashreport| *** For context, this is the current GELUA callstack (which may or may NOT have called the buggy C++ code):",
+    "E|Crashreport| *** If the previous log lines are timestamped milliseconds away from this line, they might be related to the crash. Otherwise, the logs are likely unrelated.",
+    "E|GELua.editor_terrainEditor.| No TerrainBlock object present",
+    "E|GELua.main_static_crashrpt| ",
+    "E|MaterialList.mapMaterials| [NO-MATERIAL] Unable to find material mapping to: MI_Comn_car_A_00 in unknown",
+    "E|PlayerActionLog|  -     3.117s (    1x) apply video mode \\\\.\\DISPLAY1, Window, 1280 x 720 165 Hz",
+    "E|PlayerActionLog|  -     3.192s (    1x) change setting folderCleanupRequested",
+    "E|PlayerActionLog|  -    47.912s (    1x) load level /levels/japan_p21b_material/main.level.json",
+    "E|PlayerActionLog|  -    48.005s (    1x) spawn vehicle 'pickup' config 'vehicles/pickup/d15_4wd_A.pc'",
+    "E|PlayerActionLog|  -    49.156s (    1x) change setting cameraConfig",
+    "E|PlayerActionLog|  -    82.968s (    6x) take screenshot",
+    "E|PlayerActionLog|  -   133.205s (    1x) change setting BeamNGWaypointDrawDebug",
+    "E|PlayerActionLog| Last 7 player actions (oldest first, consecutive repeats merged):",
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.",
+    "W|GELua.core_licensePlateDesign.licensePlateDesign| could not find vehicles/common/licenseplates/japan_p21b_material/licensePlate-default.sktemplate.json",
+    "W|GELua.editor_forestEditor.| There's no ForestBrushGroup object.",
+    "W|GELua.editor_forestEditor.| There's no forest brushes file.",
+    "W|GELua.editor_main.editor| Deprecated preferences file format, using default values.",
+    "W|GELua.editor_main.editor| Editor windows state file 'settings/editor/windowsState.json' format version mismatch. Expected: 2 File: nil, will upgrade.",
+    "W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_assemblySpline: 181.53 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_dynamicDecalsTool: 179.45 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_ezObjectSelect: 134.94 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_heroRoadEditor: 122.64 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_masterSpline: 94.55 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_rallyEditor: 252.29 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal editor_roadArchitect: 95.72 ms",
+    "W|d3d12| swap chain init: hwnd client extent 562x158 differs from target extent 1280x720, using client extent",
+    "W|engine::MaterialManager::mapMaterial| Warning, duplicate material. Overwriting. Old: /vehicles/autobello/main.materials.json / autobello_lightglass_on / mapTo = autobello_lightglass_on vs new: /vehicles/autobello/main.materials.json / autobello_lightglass_on / mapTo = autobello_lightglass_on",
+    "W|engine::SimNameDictionary::insert| Warning! You have a duplicate datablock name of autobello_lightglass_on. This can cause problems. You should rename one of them. ID (this object) 20393 and 20391 are conflicting.",
+    "W|libbeamng.:18237| [This extension is quite slow and should be optimized] extensionLoadInternal core_quickAccess: 86.37 ms",
+    "W|libbeamng.:18237| [This extension is quite slow and should be optimized] extensionLoadInternal gameplayInterfaceModules_interactBeamstate: 254.38 ms",
+    "W|libbeamng.:18237| [This extension is quite slow and should be optimized] extensionLoadInternal gameplayInterfaceModules_interactCargoContainers: 443.05 ms",
+    "W|libbeamng.:18237| [This extension is quite slow and should be optimized] onExtensionLoaded gameplayInterface: 2357.76 ms",
+    "W|transientPool| 'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope"
+  ],
+  "removed_issue_signatures": [
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments."
+  ]
+}

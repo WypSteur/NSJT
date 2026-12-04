@@ -1,0 +1,606 @@
+{
+  "asset_paths": {
+    "/levels/automation_test_track/art/skies/SkyNormals_02.dds": "/levels/automation_test_track/art/skies/SkyNormals_02.dds",
+    "levels/Utah/art/skies/clouds_fluffy.dds": "levels/Utah/art/skies/clouds_fluffy.dds",
+    "levels/Utah/art/skies/clouds_fluffy_horizon.dds": "levels/Utah/art/skies/clouds_fluffy_horizon.dds"
+  },
+  "reference_names": {
+    "Amb_ATT_Mountain": "Amb_ATT_Mountain",
+    "Amb_EC_Forest_Main": "Amb_EC_Forest_Main",
+    "Amb_EC_Forest_Sparse": "Amb_EC_Forest_Sparse",
+    "AudioChannelEnvironment": "AudioChannelEnvironment",
+    "BNG_Sunflare_3": "BNG_Sunflare_3",
+    "BlinkLightAnim": "BlinkLightAnim",
+    "Level_Building_Reverb_Medium": "Level_Building_Reverb_Medium",
+    "Moon_Glow_Mat": "Moon_Glow_Mat",
+    "SpawnSphereMarker": "SpawnSphereMarker",
+    "amb_rain_medium": "amb_rain_medium",
+    "nightCubemap": "NightCubemap",
+    "rain_drop": "rain_drop"
+  },
+  "report": {
+    "blockers": [
+      {
+        "consumer": "SFXEmitter_1",
+        "consumer_class": "SFXEmitter",
+        "field": "track",
+        "reason": "No verified installed definition or exact event declaration; preserved unresolved",
+        "reference": "event:>Ambient>3D Shared>Airplanes",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/sounds/items.level.json:4"
+      },
+      {
+        "consumer": "testclouds1",
+        "consumer_class": "CloudLayer",
+        "field": "cubemap0",
+        "reason": "No verified installed definition or exact event declaration; preserved unresolved",
+        "reference": "cubemap_ckmorning",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/cloud/items.level.json:2"
+      }
+    ],
+    "edges": [
+      {
+        "consumer": "Amb_ATT_Mountain",
+        "field": "soundTrack",
+        "reference": "event:>Ambient>2D>ATT_Mountain",
+        "resolution": "declared-installed-engine-or-FMOD-reference; native resolution Unknown"
+      },
+      {
+        "consumer": "Amb_EC_Forest_Main",
+        "field": "soundTrack",
+        "reference": "event:>Ambient>2D>EC_Forest_Main",
+        "resolution": "declared-installed-engine-or-FMOD-reference; native resolution Unknown"
+      },
+      {
+        "consumer": "BNG_Sunflare_3",
+        "field": "installed-definition-path",
+        "reference": "art/special/BNG_sunFlare_3.png",
+        "resolution": "observed-link-and-compiled-dds-candidate"
+      },
+      {
+        "consumer": "CloudLayer_1",
+        "consumer_class": "CloudLayer",
+        "evidence": {
+          "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\levels\\automation_test_track.zip",
+          "bytes": 1048704,
+          "member": "levels/automation_test_track/art/skies/SkyNormals_02.dds",
+          "sha256": "f726f1c265254a1687020c78da7438ad0899967f65b7feae96bef454f5301244"
+        },
+        "field": "texture",
+        "reference": "/levels/automation_test_track/art/skies/SkyNormals_02.dds",
+        "resolution": "verified-installed-member",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/cloud/items.level.json:3",
+        "target": "/levels/automation_test_track/art/skies/SkyNormals_02.dds"
+      },
+      {
+        "consumer": "Level_Building_Reverb_Medium",
+        "field": "soundTrack",
+        "reference": "snapshot:>Level Building Reverb Medium",
+        "resolution": "declared-installed-engine-or-FMOD-reference; native resolution Unknown"
+      },
+      {
+        "consumer": "Moon_Glow_Mat",
+        "field": "installed-definition-path",
+        "reference": "/assets/materials/sky/Moon_Glow_Mat/moon_wglow.color.png",
+        "resolution": "observed-compiled-dds-candidate"
+      },
+      {
+        "consumer": "NightCubemap",
+        "field": "installed-definition-path",
+        "reference": "/art/skies/night/skybox_1.color.png",
+        "resolution": "observed-compiled-dds-candidate"
+      },
+      {
+        "consumer": "NightCubemap",
+        "field": "installed-definition-path",
+        "reference": "/art/skies/night/skybox_2.color.png",
+        "resolution": "observed-compiled-dds-candidate"
+      },
+      {
+        "consumer": "NightCubemap",
+        "field": "installed-definition-path",
+        "reference": "/art/skies/night/skybox_3.color.png",
+        "resolution": "observed-compiled-dds-candidate"
+      },
+      {
+        "consumer": "NightCubemap",
+        "field": "installed-definition-path",
+        "reference": "/art/skies/night/skybox_4.color.png",
+        "resolution": "observed-compiled-dds-candidate"
+      },
+      {
+        "consumer": "NightCubemap",
+        "field": "installed-definition-path",
+        "reference": "/art/skies/night/skybox_5.color.png",
+        "resolution": "observed-compiled-dds-candidate"
+      },
+      {
+        "consumer": "NightCubemap",
+        "field": "installed-definition-path",
+        "reference": "/art/skies/night/skybox_6.color.png",
+        "resolution": "observed-compiled-dds-candidate"
+      },
+      {
+        "consumer": "Precipitation_1",
+        "consumer_class": "Precipitation",
+        "definition_class": "PrecipitationData",
+        "evidence": {
+          "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+          "bytes": 23558,
+          "member": "art/datablocks/managedDatablocks.datablocks.json",
+          "sha256": "b741a1fc43edd48ab2c7763ab3c0eec90f5ed6a411ca85aaf08d5cbd070d49a3"
+        },
+        "field": "dataBlock",
+        "native_identity": "rain_drop",
+        "reference": "rain_drop",
+        "resolution": "verified-installed-definition",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/items.level.json:7"
+      },
+      {
+        "consumer": "Rain_Sound",
+        "consumer_class": "SFXEmitter",
+        "definition_class": "SFXProfile",
+        "evidence": {
+          "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+          "bytes": 23558,
+          "member": "art/datablocks/managedDatablocks.datablocks.json",
+          "sha256": "b741a1fc43edd48ab2c7763ab3c0eec90f5ed6a411ca85aaf08d5cbd070d49a3"
+        },
+        "field": "track",
+        "native_identity": "amb_rain_medium",
+        "reference": "amb_rain_medium",
+        "resolution": "verified-installed-definition",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/items.level.json:6"
+      },
+      {
+        "consumer": "SFXSpace_1",
+        "consumer_class": "SFXSpace",
+        "definition_class": "SFXAmbience",
+        "evidence": {
+          "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+          "bytes": 23558,
+          "member": "art/datablocks/managedDatablocks.datablocks.json",
+          "sha256": "b741a1fc43edd48ab2c7763ab3c0eec90f5ed6a411ca85aaf08d5cbd070d49a3"
+        },
+        "field": "soundAmbience",
+        "native_identity": "Amb_ATT_Mountain",
+        "reference": "Amb_ATT_Mountain",
+        "resolution": "verified-installed-definition",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/sounds/items.level.json:3"
+      },
+      {
+        "consumer": "SFXSpace_2",
+        "consumer_class": "SFXSpace",
+        "definition_class": "SFXAmbience",
+        "evidence": {
+          "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+          "bytes": 23558,
+          "member": "art/datablocks/managedDatablocks.datablocks.json",
+          "sha256": "b741a1fc43edd48ab2c7763ab3c0eec90f5ed6a411ca85aaf08d5cbd070d49a3"
+        },
+        "field": "soundAmbience",
+        "native_identity": "Amb_EC_Forest_Main",
+        "reference": "Amb_EC_Forest_Main",
+        "resolution": "verified-installed-definition",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/sounds/items.level.json:2"
+      },
+      {
+        "consumer": "SFXSpace_3",
+        "consumer_class": "SFXSpace",
+        "definition_class": "SFXAmbience",
+        "evidence": {
+          "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+          "bytes": 23558,
+          "member": "art/datablocks/managedDatablocks.datablocks.json",
+          "sha256": "b741a1fc43edd48ab2c7763ab3c0eec90f5ed6a411ca85aaf08d5cbd070d49a3"
+        },
+        "field": "soundAmbience",
+        "native_identity": "Amb_EC_Forest_Sparse",
+        "reference": "Amb_EC_Forest_Sparse",
+        "resolution": "verified-installed-definition",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/sounds/items.level.json:1"
+      },
+      {
+        "consumer": "SpawnSphereMarker",
+        "field": "installed-definition-path",
+        "reference": "core/art/shapes/spawn_arrow.DAE",
+        "resolution": "observed-casefold-exact-member"
+      },
+      {
+        "consumer": "SpawnSphereMarker",
+        "field": "installed-definition-path",
+        "reference": "core/art/shapes/spawn_arrow.DAE",
+        "resolution": "observed-casefold-exact-member"
+      },
+      {
+        "consumer": "amb_rain_medium",
+        "evidence": {
+          "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\art_sound.zip",
+          "bytes": 179118,
+          "member": "art/sound/environment/amb_rain_medium.ogg",
+          "sha256": "66629d8ef0b1482d02755b8b4cbdb6de1d7ddb6fca9a975f4dc7c62e3953a7b0"
+        },
+        "field": "filename",
+        "reference": "art/sound/environment/amb_rain_medium.ogg",
+        "resolution": "verified-installed-member"
+      },
+      {
+        "consumer": "amb_rain_medium",
+        "field": "description",
+        "reference": "AudioLoop2D",
+        "resolution": "declared-installed-engine-or-FMOD-reference; native resolution Unknown"
+      },
+      {
+        "consumer": "clouds1",
+        "consumer_class": "CloudLayer",
+        "evidence": {
+          "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\levels\\Utah.zip",
+          "bytes": 5592560,
+          "member": "levels/Utah/art/skies/clouds_fluffy.dds",
+          "sha256": "95931bd82a1ab94246d36e3270bfa08e078d7c88062b9709b3de004599a11481"
+        },
+        "field": "texture",
+        "reference": "levels/Utah/art/skies/clouds_fluffy.dds",
+        "resolution": "verified-installed-member",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/cloud/items.level.json:1",
+        "target": "levels/Utah/art/skies/clouds_fluffy.dds"
+      },
+      {
+        "consumer": "installed FMOD loader",
+        "evidence": {
+          "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\art_sound.zip",
+          "bytes": 193776,
+          "member": "art/sound/fmod/desktop/ambient_maps.bank",
+          "sha256": "98b6ddd5940ff56405aaa11c488ce48d8b3dc2a792ee7efdf5079a7f09141f57"
+        },
+        "field": "opaque-bank-metadata",
+        "reference": "art/sound/fmod/desktop/ambient_maps.bank",
+        "resolution": "byte-hashed-only; no decoded event identity claim"
+      },
+      {
+        "consumer": "installed FMOD loader",
+        "evidence": {
+          "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\art_sound.zip",
+          "bytes": 93622,
+          "member": "art/sound/fmod/desktop/main_preload.strings.bank",
+          "sha256": "07af7873ec906c1b5a428483ec88777e3bb33ada6d97f54291e239b37337db55"
+        },
+        "field": "opaque-bank-metadata",
+        "reference": "art/sound/fmod/desktop/main_preload.strings.bank",
+        "resolution": "byte-hashed-only; no decoded event identity claim"
+      },
+      {
+        "consumer": "rain_drop",
+        "evidence": {
+          "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\art_shapes.zip",
+          "bytes": 22000,
+          "member": "art/shapes/particles/Particle_rain_drop.dds",
+          "sha256": "ae6723ae7c3888066d5194222dba9958b03422696267145fb1f72f62f4e78ff7"
+        },
+        "field": "dropTexture",
+        "reference": "art/shapes/particles/Particle_rain_drop.dds",
+        "resolution": "verified-installed-member"
+      },
+      {
+        "consumer": "rain_drop",
+        "evidence": {
+          "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\art_shapes.zip",
+          "bytes": 87536,
+          "member": "art/shapes/particles/Particle_rain_splash.dds",
+          "sha256": "72d0290b9aa9d5709648230cf1d1e6cefce46a8797c1ddad3afdf4168965f790"
+        },
+        "field": "splashTexture",
+        "reference": "art/shapes/particles/Particle_rain_splash.dds",
+        "resolution": "verified-installed-member"
+      },
+      {
+        "consumer": "spawn_default",
+        "consumer_class": "SpawnSphere",
+        "definition_class": "MissionMarkerData",
+        "evidence_member": "core/art/datablocks/markers.datablocks.json",
+        "field": "dataBlock",
+        "native_identity": "SpawnSphereMarker",
+        "reference": "SpawnSphereMarker",
+        "resolution": "verified-installed-definition",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/playerdroppoints/items.level.json:2"
+      },
+      {
+        "consumer": "spawn_parking",
+        "consumer_class": "SpawnSphere",
+        "definition_class": "MissionMarkerData",
+        "evidence_member": "core/art/datablocks/markers.datablocks.json",
+        "field": "dataBlock",
+        "native_identity": "SpawnSphereMarker",
+        "reference": "SpawnSphereMarker",
+        "resolution": "verified-installed-definition",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/playerdroppoints/items.level.json:1"
+      },
+      {
+        "consumer": "sunsky",
+        "consumer_class": "ScatterSky",
+        "definition_class": "CubemapData",
+        "evidence_member": "art/skies/night/materials.json",
+        "field": "nightCubemap",
+        "native_identity": "NightCubemap",
+        "reference": "nightCubemap",
+        "resolution": "verified-installed-definition",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/items.level.json:2"
+      },
+      {
+        "consumer": "sunsky",
+        "consumer_class": "ScatterSky",
+        "definition_class": "LightFlareData",
+        "evidence_member": "art/datablocks/lights.datablocks.json",
+        "field": "flareType",
+        "native_identity": "BNG_Sunflare_3",
+        "reference": "BNG_Sunflare_3",
+        "resolution": "verified-installed-definition",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/items.level.json:2"
+      },
+      {
+        "consumer": "sunsky",
+        "consumer_class": "ScatterSky",
+        "definition_class": "Material",
+        "evidence_member": "art/skies/night/materials.json",
+        "field": "moonMat",
+        "native_identity": "Moon_Glow_Mat",
+        "reference": "Moon_Glow_Mat",
+        "resolution": "verified-installed-definition",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/items.level.json:2"
+      },
+      {
+        "consumer": "testclouds1",
+        "consumer_class": "CloudLayer",
+        "evidence": {
+          "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\levels\\Utah.zip",
+          "bytes": 1398256,
+          "member": "levels/Utah/art/skies/clouds_fluffy_horizon.dds",
+          "sha256": "a28fd13c178b7f119e9744202245afe8978ce7d1d641c34e28714af6c86c7658"
+        },
+        "field": "texture",
+        "reference": "levels/Utah/art/skies/clouds_fluffy_horizon.dds",
+        "resolution": "verified-installed-member",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/cloud/items.level.json:2",
+        "target": "levels/Utah/art/skies/clouds_fluffy_horizon.dds"
+      },
+      {
+        "consumer": "theLevelInfo",
+        "consumer_class": "LevelInfo",
+        "definition_class": "SFXAmbience",
+        "evidence": {
+          "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+          "bytes": 23558,
+          "member": "art/datablocks/managedDatablocks.datablocks.json",
+          "sha256": "b741a1fc43edd48ab2c7763ab3c0eec90f5ed6a411ca85aaf08d5cbd070d49a3"
+        },
+        "field": "soundAmbience",
+        "native_identity": "Level_Building_Reverb_Medium",
+        "reference": "Level_Building_Reverb_Medium",
+        "resolution": "verified-installed-definition",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/items.level.json:3"
+      },
+      {
+        "consumer": "thndr",
+        "consumer_class": "PointLight",
+        "definition_class": "LightAnimData",
+        "evidence": {
+          "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+          "bytes": 26340,
+          "member": "core/art/datablocks/lights.datablocks.json",
+          "sha256": "5a6d3fca862a981e10a7d903b1ab37a4e989bfcad0d0f77fb36d901c246c7b10"
+        },
+        "field": "animationType",
+        "native_identity": "BlinkLightAnim",
+        "reference": "BlinkLightAnim",
+        "resolution": "verified-installed-definition",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/thunder/items.level.json:2"
+      },
+      {
+        "consumer": "thndr_rain",
+        "consumer_class": "SFXEmitter",
+        "evidence": {
+          "bytes": 10412,
+          "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\settings\\audio.lua",
+          "sha256": "44f719c25fa20ad5b452d24d7d44471c1dbf932c79f535335ad170440c2176c9"
+        },
+        "field": "sourceGroup",
+        "native_identity": "AudioChannelEnvironment",
+        "native_registration": "Unknown",
+        "reference": "AudioChannelEnvironment",
+        "resolution": "observed-explicit-installed-API-channel-usage",
+        "source": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/items.level.json:9"
+      }
+    ],
+    "evidence": [
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\art_shapes.zip",
+        "bytes": 22000,
+        "member": "art/shapes/particles/Particle_rain_drop.dds",
+        "sha256": "ae6723ae7c3888066d5194222dba9958b03422696267145fb1f72f62f4e78ff7"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\art_shapes.zip",
+        "bytes": 87536,
+        "member": "art/shapes/particles/Particle_rain_splash.dds",
+        "sha256": "72d0290b9aa9d5709648230cf1d1e6cefce46a8797c1ddad3afdf4168965f790"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\art_sound.zip",
+        "bytes": 179118,
+        "member": "art/sound/environment/amb_rain_medium.ogg",
+        "sha256": "66629d8ef0b1482d02755b8b4cbdb6de1d7ddb6fca9a975f4dc7c62e3953a7b0"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\art_sound.zip",
+        "bytes": 193776,
+        "member": "art/sound/fmod/desktop/ambient_maps.bank",
+        "sha256": "98b6ddd5940ff56405aaa11c488ce48d8b3dc2a792ee7efdf5079a7f09141f57"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\art_sound.zip",
+        "bytes": 93622,
+        "member": "art/sound/fmod/desktop/main_preload.strings.bank",
+        "sha256": "07af7873ec906c1b5a428483ec88777e3bb33ada6d97f54291e239b37337db55"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\assets\\materials\\sky.zip",
+        "bytes": 349700,
+        "member": "assets/materials/sky/Moon_Glow_Mat/moon_wglow.color.dds",
+        "sha256": "3b52e516859988fe945a3cdbeb8c55975a4a93db274645ab90852c541acde662"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\levels\\Utah.zip",
+        "bytes": 5592560,
+        "member": "levels/Utah/art/skies/clouds_fluffy.dds",
+        "sha256": "95931bd82a1ab94246d36e3270bfa08e078d7c88062b9709b3de004599a11481"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\levels\\Utah.zip",
+        "bytes": 1398256,
+        "member": "levels/Utah/art/skies/clouds_fluffy_horizon.dds",
+        "sha256": "a28fd13c178b7f119e9744202245afe8978ce7d1d641c34e28714af6c86c7658"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\levels\\automation_test_track.zip",
+        "bytes": 1048704,
+        "member": "levels/automation_test_track/art/skies/SkyNormals_02.dds",
+        "sha256": "f726f1c265254a1687020c78da7438ad0899967f65b7feae96bef454f5301244"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+        "bytes": 43232,
+        "member": "art/datablocks/lights.datablocks.json",
+        "sha256": "f607967baa1e7cd682e37511ae370e63827256914832c53b81eb8370dd125312"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+        "bytes": 23558,
+        "member": "art/datablocks/managedDatablocks.datablocks.json",
+        "sha256": "b741a1fc43edd48ab2c7763ab3c0eec90f5ed6a411ca85aaf08d5cbd070d49a3"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+        "bytes": 1472,
+        "member": "art/skies/night/materials.json",
+        "sha256": "f1f0eb2546cc2ecf51357e91e68109dd7481eb1e1580bd2b23dea6d706c90264"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+        "bytes": 1398276,
+        "member": "art/skies/night/skybox_1.color.dds",
+        "sha256": "ce39eb1d7cd2dc37110d38b436403be77ea6e98185cc70b162cfb7414dbcf78a"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+        "bytes": 1398276,
+        "member": "art/skies/night/skybox_2.color.dds",
+        "sha256": "d801cc26a0260ba892c7176583226d703720f96c42e0b22485d4fdad58044a35"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+        "bytes": 1398276,
+        "member": "art/skies/night/skybox_3.color.dds",
+        "sha256": "a66cbc57327481bff8c93defac6c3d1e6cb65306239162a644840dede976836f"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+        "bytes": 1398276,
+        "member": "art/skies/night/skybox_4.color.dds",
+        "sha256": "92328ec2d01c8ead1a134dfaca01bdceb715ae9547d68791a22a28aa74f2d1ea"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+        "bytes": 1398276,
+        "member": "art/skies/night/skybox_5.color.dds",
+        "sha256": "668da83c6b4dba5b33eea0b94aaf6e09ea84d39f528b99b701b887c27c579207"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+        "bytes": 1398276,
+        "member": "art/skies/night/skybox_6.color.dds",
+        "sha256": "b69591a9ef03008fe7b94a1f84daab4c00d1b2e0f8af81c90cfe888c9b046fc8"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+        "bytes": 2796388,
+        "member": "art/special/BNG_sunFlare_3.color.dds",
+        "sha256": "4e20fdeea0d8a918530f14abd2a5ed10033bdf4972d5b3ca9024300aa3fddfab"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+        "bytes": 74,
+        "member": "art/special/BNG_sunFlare_3.png.link",
+        "sha256": "def808a589cdb0ff7dc79ee72fcc6c729ba58d754e89da0da166307dc054a1d2"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+        "bytes": 26340,
+        "member": "core/art/datablocks/lights.datablocks.json",
+        "sha256": "5a6d3fca862a981e10a7d903b1ab37a4e989bfcad0d0f77fb36d901c246c7b10"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+        "bytes": 692,
+        "member": "core/art/datablocks/markers.datablocks.json",
+        "sha256": "2d5d904f6b0e3281c18d4648140c0de1ce5618158a70442c6539633dbc80316f"
+      },
+      {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+        "bytes": 49449,
+        "member": "core/art/shapes/spawn_arrow.DAE",
+        "sha256": "d7a11f3df81cb8170a5e1ca62e6077f3cca46ab48acbe527c52d7adb8fee8524"
+      },
+      {
+        "bytes": 9006,
+        "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\audio.lua",
+        "sha256": "8b4c5b751b4bb7025644de4c13ec7d36fda4ac2481ad59da4187b992067b52ff"
+      },
+      {
+        "bytes": 10412,
+        "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\settings\\audio.lua",
+        "sha256": "44f719c25fa20ad5b452d24d7d44471c1dbf932c79f535335ad170440c2176c9"
+      }
+    ],
+    "installed_root": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive",
+    "native_compatibility": "Unknown",
+    "payloads_copied": false,
+    "runtime_staged_or_launched": false,
+    "schema": "nsjt-p24-installed-declarations-1",
+    "scope": "Exact original scene external cloud paths and typed reference fields; reuse P22 environment definitions, plus bounded rain/audio/light declarations. Opaque engine/FMOD defaults are explicitly outside decoded transitive closure.",
+    "source_archive": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_akina_day_dry.zip",
+    "status": "Observed installed declarations and Verified byte hashes; unresolved blockers retained",
+    "unknowns": [
+      {
+        "consumer": "Amb_ATT_Mountain",
+        "field": "soundTrack",
+        "reason": "Installed declaration boundary; opaque engine/FMOD resolution not decoded",
+        "reference": "event:>Ambient>2D>ATT_Mountain"
+      },
+      {
+        "consumer": "Amb_EC_Forest_Main",
+        "field": "soundTrack",
+        "reason": "Installed declaration boundary; opaque engine/FMOD resolution not decoded",
+        "reference": "event:>Ambient>2D>EC_Forest_Main"
+      },
+      {
+        "consumer": "Level_Building_Reverb_Medium",
+        "field": "soundTrack",
+        "reason": "Installed declaration boundary; opaque engine/FMOD resolution not decoded",
+        "reference": "snapshot:>Level Building Reverb Medium"
+      },
+      {
+        "consumer": "amb_rain_medium",
+        "field": "description",
+        "reason": "Installed declaration boundary; opaque engine/FMOD resolution not decoded",
+        "reference": "AudioLoop2D"
+      },
+      {
+        "evidence": {
+          "bytes": 9006,
+          "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\audio.lua",
+          "sha256": "8b4c5b751b4bb7025644de4c13ec7d36fda4ac2481ad59da4187b992067b52ff"
+        },
+        "reason": "FMOD bank-set enumeration is observed in installed core audio Lua; event identities and engine registration remain Unknown"
+      }
+    ]
+  }
+}

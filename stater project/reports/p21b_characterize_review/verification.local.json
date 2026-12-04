@@ -1,0 +1,108 @@
+{
+  "checks": {
+    "10_resolved_shared_material_records": true,
+    "4_distinct_dds_40_field_occurrences_available": true,
+    "6_capture_source_copy_hashes_match": true,
+    "6_error_lines_only_allocator_after_level_end": true,
+    "8_prop_6_definition_complete_records": true,
+    "all11_toolchain_fingerprints": true,
+    "all13_source_archive_hashes": true,
+    "all17_engine_fingerprints": true,
+    "all308_retention_fingerprints": true,
+    "all_runtime_render_queries_false_observed": true,
+    "all_starts_consumed_disabled": true,
+    "bootstrap_log_preserved": true,
+    "exact_isolated_userpath": true,
+    "exact_launch_context": true,
+    "exact_three_active_mods": true,
+    "exact_three_staged_packages": true,
+    "exit_zero_no_collection_failure": true,
+    "first_definition_filename_retained_observed": true,
+    "four_expected_consumers_each_sample": true,
+    "hybrid_fields_observed_each_consumer_and_sample": true,
+    "namespaced_candidates_absent_expected": true,
+    "native_integrity_clean": true,
+    "no_loose_level_override": true,
+    "no_processes_at_closure": true,
+    "no_prop_or_target_inspection_errors": true,
+    "noncolliding_unskinned_original_target": true,
+    "one_level_load_and_end": true,
+    "protected_before_after_current_contents_match": true,
+    "source_shape_fields_preserved": true,
+    "stable_source_frozen_current_log": true,
+    "suppression_flags_effective": true,
+    "version0405_build302427_d3d12": true
+  },
+  "checks_passed": 32,
+  "end_utc": "2026-11-07T21:27:20.1645843Z",
+  "exit_code": 0,
+  "first_prop_sample_times_s": [
+    31.20845,
+    35.61536
+  ],
+  "limits": [
+    "No skin isolation test",
+    "Shared Material field reads are not shader draw-call tracing",
+    "One capture shows stippled prop surfaces; cause unknown",
+    "Runtime isRenderEnabled false despite authored true on diagnostic copies; semantics unknown",
+    "Shutdown allocator diagnostics are not attributed to this material without causal evidence",
+    "No road/contact/full-stage or performance acceptance"
+  ],
+  "log_sha256": "6bfb98cd9249ac68728963ff4b3c92b8f4e4ec5078b4be92e2f13fd60d6e51d4",
+  "observed_hybrid_stage0": {
+    "baseColorMap": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.png",
+    "normalMap": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.png",
+    "opacityMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_o.data.png",
+    "roughnessMap": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.png"
+  },
+  "pid": 19736,
+  "reviewed_utc": "2026-11-07T21:32:47.368659+00:00",
+  "screenshots": [
+    {
+      "copy": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p21b_runtime01\\session_characterize01\\screenshots\\6fe1d784f6626cfc877e3c2619912607d6faafd755e0489bc29c6e48fe74f753.png",
+      "copy_sha256": "6fe1d784f6626cfc877e3c2619912607d6faafd755e0489bc29c6e48fe74f753",
+      "sha256": "6fe1d784f6626cfc877e3c2619912607d6faafd755e0489bc29c6e48fe74f753",
+      "source": "C:\\Users\\WypSteur\\BeamNG_P21B\\conflict01\\current\\screenshots\\2026-11\\screenshot_2026-11-07_22-26-13.png"
+    },
+    {
+      "copy": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p21b_runtime01\\session_characterize01\\screenshots\\bad352fbe1ec5d9a75a6a3d575c3358decb602f5d2ae7941589670478d67d6e2.png",
+      "copy_sha256": "bad352fbe1ec5d9a75a6a3d575c3358decb602f5d2ae7941589670478d67d6e2",
+      "sha256": "bad352fbe1ec5d9a75a6a3d575c3358decb602f5d2ae7941589670478d67d6e2",
+      "source": "C:\\Users\\WypSteur\\BeamNG_P21B\\conflict01\\current\\screenshots\\2026-11\\screenshot_2026-11-07_22-26-27.png"
+    },
+    {
+      "copy": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p21b_runtime01\\session_characterize01\\screenshots\\1ac1f20de7313050eebef0ff87c4dea3f7d3d5af534336e98d0ac6d616d173a2.png",
+      "copy_sha256": "1ac1f20de7313050eebef0ff87c4dea3f7d3d5af534336e98d0ac6d616d173a2",
+      "sha256": "1ac1f20de7313050eebef0ff87c4dea3f7d3d5af534336e98d0ac6d616d173a2",
+      "source": "C:\\Users\\WypSteur\\BeamNG_P21B\\conflict01\\current\\screenshots\\2026-11\\screenshot_2026-11-07_22-26-43.png"
+    },
+    {
+      "copy": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p21b_runtime01\\session_characterize01\\screenshots\\41162fd04b8ce446ee45c48913e3113509f352eb76c4b56d87544513f33a1fc4.png",
+      "copy_sha256": "41162fd04b8ce446ee45c48913e3113509f352eb76c4b56d87544513f33a1fc4",
+      "sha256": "41162fd04b8ce446ee45c48913e3113509f352eb76c4b56d87544513f33a1fc4",
+      "source": "C:\\Users\\WypSteur\\BeamNG_P21B\\conflict01\\current\\screenshots\\2026-11\\screenshot_2026-11-07_22-26-47.png"
+    },
+    {
+      "copy": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p21b_runtime01\\session_characterize01\\screenshots\\ae8366c0aed9f4f161918ecc43aad1faf3e3ededd172ab74cbdefbddd556da7f.png",
+      "copy_sha256": "ae8366c0aed9f4f161918ecc43aad1faf3e3ededd172ab74cbdefbddd556da7f",
+      "sha256": "ae8366c0aed9f4f161918ecc43aad1faf3e3ededd172ab74cbdefbddd556da7f",
+      "source": "C:\\Users\\WypSteur\\BeamNG_P21B\\conflict01\\current\\screenshots\\2026-11\\screenshot_2026-11-07_22-26-54.png"
+    },
+    {
+      "copy": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p21b_runtime01\\session_characterize01\\screenshots\\0fbe15b54a5af48afb2cf27eae9f97d3b81005ce3234787cd42de6141b36d3da.png",
+      "copy_sha256": "0fbe15b54a5af48afb2cf27eae9f97d3b81005ce3234787cd42de6141b36d3da",
+      "sha256": "0fbe15b54a5af48afb2cf27eae9f97d3b81005ce3234787cd42de6141b36d3da",
+      "source": "C:\\Users\\WypSteur\\BeamNG_P21B\\conflict01\\current\\screenshots\\2026-11\\screenshot_2026-11-07_22-27-11.png"
+    }
+  ],
+  "severity_counts": {
+    "D": 377,
+    "E": 6,
+    "I": 188,
+    "W": 8,
+    "unparsed": 3
+  },
+  "start_utc": "2026-11-07T21:25:29.6130681Z",
+  "status": "Conflict characterized; original definitions not isolated; skin untested",
+  "user_report": "closed, SS took"
+}

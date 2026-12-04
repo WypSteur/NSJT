@@ -1,0 +1,9 @@
+{
+  "schema": "nsjt-p32-gameplay-repeat-qa/1",
+  "input_config_original_bytes": true,
+  "candidate_count": 108,
+  "exact_reproduction": true,
+  "input_config_sha256": "6f0f761ee2c72e81e8579f972388f6d104131598ed4ab5f0cdd8e1356370e263",
+  "result_sha256": "0a2e8cd50260db548ab3b2e27e36353e1604aac6a1a509c7fe31f25420373033",
+  "note": "Earlier preliminary determinism_check used key-sorted frozen config dict; differing violation-list order was harness-only, not same-file-input nondeterminism."
+}

@@ -1,0 +1,28 @@
+{
+  "status": "Verified by test: empty Akagi bootstrap",
+  "all_checks_passed": true,
+  "checks": {
+    "approval_covers_bootstrap_and_conditional_map": true,
+    "exit_zero_no_wrapper_failure": true,
+    "version_and_default_d3d12": true,
+    "exact_effective_userpath": true,
+    "native_final_root_current_mods_match": true,
+    "menu_and_no_level_load": true,
+    "exact_launch_arguments_and_bin64": true,
+    "steam_cloud_listener_suppressed": true,
+    "empty_mods_no_packages": true,
+    "no_level_override": true,
+    "source_and_executable_hashes_pinned": true,
+    "stable_log_hash_copy": true,
+    "protected_control_contents_unchanged": true,
+    "only_allowed_global_ini_metadata_change": true,
+    "akina_retained": true,
+    "reviewed_script_unchanged": true,
+    "map_session_and_staged_zip_absent": true
+  },
+  "exit_code": 0,
+  "runtime_log_sha256": "5862708e6bbfd989771044e5d6942103625438d65aee346314a8d5132c4d6537",
+  "map_loaded": false,
+  "remaining_conditional_starts": 1,
+  "approval_scope_unchanged": true
+}

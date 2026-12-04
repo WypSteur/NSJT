@@ -1,0 +1,199 @@
+{"checks_passed": 26, "checks_total": 27, "failures": [{"check": "blocked_not_runtime_candidate", "passed": false, "detail": null}]}
+{
+  "build": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p24r_akina\\release01",
+  "checks": [
+    {
+      "check": "no_accepted_payload_deleted",
+      "detail": [],
+      "passed": true
+    },
+    {
+      "check": "accepted_payload_changes_only_info",
+      "detail": [
+        "levels/not_so_japan_toge/info.json"
+      ],
+      "passed": true
+    },
+    {
+      "check": "two_added_terrain_registration_files",
+      "detail": [
+        "levels/not_so_japan_toge/art/canonical/terrain_material/474b228d5874adc9c7c44a67423f6606427bdb9801586303a254c87a7816f7bb.json",
+        "levels/not_so_japan_toge/art/terrain/main.materials.json"
+      ],
+      "passed": true
+    },
+    {
+      "check": "registry_byte_identical_to_accepted",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "evidence_pin_matches_frozen_observation",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "exact_seven_historical_contracts_disposed",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "optional_native_behavior_not_falsely_accepted",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "separate_technical_preparation_gate",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "all_accepted_source_metadata_byte_identical",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "only_added_source_metadata_is_original_terrain_material_json",
+      "detail": null,
+      "passed": false
+    },
+    {
+      "check": "terrain_original_full_json_provenance_retained",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "terrain_exact_source_active_definition",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "terrain_exact_source_inactive_definition",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "terrain_only_name_and_texture_reference_changed",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "terrain_selected_native_material_fields_matched",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "terrain_selected_dds_byte_identical_source",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "terrain_native_discovery_bridge_matches_typed_definition",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "exactly_one_active_terrain_material_registration",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "terrain_asphalt_internal_lookup_and_ground_preserved",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "inactive_foreign_terrain_not_registered_or_packaged",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "both_terrain_registry_identities_retained",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "all1267_declared_required_edges_resolve_payloads",
+      "detail": [],
+      "passed": true
+    },
+    {
+      "check": "original_zip_runtime_dependencies_absent",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "installed_dependency_evidence_payloads_still_match",
+      "detail": {
+        "mismatches": [],
+        "verified_members_or_files": 25
+      },
+      "passed": true
+    },
+    {
+      "check": "installed_recursive_material_json_discovery_supported",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "exactly_one_runtime_package",
+      "detail": [
+        "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build\\p24r_akina\\release01\\not_so_japan_toge.zip"
+      ],
+      "passed": true
+    },
+    {
+      "check": "zip_unique_entries",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "zip_exactly_generated_tree",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "zip_payloads_exactly_generated_tree",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "zip_self_contained_one_authored_level",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "zip_pin_matches_manifest",
+      "detail": null,
+      "passed": true
+    },
+    {
+      "check": "deterministic_complete_build_repeat",
+      "detail": {
+        "first_files": 1162,
+        "repeat_files": 1162
+      },
+      "passed": true
+    }
+  ],
+  "checks_passed": 31,
+  "checks_total": 32,
+  "deep_source_comparison": {
+    "accepted_verifier_sha256": "5a9d1b5a98ec364608a2b67505acf0758cbc4d2c718cac55b5b703453e51744b",
+    "applicable_checks": 26,
+    "applicable_passed": 26,
+    "inapplicable": [
+      "blocked_not_runtime_candidate: new P24R technical candidate uses a separately reviewed readiness gate"
+    ],
+    "raw_report": "reports\\p24r_candidate_qa\\result.json"
+  },
+  "failures": [
+    {
+      "check": "only_added_source_metadata_is_original_terrain_material_json",
+      "detail": null,
+      "passed": false
+    }
+  ],
+  "runtime_compatibility": "Unknown; no game operations by this review",
+  "schema": "nsjt-p24r-independent-candidate-review-1"
+}

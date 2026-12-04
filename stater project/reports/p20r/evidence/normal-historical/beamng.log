@@ -1,0 +1,1709 @@
+  0.00223|D|logging| -- Log started - v 0.40.4.0 - x64 - build 296339 - 2026-11-05 22:08:44 +0100 -----
+  0.00238|D|logging| -- buildbot 296339 on GitLab
+  0.00238|D|logging| -- Log Format: Time since startup | Message level: D(ebug), I(nfo), W(arning), E(rror), A(lways) | Message
+  0.00546|D|bng::Version::saveStoredVersion| Saving version '0.40.4.0' to ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'
+  0.01055|D|crashrpt| Installing crash reporter on path: C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\current\temp\crashReports
+  1.09468|I|engine| Virtual Filesystem: user path: C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\current\ (Default behaviour)
+  1.09481|I|engine| AMD Ryzen 7 7800X3D 8-Core Processor            ~4.20 GHz [HT,] 1 physical, 8 cores, 16 logical
+  1.09482|D|hookProtector| ALLOWED module 'shcore.dll' (fullPath: 'C:\Windows\System32\SHCore.dll')
+  1.09482|D|hookProtector| ALLOWED module 'kernel.appcore.dll' (fullPath: 'C:\Windows\System32\kernel.appcore.dll')
+  1.09482|D|hookProtector| ALLOWED module 'uxtheme.dll' (fullPath: 'C:\Windows\System32\uxtheme.dll')
+  1.09482|D|hookProtector| ALLOWED module 'windows.storage.dll' (fullPath: 'C:\Windows\System32\windows.storage.dll')
+  1.09482|D|hookProtector| ALLOWED module 'tzres.dll' (fullPath: 'C:\Windows\System32\tzres.dll')
+  1.09482|D|hookProtector| ALLOWED module 'nsi.dll' (fullPath: 'C:\Windows\System32\nsi.dll')
+  1.09482|D|hookProtector| ALLOWED module 'dhcpcsvc.dll' (fullPath: 'C:\Windows\System32\dhcpcsvc.dll')
+  1.09482|D|hookProtector| ALLOWED module 'crashrpt.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\crashrpt.dll')
+  1.09482|D|hookProtector| ALLOWED module 'apphelp.dll' (fullPath: 'C:\Windows\System32\apphelp.dll')
+  1.09490|D|main| H2 6D081720EA623659E4097C7B12DD6A1E9E66
+  1.09870|D|ScePadInputDeviceSystem| init sce device system
+  1.10117|D|hookProtector| ALLOWED module 'xinput1_4.dll' (fullPath: 'C:\Windows\System32\XInput1_4.dll')
+  1.10359|D|hookProtector| ALLOWED module 'devobj.dll' (fullPath: 'C:\Windows\System32\devobj.dll')
+  1.11038|D|hookProtector| ALLOWED module 'inputhost.dll' (fullPath: 'C:\Windows\System32\InputHost.dll')
+  1.11495|D|hookProtector| ALLOWED module 'coremessaging.dll' (fullPath: 'C:\Windows\System32\CoreMessaging.dll')
+  1.11791|D|hookProtector| ALLOWED module 'clbcatq.dll' (fullPath: 'C:\Windows\System32\clbcatq.dll')
+  1.12073|D|hookProtector| ALLOWED module 'deviceaccess.dll' (fullPath: 'C:\Windows\System32\deviceaccess.dll')
+  1.12187|D|input| Initializing DirectInput...
+  1.12350|D|hookProtector| ALLOWED module 'dinput8.dll' (fullPath: 'C:\Windows\System32\dinput8.dll')
+  1.13498|D|hookProtector| ALLOWED module 'ntmarta.dll' (fullPath: 'C:\Windows\System32\ntmarta.dll')
+  1.13878|D|input| *** DirectInput device enumeration about to begin
+  1.14615|D|engine::XInputFilter::Private::readXInputCacheFile| XInput cache file does not exist yet: /temp/xinputcache.json
+  1.14617|D|engine::XInputFilter::Private::readXInputConnected| Detecting WMI devices...
+  1.15538|D|hookProtector| ALLOWED module 'comctl32.dll' (fullPath: 'C:\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.22621.4830_none_270fe7d773858e80\comctl32.dll')
+  1.16311|D|hookProtector| ALLOWED module 'dui70.dll' (fullPath: 'C:\Windows\System32\dui70.dll')
+  1.16842|D|hookProtector| ALLOWED module 'duser.dll' (fullPath: 'C:\Windows\System32\duser.dll')
+  1.17571|D|hookProtector| ALLOWED module 'msctf.dll' (fullPath: 'C:\Windows\System32\msctf.dll')
+  1.17909|D|hookProtector| ALLOWED module 'oleacc.dll' (fullPath: 'C:\Windows\System32\oleacc.dll')
+  1.18294|D|hookProtector| ALLOWED module 'atlthunk.dll' (fullPath: 'C:\Windows\System32\atlthunk.dll')
+  1.19310|D|hookProtector| ALLOWED module 'textshaping.dll' (fullPath: 'C:\Windows\System32\TextShaping.dll')
+  1.20005|D|hookProtector| ALLOWED module 'wbemprox.dll' (fullPath: 'C:\Windows\System32\wbem\wbemprox.dll')
+  1.20336|D|hookProtector| ALLOWED module 'wbemcomn.dll' (fullPath: 'C:\Windows\System32\wbemcomn.dll')
+  1.21149|D|hookProtector| ALLOWED module 'explorerframe.dll' (fullPath: 'C:\Windows\System32\ExplorerFrame.dll')
+  1.21290|D|hookProtector| ALLOWED module 'wbemsvc.dll' (fullPath: 'C:\Windows\System32\wbem\wbemsvc.dll')
+  1.21911|D|hookProtector| ALLOWED module 'fastprox.dll' (fullPath: 'C:\Windows\System32\wbem\fastprox.dll')
+  1.22188|D|hookProtector| ALLOWED module 'amsi.dll' (fullPath: 'C:\Windows\System32\amsi.dll')
+  1.22462|D|hookProtector| ALLOWED module 'userenv.dll' (fullPath: 'C:\Windows\System32\userenv.dll')
+  1.22675|D|hookProtector| ALLOWED module 'profapi.dll' (fullPath: 'C:\Windows\System32\profapi.dll')
+  1.22899|D|hookProtector| ALLOWED module 'mpoav.dll' (fullPath: 'C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26100.4-0\MpOAV.dll')
+  1.41082|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'USB\VID_0951&PID_16DF&MI_03\A&341A2931&0&0003', nameWMI: 'Périphérique d’entrée USB'
+  1.41085|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0db0422d, nameDInput: '', devId: 'HID\VID_0DB0&PID_422D&MI_07\A&F4BD500&0&0000', nameWMI: 'Périphérique fournisseur HID'
+  1.41086|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'HID\VID_1038&PID_12CB&MI_03\B&1E09B9D9&0&0000', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.41087|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0db0422d, nameDInput: '', devId: 'USB\VID_0DB0&PID_422D&MI_00\9&1ED62A8E&0&0000', nameWMI: 'Realtek USB2.0 Audio'
+  1.41088|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL01\B&1421A4CA&0&0000', nameWMI: 'Périphérique clavier PIH'
+  1.41089|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_01\8&31EA96DC&0&0000', nameWMI: 'Périphérique clavier PIH'
+  1.41100|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'HID\VID_1038&PID_12CB&MI_04&COL02\B&20E1062A&0&0001', nameWMI: 'Périphérique fournisseur HID'
+  1.41101|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_02\7&1C4CCFBA&0&0002', nameWMI: 'Périphérique d’entrée USB'
+  1.41102|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_02\8&E13591A&0&0000', nameWMI: 'Périphérique conforme aux Périphériques d'interface utilisateur (HID)'
+  1.41103|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x14627d75, nameDInput: '', devId: 'USB\VID_1462&PID_7D75\7D7522120106', nameWMI: 'Périphérique d’entrée USB'
+  1.41103|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'USB\VID_046D&PID_C08B&MI_00\A&2D64823E&0&0000', nameWMI: 'Périphérique d’entrée USB'
+  1.41114|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230\A02B2349W043H07861', nameWMI: 'Périphérique USB composite'
+  1.41115|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x044fb660, nameDInput: '', devId: 'USB\VID_044F&PID_B660\9&F2E5FBE&0&3', nameWMI: 'Périphérique d’entrée USB'
+  1.41116|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'HID\VID_0951&PID_16DF&MI_03&COL01\B&1E6CA396&0&0000', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.41121|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL02\B&1421A4CA&0&0001', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.41122|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_03\7&1C4CCFBA&0&0003', nameWMI: 'Périphérique d’entrée USB'
+  1.41133|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_03&COL01\8&25D6E55F&0&0000', nameWMI: 'Contrôleur système HID'
+  1.41133|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x174c2074, nameDInput: '', devId: 'USB\VID_174C&PID_2074\8&12075EED&0&10', nameWMI: 'Concentrateur USB générique'
+  1.41134|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'USB\VID_1038&PID_12CB&MI_03\A&4DEDD0&0&0003', nameWMI: 'Périphérique d’entrée USB'
+  1.41135|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'USB\VID_046D&PID_C08B&MI_01\A&2D64823E&0&0001', nameWMI: 'Périphérique d’entrée USB'
+  1.41136|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'USB\VID_1038&PID_12CB&MI_00\A&4DEDD0&0&0000', nameWMI: 'Arctis Nova Pro'
+  1.41136|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'USB\VID_0951&PID_16DF&MI_00\A&341A2931&0&0000', nameWMI: 'HyperX Quadcast'
+  1.41137|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'xinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&IG_00\9&90CCA1E&0&0000', nameWMI: 'Contrôleur de jeu HID'
+  1.41147|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x05e30608, nameDInput: '', devId: 'USB\VID_05E3&PID_0608\8&12075EED&0&17', nameWMI: 'Concentrateur USB générique'
+  1.41148|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x14627d75, nameDInput: '', devId: 'HID\VID_1462&PID_7D75\9&C9E9596&0&0000', nameWMI: 'Périphérique conforme aux Périphériques d'interface utilisateur (HID)'
+  1.41148|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'HID\VID_0951&PID_16DF&MI_03&COL02\B&1E6CA396&0&0001', nameWMI: 'HID-compliant headset'
+  1.41149|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL03\B&1421A4CA&0&0002', nameWMI: 'Contrôleur système HID'
+  1.41151|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0db0422d, nameDInput: '', devId: 'USB\VID_0DB0&PID_422D&MI_07\9&1ED62A8E&0&0007', nameWMI: 'Périphérique d’entrée USB'
+  1.41151|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_04\7&1C4CCFBA&0&0004', nameWMI: 'Périphérique d’entrée USB'
+  1.41152|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_03&COL02\8&25D6E55F&0&0001', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.41163|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'USB\VID_1038&PID_12CB&MI_04\A&4DEDD0&0&0004', nameWMI: 'Périphérique d’entrée USB'
+  1.41173|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL04\B&1421A4CA&0&0003', nameWMI: 'Périphérique fournisseur HID'
+  1.41174|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_00\7&1C4CCFBA&0&0000', nameWMI: 'Contrôleur XBOX 360 pour Windows'
+  1.41174|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x044fb660, nameDInput: '', devId: 'HID\VID_044F&PID_B660\A&2434790E&0&0000', nameWMI: 'Contrôleur de jeu HID'
+  1.41175|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'USB\VID_046D&PID_C08B\1279314E3634', nameWMI: 'Périphérique USB composite'
+  1.41176|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0e8d0616, nameDInput: '', devId: 'USB\VID_0E8D&PID_0616&MI_00\9&13C806E8&0&0000', nameWMI: 'RZ616 Bluetooth(R) Adapter'
+  1.41176|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_03&COL03\8&25D6E55F&0&0002', nameWMI: 'Souris HID'
+  1.41188|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0e8d0616, nameDInput: '', devId: 'USB\VID_0E8D&PID_0616\000000000', nameWMI: 'Périphérique USB composite'
+  1.41189|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0db0422d, nameDInput: '', devId: 'USB\VID_0DB0&PID_422D\8&12075EED&0&11', nameWMI: 'Périphérique USB composite'
+  1.41200|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_04\8&1FFA79D&0&0000', nameWMI: 'Périphérique fournisseur HID'
+  1.41209|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'USB\VID_1038&PID_12CB\9&F2E5FBE&0&4', nameWMI: 'Périphérique USB composite'
+  1.41210|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'xinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&IG_00\8&33089754&0&00', nameWMI: 'Périphérique d’entrée USB'
+  1.41210|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL05\B&1421A4CA&0&0004', nameWMI: 'Périphérique fournisseur HID'
+  1.41211|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'HID\VID_1038&PID_12CB&MI_04&COL01\B&20E1062A&0&0000', nameWMI: 'Périphérique fournisseur HID'
+  1.41212|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_01\7&1C4CCFBA&0&0001', nameWMI: 'Périphérique d’entrée USB'
+  1.41224|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_00\B&37F8E28C&0&0000', nameWMI: 'Souris HID'
+  1.41227|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'USB\VID_0951&PID_16DF\4110', nameWMI: 'Périphérique USB composite'
+  1.41228|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x174c3074, nameDInput: '', devId: 'USB\VID_174C&PID_3074\8&12075EED&0&5', nameWMI: 'Concentrateur USB SuperSpeed générique'
+  1.41273|D|engine::XInputFilter::Private::readXInputConnected| Finished detecting WMI devices in 0.266s (dialogbegin: 52ms, cocreateinstance: 6ms, stringallocs: 0ms, connectserver: 27ms, coset: 0ms, instenum: 179ms, init: 0ms, nextdev: 1ms, devbegin: 0ms, devgetcaption: 0ms, devconv: 0ms, devgetid: 0ms, devstrcomps: 0ms, devfindfilter: 0ms, devend: 0ms, devcheckIG: 0ms, devtemp: 0ms, devset: 0ms, detected: 0ms, freed: 0ms, dialogend: 0ms)
+  1.41276|D|engine::XInputFilter::Private::getDevice| Couldn't identify device type, adding empty entry to xinput filter with pidvid: #002b606f1d, nameDInput: 'Souris'
+  1.41284|D|input| ** Souris [instance: Souris] detected, created as mouse0 (asynchronous)
+  1.41284|D|input|  - devtype 0x112
+  1.41285|D|input|  - A mouse or mouse-like device (such as a trackball)
+  1.41286|D|input|  + 3 axes
+  1.41286|D|input|  + 8 buttons
+  1.41299|D|engine::XInputFilter::Private::readXInputConnected| Detecting WMI devices...
+  1.55993|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'USB\VID_0951&PID_16DF&MI_03\A&341A2931&0&0003', nameWMI: 'Périphérique d’entrée USB'
+  1.55994|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0db0422d, nameDInput: '', devId: 'HID\VID_0DB0&PID_422D&MI_07\A&F4BD500&0&0000', nameWMI: 'Périphérique fournisseur HID'
+  1.55995|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'HID\VID_1038&PID_12CB&MI_03\B&1E09B9D9&0&0000', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.55996|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0db0422d, nameDInput: '', devId: 'USB\VID_0DB0&PID_422D&MI_00\9&1ED62A8E&0&0000', nameWMI: 'Realtek USB2.0 Audio'
+  1.55997|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL01\B&1421A4CA&0&0000', nameWMI: 'Périphérique clavier PIH'
+  1.55998|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_01\8&31EA96DC&0&0000', nameWMI: 'Périphérique clavier PIH'
+  1.56008|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'HID\VID_1038&PID_12CB&MI_04&COL02\B&20E1062A&0&0001', nameWMI: 'Périphérique fournisseur HID'
+  1.56009|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_02\7&1C4CCFBA&0&0002', nameWMI: 'Périphérique d’entrée USB'
+  1.56010|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_02\8&E13591A&0&0000', nameWMI: 'Périphérique conforme aux Périphériques d'interface utilisateur (HID)'
+  1.56013|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x14627d75, nameDInput: '', devId: 'USB\VID_1462&PID_7D75\7D7522120106', nameWMI: 'Périphérique d’entrée USB'
+  1.56014|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'USB\VID_046D&PID_C08B&MI_00\A&2D64823E&0&0000', nameWMI: 'Périphérique d’entrée USB'
+  1.56025|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230\A02B2349W043H07861', nameWMI: 'Périphérique USB composite'
+  1.56026|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x044fb660, nameDInput: '', devId: 'USB\VID_044F&PID_B660\9&F2E5FBE&0&3', nameWMI: 'Périphérique d’entrée USB'
+  1.56028|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'HID\VID_0951&PID_16DF&MI_03&COL01\B&1E6CA396&0&0000', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.56028|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL02\B&1421A4CA&0&0001', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.56029|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_03\7&1C4CCFBA&0&0003', nameWMI: 'Périphérique d’entrée USB'
+  1.56039|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_03&COL01\8&25D6E55F&0&0000', nameWMI: 'Contrôleur système HID'
+  1.56039|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x174c2074, nameDInput: '', devId: 'USB\VID_174C&PID_2074\8&12075EED&0&10', nameWMI: 'Concentrateur USB générique'
+  1.56040|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'USB\VID_1038&PID_12CB&MI_03\A&4DEDD0&0&0003', nameWMI: 'Périphérique d’entrée USB'
+  1.56041|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'USB\VID_046D&PID_C08B&MI_01\A&2D64823E&0&0001', nameWMI: 'Périphérique d’entrée USB'
+  1.56041|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'USB\VID_1038&PID_12CB&MI_00\A&4DEDD0&0&0000', nameWMI: 'Arctis Nova Pro'
+  1.56042|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'USB\VID_0951&PID_16DF&MI_00\A&341A2931&0&0000', nameWMI: 'HyperX Quadcast'
+  1.56043|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'xinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&IG_00\9&90CCA1E&0&0000', nameWMI: 'Contrôleur de jeu HID'
+  1.56052|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x05e30608, nameDInput: '', devId: 'USB\VID_05E3&PID_0608\8&12075EED&0&17', nameWMI: 'Concentrateur USB générique'
+  1.56053|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x14627d75, nameDInput: '', devId: 'HID\VID_1462&PID_7D75\9&C9E9596&0&0000', nameWMI: 'Périphérique conforme aux Périphériques d'interface utilisateur (HID)'
+  1.56059|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'HID\VID_0951&PID_16DF&MI_03&COL02\B&1E6CA396&0&0001', nameWMI: 'HID-compliant headset'
+  1.56059|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL03\B&1421A4CA&0&0002', nameWMI: 'Contrôleur système HID'
+  1.56060|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0db0422d, nameDInput: '', devId: 'USB\VID_0DB0&PID_422D&MI_07\9&1ED62A8E&0&0007', nameWMI: 'Périphérique d’entrée USB'
+  1.56061|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_04\7&1C4CCFBA&0&0004', nameWMI: 'Périphérique d’entrée USB'
+  1.56062|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_03&COL02\8&25D6E55F&0&0001', nameWMI: 'Périphérique de contrôle consommateur conforme aux Périphériques d'interface utilisateur (HID)'
+  1.56072|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'USB\VID_1038&PID_12CB&MI_04\A&4DEDD0&0&0004', nameWMI: 'Périphérique d’entrée USB'
+  1.56087|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL04\B&1421A4CA&0&0003', nameWMI: 'Périphérique fournisseur HID'
+  1.56089|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_00\7&1C4CCFBA&0&0000', nameWMI: 'Contrôleur XBOX 360 pour Windows'
+  1.56089|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x044fb660, nameDInput: '', devId: 'HID\VID_044F&PID_B660\A&2434790E&0&0000', nameWMI: 'Contrôleur de jeu HID'
+  1.56090|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'USB\VID_046D&PID_C08B\1279314E3634', nameWMI: 'Périphérique USB composite'
+  1.56091|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0e8d0616, nameDInput: '', devId: 'USB\VID_0E8D&PID_0616&MI_00\9&13C806E8&0&0000', nameWMI: 'RZ616 Bluetooth(R) Adapter'
+  1.56091|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_03&COL03\8&25D6E55F&0&0002', nameWMI: 'Souris HID'
+  1.56104|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0e8d0616, nameDInput: '', devId: 'USB\VID_0E8D&PID_0616\000000000', nameWMI: 'Périphérique USB composite'
+  1.56105|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x0db0422d, nameDInput: '', devId: 'USB\VID_0DB0&PID_422D\8&12075EED&0&11', nameWMI: 'Périphérique USB composite'
+  1.56117|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'HID\VID_31E3&PID_1230&MI_04\8&1FFA79D&0&0000', nameWMI: 'Périphérique fournisseur HID'
+  1.56126|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'USB\VID_1038&PID_12CB\9&F2E5FBE&0&4', nameWMI: 'Périphérique USB composite'
+  1.56127|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'xinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&IG_00\8&33089754&0&00', nameWMI: 'Périphérique d’entrée USB'
+  1.56128|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_01&COL05\B&1421A4CA&0&0004', nameWMI: 'Périphérique fournisseur HID'
+  1.56129|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x103812cb, nameDInput: '', devId: 'HID\VID_1038&PID_12CB&MI_04&COL01\B&20E1062A&0&0000', nameWMI: 'Périphérique fournisseur HID'
+  1.56129|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x31e31230, nameDInput: '', devId: 'USB\VID_31E3&PID_1230&MI_01\7&1C4CCFBA&0&0001', nameWMI: 'Périphérique d’entrée USB'
+  1.56139|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x046dc08b, nameDInput: '', devId: 'HID\VID_046D&PID_C08B&MI_00\B&37F8E28C&0&0000', nameWMI: 'Souris HID'
+  1.56140|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x095116df, nameDInput: '', devId: 'USB\VID_0951&PID_16DF\4110', nameWMI: 'Périphérique USB composite'
+  1.56141|D|engine::XInputFilter::Private::readXInputConnected| Set device in XInput filter cache, with type: 'directinput', vidpid: 0x174c3074, nameDInput: '', devId: 'USB\VID_174C&PID_3074\8&12075EED&0&5', nameWMI: 'Concentrateur USB SuperSpeed générique'
+  1.56183|D|engine::XInputFilter::Private::readXInputConnected| Finished detecting WMI devices in 0.149s (dialogbegin: 10ms, cocreateinstance: 0ms, stringallocs: 0ms, connectserver: 1ms, coset: 0ms, instenum: 136ms, init: 0ms, nextdev: 1ms, devbegin: 0ms, devgetcaption: 0ms, devconv: 0ms, devgetid: 0ms, devstrcomps: 0ms, devfindfilter: 0ms, devend: 0ms, devcheckIG: 0ms, devtemp: 0ms, devset: 0ms, detected: 0ms, freed: 0ms, dialogend: 0ms)
+  1.56184|D|engine::XInputFilter::Private::getDevice| Couldn't identify device type, adding empty entry to xinput filter with pidvid: #002b616f1d, nameDInput: 'Clavier'
+  1.56197|D|input| ** Clavier [instance: Clavier] detected, created as keyboard0 (asynchronous)
+  1.56198|D|input|  - devtype 0x413
+  1.56198|D|input|  - Keyboard or keyboard-like:
+  1.56199|D|input|   - IBM PC Enhanced 101/102-key or Microsoft Natural keyboard.
+  1.56199|D|input|  + 128 buttons
+  1.60821|D|input| ** T500 RS Gear Shift [instance: T500 RS Gear Shift] detected, created as joystick0 (asynchronous)
+  1.60822|D|input|  - devtype 0x10114
+  1.60822|D|input|  - Joystick:
+  1.60823|D|input|   - limited (Joystick that does not provide the minimum number of device objects for action mapping.)
+  1.60824|D|input|  + 2 axes
+  1.60824|D|input|  + 10 buttons
+  1.60831|D|input| devName: joystick0, index:   0: New control: inst: 256, type: 2, wUsagePage: 0x9, wUsage: 0x0001, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 0', input control name: 'button0'
+  1.60831|D|input| devName: joystick0, index:   1: New control: inst: 257, type: 2, wUsagePage: 0x9, wUsage: 0x0002, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 1', input control name: 'button1'
+  1.60832|D|input| devName: joystick0, index:   2: New control: inst: 258, type: 2, wUsagePage: 0x9, wUsage: 0x0003, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 2', input control name: 'button2'
+  1.60833|D|input| devName: joystick0, index:   3: New control: inst: 259, type: 2, wUsagePage: 0x9, wUsage: 0x0004, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 3', input control name: 'button3'
+  1.60833|D|input| devName: joystick0, index:   4: New control: inst: 260, type: 2, wUsagePage: 0x9, wUsage: 0x0005, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 4', input control name: 'button4'
+  1.60835|D|input| devName: joystick0, index:   5: New control: inst: 261, type: 2, wUsagePage: 0x9, wUsage: 0x0006, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 5', input control name: 'button5'
+  1.60835|D|input| devName: joystick0, index:   6: New control: inst: 262, type: 2, wUsagePage: 0x9, wUsage: 0x0007, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 6', input control name: 'button6'
+  1.60836|D|input| devName: joystick0, index:   7: New control: inst: 263, type: 2, wUsagePage: 0x9, wUsage: 0x0008, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 7', input control name: 'button7'
+  1.60836|D|input| devName: joystick0, index:   8: New control: inst: 264, type: 2, wUsagePage: 0x9, wUsage: 0x0009, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 8', input control name: 'button8'
+  1.60837|D|input| devName: joystick0, index:   9: New control: inst: 265, type: 2, wUsagePage: 0x9, wUsage: 0x000A, guid data1: 0xA36D02F0, flags:    0, tszName: 'Bouton 9', input control name: 'button9'
+  1.60838|D|input| devName: joystick0, index:  10: New control: inst: 513, type: 4, wUsagePage: 0x1, wUsage: 0x0031, guid data1: 0xA36D02E1, flags:  256, tszName: 'Axe Y', input control name: 'yaxis'
+  1.60838|D|input| devName: joystick0, index:  11: New control: inst: 512, type: 4, wUsagePage: 0x1, wUsage: 0x0030, guid data1: 0xA36D02E0, flags:  256, tszName: 'Axe X', input control name: 'xaxis'
+  1.60839|D|input| devName: joystick0, 12 controls present:
+  1.60839|D|input|  - 2 axes
+  1.60840|D|input|  - 10 buttons
+  1.68384|D|input| * DirectInput device enumeration log messages:
+  1.68386|D|input|   >                         Souris - EnumDevicesProc() took 0.267s: conv: 0ms, type: 0ms, xinp: 267ms, add/create: 0ms, create(): 0ms
+  1.68387|D|input|   > Controller (Wooting Two HE (ARM)) - Direct Input device not registering, since its an XInput compatible device: 'Controller (Wooting Two HE (ARM))'
+  1.68387|D|input|   >                        Clavier - EnumDevicesProc() took 0.149s: conv: 0ms, type: 0ms, xinp: 149ms, add/create: 0ms, create(): 0ms
+  1.68388|D|input|   >                Arctis Nova Pro - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.68389|D|input|   >         G502 HERO Gaming Mouse - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.68389|D|input|   >                      USB Audio - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.68390|D|input|   >           Wooting Two HE (ARM) - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.68391|D|input|   >                HyperX Quadcast - Ignoring unsuitable didevice_type [0x11, 17, Generic Device]
+  1.68442|D|input| *** DirectInput device enumeration finished after 0.546s: DirectInput code: 129ms, BeamNG code: 417ms
+  1.68444|D|ScePadInputDeviceSystem| reset sce device system
+  1.68450|D|platform| AMD Ryzen 7 7800X3D 8-Core Processor AuthenticAMD x64
+  1.68458|D|platform| Microsoft Windows 11 23H2 Pro (v10.0) (build 22631), 64-bit
+  1.68490|D|platform| Physical memory: 31.10 GB
+  1.68492|D|platform| Battery: online
+  1.68493|D|platform| Process Priority: Normal (0x20)
+  1.68536|D|engine| initializing 136 modules (only displaying anything above 0.1 s)...
+  1.72638|D|hookProtector| ALLOWED module 'steamclient64.dll' (fullPath: 'C:\Program Files (x86)\Steam\steamclient64.dll')
+  1.72754|D|hookProtector| ALLOWED module 'imagehlp.dll' (fullPath: 'C:\Windows\System32\imagehlp.dll')
+  1.73299|D|hookProtector| ALLOWED module 'tier0_s64.dll' (fullPath: 'C:\Program Files (x86)\Steam\tier0_s64.dll')
+  1.73678|D|hookProtector| ALLOWED module 'vstdlib_s64.dll' (fullPath: 'C:\Program Files (x86)\Steam\vstdlib_s64.dll')
+  1.81323|D|Steam|  - Steam Account logged in: yes
+  1.81324|D|Steam|  - Steam Account ID: 76561198175819885
+  1.81325|D|Steam|  - Steam App ID: 284160
+  1.81327|D|Steam|  - Battery Status: AC power
+  1.81334|D|Steam|  - BeamNG installed: yes
+  1.81337|D|Steam|  - Steam subscribed
+  1.81344|D|Steam|  - current game language: french
+  1.81346|D|Steam|  - available game languages: english,german,french,italian,koreana,spanish,schinese,tchinese,russian,thai,japanese,portuguese,polish,danish,dutch,finnish,norwegian,swedish,hungarian,czech,romanian,turkish,arabic,brazilian,bulgarian,greek,ukrainian,latam,vietnamese
+  1.81351|D|Steam|  - install path: 'D:\SteamLibrary\steamapps\common\BeamNG.drive'
+  1.81356|D|Steam|  - player name: 'WypSteur'
+  1.81357|D|Steam| Initialization done.
+  1.81359|I|OnlineServiceProvider| Using online service provider: Steam (Primary)
+  1.81360|D|engine|  - OnlineServiceProviderModule in 0.13 seconds
+  1.81364|D|gfx| GFX Init:
+  1.81365|D|gfx|    Null device found
+  1.81800|D|hookProtector| ALLOWED module 'mmdevapi.dll' (fullPath: 'C:\Windows\System32\MMDevAPI.dll')
+  1.82166|D|fmod| FMOD API version: 2.03.14
+  1.83032|D|hookProtector| ALLOWED module 'audioses.dll' (fullPath: 'C:\Windows\System32\AudioSes.dll')
+  1.83333|D|hookProtector| ALLOWED module 'resourcepolicyclient.dll' (fullPath: 'C:\Windows\System32\ResourcePolicyClient.dll')
+  1.86258|D|hookProtector| ALLOWED module 'libbeamng.x64.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\libbeamng.x64.dll')
+  1.86538|D|hookProtector| ALLOWED module 'msvcp140_atomic_wait.dll' (fullPath: 'C:\Windows\System32\msvcp140_atomic_wait.dll')
+  1.86625|I|HTTP| curl version: 8.22.0-DEV, SSL: LibreSSL/4.3.1 (Schannel)
+  1.86643|D|sfx| Using default audio device: Casque (Arctis Nova Pro)
+  1.87344|D|engine::SFXFMODDevice::_init| SFXFMODDevice FMOD Driver info:
+  1.87345|D|engine::SFXFMODDevice::_init|  - id: 0
+  1.87346|D|engine::SFXFMODDevice::_init|  - name: Casque (Arctis Nova Pro)
+  1.87346|D|engine::SFXFMODDevice::_init|  - systemrate: 96000
+  1.87346|D|engine::SFXFMODDevice::_init|  - speakermode: 'Stereo' (internal id=3)
+  1.87347|D|engine::SFXFMODDevice::_init|  - speakermodechannels: 2
+  1.87684|D|hookProtector| ALLOWED module 'powrprof.dll' (fullPath: 'C:\Windows\System32\powrprof.dll')
+  1.87852|D|hookProtector| ALLOWED module 'umpdc.dll' (fullPath: 'C:\Windows\System32\umpdc.dll')
+  1.95881|D|hookProtector| ALLOWED module 'beamngblendlayerdsp.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\BeamNGBlendLayerDSP.dll')
+  1.97187|D|hookProtector| ALLOWED module 'fmoddistancefilter.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\fmodDistanceFilter.dll')
+  1.98455|D|hookProtector| ALLOWED module 'fmodgain.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\fmodGain.dll')
+  2.00268|D|hookProtector| ALLOWED module 'logi_fmod.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\logi_fmod.dll')
+  2.02684|D|sfx| Created FMOD device 'Casque (Arctis Nova Pro)'
+  2.02685|D|sfx|   CAPS_VoiceManagement
+  2.02686|D|sfx|   CAPS_MultiListener
+  2.02711|D|sfx|    Provider: FMOD
+  2.02712|D|sfx|    Hardware: false
+  2.02713|D|sfx|    Buffers: 16
+  2.02714|D|engine|  - AFT_INIT:BeamEngine in 0.16 seconds
+  2.08026|I|GELua.| ============== GELUA VM loading ===============
+  2.21569|D|GELua.| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+  2.52182|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_manager: 156.56 ms
+  2.53634|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_camera: 197.01 ms
+  2.96115|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_traffic: 53.49 ms
+  2.96118|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal career_career: 77.51 ms
+  3.10607|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_markerInteraction: 76.43 ms
+  3.10609|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_missions_missionScreen: 84.88 ms
+  3.22894|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_vehicleSelector_general: 73.44 ms
+  3.30354|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_tiles: 60.68 ms
+  3.30356|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_general: 68.19 ms
+  3.34745|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gridSelector: 198.98 ms
+  3.46889|I|GELua.lua.utils| {
+  args = {},
+  defaultParseArgs = <function 1>
+}
+  3.47625|I|GELua.core_locales.core_locales| Locale files loaded from: /locales/translations/en-US/
+  3.47634|D|GELua.core_versionUpdate.| Current version: '"0.40.4.0.296339"' ('"0.40"'), last version: '' (''), newInstall: 'true'
+  3.47634|D|GELua.core_versionUpdate.| Folder cleanup skipped
+  3.47646|D|GELua.util_richPresence.Rich Presence| Rich Presence is enabled. internal=false settings=true
+  3.47667|D|GELua.gameplay_missions_progress.| Loaded 0 condition types from 0 files.
+  3.48888|D|GELua.gameplay_missions_missions.| Loaded 2 procedural Mission Generators from 2 files.
+  3.51293|D|GELua.gameplay_missions_unlocks.| Loaded 10 condition types from 4 files.
+  3.51294|I|GELua.gameplay_statistic.onExtensionLoaded| loading data
+  3.52804|I|GELua.ui_multiseat_assignmentCache.multiseatAssignmentCache| initialized with manual unload mode
+  3.57509|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_router: 162.37 ms
+  3.60470|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_uiStateManager: 198.90 ms
+  3.67101|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=false, setting=
+  3.67103|D|GELua.core_modmanager.getModsDisabledAfterUpdate| Checking if mods should be disabled after update. updatedFromVersion: ''
+  3.67104|D|GELua.core_modmanager.getModsDisabledAfterUpdate| No need to disable mods: no version update detected
+  3.67177|D|engine|  - GameEngineLua in 1.64 seconds
+  3.67181|D|engine| ... all modules loaded in 1.986 seconds
+  3.67220|D|engine::Platform::CloudSaveData::fullSync| Sync started...
+  3.67224|D|engine::Platform::CloudSaveData::loadKnownFiles| Loading entries from: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\current\knownFiles.json'
+  3.67227|D|engine::Platform::CloudSaveData::loadKnownFiles| Entries file not found: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\current\knownFiles.json'
+  3.67228|D|engine::Platform::CloudSaveData::loadDeletedFiles| Loading entries from: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.cloud\deletedFiles.json'
+  3.67230|D|engine::Platform::CloudSaveData::loadDeletedFiles| Entries file not found: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.cloud\deletedFiles.json'
+  3.67231|D|engine::Platform::CloudSaveData::fullSync0_restoreMissingLocalFiles| Step 0: Restore cloud files missing in local
+  3.67297|D|engine::Platform::CloudSaveData::fullSync1_migrateLegacyCloudFilenames| Step 1: Migrate legacy cloud filenames to their encoded form
+  3.67305|D|engine::Platform::CloudSaveData::fullSync2_sanitizeCloud| Step 2: Sanitize cloud contents
+  3.67310|D|engine::Platform::CloudSaveData::fullSync3_conciliateLocal| Step 3: Conciliate local contents
+  3.67333|D|engine::Platform::CloudSaveData::fullSync4_cleanupOldEntries| Step 4: Cleanup old entries
+  3.67334|D|engine::Platform::CloudSaveData::fullSync5_conciliateCloudLocalEntries| Step 5: Conciliate cloud+local+deletedFiles
+  3.67381|D|engine::Platform::CloudSaveData::saveKnownFiles| Saved 0 entries to 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\current\knownFiles.json'
+  3.67400|D|engine::Platform::CloudSaveData::saveDeletedFiles| Saved 0 entries to 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.cloud\deletedFiles.json'
+  3.67405|D|engine::Platform::CloudSaveData::fullSync| Sync completed. Time spent 1ms: loadKnownFiles: 0ms, loadDeletedFiles: 0ms, fullSync0_restoreMissingLocalFiles: 1ms, startTransaction: 0ms, fullSync1_migrateLegacyCloudFilenames: 0ms, fullSync2_sanitizeCloud: 0ms, fullSync3_conciliateLocal: 0ms, fullSync4_cleanupOldEntries: 0ms, fullSync5_conciliateCloudLocalEntries: 0ms, saveFiles: 0ms, endTransaction: 0ms
+  3.67411|D|engine::MainLoop::init| SaveData cloud sync status: active
+  3.67733|D|hookProtector| ALLOWED module 'directxdatabasehelper.dll' (fullPath: 'C:\Windows\System32\directxdatabasehelper.dll')
+  3.68054|I|gfx.gpuInfo| Loading optional GPU type detector from System32: dxcore.dll
+  3.68078|D|gfx.gpuInfo| Creating DXCore adapter factory
+  3.68105|I|gfx.gpuInfo| DXCore GPU type detector initialized successfully
+  3.68106|I|gfx.defaultApi| Looking up the DirectX 12 runtime already loaded in this process: d3d12.dll
+  3.68108|I|gfx.defaultApi| d3d12.dll loaded from 'C:\Windows\SYSTEM32\d3d12.dll'
+  3.68108|D|gfx.defaultApi| Resolving D3D12CreateDevice
+  3.68109|I|gfx.defaultApi| DirectX 12 capability probe initialized successfully
+  3.68110|I|gfx.defaultApi| Graphics cards detected:
+  3.68148|I|gfx.defaultApi|   GPU 0: NVIDIA GeForce RTX 4080 SUPER
+  3.68149|I|gfx.defaultApi|     PCI IDs: vendor 0x10DE, device 0x2702
+  3.68149|I|gfx.defaultApi|     Memory:
+  3.68150|I|gfx.defaultApi|       Dedicated VRAM: 16824401920 bytes (16045 MB / 15.67 GB)
+  3.68150|I|gfx.defaultApi|       Dedicated system RAM: 0 bytes (0 MB / 0.00 GB)
+  3.68151|I|gfx.defaultApi|       Shared system RAM: 16698562560 bytes (15924 MB / 15.55 GB)
+  3.68152|I|gfx.defaultApi|     Type: dedicated
+  3.68153|D|gfx.defaultApi| Creating a throwaway DirectX 12 device on this GPU
+  3.71133|D|hookProtector| ALLOWED module 'd3d12core.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\D3D12\D3D12Core.dll')
+  3.71809|D|hookProtector| ALLOWED module 'nvldumdx.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvldumdx.dll')
+  3.72114|D|hookProtector| ALLOWED module 'cryptnet.dll' (fullPath: 'C:\Windows\System32\cryptnet.dll')
+  3.72549|D|hookProtector| ALLOWED module 'wldp.dll' (fullPath: 'C:\Windows\System32\wldp.dll')
+  3.73055|D|hookProtector| ALLOWED module 'drvstore.dll' (fullPath: 'C:\Windows\System32\drvstore.dll')
+  3.74891|D|hookProtector| ALLOWED module 'cryptsp.dll' (fullPath: 'C:\Windows\System32\cryptsp.dll')
+  3.75056|D|hookProtector| ALLOWED module 'rsaenh.dll' (fullPath: 'C:\Windows\System32\rsaenh.dll')
+  3.92405|D|hookProtector| ALLOWED module 'nvgpucomp64.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvgpucomp64.dll')
+  3.93409|D|hookProtector| ALLOWED module 'nvmessagebus.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\Display.NvContainer\NvMessageBus.dll')
+  3.95078|D|hookProtector| ALLOWED module 'nvmemmapstoragex.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\NvMemMapStoragex.dll')
+  4.14838|D|hookProtector| ALLOWED module 'nvwgf2umx.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvwgf2umx.dll')
+  4.24891|D|hookProtector| ALLOWED module 'nvspcap64.dll' (fullPath: 'C:\Windows\System32\nvspcap64.dll')
+  4.30762|D|hookProtector| ALLOWED module 'nvppex.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvppex.dll')
+  4.32128|D|hookProtector| ALLOWED module 'dxilconv.dll' (fullPath: 'C:\Windows\System32\dxilconv.dll')
+  4.32481|D|hookProtector| ALLOWED module 'd3dscache.dll' (fullPath: 'C:\Windows\System32\D3DSCache.dll')
+  4.33652|D|hookProtector| ALLOWED module 'twinapi.appcore.dll' (fullPath: 'C:\Windows\System32\twinapi.appcore.dll')
+  4.36033|D|gfx.defaultApi| DirectX 12 device created, releasing it again
+  4.38934|D|gfx.defaultApi| Throwaway DirectX 12 device released
+  4.38936|I|gfx.defaultApi|     DirectX 12: supported
+  4.38977|I|gfx.defaultApi|   GPU 1: AMD Radeon(TM) Graphics
+  4.38978|I|gfx.defaultApi|     PCI IDs: vendor 0x1002, device 0x164E
+  4.38979|I|gfx.defaultApi|     Memory:
+  4.38979|I|gfx.defaultApi|       Dedicated VRAM: 509444096 bytes (485 MB / 0.47 GB)
+  4.38980|I|gfx.defaultApi|       Dedicated system RAM: 0 bytes (0 MB / 0.00 GB)
+  4.38980|I|gfx.defaultApi|       Shared system RAM: 16698562560 bytes (15924 MB / 15.55 GB)
+  4.38981|I|gfx.defaultApi|     Type: integrated
+  4.38982|D|gfx.defaultApi| Creating a throwaway DirectX 12 device on this GPU
+  4.56749|D|hookProtector| ALLOWED module 'amdxc64.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\u0401611.inf_amd64_fdc4605155615ab7\B399690\amdxc64.dll')
+  4.57779|D|hookProtector| ALLOWED module 'amdihk64.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\u0401611.inf_amd64_fdc4605155615ab7\B399690\amdihk64.dll')
+  4.64307|D|gfx.defaultApi| DirectX 12 device created, releasing it again
+  4.65297|D|gfx.defaultApi| Throwaway DirectX 12 device released
+  4.65299|I|gfx.defaultApi|     DirectX 12: supported
+  4.65340|D|gfx.defaultApi| Software renderer ignored: 'Microsoft Basic Render Driver'
+  4.65342|I|gfx.defaultApi| Using GPU 0 (dedicated) with the most dedicated VRAM among the 2 DirectX 12 capable GPUs: 15.67 GB
+  4.65518|I|gfx.defaultApi| Graphics API: DirectX 12 (15.67 GB VRAM meets the 5.50 GB minimum)
+  4.65521|I|engine::MainLoop::handleCommandLine| --supportLaunchTokenId=bf05f223-72da-4b3e-af68-4f672431ceed
+  4.81163|D|gfx| Available adapters: 2
+  4.81165|D|gfx|  - name:NVIDIA GeForce RTX 4080 SUPER (D3D12), outputName:\\.\DISPLAY1, gfx:D3D12, gpu:NVIDIA GeForce RTX 4080 SUPER
+  4.81165|D|gfx|  - name:GFX Null Device, outputName:, gfx:, gpu:
+  4.81166|D|gfx| Attempting to create GFX device 0: NVIDIA GeForce RTX 4080 SUPER (D3D12) [with output \\.\DISPLAY1]
+  4.81166|D|gfx| shader model: 6.6 , available video modes: 206
+  4.81172|D|gfx| Device created, setting adapter and enumerating modes
+  4.92822|I|d3d12| runtime D3D12SDKVersion 619 (requested 619) from D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\D3D12\D3D12Core.dll
+  4.92825|I|d3d12| bindless enabled (resourceBindingTier2=true sm60=true)
+  4.92826|I|d3d12| GPU-driven multi-draw enabled (-nogfxgpudriven=false)
+  4.92826|I|d3d12| bindless cbv array enabled (resourceBindingTier3=true)
+  4.92827|I|d3d12| bindless primitive cbv array enabled (materialCbvArray=true)
+  4.92828|I|d3d12| indirect draw constants: enabled=true commandStride=52 prefixBytes=20 requiredRootDwords=5
+  4.92828|I|d3d12| shaderFloat16 enabled (native16BitOps=true sm62=true)
+  4.92830|I|d3d12| memory segments: local budget 15277 MB, non local budget 15156 MB
+  4.92831|I|d3d12| GPU upload heap (ReBAR) not supported: volatile ring budget 128 MB
+  4.98118|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent
+  4.98120|D|d3d12| GFXd3d12WindowTarget::init begin: size=1264x681 vsync=false usesSwapChain=true
+  4.99782|D|hookProtector| ALLOWED module 'dcomp.dll' (fullPath: 'C:\Windows\System32\dcomp.dll')
+  5.00007|D|d3d12| GFXd3d12WindowTarget::init done
+  5.00009|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureWidth' to 8192.
+  5.00010|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureHeight' to 8192.
+  5.00011|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'maxTextureSize' to 8192.
+  5.00011|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'autoMipMapLevel' to 1.
+  5.00012|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'lerpDetailBlend' to 1.
+  5.00012|D|gfx| GFXCardProfiler (d3d12) - Setting capability 'fourStageDetailBlend' to 1.
+  5.00072|I|d3d12| D3D12 device: NVIDIA GeForce RTX 4080 SUPER
+  5.00073|I|d3d12| Vendor: NVIDIA (0x10de)
+  5.00073|I|d3d12| Device id: 0x2702, subsys id: 0x51101462, revision: 161
+  5.00074|I|d3d12| Driver version: 32.0.15.9636
+  5.00074|I|d3d12| Dedicated video memory: 16045 MB
+  5.00075|I|d3d12| Dedicated system memory: 0 MB
+  5.00075|I|d3d12| Shared system memory: 15924 MB
+  5.06916|I|DLSS| upscaler created
+  5.08371|D|hookProtector| ALLOWED module 'gpapi.dll' (fullPath: 'C:\Windows\System32\gpapi.dll')
+  5.10907|D|hookProtector| ALLOWED module '_nvngx.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\_nvngx.dll')
+  5.12393|D|hookProtector| ALLOWED module 'nvapi64.dll' (fullPath: 'C:\Windows\System32\nvapi64.dll')
+  5.63301|D|hookProtector| ALLOWED module 'nvngx_dlss.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\nvngx_dlss.dll')
+  5.97846|D|hookProtector| ALLOWED module 'nvcuda64.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvcuda64.dll')
+  5.98420|D|hookProtector| ALLOWED module 'nvdxgdmal64.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\nvmdi.inf_amd64_d0bf9aa9d542b800\nvdxgdmal64.dll')
+  6.12291|I|DLSS| upscaler destroyed
+  6.12294|I|FSR| upscaler created (FSR 3)
+  6.18309|D|hookProtector| ALLOWED module 'amd_fidelityfx_upscaler_dx12.dll' (fullPath: 'D:\SteamLibrary\steamapps\common\BeamNG.drive\Bin64\amd_fidelityfx_upscaler_dx12.dll')
+  6.18509|I|FSR| provider 0: '3.1.5' (FSR 3)
+  6.18511|I|FSR| provider 1: '2.3.4' (FSR 2)
+  6.18511|I|FSR| upscaler destroyed (FSR 3)
+  6.18512|I|FSR| upscaler created (FSR 4)
+  6.18512|I|FSR| upscaler destroyed (FSR 4)
+  6.18513|I|XeSS| upscaler created
+  6.22461|I|XeSS| context destroyed
+  6.22463|I|XeSS| upscaler destroyed
+  6.22464|I|fsrCustom| upscaler created
+  6.22465|I|fsrCustom| upscaler destroyed
+  6.22479|D|engine::ShaderGen::initShaderGen| Failed to remove file /temp/shaders/procedural/autogenConditioners.h
+  6.23759|I|bindless| descriptor ring: 5 sets x 65808 srv descriptors plus 8192 material cbvs and 8192 primitive cbvs
+  6.24114|I|bindless| arenas resident 320 MiB of at most 5120 MiB, page sizes byte 256 MiB / index 64 MiB, 16 pages each, 65536 texture and 256 cubemap slots
+  6.45280|D|engine::GFXd3d12Device::init| d3d12 render initialized
+  6.45632|I|d3d12| Crash diagnostics v2 enabled=false: buffer lifetime history (32768 events), draw/dispatch bindings and indirect snapshots; capture gaps are reported explicitly
+  6.46142|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false
+  6.46860|D|hookProtector| ALLOWED module 'textinputframework.dll' (fullPath: 'C:\Windows\System32\TextInputFramework.dll')
+  6.47863|D|hookProtector| ALLOWED module 'coreuicomponents.dll' (fullPath: 'C:\Windows\System32\CoreUIComponents.dll')
+  6.48154|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+  6.48155|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+  6.48156|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1280 720: Passed.
+  6.48811|I|imgui| Created settings folder
+  6.49617|I|imgui| Copied imgui.ini to user folder
+  6.49630|D|imgui| Loading 12 imgui fonts...
+  6.49687|D|imgui| Adding fonts to imgui:
+  6.50129|D|imgui| 	'icons'->'ui/common/fa-solid-900.ttf' Scale: 3  RangeCount: 1
+  6.50530|D|imgui| 	'opensans_regular'->'ui/common/Open_Sans/static/OpenSans-Regular.ttf' Scale: 1  RangeCount: 4
+  6.50882|D|imgui| 	'cairo_bold'->'ui/common/Cairo-Bold.ttf' Scale: 1.3  RangeCount: 3
+  6.51197|D|imgui| 	'cairo_regular'->'ui/common/Cairo-Regular.ttf' Scale: 1.3  RangeCount: 3
+  6.51207|D|imgui| 	'cairo_regular_medium'->'ui/common/Cairo-Regular.ttf' Scale: 1.8  RangeCount: 3
+  6.51552|D|imgui| 	'cairo_semibold_large'->'ui/common/Cairo-SemiBold.ttf' Scale: 2  RangeCount: 3
+  6.52252|D|imgui| 	'notosans_jp_regular'->'ui/common/Noto_Sans_JP/static/NotoSansJP-Regular.ttf' Scale: 1  RangeCount: 3004
+  6.52956|D|imgui| 	'notosans_kr_regular'->'ui/common/Noto_Sans_KR/static/NotoSansKR-Regular.ttf' Scale: 1  RangeCount: 3
+  6.53951|D|imgui| 	'notosans_sc_regular'->'ui/common/Noto_Sans_SC/static/NotoSansSC-Regular.ttf' Scale: 1  RangeCount: 2506
+  6.54707|D|imgui| 	'notosans_tc_regular'->'ui/common/Noto_Sans_TC/static/NotoSansTC-Regular.ttf' Scale: 1  RangeCount: 7
+  6.55104|D|imgui| 	'prompt_regular'->'ui/common/Prompt-Regular.ttf' Scale: 1  RangeCount: 3
+  6.55458|D|imgui| 	'robotomono_regular'->'ui/common/Roboto_Mono/static/RobotoMono-Regular.ttf' Scale: 1  RangeCount: 4
+  6.55460|D|imgui| font atlas contains 12 fonts
+  6.55461|D|imgui|  - icons                [56.1 px]
+  6.55461|D|imgui|  - opensans_regular     [18.7 px]
+  6.55462|D|imgui|  - cairo_bold           [24.3 px]
+  6.55463|D|imgui|  - cairo_regular        [24.3 px]
+  6.55463|D|imgui|  - cairo_regular_medium [33.7 px]
+  6.55464|D|imgui|  - cairo_semibold_large [37.4 px]
+  6.55465|D|imgui|  - notosans_jp_regular  [18.7 px]
+  6.55465|D|imgui|  - notosans_kr_regular  [18.7 px]
+  6.55466|D|imgui|  - notosans_sc_regular  [18.7 px]
+  6.55467|D|imgui|  - notosans_tc_regular  [18.7 px]
+  6.55468|D|imgui|  - prompt_regular       [18.7 px]
+  6.55468|D|imgui|  - robotomono_regular   [18.7 px]
+  7.05656|D|engine::Material::_mapMaterial| [Material::mapMaterial] - Cannot map unnamed Material - 
+  7.59905|I|GELua.| ============== GELUA VM loaded ================
+  7.83286|D|hookProtector| ALLOWED module 'wkscli.dll' (fullPath: 'C:\Windows\System32\wkscli.dll')
+  7.83488|D|hookProtector| ALLOWED module 'netutils.dll' (fullPath: 'C:\Windows\System32\netutils.dll')
+  7.84386|D|hookProtector| ALLOWED module 'nlansp_c.dll' (fullPath: 'C:\Windows\System32\nlansp_c.dll')
+  7.84843|D|hookProtector| ALLOWED module 'dhcpcsvc6.dll' (fullPath: 'C:\Windows\System32\dhcpcsvc6.dll')
+  7.85276|D|hookProtector| ALLOWED module 'dnsapi.dll' (fullPath: 'C:\Windows\System32\dnsapi.dll')
+  7.87605|D|hookProtector| ALLOWED module 'wtsapi32.dll' (fullPath: 'C:\Windows\System32\wtsapi32.dll')
+  7.87802|D|hookProtector| ALLOWED module 'winsta.dll' (fullPath: 'C:\Windows\System32\winsta.dll')
+  7.89810|D|hookProtector| ALLOWED module 'windows.ui.dll' (fullPath: 'C:\Windows\System32\Windows.UI.dll')
+  7.90816|D|hookProtector| ALLOWED module 'netapi32.dll' (fullPath: 'C:\Windows\System32\netapi32.dll')
+  7.91218|D|hookProtector| ALLOWED module 'mscms.dll' (fullPath: 'C:\Windows\System32\mscms.dll')
+  7.91421|D|hookProtector| ALLOWED module 'mdmregistration.dll' (fullPath: 'C:\Windows\System32\mdmregistration.dll')
+  7.91723|D|hookProtector| ALLOWED module 'msvcp110_win.dll' (fullPath: 'C:\Windows\System32\msvcp110_win.dll')
+  7.92094|D|hookProtector| ALLOWED module 'dsreg.dll' (fullPath: 'C:\Windows\System32\dsreg.dll')
+  7.92256|D|hookProtector| ALLOWED module 'omadmapi.dll' (fullPath: 'C:\Windows\System32\omadmapi.dll')
+  7.99990|D|hookProtector| ALLOWED module 'windows.media.dll' (fullPath: 'C:\Windows\System32\Windows.Media.dll')
+  8.00783|D|hookProtector| ALLOWED module 'windows.ui.immersive.dll' (fullPath: 'C:\Windows\System32\Windows.UI.Immersive.dll')
+  8.02345|D|hookProtector| ALLOWED module 'wpnapps.dll' (fullPath: 'C:\Windows\System32\wpnapps.dll')
+  8.03656|D|hookProtector| ALLOWED module 'onecoreuapcommonproxystub.dll' (fullPath: 'C:\Windows\System32\OneCoreUAPCommonProxyStub.dll')
+  8.03923|D|hookProtector| ALLOWED module 'cryptowinrt.dll' (fullPath: 'C:\Windows\System32\CryptoWinRT.dll')
+  8.04769|D|hookProtector| ALLOWED module 'cryptngc.dll' (fullPath: 'C:\Windows\System32\cryptngc.dll')
+  8.05234|D|hookProtector| ALLOWED module 'ncrypt.dll' (fullPath: 'C:\Windows\System32\ncrypt.dll')
+  8.05636|D|hookProtector| ALLOWED module 'ntasn1.dll' (fullPath: 'C:\Windows\System32\ntasn1.dll')
+  8.05950|D|hookProtector| ALLOWED module 'ngcksp.dll' (fullPath: 'C:\Windows\System32\ngcksp.dll')
+  8.06987|D|engine::run| Started up in 8.12 seconds: hookInit: 6ms, cef1: 8ms, fs: 40ms, crashrpt: 104ms, con: 6ms, fs: 979ms, platform: 590ms, modules: 1987ms, TScmdline: 4032ms, cef2: 364ms
+  8.07021|I|input| Trying to acquire device 'mouse0' (attempt 1)
+  8.07023|D|input| Successfully set device 'mouse0' cooperative level scope=background, access=non-exclusive
+  8.07257|D|input| Successfully acquired device 'mouse0' with requested cooperative level scope=background, access=non-exclusive
+  8.07262|I|input| Trying to acquire device 'keyboard0' (attempt 1)
+  8.07271|D|input| Successfully set device 'keyboard0' cooperative level scope=background, access=non-exclusive
+  8.07330|D|input| Successfully acquired device 'keyboard0' with requested cooperative level scope=background, access=non-exclusive
+  8.07332|I|input| Trying to acquire device 'joystick0' (attempt 1)
+  8.07360|D|input| Successfully set device 'joystick0' cooperative level scope=background, access=exclusive
+  8.07369|D|input| Successfully acquired device 'joystick0' with requested cooperative level scope=background, access=exclusive
+  8.14668|D|Steam| auth ticket valid
+  8.25541|D|fmod| Opened project 'main_preload' in 0.062 seconds. [Preload sample data]
+  8.69075|D|fmod| Opened project 'vehicle_preload' in 0.040 seconds. [Preload sample data]
+  8.84918|D|fmod| Opened project 'vehicle' in 0.122 seconds. 
+  8.93851|D|fmod| Opened project 'music' in 0.041 seconds. 
+  9.03864|D|fmod| Opened project 'ambient_maps' in 0.061 seconds. 
+  9.10685|D|fmod| Opened project 'ui' in 0.041 seconds. 
+  9.19909|D|fmod| Opened project 'speech' in 0.042 seconds. 
+  9.52423|I|GELua.core_input_bindings.bindings| Device connected: XBox Controller 1 (xinput0/0xXIDevice)
+  9.52428|I|GELua.core_input_bindings.bindings| Device connected: T500 RS Gear Shift (joystick0/0xB660044F)
+  9.63341|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 36 in file /settings/inputmaps/keyboard.json: { action = "launch_optick", control = "ctrl alt o" }
+  9.63354|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 37 in file /settings/inputmaps/keyboard.json: { action = "optick_rolling_capture", control = "ctrl alt shift o" }
+  9.65948|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 36 in file /settings/inputmaps/keyboard.json: { action = "launch_optick", control = "ctrl alt o" }
+  9.65952|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 37 in file /settings/inputmaps/keyboard.json: { action = "optick_rolling_capture", control = "ctrl alt shift o" }
+  9.68347|D|GELua.core_input_actions.bindings| Ignoring deprecated action: cui_advanced
+  9.68351|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 14 in file /settings/inputmaps/xidevice.json: { action = "cui_advanced", control = "btn_start" }
+  9.68497|D|GELua.core_input_actions.bindings| Ignoring deprecated action: cui_advanced
+  9.68501|D|GELua.core_input_bindings.bindings| Skipping invalid 'action' field on binding 14 in file /settings/inputmaps/xidevice.json: { action = "cui_advanced", control = "btn_start" }
+  9.68679|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+  9.68942|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+  9.68956|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+  9.69028|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+  9.69385|D|sfx| Using default audio device: Casque (Arctis Nova Pro)
+  9.69399|I|GELua.core_settings_graphic.settings_graphic| GraphicUpscalingSharpness 0.25
+  9.69407|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 1
+  9.69408|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 2
+  9.69409|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 3
+  9.69410|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 4
+  9.69410|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 5
+  9.69411|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 6
+  9.69413|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 7
+  9.69413|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 8
+  9.69433|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 9
+  9.69434|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 10
+  9.69506|D|GELua.core_settings_settings.| refreshLanguages(): oldLanguage = ""  appliedLanguage = "" userLanguage = ""
+  9.69507|D|GELua.core_settings_settings.|        switching language.
+  9.73669|D|engine::tryLoadLanguage| Loaded language 'fr' (short fallback 'fr_FR') from directory '/locales/translations/fr_FR'
+  9.73671|D|engine::reloadLanguages| Switched to Steam language: '' -> 'french' aka 'fr' ('fr_FR')
+  9.74147|D|GELua.core_settings_settings.| set font: opensans_regular
+  9.74299|D|GELua.core_settings_graphic.graphic| Applying graphic settings: \\.\DISPLAY1, Window, 1280 x 720 165 Hz
+  9.74302|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1280x720, wideScreen: false
+  9.74952|D|GELua.core_settings_graphic.graphic| Resizing window to 1280 x 720 via placement: 0 1 -1 -1 -1 -1 312 137 896 1608
+  9.75259|D|GELua.core_settings_graphic.graphic| Available Video Modes : { "1920 1080", "1680 1050", "1600 1024", "1600 900", "1440 1080", "1440 900", "1366 768", "1360 768", "1280 1024", "1280 960", "1280 800", "1280 768", "1280 720", "1176 664", "1152 864", "1024 768", "800 600", "720 576", "720 480", "640 480" }
+  9.75269|D|sfx| Using default audio device: Casque (Arctis Nova Pro)
+  9.78069|I|GELua.telemetry_core.telemetry| Telemetry disabled via settings - operating in no-op mode
+  9.78107|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+  9.78126|D|GELua.core_modmanager.initDB| Notification : took 0.0062000000013995ms to reorganise 0 files
+  9.78130|D|GELua.core_modmanager.initDB| Notification : took 0.047599999998482ms to callback
+  9.80873|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 11
+ 10.78494|I|engine::ResourceManager::reloadResource| File changed [/temp/fonts/Arial 14 (ansi).uft]
+ 10.78520|D|GELua.core_versionUpdate.| Saving lastVersion to disk: "0.40.4.0.296339"
+ 10.96797|I|engine::ResourceManager::reloadResource| File changed [/temp/fonts/Arial Bold 15 (ansi).uft]
+ 10.96801|I|engine::ResourceManager::reloadResource| File changed [/temp/fonts/Lucida Console 14 (ansi).uft]
+ 10.98123|I|GELua.core_locales.core_locales| Locale files loaded from: /locales/translations/fr_FR/
+ 10.98983|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+ 10.99153|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+ 10.99165|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+ 10.99210|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+ 11.17411|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+ 11.19937|I|GpuCull| registry: 64 instances, 1 groups, 1 cmds, 1 batches, 11 KiB scene + 0 KiB per view
+ 11.44980|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+ 11.45224|D|engine::Platform::CloudSaveData::saveKnownFiles| Saved 1 entries to 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\current\knownFiles.json'
+ 15.70968|D|hookProtector| ALLOWED module 'pdh.dll' (fullPath: 'C:\Windows\System32\pdh.dll')
+ 15.71313|D|hookProtector| ALLOWED module 'capabilityaccessmanagerclient.dll' (fullPath: 'C:\Windows\System32\CapabilityAccessManagerClient.dll')
+ 15.71528|D|hookProtector| ALLOWED module 'netprofm.dll' (fullPath: 'C:\Windows\System32\netprofm.dll')
+ 15.71741|D|hookProtector| ALLOWED module 'hvhostsvc.dll' (fullPath: 'C:\Windows\System32\hvhostsvc.dll')
+ 15.71946|D|hookProtector| ALLOWED module 'usermgrcli.dll' (fullPath: 'C:\Windows\System32\usermgrcli.dll')
+ 16.19979|D|hookProtector| ALLOWED module 'windows.system.launcher.dll' (fullPath: 'C:\Windows\System32\Windows.System.Launcher.dll')
+ 16.20152|D|hookProtector| ALLOWED module 'dmvsc.sys' (fullPath: 'C:\Windows\System32\drivers\dmvsc.sys')
+ 16.20405|D|hookProtector| ALLOWED module 'windows.security.credentials.ui.userconsentverifier.dll' (fullPath: 'C:\Windows\System32\Windows.Security.Credentials.UI.UserConsentVerifier.dll')
+ 16.20927|D|hookProtector| ALLOWED module 'storport.sys' (fullPath: 'C:\Windows\System32\drivers\storport.sys')
+ 16.21416|D|hookProtector| ALLOWED module 'servicemodelperformancecounters.dll' (fullPath: 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\ServiceModelPerformanceCounters.dll')
+ 16.21715|D|hookProtector| ALLOWED module 'umpoext.dll' (fullPath: 'C:\Windows\System32\umpoext.dll')
+ 16.22704|D|hookProtector| ALLOWED module 'tcpip.sys' (fullPath: 'C:\Windows\System32\drivers\tcpip.sys')
+ 16.22958|D|hookProtector| ALLOWED module 'winnat.sys' (fullPath: 'C:\Windows\System32\drivers\winnat.sys')
+ 16.23715|D|hookProtector| ALLOWED module 'http.sys' (fullPath: 'C:\Windows\System32\drivers\http.sys')
+ 16.23917|D|hookProtector| ALLOWED module 'psevents.dll' (fullPath: 'C:\Windows\System32\WindowsPowerShell\v1.0\PSEvents.dll')
+ 16.24427|D|hookProtector| ALLOWED module 'dxgmms2.sys' (fullPath: 'C:\Windows\System32\drivers\dxgmms2.sys')
+ 16.25166|D|hookProtector| ALLOWED module 'rdpcorets.dll' (fullPath: 'C:\Windows\System32\rdpcorets.dll')
+ 16.25709|D|hookProtector| ALLOWED module 'srv2.sys' (fullPath: 'C:\Windows\System32\drivers\srv2.sys')
+ 16.26030|D|hookProtector| ALLOWED module 'netlogon.dll' (fullPath: 'C:\Windows\System32\netlogon.dll')
+ 16.26481|D|hookProtector| ALLOWED module 'usbxhci.sys' (fullPath: 'C:\Windows\System32\drivers\USBXHCI.SYS')
+ 16.26857|D|hookProtector| ALLOWED module 'drt.dll' (fullPath: 'C:\Windows\System32\drt.dll')
+ 16.27484|D|hookProtector| ALLOWED module 'ndis.sys' (fullPath: 'C:\Windows\System32\drivers\ndis.sys')
+ 16.27900|D|hookProtector| ALLOWED module 'advapi32res.dll' (fullPath: 'C:\Windows\System32\advapi32res.dll')
+ 16.28495|D|hookProtector| ALLOWED module 'w32time.dll' (fullPath: 'C:\Windows\System32\w32time.dll')
+ 16.28849|D|hookProtector| ALLOWED module 'mrxsmb.sys' (fullPath: 'C:\Windows\System32\drivers\mrxsmb.sys')
+ 16.29069|D|hookProtector| ALLOWED module 'appvetwclientres.dll' (fullPath: 'C:\Windows\System32\appvetwclientres.dll')
+ 16.29588|D|hookProtector| ALLOWED module 'wevtsvc.dll' (fullPath: 'C:\Windows\System32\wevtsvc.dll')
+ 16.30943|D|hookProtector| ALLOWED module 'taskmgr.exe' (fullPath: 'C:\Windows\System32\Taskmgr.exe')
+ 16.31564|D|hookProtector| ALLOWED module 'peerdistsvc.dll' (fullPath: 'C:\Windows\System32\PeerDistSvc.dll')
+ 16.31785|D|hookProtector| ALLOWED module 'wsmres.dll' (fullPath: 'C:\Windows\System32\WsmRes.dll')
+ 16.32055|D|hookProtector| ALLOWED module 'vid.dll' (fullPath: 'C:\Windows\System32\vid.dll')
+ 16.33190|D|hookProtector| ALLOWED module 'ntfs.sys' (fullPath: 'C:\Windows\System32\drivers\ntfs.sys')
+ 16.33577|D|hookProtector| ALLOWED module 'mprddm.dll' (fullPath: 'C:\Windows\System32\mprddm.dll')
+ 16.33727|D|hookProtector| ALLOWED module 'logoncli.dll' (fullPath: 'C:\Windows\System32\logoncli.dll')
+ 16.33990|D|hookProtector| ALLOWED module 'wldap32.dll' (fullPath: 'C:\Windows\System32\Wldap32.dll')
+ 16.34131|D|hookProtector| ALLOWED module 'workflowservicehostperformancecounters.dll' (fullPath: 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\WorkflowServiceHostPerformanceCounters.dll')
+ 16.34425|D|hookProtector| ALLOWED module 'vmbkmcl.sys' (fullPath: 'C:\Windows\System32\drivers\vmbkmcl.sys')
+ 16.35768|D|hookProtector| ALLOWED module 'lsm.dll' (fullPath: 'C:\Windows\System32\lsm.dll')
+ 16.36371|D|hookProtector| ALLOWED module 'pacer.sys' (fullPath: 'C:\Windows\System32\drivers\pacer.sys')
+ 16.36797|D|hookProtector| ALLOWED module 'fwpuclnt.dll' (fullPath: 'C:\Windows\System32\FWPUCLNT.DLL')
+ 16.38051|D|hookProtector| ALLOWED module 'pnrpsvc.dll' (fullPath: 'C:\Windows\System32\pnrpsvc.dll')
+ 16.38315|D|hookProtector| ALLOWED module 'azroles.dll' (fullPath: 'C:\Windows\System32\azroles.dll')
+ 16.38596|D|hookProtector| ALLOWED module 'fxsresm.dll' (fullPath: 'C:\Windows\System32\FXSRESM.dll')
+ 16.39168|D|hookProtector| ALLOWED module 'lsasrv.dll' (fullPath: 'C:\Windows\System32\lsasrv.dll')
+ 16.39656|D|hookProtector| ALLOWED module 'afd.sys' (fullPath: 'C:\Windows\System32\drivers\afd.sys')
+ 16.40318|D|hookProtector| ALLOWED module 'fvevol.sys' (fullPath: 'C:\Windows\System32\drivers\fvevol.sys')
+ 16.40803|D|hookProtector| ALLOWED module 'spaceport.sys' (fullPath: 'C:\Windows\System32\drivers\spaceport.sys')
+ 16.42108|D|hookProtector| ALLOWED module 'refs.sys' (fullPath: 'C:\Windows\System32\drivers\refs.sys')
+ 16.43477|D|hookProtector| ALLOWED module 'mispace.dll' (fullPath: 'C:\Windows\System32\mispace.dll')
+ 16.44042|D|hookProtector| ALLOWED module 'smbdirect.sys' (fullPath: 'C:\Windows\System32\drivers\smbdirect.sys')
+ 16.44456|D|hookProtector| ALLOWED module 'cscsvc.dll' (fullPath: 'C:\Windows\System32\cscsvc.dll')
+ 16.45075|D|hookProtector| ALLOWED module 'iphlpsvc.dll' (fullPath: 'C:\Windows\System32\iphlpsvc.dll')
+ 16.45604|D|hookProtector| ALLOWED module 'bthserv.dll' (fullPath: 'C:\Windows\System32\bthserv.dll')
+ 16.54484|D|hookProtector| ALLOWED module 'perfos.dll' (fullPath: 'C:\Windows\System32\perfos.dll')
+ 16.54670|D|hookProtector| ALLOWED module 'pfclient.dll' (fullPath: 'C:\Windows\System32\pfclient.dll')
+ 18.75551|I|CEF.MainGEUI#local://local/ui/ui-vue/dist/runtime.js:798| [runtime-sfc] static cache: mode=base base=418 total=418
+ 21.10661|D|ScePadInputDeviceSystem| removing unused sce devices
+ 23.29013|D|GELua.util_richPresence.Rich Presence| Playing
+ 23.29017|I|GELua.util_richPresence.Rich Presence| Setting activity to main_menu
+ 23.76799|W|GELua.ui_apps.| getUIAppsData() took too long: 445 ms. This probably needs optimization.
+ 23.77019|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 24.24653|D|GELua.util_richPresence.Rich Presence| Playing
+ 27.22365|D|GELua.core_gamestate.gamestate| show main menu (true)
+ 27.22372|D|GELua.util_richPresence.Rich Presence| Playing
+ 27.22378|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 27.23504|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: legal.onlineFeatures (transition_1_1c2c5e07-f9b8-4db4-8c67-255f9514642c)
+ 27.25588|D|GELua.core_modmanager.core_modmanager| getModsDisabledAfterUpdate: checkedOnce=true, setting=
+ 27.25590|D|GELua.core_gamestate.gamestate| ui finished loading
+ 27.34180|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+ 27.37434|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: legal.onlineFeatures after 0.09s
+ 27.44097|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: legal.onlineFeatures after 0.03s
+ 27.49106|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_1_1c2c5e07-f9b8-4db4-8c67-255f9514642c
+ 38.04320|I|GELua.telemetry_core.telemetry| Enabling telemetry
+ 38.04365|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+ 38.04367|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+ 38.04597|D|hookProtector| ALLOWED module 'ondemandconnroutehelper.dll' (fullPath: 'C:\Windows\System32\OnDemandConnRouteHelper.dll')
+ 38.05854|I|CEF.MainGEUI#/ui/ui-vue/src/modules/onlineConsent/views/OnlineConsentView.vue:86| Starting telemetry...
+ 38.07122|D|hookProtector| ALLOWED module 'rasadhlp.dll' (fullPath: 'C:\Windows\System32\rasadhlp.dll')
+ 38.07465|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: onboarding (transition_2_06d63af3-4a5e-43aa-a3b9-1d491410910b)
+ 38.07580|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+ 38.20839|I|GELua.telemetry_configManager.telemetry_config| Fetching telemetry configuration from API
+ 38.20913|I|gfx.gpuInfo| Loading optional GPU type detector from System32: dxcore.dll
+ 38.20933|D|gfx.gpuInfo| Creating DXCore adapter factory
+ 38.20935|I|gfx.gpuInfo| DXCore GPU type detector initialized successfully
+ 38.31937|D|hookProtector| ALLOWED module 'amdxn64.dll' (fullPath: 'C:\Windows\System32\DriverStore\FileRepository\u0401611.inf_amd64_fdc4605155615ab7\B399690\amdxn64.dll')
+ 38.38755|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: onboarding after 0.07s
+ 38.43740|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_2_06d63af3-4a5e-43aa-a3b9-1d491410910b
+ 38.52203|I|GELua.telemetry_configManager.telemetry_config| Saved telemetry configuration
+ 38.52205|I|GELua.telemetry_configManager.telemetry_config| Telemetry configuration updated successfully
+ 38.67221|I|GELua.telemetry_core.telemetry| Enabling telemetry
+ 38.67236|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+ 38.67237|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+ 38.70457|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+ 48.53967|I|GELua.telemetry_core.telemetry| Enabling telemetry
+ 48.53983|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+ 48.53984|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+ 48.57242|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+ 49.03897|I|GELua.telemetry_core.telemetry| Enabling telemetry
+ 49.03911|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+ 49.03912|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+ 49.07116|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+ 50.33322|I|GELua.telemetry_core.telemetry| Enabling telemetry
+ 50.33338|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+ 50.33339|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+ 50.36624|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+ 50.83256|I|GELua.telemetry_core.telemetry| Enabling telemetry
+ 50.83269|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+ 50.83270|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+ 50.86565|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+ 60.86694|I|GELua.telemetry_core.telemetry| Enabling telemetry
+ 60.86710|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+ 60.86711|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+ 60.89834|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+ 61.39480|D|GELua.gameplay_missions_missions.| Found 544 file-based missions.
+ 61.49643|D|GELua._lua_ge_extensions_gameplay_missions_proceduralMissionGenerators_timeTrialMissions.| Hid 0 prodecural TimeTrials missions because they were hidden by real missions.
+ 61.49644|D|GELua.gameplay_missions_missions.| Found 8 procedural missions for level italy.
+ 61.55609|D|GELua._lua_ge_extensions_gameplay_missions_proceduralMissionGenerators_timeTrialMissions.| Hid 0 prodecural TimeTrials missions because they were hidden by real missions.
+ 61.55612|D|GELua.gameplay_missions_missions.| Found 0 procedural missions for level johnson_valley.
+ 61.58151|D|GELua._lua_ge_extensions_gameplay_missions_proceduralMissionGenerators_timeTrialMissions.| Hid 0 prodecural TimeTrials missions because they were hidden by real missions.
+ 61.58152|D|GELua.gameplay_missions_missions.| Found 10 procedural missions for level east_coast_usa.
+ 61.62051|D|GELua._lua_ge_extensions_gameplay_missions_proceduralMissionGenerators_timeTrialMissions.| Hid 0 prodecural TimeTrials missions because they were hidden by real missions.
+ 61.62052|D|GELua.gameplay_missions_missions.| Found 11 procedural missions for level west_coast_usa.
+ 61.65557|D|GELua._lua_ge_extensions_gameplay_missions_proceduralMissionGenerators_timeTrialMissions.| Hid 0 prodecural TimeTrials missions because they were hidden by real missions.
+ 61.65559|D|GELua.gameplay_missions_missions.| Found 8 procedural missions for level jungle_rock_island.
+ 61.66649|D|GELua._lua_ge_extensions_gameplay_missions_proceduralMissionGenerators_timeTrialMissions.| Hid 0 prodecural TimeTrials missions because they were hidden by real missions.
+ 61.66650|D|GELua.gameplay_missions_missions.| Found 0 procedural missions for level small_island.
+ 61.67795|D|GELua._lua_ge_extensions_gameplay_missions_proceduralMissionGenerators_timeTrialMissions.| Hid 0 prodecural TimeTrials missions because they were hidden by real missions.
+ 61.67796|D|GELua.gameplay_missions_missions.| Found 0 procedural missions for level Utah.
+ 62.08801|I|GELua.telemetry_core.telemetry| Enabling telemetry
+ 62.08818|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+ 62.08819|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+ 62.12049|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+ 62.91991|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+ 62.91995|I|GELua.gameplay_discover.discover| Starting discover: firstDrive
+ 63.02974|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_discover_firstDrive_lessons_drivingAssists_drivingAssists: 52.16 ms
+ 63.12966|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal util_screenshotCreator_currentConfigThumbnail: 64.11 ms
+ 63.12969|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_thumbnail: 69.61 ms
+ 63.13558|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_partmgmt: 94.72 ms
+ 63.13559|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_discover_firstDrive_lessons_partsAndTuning_partsAndTuning: 103.19 ms
+ 63.14634|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_discover_firstDrive_learningFlow: 173.64 ms
+ 63.14635|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_discover_firstDrive_experience: 224.11 ms
+ 63.20029|D|GELua.util_richPresence.Rich Presence| Playing Freeroam
+ 63.20035|D|GELua.core_gamestate.gamestate| loading screen request from: freeroam; value before was: nil; first = true; loadingActive = true
+ 63.20036|D|GELua.core_gamestate.gamestate| sending show loading screen
+ 63.20037|D|GELua.core_gamestate.gamestate| exec fun direct
+ 63.55453|D|GELua.ge_extensions_gameplay_crawl_boundary.crawl_boundary| Reset boundary objects tracking
+ 63.55456|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 12
+ 63.55488|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Created crawl trails save directory: settings/cloud/crawlTrails/
+ 63.55575|D|GELua.core_gamestate.gamestate| loading screen request from: levels; value before was: nil; first = false; loadingActive = true
+ 63.55577|D|GELua.core_gamestate.gamestate| exec fun direct
+ 63.55581|D|GELua.core_gamestate.gamestate| loading screen request from: server.lua; value before was: nil; first = false; loadingActive = true
+ 63.55581|D|GELua.core_gamestate.gamestate| exec fun direct
+ 63.55582|I|GELua.levelLoading| Level loading: '/levels/west_coast_usa/'...
+ 63.72356|D|LoadingManager| Starting to load objects for /levels/west_coast_usa/main/
+ 63.94294|D|LoadingManager| Loaded   712x engine.loading.stage.Base::PointLight           in 0.020s (0.000s each; 0.035s total so far in this category)
+ 63.96512|D|LoadingManager| Loaded   843x engine.loading.stage.Base::BeamNGWaypoint       in 0.020s (0.000s each; 0.057s total so far in this category)
+ 64.02151|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/0B2D31053D04A85D.dds
+ 64.40971|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/0B2D31053D04A85D.dds] started importing
+ 64.41524|D|hookProtector| ALLOWED module 'windowscodecs.dll' (fullPath: 'C:\Windows\System32\WindowsCodecs.dll')
+ 65.48478|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/0B2D31053D04A85D.dds] imported in 1.1 secs
+ 65.49364|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/11DD7CED92EF9943.dds
+ 65.52524|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/11DD7CED92EF9943.dds] started importing
+ 65.61666|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/11DD7CED92EF9943.dds] imported in 0.091 secs
+ 65.62112|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/38D27C30E305F4E3.dds
+ 65.65173|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/38D27C30E305F4E3.dds] started importing
+ 65.74164|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/38D27C30E305F4E3.dds] imported in 0.09 secs
+ 65.74539|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/5B65CBCE5A696F02.dds
+ 66.02738|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/5B65CBCE5A696F02.dds] started importing
+ 67.03085|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/5B65CBCE5A696F02.dds] imported in 1 secs
+ 67.04165|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/DCBB34E4249EBBF0.dds
+ 67.06416|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/DCBB34E4249EBBF0.dds] started importing
+ 67.15612|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/DCBB34E4249EBBF0.dds] imported in 0.092 secs
+ 67.16076|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/C4DF7E466103A1F4.dds
+ 67.18280|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/C4DF7E466103A1F4.dds] started importing
+ 67.27222|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/C4DF7E466103A1F4.dds] imported in 0.089 secs
+ 67.27669|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/B197BBA9EDADEA12.dds
+ 67.30551|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/B197BBA9EDADEA12.dds] started importing
+ 67.39317|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/B197BBA9EDADEA12.dds] imported in 0.088 secs
+ 67.39805|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/20F3FB5BC7827469.dds
+ 67.42993|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/20F3FB5BC7827469.dds] started importing
+ 67.52161|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/20F3FB5BC7827469.dds] imported in 0.092 secs
+ 67.52559|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/09AF1F94BA860083.dds
+ 67.54862|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/09AF1F94BA860083.dds] started importing
+ 67.64120|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/09AF1F94BA860083.dds] imported in 0.093 secs
+ 67.64543|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/C76DA458E09AEE1D.dds
+ 67.67885|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/C76DA458E09AEE1D.dds] started importing
+ 67.77124|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/C76DA458E09AEE1D.dds] imported in 0.092 secs
+ 67.77621|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/90534F636B9B7789.dds
+ 67.80412|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/90534F636B9B7789.dds] started importing
+ 67.89517|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/90534F636B9B7789.dds] imported in 0.091 secs
+ 67.89965|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/DD4482359124A74A.dds
+ 67.91982|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/DD4482359124A74A.dds] started importing
+ 68.00992|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/DD4482359124A74A.dds] imported in 0.09 secs
+ 68.01518|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/2A0C3A3977C5EDC1.dds
+ 68.03872|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/2A0C3A3977C5EDC1.dds] started importing
+ 68.12894|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/2A0C3A3977C5EDC1.dds] imported in 0.09 secs
+ 68.13342|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/B9FA3020062D1FA9.dds
+ 68.16698|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/B9FA3020062D1FA9.dds] started importing
+ 68.25441|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/B9FA3020062D1FA9.dds] imported in 0.087 secs
+ 68.25873|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/AA4F63F1F4D3B951.dds
+ 68.29208|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/AA4F63F1F4D3B951.dds] started importing
+ 68.38310|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/AA4F63F1F4D3B951.dds] imported in 0.091 secs
+ 68.38709|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/32CA4F5695E6C889.dds
+ 68.40830|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/32CA4F5695E6C889.dds] started importing
+ 68.49370|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/32CA4F5695E6C889.dds] imported in 0.085 secs
+ 68.49873|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/D63C6796C1FC3815.dds
+ 68.52487|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/D63C6796C1FC3815.dds] started importing
+ 68.61245|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/D63C6796C1FC3815.dds] imported in 0.088 secs
+ 68.61712|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/567B8BE4C60EDF3B.dds
+ 68.64903|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/567B8BE4C60EDF3B.dds] started importing
+ 68.74078|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/567B8BE4C60EDF3B.dds] imported in 0.092 secs
+ 68.74891|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/054D8347267DB3F4.dds
+ 68.77548|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/054D8347267DB3F4.dds] started importing
+ 68.86665|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/054D8347267DB3F4.dds] imported in 0.091 secs
+ 68.87098|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/049D454107C50320.dds
+ 68.88884|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/049D454107C50320.dds] started importing
+ 68.97860|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/049D454107C50320.dds] imported in 0.09 secs
+ 68.98317|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/8F28D619089AE890.dds
+ 69.00637|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/8F28D619089AE890.dds] started importing
+ 69.10085|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/8F28D619089AE890.dds] imported in 0.094 secs
+ 69.10593|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/76177DF678A1927E.dds
+ 69.13968|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/76177DF678A1927E.dds] started importing
+ 69.22857|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/76177DF678A1927E.dds] imported in 0.089 secs
+ 69.23364|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/22186546D40F9BDB.dds
+ 69.26003|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/22186546D40F9BDB.dds] started importing
+ 69.34966|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/22186546D40F9BDB.dds] imported in 0.09 secs
+ 69.35478|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/C488D1B1B99081FB.dds
+ 69.38272|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/C488D1B1B99081FB.dds] started importing
+ 69.47428|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/C488D1B1B99081FB.dds] imported in 0.092 secs
+ 69.47813|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/7C4B5335BE6FB875.dds
+ 69.50770|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/7C4B5335BE6FB875.dds] started importing
+ 69.60806|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/7C4B5335BE6FB875.dds] imported in 0.1 secs
+ 69.61325|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/0C0313B833261ADC.dds
+ 69.63327|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/0C0313B833261ADC.dds] started importing
+ 69.72899|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/0C0313B833261ADC.dds] imported in 0.096 secs
+ 69.73335|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/64D684AC2327279A.dds
+ 69.75995|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/64D684AC2327279A.dds] started importing
+ 69.85425|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/64D684AC2327279A.dds] imported in 0.094 secs
+ 69.85900|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/7C7E9476171F7017.dds
+ 69.89288|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/7C7E9476171F7017.dds] started importing
+ 69.98438|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/7C7E9476171F7017.dds] imported in 0.091 secs
+ 69.98933|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/6ADE7F678DF8E2A3.dds
+ 70.02266|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/6ADE7F678DF8E2A3.dds] started importing
+ 70.11417|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/6ADE7F678DF8E2A3.dds] imported in 0.091 secs
+ 70.11921|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/236BE8605DA43D22.dds
+ 70.14140|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/236BE8605DA43D22.dds] started importing
+ 70.23251|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/236BE8605DA43D22.dds] imported in 0.091 secs
+ 70.23794|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/F9B84FF6AD6F6C0A.dds
+ 70.25871|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/F9B84FF6AD6F6C0A.dds] started importing
+ 70.34784|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/F9B84FF6AD6F6C0A.dds] imported in 0.089 secs
+ 70.35328|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/E3EDD6221E99B0BC.dds
+ 70.38642|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/E3EDD6221E99B0BC.dds] started importing
+ 70.48094|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/E3EDD6221E99B0BC.dds] imported in 0.094 secs
+ 70.48587|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/2FCD12E08D206DDC.dds
+ 70.52013|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/2FCD12E08D206DDC.dds] started importing
+ 70.60941|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/2FCD12E08D206DDC.dds] imported in 0.089 secs
+ 70.61377|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/16B3397155C56876.dds
+ 70.63354|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/16B3397155C56876.dds] started importing
+ 70.72618|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/16B3397155C56876.dds] imported in 0.093 secs
+ 70.73117|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/FDD6C1EF6C5597E7.dds
+ 70.75367|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/FDD6C1EF6C5597E7.dds] started importing
+ 70.85070|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/FDD6C1EF6C5597E7.dds] imported in 0.097 secs
+ 70.85510|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/784E5F390D2DC005.dds
+ 70.88757|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/784E5F390D2DC005.dds] started importing
+ 70.97864|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/784E5F390D2DC005.dds] imported in 0.091 secs
+ 70.98327|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/1745B0B194B08E8F.dds
+ 71.01445|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/1745B0B194B08E8F.dds] started importing
+ 71.10428|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/1745B0B194B08E8F.dds] imported in 0.09 secs
+ 71.10825|I|TerrainCellMaterial| Texture added for packing, because cache not found: /temp/art/terrainMaterialCache/F5819E581AC966A8.dds
+ 71.13527|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/F5819E581AC966A8.dds] started importing
+ 71.22966|I|TextureCooker| Texture[/temp/art/terrainMaterialCache/F5819E581AC966A8.dds] imported in 0.094 secs
+ 71.41478|D|LoadingManager| Loaded     1x engine.loading.stage.Terrain::TerrainBlock         in 7.447s (7.447s each; 7.447s total so far in this category)
+ 72.59469|D|LoadingManager| Loaded     1x engine.loading.stage.Environment::CloudLayer           in 1.180s (1.180s each; 1.180s total so far in this category)
+ 72.62836|I|ScatterSky| coordinate grid VB ready: 760 segments
+ 72.62863|I|ScatterSky| equatorial grid VB ready: 816 segments
+ 72.62889|I|ScatterSky| meridian VB ready: 76 segments
+ 72.62907|I|ScatterSky| moon path VB ready: 72 segments
+ 72.62946|I|ScatterSky| loaded 743 constellation segments
+ 72.63644|I|ScatterSky| loaded 8404 stars (mag <= 6.5)
+ 72.63663|I|ScatterSky| star VB ready: 8404 stars, 16808 tris
+ 72.63684|I|ScatterSky| constellation VB ready: 743 segments
+ 72.63695|I|ScatterSky| loaded 88 constellation labels
+ 72.63736|D|LoadingManager| Loaded     1x engine.loading.stage.Environment::ScatterSky           in 0.043s (0.043s each; 1.223s total so far in this category)
+ 72.67945|D|LoadingManager| Loaded     3x engine.loading.stage.Environment::WaterBlock           in 0.042s (0.014s each; 1.265s total so far in this category)
+ 72.68994|D|LoadingManager| Loaded     1x engine.loading.stage.Environment::WaterPlane           in 0.010s (0.010s each; 1.275s total so far in this category)
+ 72.71514|D|LoadingManager| Loaded    14x engine.loading.stage.Environment::GroundCover          in 0.025s (0.002s each; 1.300s total so far in this category)
+ 72.92043|D|forest| Read 133231 forest items split into 143 different types
+ 74.06510|D|LoadingManager| Loaded     1x engine.loading.stage.Forest::Forest               in 1.349s (1.349s each; 1.349s total so far in this category)
+ 74.79159|I|collada| Importing COLLADA: s_precast_block.dae ...
+ 78.27828|D|LoadingManager| Loaded 22256x engine.loading.stage.Meshes::TSStatic             in 4.213s (0.000s each; 4.213s total so far in this category)
+ 78.83800|D|LoadingManager| Loaded   610x engine.loading.stage.Prefabs::Prefab               in 0.560s (0.001s each; 0.560s total so far in this category)
+ 79.28484|D|LoadingManager| Loaded 12731x engine.loading.stage.Roads::DecalRoad            in 0.447s (0.000s each; 0.447s total so far in this category)
+ 79.30251|D|LoadingManager| Loaded   372x engine.loading.stage.Audio::SFXSpace             in 0.013s (0.000s each; 0.016s total so far in this category)
+ 79.47164|D|LoadingManager| Loaded  3925x engine.loading.stage.Other::SpotLight            in 0.162s (0.000s each; 0.169s total so far in this category)
+ 79.53010|I|engine::SceneStaticManagerRender::_onObjectsReady| *** Built static data in 0.050s
+ 79.53469|I|GELua.levelLoading| Level loaded: /levels/west_coast_usa/main.level.json
+ 80.40646|I|PhysicsPlugin| Physics collision reloading...
+ 80.71285|I|libbeamng.engine.staticCollision| *** Loaded Static Collision in 0.128s, Verts: 2513874, Tris: 3813389, Memory: 152.20MB
+ 80.71293|I|collisionCache| shared mesh cache: 2015 unique meshes, 99096 instances
+ 80.71294|I|collisionCache|   unique 37.78mb, total (no sharing) 131.02mb, saved by sharing 93.24mb
+ 80.71314|I|PhysicsPlugin| Physics collision reloaded in 0.307s (99096 instances generated in 0.178s, using 131.02mb)
+ 80.71418|D|GELua.core_gamestate.gamestate| loading screen request from: traffic; value before was: nil; first = false; loadingActive = true
+ 80.71420|D|GELua.core_gamestate.gamestate| exec fun direct
+ 80.71421|I|GELua.freeroam_freeroam.freeroam| Now spawning traffic for freeroam mode (without parked vehicles, without police vehicles)
+ 81.46763|I|GELua.core_vehiclePaints.| Found 260 paints, 52 paint collections, 59 multiPaintSetups in 4 paint libraries, 1 same-name paint names
+ 81.57643|I|GELua.gameplay_parking.parking| Parked vehicle amount to spawn is zero, now ignoring parked cars
+ 81.60749|D|GELua.levelLoading| *** Delaying fadeout by request.
+ 81.61965|I|GELua.spawn.lua| spawning vivace at initial position (29.379761,1540.770508,101.787148)
+ 81.62002|D|GELua.spawn.lua| Spawning vehicle 'vivace', available memory: 13.154 GB free
+ 81.62054|I|spawn| Spawning object 'vivace' with config: vehicles/vivace/vivace_230S_DCT.pc
+ 81.74245|D|GELua.core_vehicle_manager.vehicleLoader| partConfigData [string] = "vehicles/vivace/vivace_230S_DCT.pc"
+ 82.26491|I|flexPaint| loaded 3 atlas fonts from art/sktemplates/fonts.json
+ 82.34183|I|collada|  # Mesh Cache rebuilt summary: 6 of 186 files freshly loaded, 0 files already in cache
+ 82.34185|I|collada| 660 of 3807 meshes loaded -> 17.34 % 
+ 82.39105|D|GELua.core_vehicle_manager.loader| GE load time: 0.6486106 s
+ 82.41592|I|vehicleOverrideMat| shape built, bindless partData=548060672 velocity=548070032
+ 82.72143|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=548060672 velocity=548070032 flexVisibility=false
+ 82.83581|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=548060672 velocity=548070032 flexVisibility=false
+ 82.95340|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=548060672 velocity=548070032 flexVisibility=false
+ 83.04262|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=548060672 velocity=548070032 flexVisibility=false
+ 83.11281|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+ 83.11319|D|GELua.core_camera.| Camera switched to "orbit"
+ 83.11469|D|GELua.util_richPresence.Rich Presence| Playing Freeroam with Cherrier FCV
+ 83.11955|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+ 83.12177|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+ 83.12193|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+ 83.12248|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+ 83.12417|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+ 83.12418|I|inputRegistry| Created ffbid 0, ptr 0x1c3a3dfa180, on device xinput0 with axis id=0
+ 83.12426|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerr', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 83.12427|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerr' (abandoning search on this device)
+ 83.12427|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'up' (abandoning search on this device)
+ 83.12428|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 83.12429|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 83.12429|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+ 83.12430|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 83.12432|D|inputHelper|           Failed to assign any FFB interface for action "accelerate" in vehicle 'vivace', vehicle ID 74110. Dumping the 2 binding candidates that were considered:
+ 83.12432|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerr"
+ 83.12433|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "up"
+ 83.12433|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+ 83.12434|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x1c180234c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+ 83.12435|D|inputHelper| Step 1: Wrong match found for player 0, device 'xinput0', control 'triggerl', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 83.12435|D|inputHelper| Step 1: No matches found for player 0, device 'xinput0', control 'triggerl' (abandoning search on this device)
+ 83.12436|D|inputHelper| Step 1: No matches found for player 0, device 'keyboard0', control 'down' (abandoning search on this device)
+ 83.12436|D|inputHelper| Step 2: No matches found for player 0, device 'joystick0' (abandoning search on this device)
+ 83.12437|D|inputHelper| Step 2: Wrong match found for player 0, device 'xinput0', ffbAxisIndex 0, ffbAxisName 'default' (has FFB disabled)
+ 83.12437|D|inputHelper| Step 2: No matches found for player 0, device 'xinput0' (abandoning search on this device)
+ 83.12438|D|inputHelper| Step 2: No matches found for player 0, device 'keyboard0' (abandoning search on this device)
+ 83.12438|D|inputHelper|           Failed to assign any FFB interface for action "brake" in vehicle 'vivace', vehicle ID 74110. Dumping the 2 binding candidates that were considered:
+ 83.12439|D|inputHelper|            * playerBinding: Player 0, devName "xinput0", control "triggerl"
+ 83.12439|D|inputHelper|            * playerBinding: Player 0, devName "keyboard0", control "down"
+ 83.12440|D|engine::InputRegistry::logFFBInterfaces| Found 1 FFBInterface candidates (unsorted)
+ 83.12440|D|engine::InputRegistry::logFFBInterfaces|  * [0/1] ffbid: 0, dev ptr: 0x1c180234c20, enabled: false, isEnabledInConfiguration: true, devName: xinput0, axis: 0 bindingAction: 'steering', player: 0 
+ 83.12442|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+ 83.22944|D|libbeamng.:74110| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+ 83.23660|D|libbeamng.default.init:74110| spawning vehicle /vehicles/vivace/
+ 83.75003|D|libbeamng.loader:74110| Vehicle loading took: 6.1292999999978 ms
+ 83.81698|D|libbeamng.controller.init:74110| Using relocated controller controller 'vehicleController' at '/vehicleController/vehicleController.lua', original file path: '/vehicleController.lua'
+ 83.81700|D|libbeamng.controller.init:74110| Using relocated controller controller 'adaptiveBrakeLights' at '/braking/adaptiveBrakeLights.lua', original file path: '/adaptiveBrakeLights.lua'
+ 83.81701|D|libbeamng.controller.init:74110| Using relocated controller controller 'postCrashBrake' at '/braking/postCrashBrake.lua', original file path: '/postCrashBrake.lua'
+ 84.06166|I|GELua.levelLoading| Level loaded in 20.506s: init 0.001s + datablocks 0.031s + materials 0.136s + objects 15.884s + ai.map 0.000s + decals 0.799s + physics 0.307s + cam 0.001s + player 0.893s + fade 2.454s
+ 84.06168|D|GELua.core_gamestate.gamestate| loading screen request from: worldReadyState; value before was: nil; first = false; loadingActive = true
+ 84.06169|D|GELua.core_gamestate.gamestate| exec fun direct
+ 84.12565|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+ 84.13733|D|GELua.serverConnection| Everything should be loaded setting worldReadyState to 1
+ 84.13735|I|GELua.util_richPresence.Rich Presence| Setting activity to level_west_coast_usa
+ 84.13757|I|GELua.core_multiSpawn.multiSpawn| Spawning vehicle group with 5 vehicles: autoTraffic
+ 84.14065|I|GELua.core_multiSpawn.multiSpawn| Multispawn mode is traffic, now finding an ideal spawn point...
+ 84.19633|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 12
+ 84.41588|W|libbeamng.:74110| [This extension is quite slow and should be optimized] onExtensionLoaded gameplayInterface: 244.37 ms
+ 84.42030|D|libbeamng.hydros.init:74110| FFB update rate heuristics: potentially supported freq:   0.0, clamped freq:  30.0, safe freq:  30.0
+ 84.42032|D|libbeamng.hydros.init:74110| FFB settings: requested freq: 0.000, rate selection mode: auto, final used frequency: 30.000
+ 84.42034|D|libbeamng.hydros.init:74110| FFB summary: vehicle: "/vehicles/vivace/" (id 74110), type: 'steering', strength: 100.000, smoothing: 14.000
+ 87.04226|D|GELua.freeroam_facilities.| Loaded facilities on level west_coast_usa (3 garages, 10 gasStations, 6 dealerships)
+ 87.04236|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+ 87.21735|I|GpuCull| registry: 5696 instances, 134 groups, 111 cmds, 10 batches, 991 KiB scene + 56 KiB per view
+ 87.55778|W|clouds| VRT compressed noise requested but files are missing. Expected '/temp/art/clouds/volCloudNoise_BC5_mips.dds' and '/temp/art/clouds/volCloudDetail_BC4_mips.dds'. Falling back to procedural generation.
+ 87.89583|I|clouds| Exported cloud volume DDS '/temp/art/clouds/volCloudNoise_BC5_mips.dds': 128x128x128, src 'GFXFormatA8L8', dst 'BC5', 2396932 bytes
+ 87.92666|I|clouds| Exported cloud volume DDS '/temp/art/clouds/volCloudDetail_BC4_mips.dds': 32x32x32, src 'GFXFormatR8', dst 'BC4', 18892 bytes
+ 88.02719|I|GpuCull| more than 4 culled views in one frame, the pool wraps and the reused views get a barrier first
+ 89.20264|I|StarDbg| initStarShader ok: cbufferSize=208
+ 90.74948|I|GELua.core_multiSpawn.multiSpawn| Vehicle group spawning in progress (1 / 5)
+ 90.74953|I|GELua.spawn.lua| spawning simple_traffic at initial position (12778.917997,-1156.773218,0.000000)
+ 90.74981|D|GELua.spawn.lua| Spawning vehicle 'simple_traffic', available memory: 12.349 GB free
+ 90.75009|I|spawn| Spawning object 'simple_traffic' with config: vehicles/simple_traffic/etki_pre.pc
+ 90.77321|D|GELua.core_vehicle_manager.vehicleLoader| partConfigData [string] = "vehicles/simple_traffic/etki_pre.pc"
+ 91.01026|I|collada|  # Mesh Cache rebuilt summary: 4 of 204 files freshly loaded, 5 files already in cache
+ 91.01029|I|collada| 69 of 3995 meshes loaded -> 1.73 % 
+ 91.02904|D|GELua.core_vehicle_manager.loader| GE load time: 0.25588279999999 s
+ 91.04636|I|vehicleOverrideMat| shape built, bindless partData=559560160 velocity=559563184
+ 91.10732|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=559560160 velocity=559563184 flexVisibility=false
+ 91.10814|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=559560160 velocity=559563184 flexVisibility=false
+ 91.10882|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=559560160 velocity=559563184 flexVisibility=false
+ 91.10958|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=559560160 velocity=559563184 flexVisibility=false
+ 91.15827|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+ 91.15850|D|GELua.core_camera.| Camera switched to "orbit"
+ 91.18075|D|libbeamng.:75600| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+ 91.18194|D|libbeamng.default.init:75600| spawning vehicle /vehicles/simple_traffic/
+ 91.23218|D|libbeamng.loader:75600| Vehicle loading took: 2.5392999999951 ms
+ 91.27997|D|libbeamng.controller.init:75600| Using relocated controller controller 'vehicleController' at '/vehicleController/vehicleController.lua', original file path: '/vehicleController.lua'
+100.05909|I|GpuCull| registry: 254656 instances, 4113 groups, 9849 cmds, 145 batches, 44463 KiB scene + 4008 KiB per view
+108.52825|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\game-state.json'
+108.52917|D|engine::Platform::CloudSaveData::saveKnownFiles| Saved 2 entries to 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\current\knownFiles.json'
+108.53122|D|inputHelper| Step 1: Possible match found for player 0, device 'xinput0', control 'thumblx', ffbAxisIndex 0, ffbAxisName 'default' (looking for better matches before deciding)
+108.53435|I|GELua.core_multiSpawn.multiSpawn| Vehicle group spawning in progress (2 / 5)
+108.53439|I|GELua.spawn.lua| spawning simple_traffic at initial position (12798.908520,-1157.388841,0.000000)
+108.53470|D|GELua.spawn.lua| Spawning vehicle 'simple_traffic', available memory: 11.420 GB free
+108.53492|I|spawn| Spawning object 'simple_traffic' with config: vehicles/simple_traffic/fullsize_stock.pc
+108.53503|D|GELua.core_vehicle_manager.vehicleLoader| partConfigData [string] = "vehicles/simple_traffic/fullsize_stock.pc"
+108.65617|I|collada|  # Mesh Cache rebuilt summary: 3 of 204 files freshly loaded, 6 files already in cache
+108.65621|I|collada| 72 of 3994 meshes loaded -> 1.80 % 
+108.67671|D|GELua.core_vehicle_manager.loader| GE load time: 0.1417167 s
+108.67868|I|vehicleOverrideMat| shape built, bindless partData=566163200 velocity=566166032
+108.78135|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=566163200 velocity=566166032 flexVisibility=false
+108.78203|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=566163200 velocity=566166032 flexVisibility=false
+108.78265|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=566163200 velocity=566166032 flexVisibility=false
+108.78333|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=566163200 velocity=566166032 flexVisibility=false
+108.83522|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+108.83549|D|GELua.core_camera.| Camera switched to "orbit"
+108.85774|D|libbeamng.:75848| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+108.85895|D|libbeamng.default.init:75848| spawning vehicle /vehicles/simple_traffic/
+108.90957|D|libbeamng.loader:75848| Vehicle loading took: 2.8389000000004 ms
+108.92901|D|libbeamng.controller.init:75848| Using relocated controller controller 'vehicleController' at '/vehicleController/vehicleController.lua', original file path: '/vehicleController.lua'
+108.94165|I|GELua.core_multiSpawn.multiSpawn| Vehicle group spawning in progress (3 / 5)
+108.94171|I|GELua.spawn.lua| spawning simple_traffic at initial position (12818.899043,-1158.004464,0.000000)
+108.94205|D|GELua.spawn.lua| Spawning vehicle 'simple_traffic', available memory: 11.332 GB free
+108.94223|I|spawn| Spawning object 'simple_traffic' with config: vehicles/simple_traffic/legran_wagon_facelift_regulier.pc
+108.94233|D|GELua.core_vehicle_manager.vehicleLoader| partConfigData [string] = "vehicles/simple_traffic/legran_wagon_facelift_regulier.pc"
+109.09983|I|collada|  # Mesh Cache rebuilt summary: 3 of 204 files freshly loaded, 6 files already in cache
+109.09986|I|collada| 115 of 3994 meshes loaded -> 2.88 % 
+109.11952|D|GELua.core_vehicle_manager.loader| GE load time: 0.17721709999999 s
+109.12123|I|vehicleOverrideMat| shape built, bindless partData=574551840 velocity=574555632
+109.20126|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=574551840 velocity=574555632 flexVisibility=false
+109.20207|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=574551840 velocity=574555632 flexVisibility=false
+109.20284|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=574551840 velocity=574555632 flexVisibility=false
+109.20358|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=574551840 velocity=574555632 flexVisibility=false
+109.27571|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+109.27624|D|GELua.core_camera.| Camera switched to "orbit"
+109.30187|D|libbeamng.:75878| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+109.30304|D|libbeamng.default.init:75878| spawning vehicle /vehicles/simple_traffic/
+109.35434|D|libbeamng.loader:75878| Vehicle loading took: 2.666700000006 ms
+109.37352|D|libbeamng.controller.init:75878| Using relocated controller controller 'vehicleController' at '/vehicleController/vehicleController.lua', original file path: '/vehicleController.lua'
+135.53942|I|GELua.firstDrive| Traffic ready (timeout)
+135.54331|I|GELua.firstDrive| Traffic and player vehicle ready â€” starting camera path
+135.54335|I|GELua.firstDrive| Playing intro path as welcome cinematic duration=36.3s
+135.55607|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: firstDrive (transition_3_fac2b8d2-f2c0-497a-95a1-29dbbbba9957)
+135.72121|D|GELua.util_richPresence.Rich Presence| Playing Freeroam with Cherrier FCV
+135.72147|D|GELua.util_richPresence.Rich Presence| Playing Freeroam on West Coast Usa with Cherrier FCV
+135.99494|I|GELua.freeroam_freeroam.freeroam| Setting time of day to: 0.838
+135.99497|I|GELua.freeroam_freeroam.freeroam| Setting time of day to: 0.838
+136.43398|D|GELua.clientStartMission| starting levelPath: /levels/west_coast_usa/main.level.json
+136.43809|D|GELua.core_paths.core_paths.loadPath| 11 Camera Path(s) loaded.
+136.54022|D|GELua.core_trafficSignals.trafficSignals| Waiting for navgraph to load before finalizing traffic signals system
+136.54026|I|GELua.core_trafficSignals.trafficSignals| Traffic signals loaded (334 instances, 9 controllers, 7 sequences)
+136.54057|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_garage"	"diesel"	1.5379350611512
+136.54139|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_garage"	"gasoline"	1.3704922465411
+136.54610|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_garage_KEVee"	"electricEnergy"	0.5715158992835
+136.54613|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_city"	"diesel"	1.5416612288995
+136.54657|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_city"	"gasoline"	1.4441885057855
+136.55060|D|GELua.freeroam_facilities_fuelPrice.price| "trilobite_city_KEVee"	"electricEnergy"	0.74502921987807
+136.55068|D|GELua.freeroam_facilities_fuelPrice.price| "apex"	"diesel"	1.5385641922048
+136.55114|D|GELua.freeroam_facilities_fuelPrice.price| "apex"	"gasoline"	1.3563394815592
+136.55241|D|GELua.freeroam_facilities_fuelPrice.price| "nodeoline"	"diesel"	1.5428801894062
+136.55287|D|GELua.freeroam_facilities_fuelPrice.price| "nodeoline"	"gasoline"	1.4507972831045
+136.55415|D|GELua.freeroam_facilities_fuelPrice.price| "tyranos_island"	"diesel"	1.5102397563761
+136.55463|D|GELua.freeroam_facilities_fuelPrice.price| "tyranos_island"	"gasoline"	1.3588625414354
+136.55607|D|GELua.freeroam_facilities_fuelPrice.price| "tyranos_island_KEVee"	"electricEnergy"	0.84230446360086
+136.55609|D|GELua.freeroam_facilities_fuelPrice.price| "apex_commercial"	"diesel"	1.4458051281515
+136.55655|D|GELua.freeroam_facilities_fuelPrice.price| "apex_commercial"	"gasoline"	1.2570269669088
+136.55804|D|GELua.freeroam_facilities_fuelPrice.price| "apex_commercial_KEVee"	"electricEnergy"	0.70161683343662
+136.55929|D|GELua.freeroam_specialTriggers.specialTriggers| Created 4 special triggers
+136.57089|E|GELua.gameplay_achievement._cbVehicleFavourite| no metric found
+136.57118|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "meters_driven", 0
+136.57125|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "spawned_vehicle_stat", 0
+136.57129|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "air_time_minute", 0
+136.57133|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "roll_over_stat", 0
+136.81979|I|GELua.core_environment.environment.nightLights| Registered 3253 night lights, 1741 night emissive TSStatics and 1109 day/night intensity lights
+137.18016|D|GELua.core_trafficSignals.trafficSignals| Navgraph loaded successfully, traffic signals are now active
+137.18505|I|GELua.firstDrive| onLoadingScreenFadeout
+137.18517|D|GELua.util_richPresence.Rich Presence| Playing Freeroam on West Coast Usa with Cherrier FCV
+137.18777|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 13
+137.18778|I|GELua.levelLoading| Loading screen disabled after 73.632s
+137.18780|I|GELua.core_multiSpawn.multiSpawn| Vehicle group spawning in progress (4 / 5)
+137.18782|I|GELua.spawn.lua| spawning simple_traffic at initial position (12838.889566,-1158.620087,0.000000)
+137.18804|D|GELua.spawn.lua| Spawning vehicle 'simple_traffic', available memory: 10.839 GB free
+137.18813|I|spawn| Spawning object 'simple_traffic' with config: vehicles/simple_traffic/sunburst2_wagon_base.pc
+137.18818|D|GELua.core_vehicle_manager.vehicleLoader| partConfigData [string] = "vehicles/simple_traffic/sunburst2_wagon_base.pc"
+137.26268|I|collada|  # Mesh Cache rebuilt summary: 3 of 204 files freshly loaded, 6 files already in cache
+137.26270|I|collada| 83 of 3994 meshes loaded -> 2.08 % 
+137.27703|D|GELua.core_vehicle_manager.loader| GE load time: 0.088852099999997 s
+137.27959|I|vehicleOverrideMat| shape built, bindless partData=585198752 velocity=585202496
+137.32820|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=585198752 velocity=585202496 flexVisibility=false
+137.32904|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=585198752 velocity=585202496 flexVisibility=false
+137.32984|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=585198752 velocity=585202496 flexVisibility=false
+137.33041|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=585198752 velocity=585202496 flexVisibility=false
+137.41079|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+137.41096|D|GELua.core_camera.| Camera switched to "orbit"
+137.42605|D|libbeamng.:76173| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+137.42685|D|libbeamng.default.init:76173| spawning vehicle /vehicles/simple_traffic/
+137.46016|D|libbeamng.loader:76173| Vehicle loading took: 1.6736000000037 ms
+137.47835|D|libbeamng.controller.init:76173| Using relocated controller controller 'vehicleController' at '/vehicleController/vehicleController.lua', original file path: '/vehicleController.lua'
+137.49330|I|GELua.core_multiSpawn.multiSpawn| Vehicle group spawning in progress (5 / 5)
+137.49333|I|GELua.spawn.lua| spawning simple_traffic at initial position (12858.880089,-1159.235710,0.000000)
+137.49358|D|GELua.spawn.lua| Spawning vehicle 'simple_traffic', available memory: 10.659 GB free
+137.49369|I|spawn| Spawning object 'simple_traffic' with config: vehicles/simple_traffic/roamer_ext.pc
+137.49375|D|GELua.core_vehicle_manager.vehicleLoader| partConfigData [string] = "vehicles/simple_traffic/roamer_ext.pc"
+137.57172|I|collada|  # Mesh Cache rebuilt summary: 3 of 204 files freshly loaded, 6 files already in cache
+137.57174|I|collada| 97 of 3994 meshes loaded -> 2.43 % 
+137.58096|D|GELua.core_vehicle_manager.loader| GE load time: 0.087221999999997 s
+137.58231|I|vehicleOverrideMat| shape built, bindless partData=592557248 velocity=592560656
+137.62687|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=592557248 velocity=592560656 flexVisibility=false
+137.62771|I|vehicleOverrideMat| 'VehicleHighlightMat' custom=true partData=592557248 velocity=592560656 flexVisibility=false
+137.62852|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=592557248 velocity=592560656 flexVisibility=false
+137.62905|I|vehicleOverrideMat| 'vehicleGhost' custom=true partData=592557248 velocity=592560656 flexVisibility=false
+137.66670|D|GELua.core_cameraModes_relative.core_camera.relative| No refNodes found, using default fallback
+137.66686|D|GELua.core_camera.| Camera switched to "orbit"
+137.68664|D|libbeamng.:76208| Checking for existence of platform-specific settings (platform='', path='/settings/.json')...
+137.68750|D|libbeamng.default.init:76208| spawning vehicle /vehicles/simple_traffic/
+137.71866|D|libbeamng.loader:76208| Vehicle loading took: 1.4022000000011 ms
+137.73109|D|libbeamng.controller.init:76208| Using relocated controller controller 'vehicleController' at '/vehicleController/vehicleController.lua', original file path: '/vehicleController.lua'
+137.77832|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+137.77835|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 13
+137.77970|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+137.78081|D|GELua.gamestate| Checking material finished loading
+137.85914|I|GpuCull| registry: 254848 instances, 4117 groups, 9851 cmds, 145 batches, 44496 KiB scene + 4009 KiB per view
+138.03170|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: firstDrive after 0.38s
+140.50334|I|GELua.core_multiSpawn.multiSpawn| Vehicle group spawning completed: autoTraffic
+140.53842|D|GELua.core_gamestate.gamestate| show main menu (false)
+140.53844|D|GELua.core_gamestate.gamestate| sending hide loading screen; showing main menu (false)
+140.53884|I|GELua.gameplay_traffic.traffic| Traffic system started with 5 active / 5 total vehicles
+140.72493|I|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:51698| Loading Screen: deactivating (false)
+140.73871|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 1
+140.78841|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_3_fac2b8d2-f2c0-497a-95a1-29dbbbba9957
+140.86677|I|GELua.telemetry_core.telemetry| Enabling telemetry
+140.86700|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+140.86701|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+140.90895|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+142.84511|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 2
+144.19590|I|GELua.firstDrive| Flying from the current camera to the car
+153.86747|I|engine::sfxFMODUpdate::callback| Audio output device change has been detected
+153.92750|I|fmod| Successfully switched to new audio output: name 'G27FC (NVIDIA High Definition Audio)', speaker mode: '3', channels: 2
+153.92752|D|engine::SFXFMODProvider::update| SFXFMODDevice FMOD Driver info:
+153.92753|D|engine::SFXFMODProvider::update|  - id: 0
+153.92753|D|engine::SFXFMODProvider::update|  - name: G27FC (NVIDIA High Definition Audio)
+153.92754|D|engine::SFXFMODProvider::update|  - systemrate: 48000
+153.92755|D|engine::SFXFMODProvider::update|  - speakermode: 'Stereo' (internal id=3)
+153.92755|D|engine::SFXFMODProvider::update|  - speakermodechannels: 2
+156.43014|D|GELua.core_camera.| Camera switched to "occupant.FL"
+166.54752|D|GELua.core_camera.| Camera switched to "relative"
+168.31460|D|GELua.core_camera.| Camera switched to "orbit"
+169.86073|D|GELua.core_camera.| Camera switched to "occupant.FL"
+169.86096|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: play (transition_4_b8c2d263-9f0e-496f-859a-7a6df578f801)
+169.86150|D|GELua.util_richPresence.Rich Presence| Playing Freeroam on West Coast Usa with Cherrier FCV
+169.86160|I|GELua.firstDrive| Controls tutorial started
+169.95041|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: play after 0.02s
+170.00246|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_4_b8c2d263-9f0e-496f-859a-7a6df578f801
+170.03179|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps flashMessage
+170.21380|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps flashMessage
+172.37158|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 14
+172.37221|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+172.37223|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 14
+172.37275|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+172.38443|I|GELua._lua_ge_extensions_gameplay_route_route.route| setupPathMultiJob: route calculated in 0.007 s
+174.16153|D|GELua.core_camera.| Camera switched to "onboard.hood"
+174.67117|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.53396, 0.22187, 0.39444
+174.67133|I|GELua.ui_apps_minimap_minimap.| Canvas Pos and size valid again: 320, 168, 1280, 720
+174.67182|I|GELua.ui_apps_minimap_minimap.| Window Pos and size: 320, 502.453125, 359.953125, 384
+182.03999|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "meters_driven", 547.86880717244
+195.69683|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: firstDrive.recovery (transition_5_40337ce9-53f1-4913-94ee-15ad40fb7c2c)
+195.87371|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.hook': got 3 argument(s), signature expects 1-2. Proceeding with provided arguments.
+195.88694|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: firstDrive.recovery after 0.03s
+195.92176|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_5_40337ce9-53f1-4913-94ee-15ad40fb7c2c
+196.80271|D|GELua.core_camera.| Camera switched to "orbit"
+197.33032|D|GELua.core_camera.| Camera switched to "occupant.FL"
+197.78765|D|GELua.core_camera.| Camera switched to "onboard.hood"
+198.30166|D|GELua.core_camera.| Camera switched to "orbit"
+209.06433|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: play (transition_6_1a08eb2b-816b-464b-b663-2a9c3d7c8759)
+209.12316|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: play after 0.01s
+209.13487|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+209.16536|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_6_1a08eb2b-816b-464b-b663-2a9c3d7c8759
+209.19897|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.53396, 0.22187, 0.39444
+209.19914|I|GELua.ui_apps_minimap_minimap.| Canvas Pos and size valid again: 320, 168, 1280, 720
+209.19916|I|GELua.ui_apps_minimap_minimap.| Window Pos and size: 320, 502.453125, 359.953125, 384
+210.14051|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "meters_driven", 1017.7660501691
+210.14203|I|GELua._lua_ge_extensions_gameplay_route_route.route| setupPathMultiJob: route calculated in 0.014 s
+210.17282|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.58062, 0.22187, 0.39444
+210.20721|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.53396, 0.22187, 0.39444
+218.11884|I|GELua._lua_ge_extensions_gameplay_route_route.route| setupPathMultiJob: route calculated in 0.012 s
+218.13712|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.58062, 0.22187, 0.39444
+218.27071|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.53396, 0.22187, 0.39444
+226.27451|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "meters_driven", 1108.2680580023
+240.79711|I|GELua._lua_ge_extensions_gameplay_route_route.route| setupPathMultiJob: route calculated in 0.001 s
+240.80446|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "meters_driven", 1520.1759891431
+242.71714|I|GELua._lua_ge_extensions_gameplay_route_route.route| setupPathMultiJob: route calculated in 0.001 s
+247.30122|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 15
+247.30177|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+247.30178|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 15
+247.30214|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+247.35822|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.58062, 0.22187, 0.39444
+247.47740|I|GELua._lua_ge_extensions_gameplay_route_route.route| setupPathMultiJob: route calculated in 0.171 s
+247.54401|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.53396, 0.22187, 0.39444
+254.67216|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "air_time_minute", 0.0028749886365546
+256.79288|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "meters_driven", 1711.0573118772
+256.84489|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.58062, 0.22187, 0.39444
+256.97299|I|GELua._lua_ge_extensions_gameplay_route_route.route| setupPathMultiJob: route calculated in 0.191 s
+257.02852|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.53396, 0.22187, 0.39444
+259.57911|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.58062, 0.22187, 0.39444
+259.72421|I|GELua._lua_ge_extensions_gameplay_route_route.route| setupPathMultiJob: route calculated in 0.203 s
+259.79229|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.53396, 0.22187, 0.39444
+287.70545|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "meters_driven", 2255.0504729391
+317.70439|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "meters_driven", 2376.6199221266
+347.70615|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "meters_driven", 2389.2418546795
+347.86836|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.58062, 0.22187, 0.39444
+348.01429|I|GELua._lua_ge_extensions_gameplay_route_route.route| setupPathMultiJob: route calculated in 0.213 s
+348.08412|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.02028, 0.53396, 0.22187, 0.39444
+363.50292|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_photomode_session: 61.29 ms
+363.50934|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_photomode: 73.26 ms
+363.50941|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_providers_routeData_photomode: 79.50 ms
+363.51622|W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_routeLifecycleCallbacks: 134.26 ms
+363.53119|D|GELua.simTimeAuthority| pushPauseRequest id: ui_pause_home_tab, pauseCounter: 1
+363.53129|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause (transition_7_57ae5d1b-937f-42f3-93b5-20033c524ac3)
+363.60267|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: pause after 0.02s
+363.61564|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_7_57ae5d1b-937f-42f3-93b5-20033c524ac3
+365.94881|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.system (transition_8_dd317f7b-1b56-419d-acd9-f6bf5425b1cb)
+365.97866|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: pause.system after 0.01s
+365.99874|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_8_dd317f7b-1b56-419d-acd9-f6bf5425b1cb
+367.23323|W|GELua.ui_router_routeManager.routeManager| Route 'pause.options' has both backTarget and fallbackTarget; backTarget takes precedence
+367.23358|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.options (transition_9_3eee0cc8-958d-4a43-966f-c5657066030f)
+367.63400|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause.options after 0.07s
+367.67523|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause.options after 0.00s
+367.78563|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_9_3eee0cc8-958d-4a43-966f-c5657066030f
+371.70096|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79657| [RouteScopeValidator] Route "pause.options": scope "options-content-wrapper" rendered under unexpected parent (expected: false, actual: "scoped-nav.a1.22c38232bd28")
+371.70099|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79657| [RouteScopeValidator] Route "pause.options": scope "options-subcategories" rendered under unexpected parent (expected: false, actual: "scoped-nav.a1.22c38232bd28")
+373.76260|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+373.76262|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+373.76263|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1920 1009: Passed.
+374.18302|I|GELua.telemetry_core.telemetry| Enabling telemetry
+374.18319|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+374.18320|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+374.19867|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+381.63765|I|GELua.telemetry_core.telemetry| Enabling telemetry
+381.63783|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+381.63784|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+381.70308|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+382.47023|I|GELua.telemetry_core.telemetry| Enabling telemetry
+382.47039|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+382.47040|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+382.53597|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+382.53771|I|GELua.telemetry_core.telemetry| Enabling telemetry
+382.53787|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+382.53788|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+382.57050|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+382.82018|I|GELua.telemetry_core.telemetry| Enabling telemetry
+382.82034|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+382.82035|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+382.85262|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+383.30425|I|GELua.telemetry_core.telemetry| Enabling telemetry
+383.30441|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+383.30442|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+383.32745|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+383.69354|I|GELua.telemetry_core.telemetry| Enabling telemetry
+383.69371|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+383.69372|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+383.71590|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+384.98097|D|engine::GFXDevice::updateVsyncMode| Windows desktop composition is already performing vsync. Consider disabling game-side vsync to decrease graphics lag
+384.98316|I|GELua.telemetry_core.telemetry| Enabling telemetry
+384.98332|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+384.98333|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+385.00503|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+385.48380|I|GELua.telemetry_core.telemetry| Enabling telemetry
+385.48399|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+385.48404|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+385.50436|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+398.94017|I|GELua.telemetry_core.telemetry| Enabling telemetry
+398.94035|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+398.94036|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+399.05192|W|bindless| material cbv array exhausted (8192 slots), using raw material loads for overflow blocks
+405.69163|D|GELua.core_settings_graphic.graphic| Applying graphic settings: \\.\DISPLAY1, Window, 1920 x 1009 165 Hz
+405.69402|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1920x1009, wideScreen: false
+405.69711|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+405.69713|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+405.69714|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1920 1001: Passed.
+405.70177|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+405.70178|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+405.70179|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1920 1009: Passed.
+405.70550|D|GELua.core_settings_graphic.graphic| Resizing window to 1920 x 1009 via placement: 0 1 -1 -1 -1 -1 -8 -8 1040 1928
+405.71238|D|GELua.core_settings_graphic.graphic| Applying graphic settings: \\.\DISPLAY1, Window, 1920 x 1009 165 Hz
+405.71240|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1920x1009, wideScreen: false
+405.71516|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+405.71518|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+405.71518|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1920 1001: Passed.
+405.71996|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+405.71999|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+405.71999|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1920 1009: Passed.
+405.72157|D|GELua.core_settings_graphic.graphic| Resizing window to 1920 x 1009 via placement: 0 1 -1 -1 -1 -1 -8 -8 1040 1928
+405.72411|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+406.22044|I|GELua.telemetry_core.telemetry| Enabling telemetry
+406.22063|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+406.22064|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+406.24771|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+413.79735|I|GELua.telemetry_core.telemetry| Enabling telemetry
+413.79752|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+413.79762|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+413.82070|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+414.29976|I|GELua.telemetry_core.telemetry| Enabling telemetry
+414.29994|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+414.29995|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+414.32059|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+414.92253|I|GELua.telemetry_core.telemetry| Enabling telemetry
+414.92280|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+414.92281|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+425.03101|D|GELua.core_settings_graphic.graphic| Applying graphic settings: \\.\DISPLAY1, Window, 1920 x 1009 165 Hz
+425.03103|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1920x1009, wideScreen: false
+425.03299|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+425.03301|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+425.03302|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1920 1001: Passed.
+425.03849|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+425.03853|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+425.03854|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1920 1009: Passed.
+425.04024|D|GELua.core_settings_graphic.graphic| Resizing window to 1920 x 1009 via placement: 0 1 -1 -1 -1 -1 -8 -8 1040 1928
+425.04392|D|GELua.core_settings_graphic.graphic| Applying graphic settings: \\.\DISPLAY1, Window, 1920 x 1009 165 Hz
+425.04394|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1920x1009, wideScreen: false
+425.04525|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+425.04537|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+425.04543|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1920 1001: Passed.
+425.04875|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+425.04876|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+425.04877|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1920 1009: Passed.
+425.05038|D|GELua.core_settings_graphic.graphic| Resizing window to 1920 x 1009 via placement: 0 1 -1 -1 -1 -1 -8 -8 1040 1928
+425.05188|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+425.60134|I|GELua.telemetry_core.telemetry| Enabling telemetry
+425.60151|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+425.60152|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+425.66130|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+425.95195|I|GELua.telemetry_core.telemetry| Enabling telemetry
+425.95211|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+425.95212|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+425.97455|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+426.38647|I|GELua.telemetry_core.telemetry| Enabling telemetry
+426.38663|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+426.38664|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+426.40800|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+426.46465|I|GELua.telemetry_core.telemetry| Enabling telemetry
+426.46485|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+426.46486|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+426.48980|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+426.96842|I|GELua.telemetry_core.telemetry| Enabling telemetry
+426.96858|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+426.96859|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+426.99066|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+541.35270|I|GELua.telemetry_core.telemetry| Enabling telemetry
+541.35286|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+541.35287|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+562.65962|I|d3d12| compute dispatch command signature created, sig=0x1c431d1b030
+582.79855|D|GELua.core_settings_graphic.graphic| Applying graphic settings: \\.\DISPLAY1, Window, 1920 x 1009 165 Hz
+582.79866|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1920x1009, wideScreen: false
+582.80117|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+582.80120|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+582.80121|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1920 1001: Passed.
+582.80520|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+582.80522|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+582.80523|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1920 1009: Passed.
+582.80713|D|GELua.core_settings_graphic.graphic| Resizing window to 1920 x 1009 via placement: 0 1 -1 -1 -1 -1 -8 -8 1040 1928
+582.81152|D|GELua.core_settings_graphic.graphic| Applying graphic settings: \\.\DISPLAY1, Window, 1920 x 1009 165 Hz
+582.81154|D|window| AntialiasLevel: 0, BitDepth: 32, DisplayMode: Window, RefreshRate: 165, Resolution: 1920x1009, wideScreen: false
+582.81282|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+582.81284|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+582.81285|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1920 1001: Passed.
+582.81608|D|GELua.core_settings_graphic.graphic| Sanitizing display - //./DISPLAY1: Passed.
+582.81609|D|GELua.core_settings_graphic.graphic| Sanitizing display mode - Window: Passed.
+582.81610|D|GELua.core_settings_graphic.graphic| Sanitizing display resolution for Window mode - 1920 1009: Passed.
+582.81808|D|GELua.core_settings_graphic.graphic| Resizing window to 1920 x 1009 via placement: 0 1 -1 -1 -1 -1 -8 -8 1040 1928
+582.81995|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+583.36597|I|GELua.telemetry_core.telemetry| Enabling telemetry
+583.36618|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+583.36619|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+583.39135|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+727.91502|I|GELua.telemetry_core.telemetry| Enabling telemetry
+727.91523|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+727.91524|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+727.93988|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+728.39717|I|GELua.telemetry_core.telemetry| Enabling telemetry
+728.39739|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+728.39740|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+728.41857|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+728.58749|I|GELua.telemetry_core.telemetry| Enabling telemetry
+728.58767|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+728.58768|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+728.61551|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+729.08345|I|GELua.telemetry_core.telemetry| Enabling telemetry
+729.08364|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+729.08365|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+729.10594|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+736.76279|I|GELua.telemetry_core.telemetry| Enabling telemetry
+736.76299|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+736.76300|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+736.78652|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+737.25447|I|GELua.telemetry_core.telemetry| Enabling telemetry
+737.25465|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+737.25466|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+737.27541|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+741.83119|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.system (transition_10_f292500e-0d99-403f-9aea-c8961476299b)
+741.87529|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause.system after 0.03s
+741.90869|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause.system after 0.02s
+741.93087|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_10_f292500e-0d99-403f-9aea-c8961476299b
+742.49751|D|GELua.simTimeAuthority| popPauseRequest id: ui_pause_home_tab, pauseCounter: 0
+742.49760|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: play (transition_11_31a92c6e-a1c8-403f-9412-639210ceb6a7)
+742.54217|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: play after 0.04s
+742.57660|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: play after 0.02s
+742.60495|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+742.64195|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_11_31a92c6e-a1c8-403f-9412-639210ceb6a7
+742.67531|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.01612, 0.66249, 0.14792, 0.28147
+742.67558|I|GELua.ui_apps_minimap_minimap.| Canvas Pos and size valid again: 0, 23, 1920, 1009
+742.67561|I|GELua.ui_apps_minimap_minimap.| Window Pos and size: 0, 641.453125, 364.953125, 384
+743.10862|D|GELua.core_camera.| Camera switched to "orbit"
+749.01257|D|GELua.simTimeAuthority| pushPauseRequest id: ui_pause_home_tab, pauseCounter: 1
+749.01266|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause (transition_12_b241bd64-4083-4cf5-b19b-dfef3d088647)
+749.04593|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause after 0.02s
+749.07947|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause after 0.01s
+749.09012|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_12_b241bd64-4083-4cf5-b19b-dfef3d088647
+750.91245|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.system (transition_13_3fdd8a46-2f25-477c-89da-5d88434d9409)
+751.01244|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: pause.system after 0.06s
+751.03461|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_13_3fdd8a46-2f25-477c-89da-5d88434d9409
+751.99012|W|GELua.ui_router_routeManager.routeManager| Route 'pause.options' has both backTarget and fallbackTarget; backTarget takes precedence
+751.99027|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.options (transition_14_2714afe1-b6b5-4d82-82d8-bee360bcdf6c)
+752.04581|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause.options after 0.06s
+752.05703|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause.options after 0.01s
+752.14574|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_14_2714afe1-b6b5-4d82-82d8-bee360bcdf6c
+756.02837|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79657| [RouteScopeValidator] Route "pause.options": scope "options-content-wrapper" rendered under unexpected parent (expected: false, actual: "scoped-nav.1ed.14fea526393")
+756.02840|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79657| [RouteScopeValidator] Route "pause.options": scope "options-subcategories" rendered under unexpected parent (expected: false, actual: "scoped-nav.1ed.14fea526393")
+759.53687|I|GELua.telemetry_core.telemetry| Enabling telemetry
+759.53703|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+759.53705|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+759.70252|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+760.04708|I|GELua.telemetry_core.telemetry| Enabling telemetry
+760.04724|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+760.04725|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+760.05537|I|upscale| view 'main' allocated sceneDepth 0x1c316490a00 1920x1009 sceneColor 1920x1009
+760.19829|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+760.57671|I|GELua.telemetry_core.telemetry| Enabling telemetry
+760.57686|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+760.57687|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+760.59762|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+761.72182|I|GELua.telemetry_core.telemetry| Enabling telemetry
+761.72197|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+761.72198|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+761.72817|I|upscale| velocity dynamic mask on, rebuilding materials
+761.72975|I|DLSS| upscaler created
+761.72979|I|upscale| recreating DLSS 1920x1009 -> 1920x1009
+761.74501|I|DLSS| create flags 0xb
+761.78748|I|DLSS| feature created 1920x1009 -> 1920x1009 (scale 1.00)
+761.78760|I|upscale| view 'main' allocated sceneDepth 0x1c328ac8980 1920x1009 sceneColor 1920x1009
+761.83403|I|upscale| history reset, jitter -0.406,-0.204
+761.88740|I|upscaleSharpen| sharpening 1920x1009 at 0.25
+763.21309|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+769.08286|I|GELua.telemetry_core.telemetry| Enabling telemetry
+769.08301|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+769.08302|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+769.10375|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+771.12825|I|GELua.telemetry_core.telemetry| Enabling telemetry
+771.12841|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+771.12842|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+771.13620|I|DLSS| feature released
+771.13621|I|DLSS| upscaler destroyed
+771.13622|I|FSR| upscaler created (FSR 3)
+771.13622|I|upscale| recreating FSR 3 1920x1009 -> 1920x1009
+771.52046|I|FSR| FSR 3 context created 1920x1009 -> 1920x1009, provider '3.1.5'
+771.52055|I|upscale| view 'main' allocated sceneDepth 0x1c1bd084d80 1920x1009 sceneColor 1920x1009
+771.52519|I|upscale| history reset, jitter 0.125,0.278
+771.54405|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+772.00017|I|GELua.telemetry_core.telemetry| Enabling telemetry
+772.00033|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+772.00034|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+772.02267|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+772.12291|I|GELua.telemetry_core.telemetry| Enabling telemetry
+772.12307|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+772.12309|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+772.13486|I|FSR| context destroyed (FSR 3)
+772.13487|I|FSR| upscaler destroyed (FSR 3)
+772.13488|I|XeSS| upscaler created
+772.16278|I|upscale| recreating XeSS 1920x1009 -> 1920x1009
+772.56936|I|XeSS| context initialized 1920x1009 -> 1920x1009 (scale 1.00)
+772.56944|I|upscale| view 'main' allocated sceneDepth 0x1c1aff14b00 1920x1009 sceneColor 1920x1009
+772.57415|I|upscale| history reset, jitter 0.250,-0.389
+772.59011|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+773.05719|I|GELua.telemetry_core.telemetry| Enabling telemetry
+773.05737|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+773.05738|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+773.07756|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+773.17979|I|GELua.telemetry_core.telemetry| Enabling telemetry
+773.17994|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+773.17995|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+773.19871|I|XeSS| context destroyed
+773.19873|I|XeSS| upscaler destroyed
+773.19873|I|fsrCustom| upscaler created
+773.19874|I|upscale| recreating FSR 3 (custom) 1920x1009 -> 1920x1009
+774.25049|I|fsrCustom| created 1920x1009 -> 1920x1009
+774.25056|I|upscale| view 'main' allocated sceneDepth 0x1c3258feb00 1920x1009 sceneColor 1920x1009
+774.25547|I|upscale| history reset, jitter -0.250,0.167
+774.59866|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+775.06672|I|GELua.telemetry_core.telemetry| Enabling telemetry
+775.06688|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+775.06689|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+775.08794|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+775.37834|I|GELua.telemetry_core.telemetry| Enabling telemetry
+775.37849|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+775.37850|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+775.38276|I|fsrCustom| upscaler destroyed
+775.38279|I|XeSS| upscaler created
+775.40987|I|upscale| recreating XeSS 1920x1009 -> 1920x1009
+775.42545|I|XeSS| context initialized 1920x1009 -> 1920x1009 (scale 1.00)
+775.42553|I|upscale| view 'main' allocated sceneDepth 0x1c1bd084100 1920x1009 sceneColor 1920x1009
+775.43020|I|upscale| history reset, jitter -0.250,0.167
+775.44412|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+775.91180|I|GELua.telemetry_core.telemetry| Enabling telemetry
+775.91195|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+775.91196|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+775.93260|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+778.94627|I|GELua.telemetry_core.telemetry| Enabling telemetry
+778.94642|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+778.94643|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+778.96153|I|XeSS| context destroyed
+778.96154|I|XeSS| upscaler destroyed
+778.96155|I|FSR| upscaler created (FSR 3)
+778.96155|I|upscale| recreating FSR 3 1920x1009 -> 1920x1009
+778.98216|I|FSR| FSR 3 context created 1920x1009 -> 1920x1009, provider '3.1.5'
+778.98225|I|upscale| view 'main' allocated sceneDepth 0x1c2fae8de80 1920x1009 sceneColor 1920x1009
+778.98597|I|upscale| history reset, jitter 0.375,0.056
+779.00116|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+779.46776|I|GELua.telemetry_core.telemetry| Enabling telemetry
+779.46794|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+779.46796|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+779.48893|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+780.70209|I|GELua.telemetry_core.telemetry| Enabling telemetry
+780.70225|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+780.70226|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+780.71017|I|FSR| context destroyed (FSR 3)
+780.71019|I|FSR| upscaler destroyed (FSR 3)
+780.71020|I|DLSS| upscaler created
+780.71022|I|upscale| recreating DLSS 1920x1009 -> 1920x1009
+780.71063|I|DLSS| create flags 0xb
+780.73750|I|DLSS| feature created 1920x1009 -> 1920x1009 (scale 1.00)
+780.73758|I|upscale| view 'main' allocated sceneDepth 0x1c32a2aac80 1920x1009 sceneColor 1920x1009
+780.74191|I|upscale| history reset, jitter -0.156,0.463
+780.75570|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+781.22329|I|GELua.telemetry_core.telemetry| Enabling telemetry
+781.22345|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+781.22346|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+781.24480|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\settings.json'
+783.23302|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause.system (transition_15_6737cc0b-21f2-4afb-90e0-a73d38785d8b)
+783.28876|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: pause.system after 0.02s
+783.33295|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_15_6737cc0b-21f2-4afb-90e0-a73d38785d8b
+784.23298|D|GELua.simTimeAuthority| popPauseRequest id: ui_pause_home_tab, pauseCounter: 0
+784.23307|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: play (transition_16_5a5c5917-526e-4929-beb3-978cee3141ca)
+784.27759|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: play after 0.02s
+784.28908|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: play after 0.01s
+784.33875|I|CEF.MainGEUI#/ui/modules/apps/topCenterApps/app.vue:78| visibleApps [object Object]
+784.37742|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_16_5a5c5917-526e-4929-beb3-978cee3141ca
+784.38848|I|GELua.ui_apps_minimap_minimap.| Setting minimap transform: 0.01612, 0.66249, 0.14792, 0.28147
+784.38872|I|GELua.ui_apps_minimap_minimap.| Canvas Pos and size valid again: 0, 23, 1920, 1009
+784.38874|I|GELua.ui_apps_minimap_minimap.| Window Pos and size: 0, 641.453125, 364.953125, 384
+792.12217|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "meters_driven", 2799.5622068257
+793.99454|D|GELua.core_camera.| Camera switched to "occupant.FL"
+822.77313|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "meters_driven", 3710.5257762938
+826.05209|I|GELua._lua_ge_extensions_gameplay_route_route.route| recalculateRoute (fixed WP): route calculated in 0.268 s
+836.35482|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "meters_driven", 3804.9877762932
+836.65258|I|GELua._lua_ge_extensions_gameplay_route_route.route| setupPathMultiJob: route calculated in 0.312 s
+852.76968|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "meters_driven", 4101.0263219174
+871.06060|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "meters_driven", 4419.6917139142
+871.34857|I|GELua._lua_ge_extensions_gameplay_route_route.route| setupPathMultiJob: route calculated in 0.300 s
+882.77367|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "meters_driven", 4564.7560659055
+887.65491|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 16
+887.65509|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: firstDrive.arrival (transition_17_f25a7b38-6d6f-4b82-824b-8a8a11e2f8bd)
+887.66087|I|GELua.gameplay_achievement.unlockAchievement| FREEROAM_TUTORIAL_BASICS
+887.66194|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+887.66198|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 16
+887.66253|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+887.79359|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: firstDrive.arrival after 0.08s
+887.83765|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_17_f25a7b38-6d6f-4b82-824b-8a8a11e2f8bd
+887.95979|D|GELua.gameplay_achievement.gameplay_achievement| maybeSubmitStat: "meters_driven", 4588.8728958234
+901.85851|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 17
+901.85862|D|GELua.simTimeAuthority| pushPauseRequest id: firstDriveLearningAreas, pauseCounter: 1
+901.85867|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: firstDrive.learning (transition_18_6e39191a-19f5-4183-9f24-801cb779e130)
+901.85949|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+901.85951|D|GELua.gameplay_playmodeMarkers.| Playmode markers/clusters cleared. New Generation: 17
+901.85993|D|GELua.gameplay_crawl_saveSystem.crawl_save_system| Found 0 trail files in path: /levels/west_coast_usa/crawls/
+902.00828|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: firstDrive.learning after 0.14s
+902.01941|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: firstDrive.learning after 0.01s
+902.06353|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_18_6e39191a-19f5-4183-9f24-801cb779e130
+903.34845|D|GELua.core_camera.| Camera switched to "occupant.FL"
+906.57021|D|GELua.simTimeAuthority| popPauseRequest id: firstDriveLearningAreas, pauseCounter: 0
+906.57038|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=0 isMultiseatActive=false
+906.57039|D|GELua.simTimeAuthority| pushPauseRequest id: ui_pause_home_tab, pauseCounter: 1
+906.57046|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: pause (transition_19_9600fe06-9206-488b-8316-f255efe4ec85)
+906.65906|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> routeCommit for route: pause after 0.06s
+906.67028|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase routeCommit -> mountReady for route: pause after 0.01s
+906.72573|I|GELua.ui_pause_features_homeRail.pause.homeRail| build: groups=4 multiseatActions=0 isMultiseatActive=false
+906.72583|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_19_9600fe06-9206-488b-8316-f255efe4ec85
+911.48122|D|GELua.core_gamestate.gamestate| loading screen request from: serverConnection; value before was: nil; first = true; loadingActive = false
+911.48124|D|GELua.core_gamestate.gamestate| sending show loading screen
+911.48126|D|GELua.core_gamestate.gamestate| ui initialised (true)
+911.48127|D|GELua.core_gamestate.gamestate| waiting for ui (false)
+912.57032|D|GELua.core_gamestate.gamestate| ui told us loading screen is now loaded
+912.57036|I|GELua.server.lua| *** Level ended: /levels/west_coast_usa/main.level.json
+912.57136|I|GELua.gameplay_speedTrapLeaderboards.| Saving leaderboards to settings/cloud/speedTrapLeaderboards/
+912.57137|D|GELua.gameplay_speedTrapLeaderboards.| Saving leaderboard to settings/cloud/speedTrapLeaderboards/west_coast_usa.json
+912.58860|D|GELua.gameplay_playmodeMarkers.| Playmode clusters and markers cleared
+912.58994|I|GELua.firstDrive| Ending First Drive (clientEndMission)
+912.59255|D|GELua.gameplay_rawPois.| Raw Poi Lists Cleared. New Generation: 18
+912.63802|D|GELua.util_richPresence.Rich Presence| Playing Freeroam on West Coast Usa
+912.63958|D|GELua.core_input_bindings.bindings| Loaded 8 bindings for device joystick0
+912.64194|D|GELua.core_input_bindings.bindings| Loaded 327 bindings for device keyboard0
+912.64210|D|GELua.core_input_bindings.bindings| Loaded 21 bindings for device mouse0
+912.64269|D|GELua.core_input_bindings.bindings| Loaded 80 bindings for device xinput0
+913.08298|D|vfs| Empty path will be resolved to root but should not be used: '' -> ''
+913.08302|D|GELua.core_gamestate.gamestate| show main menu (true)
+913.08304|D|GELua.core_gamestate.gamestate| sending hide loading screen; showing main menu (true)
+913.08339|I|GELua.ui_photomode_shared.ui_pause_photomode| [Photomode] session end ignored (already inactive)
+913.08345|I|GELua.util_richPresence.Rich Presence| Setting activity to main_menu
+913.08376|D|GELua.util_richPresence.Rich Presence| Playing on West Coast Usa
+913.10129|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\gameplay_stat.json.tmp'
+913.21758|D|engine::Platform::CloudSaveData::rm| Removing from cloud: 'settings\cloud\gameplay_stat.json.tmp'
+913.21764|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\gameplay_stat.json'
+913.21829|D|engine::Platform::CloudSaveData::cp| Copying from local to cloud: 'settings\cloud\speedTrapLeaderboards\west_coast_usa.json'
+913.21983|D|engine::Platform::CloudSaveData::saveKnownFiles| Saved 4 entries to 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\current\knownFiles.json'
+913.22001|D|engine::Platform::CloudSaveData::saveDeletedFiles| Saved 1 entries to 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.cloud\deletedFiles.json'
+913.25939|D|GELua.simTimeAuthority| popPauseRequest id: ui_pause_home_tab, pauseCounter: 0
+913.25946|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition started: menu (transition_20_9a1c2cc4-6699-43d3-87ce-edea177bb3b3)
+913.33204|I|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:51698| Loading Screen: deactivating (false)
+913.33377|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 1
+913.44403|D|GELua.ge_extensions_ui_router_managers_transitionManager.Router| Router phase startup -> mountReady for route: menu after 0.08s
+913.49786|D|GELua.ge_extensions_ui_router_managers_transitionManager.TransitionManager| Transition completed: transition_20_9a1c2cc4-6699-43d3-87ce-edea177bb3b3
+915.39359|I|GELua.core_gamestate.gamestate| ui told us loading screen is unloaded: 2
+916.33761|D|engine::MainLoop::shutdown| *** shutdown ***
+916.33772|I|GELua.|      136 bytes   0.0109 ms TOTAL onPreExit()
+916.33773|I|GELua.|      136 bytes   0.0109 ms[++++++++++] extensions.onPreExit
+916.35651|D|vfs| Empty path will be resolved to root but should not be used: '' -> ''
+916.35807|I|GELua.telemetry_core.telemetry| Enabling telemetry
+916.35823|I|GELua.telemetry_core.telemetry| Telemetry disabled by remote configuration
+916.35824|I|GELua.telemetry_core.telemetry| Disabling telemetry - switching to no-op mode
+916.35855|I|GELua.|    23260 bytes  20.6324 ms TOTAL onExit()
+916.35857|I|GELua.|     1592 bytes   1.0141 ms[          ] extensions.onExit
+916.35858|I|GELua.|        0 bytes   0.0011 ms[          ] disconnectWrapper.bool
+916.35859|I|GELua.|      160 bytes   0.0021 ms[          ] disconnectActual.physicsStopSimulation
+916.35860|I|GELua.|        0 bytes   0.0028 ms[          ] disconnectActual.findCanvas
+916.35862|I|GELua.|        0 bytes   0.0051 ms[          ] disconnectActual.hideMouse
+916.35863|I|GELua.|        0 bytes   0.0034 ms[          ] disconnectActual.setVars
+916.35864|I|GELua.|        0 bytes   0.0029 ms[          ] server.destroy.setvar (x2)
+916.35864|I|GELua.|        0 bytes   0.0035 ms[          ] endMission.clearLogs
+916.35865|I|GELua.|        0 bytes   0.0013 ms[          ] endMission.finalSet
+916.35866|I|GELua.|        0 bytes   0.0001 ms[          ] server.destroy.endMission
+916.35866|I|GELua.|        0 bytes   0.0025 ms[          ] server.destroy.physics
+916.35867|I|GELua.|        0 bytes  17.7113 ms[++++++++++] server.destroy.datablocks
+916.35870|I|GELua.|        0 bytes   0.0029 ms[          ] server.destroy.sessioncount
+916.35870|I|GELua.|        0 bytes   0.0007 ms[          ] server.destroy.rawsets
+916.35871|I|GELua.|        0 bytes   0.0004 ms[          ] disconnectActual.server
+916.35872|I|GELua.|        0 bytes   0.0167 ms[          ] disconnectActual.filename
+916.35873|I|GELua.|        0 bytes   0.0002 ms[          ] disconnectActual.requestExitLoadingScreen
+916.35873|I|GELua.|        0 bytes   0.0003 ms[          ] disconnectActual.callback
+916.35874|I|GELua.|        0 bytes   0.0003 ms[          ] disconnectWrapper.help
+916.35874|I|GELua.|        0 bytes   0.0003 ms[          ] noLoadingScreenDisconnect
+916.35875|I|GELua.|        0 bytes   0.0014 ms[          ] PhysicsPlugin
+916.35876|I|GELua.|        0 bytes   0.0001 ms[          ] ParentOnExit
+916.35876|I|GELua.|       64 bytes   0.0033 ms[          ] MainEventManager.find
+916.35877|I|GELua.|        0 bytes   0.0039 ms[          ] MainEventManager.onExit
+916.35878|I|GELua.|    21444 bytes   1.8517 ms[+         ] settings
+916.35878|I|PlayerActionLog| Last 56 player actions (oldest first, consecutive repeats merged):
+916.35879|I|PlayerActionLog|  -     3.770s (    1x) cloud sync: begin
+916.35879|I|PlayerActionLog|  -     3.771s (    1x) cloud sync: starting transaction
+916.35880|I|PlayerActionLog|  -     3.772s (    1x) cloud sync: transaction finished
+916.35880|I|PlayerActionLog|  -     9.841s (    1x) apply video mode \\.\DISPLAY1, Window, 1280 x 720 165 Hz
+916.35881|I|PlayerActionLog|  -    10.883s (    1x) change setting lastVersion
+916.35881|I|PlayerActionLog|  -    10.883s (    1x) change setting folderCleanupRequested
+916.35882|I|PlayerActionLog|  -    38.139s (    1x) change setting onlineFeatures
+916.35882|I|PlayerActionLog|  -    38.139s (    1x) change setting telemetry
+916.35883|I|PlayerActionLog|  -    48.636s (    1x) change setting uiUnitDate
+916.35883|I|PlayerActionLog|  -    48.636s (    1x) change setting uiUnitEnergy
+916.35883|I|PlayerActionLog|  -    48.636s (    1x) change setting uiUnitLength
+916.35884|I|PlayerActionLog|  -    48.636s (    1x) change setting uiUnitPower
+916.35884|I|PlayerActionLog|  -    48.636s (    1x) change setting uiUnitPressure
+916.35885|I|PlayerActionLog|  -    48.636s (    1x) change setting uiUnitTemperature
+916.35885|I|PlayerActionLog|  -    48.636s (    1x) change setting uiUnitTorque
+916.35886|I|PlayerActionLog|  -    48.636s (    1x) change setting uiUnitVolume
+916.35887|I|PlayerActionLog|  -    48.636s (    1x) change setting uiUnitWeight
+916.35888|I|PlayerActionLog|  -    48.636s (    1x) change setting uiUnits
+916.35888|I|PlayerActionLog|  -    50.429s (    1x) change setting uiUnitDate
+916.35889|I|PlayerActionLog|  -    50.429s (    1x) change setting uiUnitEnergy
+916.35889|I|PlayerActionLog|  -    50.429s (    1x) change setting uiUnitLength
+916.35889|I|PlayerActionLog|  -    50.429s (    1x) change setting uiUnitPower
+916.35890|I|PlayerActionLog|  -    50.429s (    1x) change setting uiUnitPressure
+916.35890|I|PlayerActionLog|  -    50.429s (    1x) change setting uiUnitTemperature
+916.35891|I|PlayerActionLog|  -    50.429s (    1x) change setting uiUnitTorque
+916.35891|I|PlayerActionLog|  -    50.429s (    1x) change setting uiUnitVolume
+916.35892|I|PlayerActionLog|  -    50.429s (    1x) change setting uiUnitWeight
+916.35892|I|PlayerActionLog|  -    50.429s (    1x) change setting uiUnits
+916.35893|I|PlayerActionLog|  -    60.963s (    1x) change setting onboardingPopupShown
+916.35893|I|PlayerActionLog|  -    63.654s (    1x) load level /levels/west_coast_usa/main.level.json
+916.35893|I|PlayerActionLog|  -    81.719s (    1x) spawn vehicle 'vivace' config 'vehicles/vivace/vivace_230S_DCT.pc'
+916.35894|I|PlayerActionLog|  -    83.212s (    1x) change setting cameraConfig
+916.35894|I|PlayerActionLog|  -    90.848s (    1x) spawn vehicle 'simple_traffic' config 'vehicles/simple_traffic/etki_pre.pc'
+916.35895|I|PlayerActionLog|  -   108.633s (    1x) spawn vehicle 'simple_traffic' config 'vehicles/simple_traffic/fullsize_stock.pc'
+916.35895|I|PlayerActionLog|  -   109.040s (    1x) spawn vehicle 'simple_traffic' config 'vehicles/simple_traffic/legran_wagon_facelift_regulier.pc'
+916.35896|I|PlayerActionLog|  -   137.286s (    1x) spawn vehicle 'simple_traffic' config 'vehicles/simple_traffic/sunburst2_wagon_base.pc'
+916.35896|I|PlayerActionLog|  -   137.592s (    1x) spawn vehicle 'simple_traffic' config 'vehicles/simple_traffic/roamer_ext.pc'
+916.35897|I|PlayerActionLog|  -   381.734s (    1x) change setting fpsLimit
+916.35897|I|PlayerActionLog|  -   381.734s (    1x) change setting fpsLimitEnabled
+916.35897|I|PlayerActionLog|  -   382.634s (    2x) change setting fpsLimit
+916.35898|I|PlayerActionLog|  -   385.079s (    1x) change setting vsync
+916.35898|I|PlayerActionLog|  -   398.958s (    1x) change setting GraphicOverallQuality
+916.35899|I|PlayerActionLog|  -   398.958s (    1x) change setting GraphicClusteredQuality
+916.35899|I|PlayerActionLog|  -   399.005s (    1x) change setting GraphicCloudsQuality
+916.35900|I|PlayerActionLog|  -   405.790s (    2x) apply video mode \\.\DISPLAY1, Window, 1920 x 1009 165 Hz
+916.35900|I|PlayerActionLog|  -   413.893s (    1x) change setting PostFXSSAOGeneralQuality
+916.35901|I|PlayerActionLog|  -   415.019s (    1x) change setting PostFXSpecularOcclusionEnabled
+916.35901|I|PlayerActionLog|  -   425.129s (    2x) apply video mode \\.\DISPLAY1, Window, 1920 x 1009 165 Hz
+916.35902|I|PlayerActionLog|  -   426.048s (    1x) change setting lastSplitCastersEnabled
+916.35902|I|PlayerActionLog|  -   426.561s (    1x) change setting vehicleShadowEnabled
+916.35904|I|PlayerActionLog|  -   541.368s (    1x) change setting PostFXSSRQuality
+916.35904|I|PlayerActionLog|  -   541.368s (    1x) change setting PostFXSSREnabled
+916.35905|I|PlayerActionLog|  -   582.897s (    2x) apply video mode \\.\DISPLAY1, Window, 1920 x 1009 165 Hz
+916.35905|I|PlayerActionLog|  -   728.009s (    2x) change setting PostFXSSRQuality
+916.35906|I|PlayerActionLog|  -   736.858s (    1x) change setting PostFXMotionBlurEnabled
+916.35906|I|PlayerActionLog|  -   759.633s (    9x) change setting GraphicAntialiasType
+916.35934|D|input| Succesfully unacquired directinput device mouse0
+916.35939|D|input| Succesfully unacquired directinput device keyboard0
+916.35942|D|input| Succesfully unacquired directinput device joystick0
+916.35972|D|engine::Platform::CloudSaveData::transactionThreadUpdate| Thread for transactionThreadUpdate exiting now
+916.35987|D|engine::Platform::CloudSaveData::~CloudSaveData| File sync stopped
+916.42178|D|engine::DiscordIntegration::shutdown| Discord shutting down ...
+916.42184|D|Steam| Shutting down ...
+916.42412|D|Steam| Shut down.
+916.42503|D|fmod| main_preload: Closing project
+916.42971|D|fmod| vehicle_preload: Closing project
+916.43220|D|fmod| vehicle: Closing project
+916.47775|D|fmod| music: Closing project
+916.47784|D|fmod| ambient_maps: Closing project
+916.47864|D|fmod| ui: Closing project
+916.47916|D|fmod| speech: Closing project
+917.02625|I|DLSS| feature released
+917.02628|I|DLSS| upscaler destroyed
+917.22782|E|d3d12ma| UNFREED ALLOCATION; Offset: 1441792; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22784|E|d3d12ma| UNFREED ALLOCATION; Offset: 0; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22787|E|d3d12ma| UNFREED ALLOCATION; Offset: 32768000; Size: 65536; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22787|E|d3d12ma| UNFREED ALLOCATION; Offset: 31326208; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22788|E|d3d12ma| UNFREED ALLOCATION; Offset: 29884416; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22788|E|d3d12ma| UNFREED ALLOCATION; Offset: 28442624; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22789|E|d3d12ma| UNFREED ALLOCATION; Offset: 27000832; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22789|E|d3d12ma| UNFREED ALLOCATION; Offset: 25559040; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22790|E|d3d12ma| UNFREED ALLOCATION; Offset: 24117248; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22790|E|d3d12ma| UNFREED ALLOCATION; Offset: 22675456; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22791|E|d3d12ma| UNFREED ALLOCATION; Offset: 21233664; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22791|E|d3d12ma| UNFREED ALLOCATION; Offset: 19791872; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22792|E|d3d12ma| UNFREED ALLOCATION; Offset: 18350080; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22792|E|d3d12ma| UNFREED ALLOCATION; Offset: 16908288; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22793|E|d3d12ma| UNFREED ALLOCATION; Offset: 15466496; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22793|E|d3d12ma| UNFREED ALLOCATION; Offset: 14024704; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22809|E|d3d12ma| UNFREED ALLOCATION; Offset: 31260672; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22810|E|d3d12ma| UNFREED ALLOCATION; Offset: 28835840; Size: 2424832; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22811|E|d3d12ma| UNFREED ALLOCATION; Offset: 27394048; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22812|E|d3d12ma| UNFREED ALLOCATION; Offset: 25952256; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22812|E|d3d12ma| UNFREED ALLOCATION; Offset: 24510464; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22813|E|d3d12ma| UNFREED ALLOCATION; Offset: 23068672; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22813|E|d3d12ma| UNFREED ALLOCATION; Offset: 21626880; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22813|E|d3d12ma| UNFREED ALLOCATION; Offset: 20185088; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22814|E|d3d12ma| UNFREED ALLOCATION; Offset: 18743296; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22814|E|d3d12ma| UNFREED ALLOCATION; Offset: 17301504; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22815|E|d3d12ma| UNFREED ALLOCATION; Offset: 15859712; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22815|E|d3d12ma| UNFREED ALLOCATION; Offset: 14417920; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22817|E|d3d12ma| UNFREED ALLOCATION; Offset: 12976128; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22818|E|d3d12ma| UNFREED ALLOCATION; Offset: 11534336; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22818|E|d3d12ma| UNFREED ALLOCATION; Offset: 10092544; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22819|E|d3d12ma| UNFREED ALLOCATION; Offset: 8650752; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22819|E|d3d12ma| UNFREED ALLOCATION; Offset: 7208960; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22820|E|d3d12ma| UNFREED ALLOCATION; Offset: 5767168; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22820|E|d3d12ma| UNFREED ALLOCATION; Offset: 4325376; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22820|E|d3d12ma| UNFREED ALLOCATION; Offset: 2883584; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22821|E|d3d12ma| UNFREED ALLOCATION; Offset: 1441792; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.22821|E|d3d12ma| UNFREED ALLOCATION; Offset: 0; Size: 1441792; PrivateData: 0000000000000000; Name: D3D12MA_Empty
+917.42624|I|engine::MainLoop::shutdown| This part of shutdown procedure took 1.09 seconds. These are the sub-stages that took more than 10ms to shutdown: LUA.onExit: 21ms, ModuleManager.shutdown.GameEngineLua: 62ms, ModuleManager.shutdown.SFXModule: 211ms, ModuleManager.shutdown.ModuleCEF: 57ms, ModuleManager.shutdown.BBEF_SHUT:GFXModule: 147ms, ModuleManager.shutdown.BBEF_SHUT:GFXModule: 50ms, ModuleManager.shutdown.BBEF_SHUT:MaterialManagerModule: 79ms, ModuleManager.shutdown.GFXModule: 241ms, Platform: 197ms

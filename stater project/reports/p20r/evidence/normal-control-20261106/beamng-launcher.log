@@ -1,0 +1,41 @@
+  0.00254|D|logging| -- Log started - v 0.40.4.0 - x86 - build 296339 - 2026-11-06 00:17:15 +0100 -----
+  0.00259|D|logging| -- buildbot 296339 on GitLab
+  0.00260|D|logging| -- Log Format: Time since startup | Message level: D(ebug), I(nfo), W(arning), E(rror), A(lways) | Message
+  0.00368|I|launcher| launcher command line [1]: D:\SteamLibrary\steamapps\common\BeamNG.drive\BeamNG.drive.exe
+  0.00728|I|launcher| parent process: 'C:\Program Files (x86)\Steam\steam.exe'
+  0.00730|D|baseFS| gameroot = 'D:\SteamLibrary\steamapps\common\BeamNG.drive\'
+  0.00731|D|baseFS| userpath = 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\current\' , origin = Default behaviour
+  0.00739|I|bng_platform_version| Microsoft Windows 11 23H2 Pro (v10.0) (build 22631), 64-bit
+  0.00752|D|bng::Version::loadStoredVersion| Loading stored version post-v0.37 from ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'. userPathWithouVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersionPre0_37: 'C:\Users\WypSteur\AppData\Local\BeamNG.drive\'
+  0.00761|D|bng::Version::loadStoredVersion|  - Ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini' version: 0.40.4.0
+  0.00788|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/de_DE'
+  0.03335|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/en-US'
+  0.05810|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/es_419'
+  0.08389|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/es_ES'
+  0.10896|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/fr_FR'
+  0.13484|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/ja_JP'
+  0.16012|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/ko_KR'
+  0.18534|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/pl_PL'
+  0.21012|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/pt_BR'
+  0.23534|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/pt_PT'
+  0.26033|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/ru_RU'
+  0.28862|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/zh_Hans'
+  0.31167|D|bng::i18n::loadAllAvailableLanguages| Checking translation directory: '/locales/translations/zh_Hant'
+  0.35763|D|bng::i18n::tryLoadLanguage| Attempted to load language 'fr-FR' from directory '/locales/translations/fr', without success
+  0.38057|D|bng::i18n::tryLoadLanguage| Loaded language 'fr-FR' (short fallback 'fr_FR') from directory '/locales/translations/fr_FR'
+  0.38065|D|bng::Version::loadStoredVersion| Loading stored version post-v0.37 from ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'. userPathWithouVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersionPre0_37: 'C:\Users\WypSteur\AppData\Local\BeamNG.drive\'
+  0.38073|D|bng::Version::loadStoredVersion|  - Ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini' version: 0.40.4.0
+  0.38074|D|bng::Version::loadStoredVersion| Loading stored version post-v0.37 from ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'. userPathWithouVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersion: 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive\', defaultUserPathWithoutVersionPre0_37: 'C:\Users\WypSteur\AppData\Local\BeamNG.drive\'
+  0.38080|D|bng::Version::loadStoredVersion|  - Ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini' version: 0.40.4.0
+  0.38094|I|isVersionUpgradeNeeded| Checking whether a version upgrade is needed. storedVersion: '0.40.4.0', newVersion: '0.40.4.0'
+  0.38095|I|isVersionUpgradeNeeded| No user folder upgrade needed, current user folder version '0.40.4.0' is the same as the stored user folder version '0.40.4.0'
+  0.38096|I|migrateUserFolderPre0_37| No major update detected (0.40.4.0 --> 0.40.4.0). No migration is needed so it will be skipped
+  0.38096|I|launcher| Migration sucessfully skipped: Skipped
+  0.38097|D|bng::Version::saveStoredVersion| Saving version '0.40.4.0' to ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'
+  0.38185|D|bng::Version::saveStoredVersion| Saving version '0.40.4.0' to ini file 'C:\Users\WypSteur\AppData\Local\BeamNG\BeamNG.drive.ini'
+  0.38550|D|folder_cleanup| 128 out of 128 TESTS PASSED ✅ in 1.3ms
+  0.41356|I|gpu_driver| Nvidia Driver version = 596.36 (59636), branch = 'r596_25'
+  6.02281|I|launchGame|  --supportLaunchTokenId=f11ebd8a-13ca-4b08-a3ac-95274c1ef2c7
+  6.03679|D|launchGame| launched, waiting for it now ...
+ 79.59061|D|launchGame| process finished successfully with exit code 0
+ 79.59065|D|launchGame| everything done - bye! :)

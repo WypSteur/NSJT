@@ -1,0 +1,205 @@
+{
+  "build": "build\\p25_combined\\release02",
+  "verdict": "Passed static independent comparisons; native gate still required",
+  "checks_passed": 55,
+  "checks_total": 55,
+  "checks": {
+    "manifest_exact_payload_set": true,
+    "all_manifest_payload_hashes": true,
+    "accepted_akina_package_unchanged": true,
+    "accepted_akina_registry_unchanged": true,
+    "no_akina_payload_removed": true,
+    "only_reviewed_world_bridge_or_scene_append_changes": true,
+    "all_generated_scene_names_unique": true,
+    "all_generated_scene_ids_unique": true,
+    "all1047_akina_scene_records_exact": true,
+    "registry_resources_append_only_exact": true,
+    "registry_sources_append_only_exact": true,
+    "source_akagi_zip_unchanged": true,
+    "all1401_akagi_scene_sources_accounted_once": true,
+    "all12_global_substitutions_have_exact_provenance": true,
+    "source_coverage2448_with_dispositions": true,
+    "source_TSStatic2362_preserved_plus_one_diagnostic": true,
+    "all_akagi_world_positions_and_AI_nodes_exact": true,
+    "all_akagi_nonidentity_reference_fields_unchanged": true,
+    "571_omitted_TSStatic_positions_explicit_unverified_contract": true,
+    "disclosed_default_witness_preserves_omission": true,
+    "one_world_forest_environment_owner": true,
+    "two_TerrainBlocks_four_original_spawns": true,
+    "all_generated_parent_references_resolve": true,
+    "all611_final_DAE_pass_source_preservation_verifier": true,
+    "all25313_Akagi_forest_records_type_position_ctxid_exact": true,
+    "old20_forest_definitions_exact_new15_complete": true,
+    "forest_definition_sm_akagi_dry_busha_00_6cc079ec_62fb8d63": true,
+    "forest_definition_sm_akagi_dry_bushb_00_6cc0058d_62fb1904": true,
+    "forest_definition_sm_akagi_dry_bushc_00_6cbf912e_62faa4a5": true,
+    "forest_definition_sm_akagi_dry_bushd_00_6cbf1ccf_62fa3046": true,
+    "forest_definition_sm_akagi_dry_grassa_00_3a03795c_0e854e5d": true,
+    "forest_definition_sm_akagi_dry_grassb_00_3a0304fd_0e854e5e": true,
+    "forest_definition_sm_akagi_dry_grassc_00_3a02909e_0e854e5d": true,
+    "forest_definition_sm_akagi_dry_grassd_00_3a021c3f_0e854e5d": true,
+    "forest_definition_sm_akagi_dry_grasse_00_3a01a7e0_0e854e5d": true,
+    "forest_definition_sm_akagi_dry_treea01_00_7e868c1f_50e8ea82": true,
+    "forest_definition_sm_akagi_dry_treea02_00_7e87007e_50e8ea82": true,
+    "forest_definition_sm_akagi_dry_treea03_00_7e8774dd_50e8ea82": true,
+    "forest_definition_sm_akagi_dry_treeb01_00_7fc49b42_50e95ee1": true,
+    "forest_definition_sm_akagi_dry_treec01_00_7e0fc2a3_50e9d340": true,
+    "forest_definition_sm_akagi_dry_treec02_00_7e0f4e44_50e9d340": true,
+    "all69337_forest_placements35partitions": true,
+    "terrain_only_material_identity_tail_changed": true,
+    "source_terrain_binary_retained_exact": true,
+    "terrain_binary_namespaced_material_reference_matches": true,
+    "only_two_exact_unused_plant_definitions_exempt": true,
+    "all_source_material_nonreference_properties_ground_omissions_preserved": true,
+    "all_actual_runtime_JSON_canonical_paths_close": true,
+    "no_active_duplicate_material_mapTo": true,
+    "active_material_persistent_ids_unique": true,
+    "inactive_material_outputs_outside_runtime": true,
+    "satellite_geometry_retained_only_hidden_noncolliding": true,
+    "all860_Akagi_members_have_disposition": true,
+    "one_level_canonical_runtime_tree": true,
+    "no_native_or_behavior_acceptance_claim": true
+  },
+  "failures": [],
+  "Akina_payloads_byte_unchanged": 1099,
+  "Akina_project_world_changed_paths": [
+    "levels/not_so_japan_toge/art/forest/managedItemData.json",
+    "levels/not_so_japan_toge/info.json",
+    "levels/not_so_japan_toge/main/MissionGroup/items.level.json",
+    "levels/not_so_japan_toge/main/MissionGroup/PlayerDropPoints/items.level.json",
+    "levels/not_so_japan_toge/mainLevel.lua"
+  ],
+  "Akina_removed_paths": [],
+  "source_record_counts": {
+    "Akina": 1047,
+    "Akagi": 1401,
+    "total": 2448,
+    "TSStatic_source_instances": 2362,
+    "diagnostic_extra_TSStatic": 1,
+    "generated_active_records": 2437,
+    "global_owner_substitutions": 12
+  },
+  "forest_placements": 69337,
+  "DAE_source_verifications": 611,
+  "registry_seed_resources": 1092,
+  "registry_resources": 1964,
+  "independent_extra_dependency_errors": [],
+  "conditional_bounds_reference": "reports/p25_independent_qa/baseline.local.json; retained P1 omitted-origin assumptions and technical translation only",
+  "forest_bounds_scope": "Instance anchors only; mesh canopy/LOD render bounds not verified",
+  "source_local_sound_scopes": [
+    {
+      "source": "levels/gameproject_akagi/main/missiongroup/level_objects/items.level.json:6",
+      "position": [
+        -119.407692,
+        -42.3697281,
+        100.306946
+      ],
+      "scale": [
+        100,
+        100,
+        100
+      ],
+      "is3D": false,
+      "volume": 0,
+      "maxDistance": null,
+      "minDistance": null,
+      "disposition": "Replaced by documented project-owned world owner; exact source metadata retained"
+    },
+    {
+      "source": "levels/gameproject_akagi/main/missiongroup/level_objects/items.level.json:9",
+      "position": null,
+      "scale": [
+        100,
+        100,
+        100
+      ],
+      "is3D": false,
+      "volume": 0,
+      "maxDistance": null,
+      "minDistance": null,
+      "disposition": "Replaced by documented project-owned world owner; exact source metadata retained"
+    },
+    {
+      "source": "levels/gameproject_akagi/main/missiongroup/sound/items.level.json:1",
+      "position": [
+        1971.37964,
+        1048.81726,
+        194.596344
+      ],
+      "scale": [
+        4000,
+        5000,
+        1000
+      ],
+      "is3D": null,
+      "volume": null,
+      "maxDistance": null,
+      "minDistance": null,
+      "disposition": "Canonically imported"
+    },
+    {
+      "source": "levels/gameproject_akagi/main/missiongroup/sound/items.level.json:2",
+      "position": [
+        1971.37964,
+        1048.81726,
+        194.596344
+      ],
+      "scale": [
+        4000,
+        5000,
+        1000
+      ],
+      "is3D": null,
+      "volume": null,
+      "maxDistance": null,
+      "minDistance": null,
+      "disposition": "Canonically imported"
+    },
+    {
+      "source": "levels/gameproject_akagi/main/missiongroup/sound/items.level.json:3",
+      "position": [
+        1971.37964,
+        1048.81726,
+        194.596344
+      ],
+      "scale": [
+        4000,
+        5000,
+        1000
+      ],
+      "is3D": null,
+      "volume": null,
+      "maxDistance": null,
+      "minDistance": null,
+      "disposition": "Canonically imported"
+    },
+    {
+      "source": "levels/gameproject_akagi/main/missiongroup/sound/items.level.json:4",
+      "position": [
+        1950.38428,
+        1755.27795,
+        455.740967
+      ],
+      "scale": [
+        5000,
+        5000,
+        5000
+      ],
+      "is3D": null,
+      "volume": null,
+      "maxDistance": 5000,
+      "minDistance": null,
+      "disposition": "Canonically imported"
+    }
+  ],
+  "repeat_identical": null,
+  "elapsed_seconds": 27.462,
+  "limitations": [
+    "Static source preservation is not native placement/contact/material/forest/terrain acceptance.",
+    "571 translated omitted-position TSStatic records require native witness and counterpart assertions before stage acceptance.",
+    "Terrain namespace changes are identity-tail-only but native multi-block material/contact semantics remain unverified; original Akagi material winner remains Unknown.",
+    "Core terrain/forest helpers select first manager; one Forest is emitted and terrain requires explicit per-stage consumers.",
+    "Large background/effects geometry overlaps the technical core-stage gap; retained conditional AABBs are not native culling/precision proof.",
+    "No native stage test, source edit, profile change or staging performed by reviewer."
+  ]
+}

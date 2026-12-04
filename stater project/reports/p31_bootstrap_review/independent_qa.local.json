@@ -1,0 +1,122 @@
+{
+  "schema": "nsjt-p31-bootstrap-independent-qa-1",
+  "status": "Passed",
+  "reviewed_at_utc": "2026-11-19T09:45:12.856016+00:00",
+  "scope": "Independent bounded read-only QA of completed Bootstrap; no game launch, staging, profile/installation/source edits or frozen-record edits. Only this new review report written.",
+  "log": {
+    "evidence_path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p31_runtime01\\session_bootstrap01\\runtime\\beamng.log",
+    "sha256": "3af19e87b08ad710cabc8b31255dc5fb26cf5eb4a1eed4c8bab2d9932d09afee",
+    "size_bytes": 70117,
+    "line_count": 548,
+    "severity_counts": {
+      "D": 430,
+      "I": 100,
+      "W": 15
+    },
+    "source_path": "C:\\Users\\WypSteur\\BeamNG_P31\\connector01\\current\\beamng.log",
+    "source_sha256": "3af19e87b08ad710cabc8b31255dc5fb26cf5eb4a1eed4c8bab2d9932d09afee"
+  },
+  "checks": {
+    "approval_hash_matches_plan": true,
+    "prep02_reference_hash_matches_approval": true,
+    "exact_version_and_build": true,
+    "exact_effective_userpath": true,
+    "d3d12_initialized": true,
+    "launch_args_executable_cwd_match_plan": true,
+    "native_exit_zero": true,
+    "not_staged_and_no_collection_failures": true,
+    "steam_not_used_cloud_inactive": true,
+    "main_menu_reached": true,
+    "no_level_load_observed": true,
+    "no_error_severity": true,
+    "log_matches_manifest_and_current_source": true,
+    "mods_only_empty_db": true,
+    "no_staged_level_or_lua": true,
+    "protected98_before_matches_prep02": true,
+    "protected98_after_only_allowed_ini_timestamp": true,
+    "helper_closure_source13_retained22550_protected_passed": true,
+    "bootstrap_budget_consumed_and_review_gate_unset_at_review": true
+  },
+  "failures": [],
+  "protected_reference": {
+    "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p31_preparation02\\protected_reference.local.json",
+    "sha256": "53bd83ae0b111c4920fa33f88d009526a039b6597bab5eec5b0246e3cf574b29",
+    "files": 98,
+    "before_sha256": "9d38a66af3bdc047b469f76061169cec56e3e03fc4f34dcf57d9a8a7b38f7679",
+    "after_sha256": "7b26cbbe591a2ec91a5b08acb82b934746d748f0d366b362aaf9b8034d5ed21f",
+    "changes": [
+      {
+        "path": "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini",
+        "before": {
+          "mtime_ns": 1795026682807343600,
+          "path": "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini",
+          "sha256": "27694d40c957b515b32471a6cd2f89a50860e13f3024d40976afaf8d282d43cc",
+          "size_bytes": 85
+        },
+        "after": {
+          "path": "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini",
+          "size_bytes": 85,
+          "mtime_ns": 1795081230403503100,
+          "sha256": "27694d40c957b515b32471a6cd2f89a50860e13f3024d40976afaf8d282d43cc"
+        }
+      }
+    ]
+  },
+  "nonblocking_log_findings": [
+    {
+      "lines": [
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        243,
+        244,
+        472
+      ],
+      "observed": "12 extension-load timing warnings plus UI apps 439ms warning. They occur during menu startup; no mission was loaded."
+    },
+    {
+      "lines": [
+        290
+      ],
+      "observed": "D3D12 swap-chain client extent differs from target; renderer selects actual client extent and initializes successfully. Startup warning, not a map-specific error or shutdown warning."
+    },
+    {
+      "lines": [
+        493,
+        494,
+        495,
+        496,
+        497
+      ],
+      "observed": "UI navigate Lua signature mismatch during onboarding; provided arguments proceed, then menu route completes."
+    },
+    {
+      "lines": [
+        327,
+        330
+      ],
+      "observed": "Debug-severity Failed to remove /temp/shaders/procedural/autogenConditioners.h followed by successful D3D12 initialization; no error severity or subsequent bootstrap failure observed."
+    },
+    {
+      "lines": [
+        499,
+        548
+      ],
+      "observed": "Normal shutdown begins and completes; this log contains no D3D12 shutdown warning."
+    }
+  ],
+  "integrity_evidence_basis": "Compared protected snapshots and prep02 reference independently; source13/retention22550 counts and pass state are reported by collected integrity_closure.local.json. No broad live rehash of source archives or retained files performed in this bounded review.",
+  "unknowns": [
+    "No screenshot or human observation was supplied in observations.local.json; main-menu completion is supported by native UI log, not visual QA.",
+    "Connector native import/material appearance/collision, continuous driving, physics equivalence and shell exclusion remain Unknown; Bootstrap loads no project level.",
+    "Protected scope is the recorded 98 files and registry override, not a complete OS write sandbox."
+  ],
+  "crossing_gate": "Review result only. Parent must independently review and record Bootstrap gate; this report does not authorize or launch Crossing."
+}

@@ -1,0 +1,67 @@
+{
+  "schema": "nsjt-p31r-independent-preparation-qa-1",
+  "verdict": "Passed static successor preparation and guard review; native behavior Unknown",
+  "scope": "Read-only independent review of successor tools, prepared plan and Bootstrap preflight. Only this new report written; no native wrapper execution, game, staging, profile, source or previous-evidence changes.",
+  "reviewed_files": [
+    "tools/p31r_runtime.py",
+    "tools/p31r_native.ps1",
+    "tools/nsjtP31rConnector.lua",
+    "tests/test_p31r_runtime.py",
+    "reports/p31r_runtime01/plan.local.json",
+    "reports/p31r_preparation01"
+  ],
+  "repaired_package_sha256": "77fd6c91836803652e8bdb70140bb14896c12e0c1f79af3785c39beeac1d5de3",
+  "package_bytes": 578086629,
+  "package_independent_qa_sha256": "5a70f53e8745fd6dfa07ffb20393df1da2a3335acea7a866446c2c610a75dc08",
+  "prepared_logger_sha256": "dccd7c5ab705f09f8236b489ba1d71926e7a594820c81f5526cb6cec08042958",
+  "prepared_state": {
+    "schema": "nsjt-p31r-runtime-1",
+    "profile": "C:/Users/WypSteur/BeamNG_P31R/connector01",
+    "profile_exists": false,
+    "bootstrap_session_exists": false,
+    "crossing_session_exists": false,
+    "authorization": {"Bootstrap": false, "Crossing": false},
+    "launch_budget": {"Bootstrap": 0, "Crossing": 0},
+    "approval_record": null,
+    "approval_record_sha256": null,
+    "bootstrap_review_verified": false,
+    "diagnostic_placement_scope": [],
+    "original_zip_runtime_dependency": false,
+    "retained_files": 24367,
+    "toolchain_files": 18,
+    "frozen_preparation_records": 8
+  },
+  "checks": {
+    "new_profile_and_session_paths_disjoint_from_consumed_P31_scope": "Passed",
+    "fixed_repaired_package_and_exact_independent_QA_pins": "Passed",
+    "actual_repaired_ZIP_supplies_two_original_scene_consumers": "Passed",
+    "original_source_and_engine_pins_retained": "Passed",
+    "every_previous_retention_record_retained_identically": "Passed",
+    "consumed_P31_runtime_wrapper_and_logger_tool_pins_unchanged": "Passed",
+    "successor_approval_schema_rejects_previous_approval": "Passed",
+    "one_start_budget_consumed_before_staging_or_launch": "Passed",
+    "Crossing_requires_coordinator_reviewed_clean_empty_Bootstrap": "Passed",
+    "exact_arguments_no_extra_argument_or_placement_path": "Passed",
+    "collector_rejects_actual_invalid_LOD_errors_despite_complete_markers": "Passed",
+    "logger_adds_supported_read_only_render_method_and_hidden_field": "Passed",
+    "marker_explicitly_distinguished_from_visible_road_acceptance": "Passed",
+    "PowerShell_parse_errors": 0
+  },
+  "independent_test_command": "python -m unittest discover -s tests -p test_p31r_runtime.py -v",
+  "independent_test_result": "5 passed",
+  "read_only_preflight_command": "python tools/p31r_runtime.py preflight",
+  "read_only_preflight_result": {
+    "status": "Read-only preflight Passed",
+    "phase": "Bootstrap",
+    "authorized": false,
+    "launch_budget": 0,
+    "staged_or_launched": false
+  },
+  "actionable_findings": [],
+  "limits": [
+    "No corrected package has been run in BeamNG during this review.",
+    "Native appearance, material draw binding, tire contact and complete continuous crossing remain Unknown.",
+    "A new explicit approval record and one-start budgets are still required by the repository runtime contract before native execution.",
+    "Hidden is collected through getField, so an empty or unusual field readback should remain an observation rather than an automatic visual acceptance result."
+  ]
+}

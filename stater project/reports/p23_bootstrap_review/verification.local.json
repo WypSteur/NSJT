@@ -1,0 +1,65 @@
+{
+  "canonical_roads": "Unknown; Control and Pair not run",
+  "checks": {
+    "13_source_archives_unchanged": true,
+    "173_current_toolchain_match": true,
+    "2441_history_21_engine_match": true,
+    "35_protected_contents_registry_unchanged": true,
+    "approval_for_conditional_control_pair": true,
+    "bootstrap_start_consumed": true,
+    "control_pair_not_started": true,
+    "effective_userpath_exact": true,
+    "empty_mods_no_loose_level": true,
+    "exit0_clean_collection": true,
+    "frozen_current_log_match": true,
+    "installed_stock_vehicle_pin_match": true,
+    "integrity_closure_pass": true,
+    "native_context_matches_plan": true,
+    "no_error_severity_lines": true,
+    "no_game_process": true,
+    "no_level_loaded": true,
+    "only_allowed_identical_byte_timestamp": true,
+    "reusable_gate_actual_evidence_pass": true,
+    "steam_cloud_listener_suppressed": true,
+    "version_renderer": true
+  },
+  "errors": [],
+  "exit": {
+    "EndUtc": "2026-11-08T22:27:26.0618133Z",
+    "ExitCode": 0,
+    "Pid": 23432
+  },
+  "launch": {
+    "Args": [
+      "-userpath",
+      "C:\\Users\\WypSteur\\BeamNG_P23\\roads01",
+      "-nosteam",
+      "-notelemetry",
+      "-nosubmitcrashreport",
+      "-nocmdlistener"
+    ],
+    "Executable": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+    "Phase": "Bootstrap",
+    "RequiredStockVehicle": {
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\vehicles\\vivace.zip",
+      "archive_sha256": "6495efae3597925b0141caf050b329e646b889981f18255918148eac1e6c3498",
+      "configuration": "vehicles/vivace/ardente_S_410Q_DCT.pc",
+      "member": "vehicles/vivace/ardente_S_410Q_DCT.pc",
+      "model": "vivace",
+      "sha256": "a3ab0caa01acd64c1b6396eb43b659230a901a846a25af666441ffebdef176e6"
+    },
+    "StartUtc": "2026-11-08T22:26:32.1644550Z",
+    "WorkingDirectory": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64"
+  },
+  "log_bytes": 57161,
+  "log_sha256": "952ba31bfba37d3f52e495305b77311fba825b1ea6eed6ae69c9d98ae428be56",
+  "no_launch_staging_or_profile_write_by_coordinator": true,
+  "protected_mtime_changes": [
+    "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive.ini"
+  ],
+  "status": "Verified runtime empty-menu bootstrap only",
+  "warnings": [
+    "  1.12751|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent",
+    " 45.04217|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments."
+  ]
+}

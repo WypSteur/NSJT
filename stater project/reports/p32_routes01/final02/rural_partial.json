@@ -1,0 +1,442 @@
+{
+  "dem_sha256": "5c24bec5a97d8d801455ab2aab446f0be9702a06a459ccf592415a4c17e7e1f1",
+  "frame": {
+    "always_xy": true,
+    "epsg_database": "v12.029",
+    "geographic_crs": "EPSG:6668 JGD2011; OSM coordinates treated WGS84-like, epoch uncertainty retained",
+    "horizontal_units": "metre",
+    "north_policy": "true north at origin; pointwise convergence available; no global parallel-meridian claim",
+    "origin_grid_convergence_deg": -0.4954746767967147,
+    "origin_lonlat": [
+      139.0,
+      36.48
+    ],
+    "origin_projected_EN": [
+      -74671.75737109815,
+      53579.99993255315
+    ],
+    "output_axes": [
+      "X East at origin",
+      "Y North at origin"
+    ],
+    "proj_version": "9.8.1",
+    "projected_crs": {
+      "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+      "area": "Japan - onshore - Honshu - Tokyo-to. (Excludes offshore island areas of Tokyo-to covered by Japan Plane Rectangular Coordinate System zones XIV, XVIII and XIX).",
+      "base_crs": {
+        "coordinate_system": {
+          "axis": [
+            {
+              "abbreviation": "Lat",
+              "direction": "north",
+              "name": "Geodetic latitude",
+              "unit": "degree"
+            },
+            {
+              "abbreviation": "Lon",
+              "direction": "east",
+              "name": "Geodetic longitude",
+              "unit": "degree"
+            }
+          ],
+          "subtype": "ellipsoidal"
+        },
+        "datum": {
+          "ellipsoid": {
+            "inverse_flattening": 298.257222101,
+            "name": "GRS 1980",
+            "semi_major_axis": 6378137
+          },
+          "name": "Japanese Geodetic Datum 2011",
+          "type": "GeodeticReferenceFrame"
+        },
+        "id": {
+          "authority": "EPSG",
+          "code": 6668
+        },
+        "name": "JGD2011",
+        "remarks": "Replaces JGD2000 (CRS code 4612) with effect from 21st October 2011.",
+        "type": "GeographicCRS"
+      },
+      "bbox": {
+        "east_longitude": 141.11,
+        "north_latitude": 37.98,
+        "south_latitude": 29.31,
+        "west_longitude": 138.4
+      },
+      "conversion": {
+        "method": {
+          "id": {
+            "authority": "EPSG",
+            "code": 9807
+          },
+          "name": "Transverse Mercator"
+        },
+        "name": "Japan Plane Rectangular CS zone IX",
+        "parameters": [
+          {
+            "id": {
+              "authority": "EPSG",
+              "code": 8801
+            },
+            "name": "Latitude of natural origin",
+            "unit": "degree",
+            "value": 36
+          },
+          {
+            "id": {
+              "authority": "EPSG",
+              "code": 8802
+            },
+            "name": "Longitude of natural origin",
+            "unit": "degree",
+            "value": 139.833333333333
+          },
+          {
+            "id": {
+              "authority": "EPSG",
+              "code": 8805
+            },
+            "name": "Scale factor at natural origin",
+            "unit": "unity",
+            "value": 0.9999
+          },
+          {
+            "id": {
+              "authority": "EPSG",
+              "code": 8806
+            },
+            "name": "False easting",
+            "unit": "metre",
+            "value": 0
+          },
+          {
+            "id": {
+              "authority": "EPSG",
+              "code": 8807
+            },
+            "name": "False northing",
+            "unit": "metre",
+            "value": 0
+          }
+        ]
+      },
+      "coordinate_system": {
+        "axis": [
+          {
+            "abbreviation": "X",
+            "direction": "north",
+            "name": "Northing",
+            "unit": "metre"
+          },
+          {
+            "abbreviation": "Y",
+            "direction": "east",
+            "name": "Easting",
+            "unit": "metre"
+          }
+        ],
+        "subtype": "Cartesian"
+      },
+      "id": {
+        "authority": "EPSG",
+        "code": 6677
+      },
+      "name": "JGD2011 / Japan Plane Rectangular CS IX",
+      "scope": "Cadastre, engineering survey, topographic mapping (large and medium scale).",
+      "type": "ProjectedCRS"
+    },
+    "projected_native_axis_order": [
+      "Northing",
+      "Easting"
+    ],
+    "projected_to_local_rotation_deg": 0.4954746767967147,
+    "pyproj_version": "3.8.0",
+    "schema": "nsjt-geographic-frame-1",
+    "vertical": "No vertical transformation. GSI elevation datum/epoch separate; source-stage Z immutable and uncalibrated."
+  },
+  "id": "haruna_akagi_1_rural_partial",
+  "landuse_counts": {
+    "200": 28,
+    "500": 12,
+    "1000": 4
+  },
+  "local_xyz_m": [
+    [
+      6704.800157127985,
+      2819.8254307446705,
+      483.75
+    ],
+    [
+      6725.3555862984895,
+      2806.4703632525384,
+      485.2900085449219
+    ],
+    [
+      6744.164516449934,
+      2790.0079193325964,
+      485.9800109863281
+    ],
+    [
+      6762.747362780032,
+      2773.2843484737173,
+      486.5799865722656
+    ],
+    [
+      6781.33020911013,
+      2756.5607776148377,
+      487.4200134277344
+    ],
+    [
+      6799.913055440228,
+      2739.837206755958,
+      487.8999938964844
+    ],
+    [
+      6818.495901770326,
+      2723.113635897079,
+      488.9100036621094
+    ],
+    [
+      6837.779829746364,
+      2707.210951001506,
+      489.260009765625
+    ],
+    [
+      6858.666908317266,
+      2693.549264115105,
+      490.0199890136719
+    ],
+    [
+      6880.027629391007,
+      2680.5600533919783,
+      490.7799987792969
+    ],
+    [
+      6901.388350464749,
+      2667.5708426688516,
+      491.1199951171875
+    ],
+    [
+      6922.749071538491,
+      2654.5816319457253,
+      491.6000061035156
+    ],
+    [
+      6943.896042248626,
+      2641.269384811272,
+      492.69000244140625
+    ],
+    [
+      6964.421978956024,
+      2627.0688350420132,
+      493.3299865722656
+    ],
+    [
+      6987.305722832363,
+      2617.0026635257577,
+      493.79998779296875
+    ],
+    [
+      7011.508258264077,
+      2614.999385238747,
+      494.5799865722656
+    ],
+    [
+      7036.462351004631,
+      2615.476521962562,
+      495.69000244140625
+    ],
+    [
+      7061.29144443712,
+      2613.0699879528975,
+      496.739990234375
+    ],
+    [
+      7085.219334999394,
+      2605.95754355043,
+      497.4800109863281
+    ],
+    [
+      7107.197887954857,
+      2594.0439842723927,
+      497.95001220703125
+    ],
+    [
+      7129.495718255741,
+      2582.7732975880117,
+      498.7699890136719
+    ],
+    [
+      7152.516677143528,
+      2573.5960090238937,
+      499.45001220703125
+    ],
+    [
+      7168.524086681966,
+      2554.7986936524762,
+      499.4200134277344
+    ],
+    [
+      7183.942426848134,
+      2535.119395226966,
+      499.739990234375
+    ],
+    [
+      7199.360767014303,
+      2515.440096801455,
+      499.9200134277344
+    ],
+    [
+      7215.921093696988,
+      2496.7509971769737,
+      499.9200134277344
+    ],
+    [
+      7233.281473909864,
+      2478.766029705067,
+      500.0199890136719
+    ],
+    [
+      7251.84578015918,
+      2462.021880473719,
+      500.1400146484375
+    ],
+    [
+      7271.348800939599,
+      2446.3857212802027,
+      500.45001220703125
+    ],
+    [
+      7291.698768685816,
+      2431.88969892977,
+      500.4100036621094
+    ],
+    [
+      7312.775040477456,
+      2418.4829839745344,
+      500.75
+    ],
+    [
+      7334.5900948997905,
+      2406.2721936417765,
+      500.7799987792969
+    ],
+    [
+      7357.391162921416,
+      2396.029955133371,
+      500.4200134277344
+    ],
+    [
+      7380.548335538564,
+      2386.680961039455,
+      499.3699951171875
+    ],
+    [
+      7404.264891375216,
+      2378.7736872205614,
+      498.8399963378906
+    ],
+    [
+      7427.981447211868,
+      2370.8664134016676,
+      498.5799865722656
+    ],
+    [
+      7451.69800304852,
+      2362.959139582774,
+      498.3299865722656
+    ],
+    [
+      7475.347044503846,
+      2354.8544936799103,
+      498.20001220703125
+    ],
+    [
+      7498.937820255429,
+      2346.5795133513216,
+      498.20001220703125
+    ],
+    [
+      7522.528596007012,
+      2338.3045330227333,
+      498.2200012207031
+    ],
+    [
+      7546.119371758596,
+      2330.0295526941445,
+      498.010009765625
+    ],
+    [
+      7569.73291310336,
+      2321.8197804855813,
+      498.2200012207031
+    ],
+    [
+      7593.347912108625,
+      2313.614183494419,
+      498.0
+    ],
+    [
+      7616.962911113889,
+      2305.4085865032575,
+      497.9700012207031
+    ]
+  ],
+  "metrics": {
+    "ascent_m": 17.329986572265625,
+    "curvature_quantiles_per_m": {
+      "p50": 0.0016750012351055363,
+      "p90": 0.007440918350734957,
+      "p95": 0.008272662317102948,
+      "p99": 0.016974764280026637
+    },
+    "descent_m": 3.1099853515625,
+    "elevation_coverage_fraction": 1.0,
+    "grade_quantiles_abs": {
+      "p50": 0.014401808964581833,
+      "p90": 0.04171678683646413,
+      "p95": 0.04346752940842402,
+      "p99": 0.05511728107859593
+    },
+    "horizontal_length_m": 1072.9150592706094,
+    "max_abs_sampled_grade": 0.06282434836867885,
+    "max_elevation_m": 500.7799987792969,
+    "max_sampled_horizontal_curvature_per_m": 0.019456276259296763,
+    "min_elevation_m": 483.75,
+    "min_sampled_curve_radius_m": 51.397296516190835,
+    "sample_count": 44
+  },
+  "parent_route": "haruna_akagi_1",
+  "profile": {
+    "banking_limit": 0.04,
+    "id": "rural_two_lane_proposal_1",
+    "max_grade": 0.08,
+    "min_horizontal_radius_m": 45.0,
+    "min_vertical_radius_m": 500.0,
+    "sample_spacing_m": 10.0,
+    "source_endpoint_grade_exception": "Original stage geometry remains immutable; separate source-matching seam transition required",
+    "status": "Proposed engineering screening settings; not Japanese legal design standard or vehicle safety guarantee",
+    "width_m": 6.5
+  },
+  "rural_selection_status": "Verified MLIT>=80%forest/agriculture samples",
+  "sample_index_range": [
+    802,
+    845
+  ],
+  "schema": "nsjt-p32-routes-1",
+  "selection": "Longest contiguous tertiary/secondary/unclassified run, untagged bridge/tunnel=false, rawDEM grade<=8%, sampled radius>=45m; no smoothing",
+  "selection_priority": "Hard rawgrade/radius/bridge screen then>=80%MLITrural zoning, then longest; not global artistic route selection",
+  "source_route_distance_range_m": [
+    20050.0,
+    21125.0
+  ],
+  "status": "Partial technical generator input only; no source-stage junctions",
+  "unknown": [
+    "Road swept-width fit and full-width grade",
+    "DEM road deck uncertainty",
+    "Undocumented bridges/tunnels",
+    "Road/terrain/forest collision clearance",
+    "Native import/contact"
+  ]
+}

@@ -1,0 +1,605 @@
+{
+  "status": "Observed installed symbols and declared file closure; native cache/shaders not recursively interpreted",
+  "definition_sources": [
+    {
+      "requested_symbols": [
+        "BNG_Sky_02_cubemap"
+      ],
+      "identity": "BNG_Sky_02_cubemap",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/cubemaps/BNG_Sky_02/materials.json",
+      "member_sha256": "11b36de9c60ff6c660a8219f8b49942a176e9f037db47f1dd68b78082b2a69cb",
+      "definition": {
+        "name": "BNG_Sky_02_cubemap",
+        "class": "CubemapData",
+        "persistentId": "8cd80b55-ff08-443d-8c55-8ae9c1ba1bd2",
+        "cubeFace": [
+          "/art/cubemaps/BNG_Sky_02/cubemap/skybox_1.dds",
+          "/art/cubemaps/BNG_Sky_02/cubemap/skybox_2.dds",
+          "/art/cubemaps/BNG_Sky_02/cubemap/skybox_3.dds",
+          "/art/cubemaps/BNG_Sky_02/cubemap/skybox_4.dds",
+          "/art/cubemaps/BNG_Sky_02/cubemap/skybox_5.dds",
+          "/art/cubemaps/BNG_Sky_02/cubemap/skybox_6.dds"
+        ]
+      }
+    },
+    {
+      "requested_symbols": [
+        "BNG_SunFlare_3"
+      ],
+      "identity": "BNG_Sunflare_3",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/datablocks/lights.datablocks.json",
+      "member_sha256": "f607967baa1e7cd682e37511ae370e63827256914832c53b81eb8370dd125312",
+      "definition": {
+        "name": "BNG_Sunflare_3",
+        "class": "LightFlareData",
+        "persistentId": "c98465df-dd27-48d0-b855-3f5267b18400",
+        "Elements": [
+          {
+            "elementDist": 0,
+            "elementRect": [
+              512,
+              512,
+              512,
+              512
+            ],
+            "elementRotate": null,
+            "elementScale": 1,
+            "elementTint": [
+              1,
+              0.899999976,
+              0.699999988,
+              1
+            ],
+            "elementUseLightColor": true
+          },
+          {
+            "elementDist": 0,
+            "elementRect": [
+              512,
+              0,
+              512,
+              512
+            ],
+            "elementRotate": null,
+            "elementScale": 1,
+            "elementTint": [
+              1,
+              0.899999976,
+              0.699999988,
+              1
+            ],
+            "elementUseLightColor": true
+          },
+          {
+            "elementDist": 0,
+            "elementRect": [
+              0,
+              512,
+              512,
+              512
+            ],
+            "elementRotate": true,
+            "elementScale": 0.349999994,
+            "elementTint": [
+              1,
+              0.800000012,
+              0.600000024,
+              1
+            ],
+            "elementUseLightColor": true
+          },
+          {
+            "elementDist": 1.04999995,
+            "elementRect": [
+              1024,
+              0,
+              256,
+              256
+            ],
+            "elementRotate": true,
+            "elementScale": 0.200000003,
+            "elementTint": [
+              1,
+              0.600000024,
+              0.400000006,
+              1
+            ],
+            "elementUseLightColor": true
+          },
+          {
+            "elementDist": 1.125,
+            "elementRect": [
+              1024,
+              0,
+              256,
+              256
+            ],
+            "elementRotate": true,
+            "elementScale": 0.25,
+            "elementTint": [
+              0.899999976,
+              0.800000012,
+              0.400000006,
+              1
+            ],
+            "elementUseLightColor": true
+          },
+          {
+            "elementDist": 1.20000005,
+            "elementRect": [
+              1024,
+              0,
+              256,
+              256
+            ],
+            "elementRotate": true,
+            "elementScale": 0.300000012,
+            "elementTint": [
+              0.699999988,
+              1,
+              0.699999988,
+              1
+            ],
+            "elementUseLightColor": true
+          },
+          {
+            "elementDist": 1.29999995,
+            "elementRect": [
+              1024,
+              0,
+              256,
+              256
+            ],
+            "elementRotate": true,
+            "elementScale": 0.349999994,
+            "elementTint": [
+              0.5,
+              0.800000012,
+              1,
+              1
+            ],
+            "elementUseLightColor": true
+          },
+          {
+            "elementDist": 1.39999998,
+            "elementRect": [
+              1024,
+              0,
+              256,
+              256
+            ],
+            "elementRotate": true,
+            "elementScale": 0.400000006,
+            "elementTint": [
+              0.200000003,
+              0.600000024,
+              1,
+              1
+            ],
+            "elementUseLightColor": true
+          },
+          {
+            "elementDist": 2,
+            "elementRect": [
+              1024,
+              256,
+              256,
+              256
+            ],
+            "elementRotate": true,
+            "elementScale": 0.949999988,
+            "elementTint": [
+              1,
+              0.800000012,
+              0.400000006,
+              1
+            ],
+            "elementUseLightColor": true
+          },
+          {
+            "elementDist": -0.5,
+            "elementRect": [
+              1280,
+              256,
+              256,
+              256
+            ],
+            "elementRotate": true,
+            "elementScale": 0.25,
+            "elementTint": [
+              0.899999976,
+              1,
+              0.5,
+              1
+            ],
+            "elementUseLightColor": true
+          },
+          {
+            "elementDist": null,
+            "elementRect": null,
+            "elementRotate": null,
+            "elementScale": null,
+            "elementTint": null,
+            "elementUseLightColor": null
+          },
+          {
+            "elementDist": null,
+            "elementRect": null,
+            "elementRotate": null,
+            "elementScale": null,
+            "elementTint": null,
+            "elementUseLightColor": null
+          },
+          {
+            "elementDist": null,
+            "elementRect": null,
+            "elementRotate": null,
+            "elementScale": null,
+            "elementTint": null,
+            "elementUseLightColor": null
+          },
+          {
+            "elementDist": null,
+            "elementRect": null,
+            "elementRotate": null,
+            "elementScale": null,
+            "elementTint": null,
+            "elementUseLightColor": null
+          },
+          {
+            "elementDist": null,
+            "elementRect": null,
+            "elementRotate": null,
+            "elementScale": null,
+            "elementTint": null,
+            "elementUseLightColor": null
+          },
+          {
+            "elementDist": null,
+            "elementRect": null,
+            "elementRotate": null,
+            "elementScale": null,
+            "elementTint": null,
+            "elementUseLightColor": null
+          },
+          {
+            "elementDist": null,
+            "elementRect": null,
+            "elementRotate": null,
+            "elementScale": null,
+            "elementTint": null,
+            "elementUseLightColor": null
+          },
+          {
+            "elementDist": null,
+            "elementRect": null,
+            "elementRotate": null,
+            "elementScale": null,
+            "elementTint": null,
+            "elementUseLightColor": null
+          },
+          {
+            "elementDist": null,
+            "elementRect": null,
+            "elementRotate": null,
+            "elementScale": null,
+            "elementTint": null,
+            "elementUseLightColor": null
+          },
+          {
+            "elementDist": null,
+            "elementRect": null,
+            "elementRotate": null,
+            "elementScale": null,
+            "elementTint": null,
+            "elementUseLightColor": null
+          }
+        ],
+        "flareTexture": "art/special/BNG_sunFlare_3.png"
+      }
+    },
+    {
+      "requested_symbols": [
+        "Moon_Glow_Mat",
+        "NightCubemap"
+      ],
+      "identity": "Moon_Glow_Mat",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/skies/night/materials.json",
+      "member_sha256": "f1f0eb2546cc2ecf51357e91e68109dd7481eb1e1580bd2b23dea6d706c90264",
+      "definition": {
+        "name": "Moon_Glow_Mat",
+        "mapTo": "moon_wglow.png",
+        "class": "Material",
+        "persistentId": "8db578ae-5c01-44a7-be19-770cc540f8b7",
+        "Stages": [
+          {
+            "colorMap": "/assets/materials/sky/Moon_Glow_Mat/moon_wglow.color.png",
+            "emissive": true,
+            "vertColor": true
+          },
+          {},
+          {},
+          {}
+        ],
+        "translucent": true
+      }
+    },
+    {
+      "requested_symbols": [
+        "Moon_Glow_Mat",
+        "NightCubemap"
+      ],
+      "identity": "NightCubemap",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/skies/night/materials.json",
+      "member_sha256": "f1f0eb2546cc2ecf51357e91e68109dd7481eb1e1580bd2b23dea6d706c90264",
+      "definition": {
+        "name": "NightCubemap",
+        "class": "CubemapData",
+        "persistentId": "800465d4-9ff7-406c-86f7-54eca4b1cf77",
+        "cubeFace": [
+          "/art/skies/night/skybox_1.color.png",
+          "/art/skies/night/skybox_2.color.png",
+          "/art/skies/night/skybox_3.color.png",
+          "/art/skies/night/skybox_4.color.png",
+          "/art/skies/night/skybox_5.color.png",
+          "/art/skies/night/skybox_6.color.png"
+        ]
+      }
+    },
+    {
+      "requested_symbols": [
+        "SpawnSphereMarker"
+      ],
+      "identity": "SpawnSphereMarker",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "core/art/datablocks/markers.datablocks.json",
+      "member_sha256": "2d5d904f6b0e3281c18d4648140c0de1ce5618158a70442c6539633dbc80316f",
+      "definition": {
+        "name": "SpawnSphereMarker",
+        "class": "MissionMarkerData",
+        "persistentId": "1acd650d-4e85-48d3-915f-0619e1eca6b0",
+        "category": "Misc",
+        "shapeFile": "core/art/shapes/spawn_arrow.DAE"
+      }
+    }
+  ],
+  "declared_file_dependencies": [
+    {
+      "consumer": "BNG_Sky_02_cubemap",
+      "field": "cubeFace0",
+      "requested": "/art/cubemaps/BNG_Sky_02/cubemap/skybox_1.dds",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/cubemaps/BNG_Sky_02/cubemap/skybox_1.dds",
+      "sha256": "390f1770e140cfb90ddcc1d1758298cfc1ed842facfeb6417757203adb73dc0c",
+      "bytes": 699192,
+      "resolution": "casefold-exact"
+    },
+    {
+      "consumer": "BNG_Sky_02_cubemap",
+      "field": "cubeFace1",
+      "requested": "/art/cubemaps/BNG_Sky_02/cubemap/skybox_2.dds",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/cubemaps/BNG_Sky_02/cubemap/skybox_2.dds",
+      "sha256": "63c54f7c0304bbd86f8263cd4bfe6446dd493f372b67fbcc5efe83fa68c3ace5",
+      "bytes": 699192,
+      "resolution": "casefold-exact"
+    },
+    {
+      "consumer": "BNG_Sky_02_cubemap",
+      "field": "cubeFace2",
+      "requested": "/art/cubemaps/BNG_Sky_02/cubemap/skybox_3.dds",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/cubemaps/BNG_Sky_02/cubemap/skybox_3.dds",
+      "sha256": "0d2673212cbe551e90ed4a15d5770dab54bd35a4b086e22f2f7d92ca613d5d6e",
+      "bytes": 699192,
+      "resolution": "casefold-exact"
+    },
+    {
+      "consumer": "BNG_Sky_02_cubemap",
+      "field": "cubeFace3",
+      "requested": "/art/cubemaps/BNG_Sky_02/cubemap/skybox_4.dds",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/cubemaps/BNG_Sky_02/cubemap/skybox_4.dds",
+      "sha256": "f84709421e2a79b9d744c3a61a5336e371b521f90b017cc20b757453be06d019",
+      "bytes": 699192,
+      "resolution": "casefold-exact"
+    },
+    {
+      "consumer": "BNG_Sky_02_cubemap",
+      "field": "cubeFace4",
+      "requested": "/art/cubemaps/BNG_Sky_02/cubemap/skybox_5.dds",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/cubemaps/BNG_Sky_02/cubemap/skybox_5.dds",
+      "sha256": "f78f2135bb3e880f959b76f7c8877595c929384d14203a686d2be3174fd0a6e9",
+      "bytes": 699192,
+      "resolution": "casefold-exact"
+    },
+    {
+      "consumer": "BNG_Sky_02_cubemap",
+      "field": "cubeFace5",
+      "requested": "/art/cubemaps/BNG_Sky_02/cubemap/skybox_6.dds",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/cubemaps/BNG_Sky_02/cubemap/skybox_6.dds",
+      "sha256": "49079e02d91f7e1a33cc53a38d27e30085870bfa0864a8b8d936d336a4dce3a8",
+      "bytes": 699192,
+      "resolution": "casefold-exact"
+    },
+    {
+      "consumer": "BNG_Sunflare_3",
+      "field": "flareTexture",
+      "requested": "art/special/BNG_sunFlare_3.png",
+      "resolution": "observed-link-and-compiled-dds",
+      "link": {
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+        "member": "art/special/BNG_sunFlare_3.png.link",
+        "sha256": "def808a589cdb0ff7dc79ee72fcc6c729ba58d754e89da0da166307dc054a1d2",
+        "bytes": 74,
+        "definition": {
+          "path": "/art/special/BNG_sunFlare_3.color.png",
+          "type": "normal"
+        }
+      },
+      "target": {
+        "requested": "/art/special/BNG_sunFlare_3.color.png",
+        "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+        "member": "art/special/BNG_sunFlare_3.color.dds",
+        "sha256": "4e20fdeea0d8a918530f14abd2a5ed10033bdf4972d5b3ca9024300aa3fddfab",
+        "bytes": 2796388,
+        "resolution": "compiled-dds"
+      }
+    },
+    {
+      "consumer": "Moon_Glow_Mat",
+      "field": "Stages.0.colorMap",
+      "requested": "/assets/materials/sky/Moon_Glow_Mat/moon_wglow.color.png",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\content\\assets\\materials\\sky.zip",
+      "member": "assets/materials/sky/Moon_Glow_Mat/moon_wglow.color.dds",
+      "sha256": "3b52e516859988fe945a3cdbeb8c55975a4a93db274645ab90852c541acde662",
+      "bytes": 349700,
+      "resolution": "compiled-dds"
+    },
+    {
+      "consumer": "NightCubemap",
+      "field": "cubeFace0",
+      "requested": "/art/skies/night/skybox_1.color.png",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/skies/night/skybox_1.color.dds",
+      "sha256": "ce39eb1d7cd2dc37110d38b436403be77ea6e98185cc70b162cfb7414dbcf78a",
+      "bytes": 1398276,
+      "resolution": "compiled-dds"
+    },
+    {
+      "consumer": "NightCubemap",
+      "field": "cubeFace1",
+      "requested": "/art/skies/night/skybox_2.color.png",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/skies/night/skybox_2.color.dds",
+      "sha256": "d801cc26a0260ba892c7176583226d703720f96c42e0b22485d4fdad58044a35",
+      "bytes": 1398276,
+      "resolution": "compiled-dds"
+    },
+    {
+      "consumer": "NightCubemap",
+      "field": "cubeFace2",
+      "requested": "/art/skies/night/skybox_3.color.png",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/skies/night/skybox_3.color.dds",
+      "sha256": "a66cbc57327481bff8c93defac6c3d1e6cb65306239162a644840dede976836f",
+      "bytes": 1398276,
+      "resolution": "compiled-dds"
+    },
+    {
+      "consumer": "NightCubemap",
+      "field": "cubeFace3",
+      "requested": "/art/skies/night/skybox_4.color.png",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/skies/night/skybox_4.color.dds",
+      "sha256": "92328ec2d01c8ead1a134dfaca01bdceb715ae9547d68791a22a28aa74f2d1ea",
+      "bytes": 1398276,
+      "resolution": "compiled-dds"
+    },
+    {
+      "consumer": "NightCubemap",
+      "field": "cubeFace4",
+      "requested": "/art/skies/night/skybox_5.color.png",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/skies/night/skybox_5.color.dds",
+      "sha256": "668da83c6b4dba5b33eea0b94aaf6e09ea84d39f528b99b701b887c27c579207",
+      "bytes": 1398276,
+      "resolution": "compiled-dds"
+    },
+    {
+      "consumer": "NightCubemap",
+      "field": "cubeFace5",
+      "requested": "/art/skies/night/skybox_6.color.png",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/skies/night/skybox_6.color.dds",
+      "sha256": "b69591a9ef03008fe7b94a1f84daab4c00d1b2e0f8af81c90cfe888c9b046fc8",
+      "bytes": 1398276,
+      "resolution": "compiled-dds"
+    },
+    {
+      "consumer": "SpawnSphereMarker",
+      "field": "shapeFile",
+      "requested": "core/art/shapes/spawn_arrow.DAE",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "core/art/shapes/spawn_arrow.DAE",
+      "sha256": "d7a11f3df81cb8170a5e1ca62e6077f3cca46ab48acbe527c52d7adb8fee8524",
+      "bytes": 49449,
+      "resolution": "casefold-exact"
+    },
+    {
+      "consumer": "template ScatterSky",
+      "field": "ambient",
+      "requested": "art/sky_gradients/default/gradient_ambient.png",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/sky_gradients/default/gradient_ambient.png",
+      "sha256": "74ab8b8c4d581b4bd2db16b3ec5e49ca6145c6d0c0d187a8880e37ec2369cf9e",
+      "bytes": 904,
+      "resolution": "casefold-exact"
+    },
+    {
+      "consumer": "template ScatterSky",
+      "field": "colorize",
+      "requested": "art/sky_gradients/default/gradient_colorize.png",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/sky_gradients/default/gradient_colorize.png",
+      "sha256": "718c7ff61a3264625adae004dca975d7842a698485810e7f91cb768859db60eb",
+      "bytes": 781,
+      "resolution": "casefold-exact"
+    },
+    {
+      "consumer": "template ScatterSky",
+      "field": "fog",
+      "requested": "art/sky_gradients/default/gradient_fog.png",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/sky_gradients/default/gradient_fog.png",
+      "sha256": "9568aa7052e2d24c51b9d961cdabffe35e81ddcd03249e280cb5e252c5eb63c9",
+      "bytes": 639,
+      "resolution": "casefold-exact"
+    },
+    {
+      "consumer": "template ScatterSky",
+      "field": "sunscale",
+      "requested": "art/sky_gradients/default/gradient_sunscale.png",
+      "archive": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\gameengine.zip",
+      "member": "art/sky_gradients/default/gradient_sunscale.png",
+      "sha256": "09015e0d0a062a0a73945fdcd71a95225c890b41a73bd19191a7b86703e54177",
+      "bytes": 1239,
+      "resolution": "casefold-exact"
+    }
+  ],
+  "spawn_marker_dae_materials": [
+    {
+      "tag": "material",
+      "attributes": {
+        "id": "spawn_arrow-material",
+        "name": "spawn_arrow"
+      },
+      "text": "\n      "
+    },
+    {
+      "tag": "instance_effect",
+      "attributes": {
+        "url": "#spawn_arrow-effect"
+      },
+      "text": null
+    },
+    {
+      "tag": "instance_material",
+      "attributes": {
+        "symbol": "spawn_arrow-material",
+        "target": "#spawn_arrow-material"
+      },
+      "text": null
+    }
+  ],
+  "spawn_marker_effects": [
+    "<ns0:effect xmlns:ns0=\"http://www.collada.org/2005/11/COLLADASchema\" id=\"spawn_arrow-effect\">\n      <ns0:profile_COMMON>\n        <ns0:technique sid=\"common\">\n          <ns0:blinn>\n            <ns0:emission>\n              <ns0:color sid=\"emission\">0 0 0 1</ns0:color>\n            </ns0:emission>\n            <ns0:ambient>\n              <ns0:color sid=\"ambient\">0 0 0 1</ns0:color>\n            </ns0:ambient>\n            <ns0:diffuse>\n              <ns0:color sid=\"diffuse\">0.909804 0.1447808 0 1</ns0:color>\n            </ns0:diffuse>\n            <ns0:specular>\n              <ns0:color sid=\"specular\">0 0 0 1</ns0:color>\n            </ns0:specular>\n            <ns0:shininess>\n              <ns0:float sid=\"shininess\">50</ns0:float>\n            </ns0:shininess>\n            <ns0:index_of_refraction>\n              <ns0:float sid=\"index_of_refraction\">1</ns0:float>\n            </ns0:index_of_refraction>\n          </ns0:blinn>\n        </ns0:technique>\n      </ns0:profile_COMMON>\n    </ns0:effect>\n  "
+  ],
+  "scope_limit": "Native global registration/case resolution, engine shaders/caches and marker embedded-effect interpretation require runtime; this is declared content closure only."
+}

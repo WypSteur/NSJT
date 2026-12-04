@@ -1,0 +1,62 @@
+{
+  "schema": "nsjt-p31-independent-lod-repair-qa-1",
+  "verdict": "Passed static identity-only repair QA; native behavior Unknown",
+  "scope": "Independent read-only comparison; only this new report written. No staging, game, profile, code or previous-build writes.",
+  "prior_package_sha256": "a9b7aa26ced329e191b573124010affcaf43c9b72136eced49b7c0516ed36255",
+  "repaired_package_sha256": "77fd6c91836803652e8bdb70140bb14896c12e0c1f79af3785c39beeac1d5de3",
+  "repaired_package_bytes": 578086629,
+  "package_members": 2030,
+  "unchanged_members": 2028,
+  "uncompressed_bytes_independently_compared": 1364773187,
+  "all_manifest_member_hashes_and_sizes_verified": true,
+  "all_members_compared_by_streamed_bytes": true,
+  "old_package_manifest_registry_pins_unchanged": true,
+  "new_package_manifest_registry_pins_match_result": true,
+  "changed_members": [
+    {
+      "member": "levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/deck.dae",
+      "old_sha256": "f68a21f99f63140cdcfe6155613481d5db8f53962b745abe43862bf9af4655ec",
+      "new_sha256": "2b7cf3fb658d38c93a6f5206eebcebcbdfd31bcae95e1c044b0432a131b8f375",
+      "old_node": "p30_conn_5e0e1e56d7608c906504_deck_a0",
+      "new_node": "p30_conn_5e0e1e56d7608c906504_deck_a300",
+      "all_other_bytes_identical_after_reversing_two_node_attributes": true,
+      "whole_parsed_XML_identical_after_reversing_two_node_attributes": true
+    },
+    {
+      "member": "levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/viaduct_support.dae",
+      "old_sha256": "efb9d0b9a7a17ed045db4cfcdf927ab28f0b47d42f1a84169066ae6bf9c1c28c",
+      "new_sha256": "48d8b826bd598d5ea68da66d54d682010244ca65ba8b06a653157a8d8bc88070",
+      "old_node": "p30_conn_5e0e1e56d7608c906504_viaduct_support_a0",
+      "new_node": "p30_conn_5e0e1e56d7608c906504_viaduct_support_a300",
+      "all_other_bytes_identical_after_reversing_two_node_attributes": true,
+      "whole_parsed_XML_identical_after_reversing_two_node_attributes": true
+    }
+  ],
+  "registry": {
+    "resources_before": 1967,
+    "resources_after": 1969,
+    "sources_before": 2011,
+    "sources_after": 2013,
+    "every_previous_resource_and_source_record_identical": true,
+    "split_history_identical": true,
+    "new_binding_content_hashes_and_existing_material_dependency_verified": true,
+    "CanonicalRegistry_load_and_validate": "Passed"
+  },
+  "installed_precedent": {
+    "archive": "D:/SteamLibrary/steamapps/common/BeamNG.drive/content/levels/gridmap_v2.zip",
+    "member": "levels/gridmap_v2/art/shapes/grid/s_gm_groundmodel_testsquare.dae",
+    "sole_geometry_node": "s_gm_groundmodel_testsquare_a20",
+    "nulldetail_present": false
+  },
+  "correction_to_initial_visibility_report": "Nulldetail insertion is unnecessary for this isolated repair: the installed stock precedent has one positive a20 geometry node and no nulldetail. The id/name-only a0 to a300 change isolates the zero LOD hypothesis while preserving all other bytes.",
+  "repair_tool_review": {
+    "bounded_semantically_identified_start_tag_span": "Passed",
+    "restored_whole_XML_identity": "Passed",
+    "fresh_output_and_frozen_prior_package_scope": "Passed",
+    "append_only_registry_scope": "Passed",
+    "actionable_issues": []
+  },
+  "test_command": "python -m unittest discover -s tests -p test_p31_lod_regression.py -v",
+  "test_result": "5 passed independently",
+  "native_acceptance": "Unknown. A future explicitly authorized fresh native gate must show visible deck/support, no invalid-detail errors, and separately establish tire support and continuous crossing. getField(isRenderEnabled) true is not sufficient or necessary as the sole visual criterion."
+}

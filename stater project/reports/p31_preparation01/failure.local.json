@@ -1,0 +1,15 @@
+{
+  "schema": "nsjt-preparation-failure-1",
+  "date": "2026-11-19",
+  "phase": "Read-only runtime preparation discovery",
+  "command": "python tools/p31_runtime.py prepare",
+  "subprocess": "WindowsPowerShell powershell.EXE -NoProfile -File tools/p2_discover_runtime.ps1",
+  "observed_error": "Get-FileHash was not recognized in the inherited legacy PowerShell preparation context",
+  "exit_code": 1,
+  "profile_created": false,
+  "staging_performed": false,
+  "game_started": false,
+  "runtime_approval_consumed": false,
+  "disposition": "Preserved failed preparation. Use a fresh preparation directory and the available PowerShell7 discovery host; human native launch context is unchanged.",
+  "historical_startup_cause_investigated": false
+}

@@ -1,0 +1,71 @@
+{
+  "schema": "nsjt-p32-deliverable-index-1",
+  "files": {
+    "P3_2_BLOCKERS.md": {
+      "bytes": 3981,
+      "sha256": "d5466d0bf975970d0843b9529bfe4f7e5f83b49df1cf7c72a2a6bdbf84819caa"
+    },
+    "P3_2_GEOGRAPHIC_COMPRESSION.md": {
+      "bytes": 3077,
+      "sha256": "7bdcd430c84e34da8f871e9b12e03ca9bae57c8d95e89c4fdf4f9352b4d32ff7"
+    },
+    "P3_2_GEO_DATA_AUDIT.md": {
+      "bytes": 3958,
+      "sha256": "f6f5328d2e9adf30e01b0ab028f86f17ab40edb51e64640ef87418a7e3a9f1ac"
+    },
+    "P3_2_GIS_PIPELINE.md": {
+      "bytes": 3171,
+      "sha256": "cfd673d151388f647a3379895c9ed9096aa5810f7166f765028a02a80835bdf0"
+    },
+    "P3_2_REAL_ROAD_MATCHING.md": {
+      "bytes": 2628,
+      "sha256": "f9b80ab74502f94c39661dc6f10f1d0d7380c78e4abdb5fd72ec57f630fe3aa9"
+    },
+    "P3_2_REAL_ROUTE_ALTERNATIVES.md": {
+      "bytes": 3331,
+      "sha256": "5b7c3f3d981e15fa88feb0f6e85174afc9ed4a18545a83bd5635ce8f81ca6b1d"
+    },
+    "P3_2_RURAL_ROUTE_DESIGN.md": {
+      "bytes": 3299,
+      "sha256": "8660110ea48bd5472e53081e9fe9b004dd5707120268e89069296b5f07795f86"
+    },
+    "P3_2_STAGE_GEOMETRY_INVARIANTS.md": {
+      "bytes": 2277,
+      "sha256": "12ae1a84c67770498cb72e2f548fe6ad91b41745861249a8b62557ae7d7bde79"
+    },
+    "P3_2_STAGE_ORIENTATION.md": {
+      "bytes": 2374,
+      "sha256": "66718c2c90ce684bcadbde8b613691a726102fb34aa7d45744294fa09d53d439"
+    },
+    "P3_2_TERRAIN_GENERATION.md": {
+      "bytes": 3529,
+      "sha256": "08c0638dacd6db60bf4af39fd291c28c438ff7124b1b60547a684cec6d7296d5"
+    },
+    "P3_2_VERIFICATION.md": {
+      "bytes": 4919,
+      "sha256": "9a63e869a4536ed04c63844ccbbe4b10ef8e446f4127a4aa266242089480333c"
+    },
+    "P3_2_WORLD_BUILDER_ARCHITECTURE.md": {
+      "bytes": 4247,
+      "sha256": "edee5b158f656f5f5dd7854c7cde7a9dde522fcb7ae78129e8e4496defdfc026"
+    },
+    "schemas\\p32_world.v1.schema.json": {
+      "bytes": 3496,
+      "sha256": "f000b2d9345be24e999c1a0f08e5451105d4301817ce6b713622f5d6efd0aef5"
+    },
+    "configs\\p32_world.json": {
+      "bytes": 1599,
+      "sha256": "bab2b4d7ca27d61f8099b1f5e9dabb15ad160144d5b0ed8e758b7d7d7c889433"
+    },
+    "configs\\p32_gis_requirements.lock.txt": {
+      "bytes": 340,
+      "sha256": "8029a3ba113fd1810bb640756023c0c29a0515c0dfad95120e2181f8d3c34710"
+    },
+    "data\\geodata_manifests\\p32_bundle_v1.json": {
+      "bytes": 4398,
+      "sha256": "9a65bc103ef3a10d5aeeaa60525e3ad1a1653031f71bc8333df6c81b7214d652"
+    }
+  },
+  "runtime_proposal_created": false,
+  "reason": "Complete native candidate blocked; actual partial output explicitly allowed by P3.2 GateE"
+}

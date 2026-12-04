@@ -1,0 +1,515 @@
+{
+  "definition": "Original near-identity XY matrix A retained; yaw B=R*A. All point memberships computed by exact 2x2 inverses. Negative-y or negative-x exclusion does not depend on choice of far-edge 255 vs256 convention.",
+  "instances": [
+    {
+      "diagnostic_only_translation_m": [
+        0,
+        12000,
+        0
+      ],
+      "name": "akina_reference",
+      "nominal_aabb_xy_m": [
+        [
+          -10192.651749117756,
+          15251.141268438054
+        ],
+        [
+          -6608.652175613756,
+          18835.14062690205
+        ]
+      ],
+      "query_points": [
+        {
+          "expected_actual_inside": true,
+          "expected_rotated_inside": true,
+          "expected_unrotated_inside": true,
+          "in_rotated_local_xy_m": [
+            1606.5,
+            1606.5000000000002
+          ],
+          "in_unrotated_local_xy_m": [
+            1612.5090172060686,
+            1600.4684211529914
+          ],
+          "label": "both_inside",
+          "plane_Z_hypothesis_m": 0,
+          "ray_length_m": 200,
+          "ray_start_z_m": 100,
+          "world_xy_m": [
+            -8580.14292380026,
+            16851.6094031072
+          ]
+        },
+        {
+          "expected_actual_inside": false,
+          "expected_rotated_inside": true,
+          "expected_unrotated_inside": false,
+          "in_rotated_local_xy_m": [
+            3213.0000000000005,
+            6.0202980265386525
+          ],
+          "in_unrotated_local_xy_m": [
+            3212.9999999194374,
+            -6.020341022069204
+          ],
+          "label": "rotated_only",
+          "plane_Z_hypothesis_m": 0,
+          "ray_length_m": 200,
+          "ray_start_z_m": 100,
+          "world_xy_m": [
+            -6979.652131545319,
+            15245.120928493625
+          ]
+        },
+        {
+          "expected_actual_inside": true,
+          "expected_rotated_inside": false,
+          "expected_unrotated_inside": true,
+          "in_rotated_local_xy_m": [
+            -6.020339577197464,
+            3212.999999922145
+          ],
+          "in_unrotated_local_xy_m": [
+            6.020298026538651,
+            3213.0000000000005
+          ],
+          "label": "unrotated_only",
+          "plane_Z_hypothesis_m": 0,
+          "ray_length_m": 200,
+          "ray_start_z_m": 100,
+          "world_xy_m": [
+            -10186.631451807632,
+            18464.140693311056
+          ]
+        },
+        {
+          "expected_actual_inside": false,
+          "expected_rotated_inside": false,
+          "expected_unrotated_inside": false,
+          "in_rotated_local_xy_m": [
+            -99.62456345907091,
+            -100.37406201098366
+          ],
+          "in_unrotated_local_xy_m": [
+            -100.00001190000141,
+            -100.00001790000321
+          ],
+          "label": "both_outside",
+          "plane_Z_hypothesis_m": 0,
+          "ray_length_m": 200,
+          "ray_start_z_m": 100,
+          "world_xy_m": [
+            -10292.651749117756,
+            15151.141268438054
+          ]
+        }
+      ],
+      "terrain_position_m": [
+        -10192.651749117756,
+        15251.141268438054,
+        0
+      ],
+      "xy_matrix": [
+        [
+          0.999999881,
+          0
+        ],
+        [
+          0,
+          0.999999821
+        ]
+      ]
+    },
+    {
+      "diagnostic_only_translation_m": [
+        0,
+        0,
+        0
+      ],
+      "name": "akina_p33",
+      "nominal_aabb_xy_m": [
+        [
+          -10180.646782888256,
+          3240.5064101450675
+        ],
+        [
+          -6583.241473247482,
+          6837.911505553206
+        ]
+      ],
+      "query_points": [
+        {
+          "expected_actual_inside": true,
+          "expected_rotated_inside": true,
+          "expected_unrotated_inside": true,
+          "in_rotated_local_xy_m": [
+            1606.5,
+            1606.5000000000002
+          ],
+          "in_unrotated_local_xy_m": [
+            1612.5090172060686,
+            1600.4684211529914
+          ],
+          "label": "both_inside",
+          "plane_Z_hypothesis_m": 0,
+          "ray_length_m": 200,
+          "ray_start_z_m": 100,
+          "world_xy_m": [
+            -8568.13795757076,
+            4854.405447745728
+          ]
+        },
+        {
+          "expected_actual_inside": true,
+          "expected_rotated_inside": true,
+          "expected_unrotated_inside": false,
+          "in_rotated_local_xy_m": [
+            3213.0000000000005,
+            6.0202980265386525
+          ],
+          "in_unrotated_local_xy_m": [
+            3212.9999999194374,
+            -6.020341022069204
+          ],
+          "label": "rotated_only",
+          "plane_Z_hypothesis_m": 0,
+          "ray_length_m": 200,
+          "ray_start_z_m": 100,
+          "world_xy_m": [
+            -6967.647165315819,
+            3247.9169731321563
+          ]
+        },
+        {
+          "expected_actual_inside": false,
+          "expected_rotated_inside": false,
+          "expected_unrotated_inside": true,
+          "in_rotated_local_xy_m": [
+            -6.020339577197464,
+            3212.999999922145
+          ],
+          "in_unrotated_local_xy_m": [
+            6.020298026538651,
+            3213.0000000000005
+          ],
+          "label": "unrotated_only",
+          "plane_Z_hypothesis_m": 0,
+          "ray_length_m": 200,
+          "ray_start_z_m": 100,
+          "world_xy_m": [
+            -10174.626485578132,
+            6466.936737949584
+          ]
+        },
+        {
+          "expected_actual_inside": false,
+          "expected_rotated_inside": false,
+          "expected_unrotated_inside": false,
+          "in_rotated_local_xy_m": [
+            -99.62456345907091,
+            -100.37406201098366
+          ],
+          "in_unrotated_local_xy_m": [
+            -100.00001190000141,
+            -100.00001790000321
+          ],
+          "label": "both_outside",
+          "plane_Z_hypothesis_m": 0,
+          "ray_length_m": 200,
+          "ray_start_z_m": 100,
+          "world_xy_m": [
+            -10280.646782888256,
+            3153.9373130765844
+          ]
+        }
+      ],
+      "terrain_position_m": [
+        -10180.646782888256,
+        3253.9373130765844,
+        0
+      ],
+      "xy_matrix": [
+        [
+          0.9999928592397076,
+          0.0037474615305977616
+        ],
+        [
+          -0.0037474617554454936,
+          0.9999927992401288
+        ]
+      ]
+    },
+    {
+      "diagnostic_only_translation_m": [
+        0,
+        12000,
+        0
+      ],
+      "name": "akagi_reference",
+      "nominal_aabb_xy_m": [
+        [
+          -2690.0921347450167,
+          17884.24957287719
+        ],
+        [
+          893.9074387589835,
+          21468.24893134119
+        ]
+      ],
+      "query_points": [
+        {
+          "expected_actual_inside": true,
+          "expected_rotated_inside": true,
+          "expected_unrotated_inside": true,
+          "in_rotated_local_xy_m": [
+            1606.5,
+            1606.5000000000002
+          ],
+          "in_unrotated_local_xy_m": [
+            1626.586290724516,
+            1586.159364954913
+          ],
+          "label": "both_inside",
+          "plane_Z_hypothesis_m": 533.008350025001,
+          "ray_length_m": 200,
+          "ray_start_z_m": 633.008350025001,
+          "world_xy_m": [
+            -1063.506037584269,
+            19470.408653909577
+          ]
+        },
+        {
+          "expected_actual_inside": false,
+          "expected_rotated_inside": true,
+          "expected_unrotated_inside": false,
+          "in_rotated_local_xy_m": [
+            3213.0000000000005,
+            20.21346288480178
+          ],
+          "in_unrotated_local_xy_m": [
+            3212.999989917855,
+            -20.215065413266725
+          ],
+          "label": "rotated_only",
+          "plane_Z_hypothesis_m": 533.008350025001,
+          "ray_length_m": 200,
+          "ray_start_z_m": 633.008350025001,
+          "world_xy_m": [
+            522.9074728258402,
+            17864.03451108242
+          ]
+        },
+        {
+          "expected_actual_inside": true,
+          "expected_rotated_inside": false,
+          "expected_unrotated_inside": true,
+          "in_rotated_local_xy_m": [
+            -20.215060562034907,
+            3212.999989948376
+          ],
+          "in_unrotated_local_xy_m": [
+            20.21346288480178,
+            3213.0000000000005
+          ],
+          "label": "unrotated_only",
+          "plane_Z_hypothesis_m": 533.008350025001,
+          "ray_length_m": 200,
+          "ray_start_z_m": 633.008350025001,
+          "world_xy_m": [
+            -2669.878674265617,
+            21097.24899775019
+          ]
+        },
+        {
+          "expected_actual_inside": false,
+          "expected_rotated_inside": false,
+          "expected_unrotated_inside": false,
+          "in_rotated_local_xy_m": [
+            -98.73386585251839,
+            -101.2503319698925
+          ],
+          "in_unrotated_local_xy_m": [
+            -100.00001190000141,
+            -100.00001790000321
+          ],
+          "label": "both_outside",
+          "plane_Z_hypothesis_m": 533.008350025001,
+          "ray_length_m": 200,
+          "ray_start_z_m": 633.008350025001,
+          "world_xy_m": [
+            -2790.0921347450167,
+            17784.24957287719
+          ]
+        }
+      ],
+      "terrain_position_m": [
+        -2690.0921347450167,
+        17884.24957287719,
+        533.008350025001
+      ],
+      "xy_matrix": [
+        [
+          0.999999881,
+          0
+        ],
+        [
+          0,
+          0.999999821
+        ]
+      ]
+    },
+    {
+      "diagnostic_only_translation_m": [
+        0,
+        0,
+        0
+      ],
+      "name": "akagi_p33",
+      "nominal_aabb_xy_m": [
+        [
+          -2649.7430320559943,
+          5848.3644989225195
+        ],
+        [
+          979.0677816533866,
+          9477.17510031462
+        ]
+      ],
+      "query_points": [
+        {
+          "expected_actual_inside": true,
+          "expected_rotated_inside": true,
+          "expected_unrotated_inside": true,
+          "in_rotated_local_xy_m": [
+            1606.5,
+            1606.5000000000002
+          ],
+          "in_unrotated_local_xy_m": [
+            1626.586290724516,
+            1586.159364954913
+          ],
+          "label": "both_inside",
+          "plane_Z_hypothesis_m": 533.008350025001,
+          "ray_length_m": 200,
+          "ray_start_z_m": 633.008350025001,
+          "world_xy_m": [
+            -1023.1569348952466,
+            7479.618533181279
+          ]
+        },
+        {
+          "expected_actual_inside": true,
+          "expected_rotated_inside": true,
+          "expected_unrotated_inside": false,
+          "in_rotated_local_xy_m": [
+            3213.0000000000005,
+            20.21346288480178
+          ],
+          "in_unrotated_local_xy_m": [
+            3212.999989917855,
+            -20.215065413266725
+          ],
+          "label": "rotated_only",
+          "plane_Z_hypothesis_m": 533.008350025001,
+          "ray_length_m": 200,
+          "ray_start_z_m": 633.008350025001,
+          "world_xy_m": [
+            563.2565755148626,
+            5873.2443903541225
+          ]
+        },
+        {
+          "expected_actual_inside": false,
+          "expected_rotated_inside": false,
+          "expected_unrotated_inside": true,
+          "in_rotated_local_xy_m": [
+            -20.215060562034907,
+            3212.999989948376
+          ],
+          "in_unrotated_local_xy_m": [
+            20.21346288480178,
+            3213.0000000000005
+          ],
+          "label": "unrotated_only",
+          "plane_Z_hypothesis_m": 533.008350025001,
+          "ray_length_m": 200,
+          "ray_start_z_m": 633.008350025001,
+          "world_xy_m": [
+            -2629.5295715765947,
+            9106.458877021892
+          ]
+        },
+        {
+          "expected_actual_inside": false,
+          "expected_rotated_inside": false,
+          "expected_unrotated_inside": false,
+          "in_rotated_local_xy_m": [
+            -98.73386585251839,
+            -101.2503319698925
+          ],
+          "in_unrotated_local_xy_m": [
+            -100.00001190000141,
+            -100.00001790000321
+          ],
+          "label": "both_outside",
+          "plane_Z_hypothesis_m": 533.008350025001,
+          "ray_length_m": 200,
+          "ray_start_z_m": 633.008350025001,
+          "world_xy_m": [
+            -2749.7430320559943,
+            5793.4594521488925
+          ]
+        }
+      ],
+      "terrain_position_m": [
+        -2649.7430320559943,
+        5893.4594521488925,
+        533.008350025001
+      ],
+      "xy_matrix": [
+        [
+          0.9999207207557771,
+          0.012582296462242092
+        ],
+        [
+          -0.012582297217180016,
+          0.9999206607605267
+        ]
+      ]
+    }
+  ],
+  "pairwise_nominal_aabb_gaps": [
+    {
+      "a": "akina_reference",
+      "aabb_gap_m": 8413.229762884848,
+      "b": "akina_p33"
+    },
+    {
+      "a": "akina_reference",
+      "aabb_gap_m": 3918.5600408687396,
+      "b": "akagi_reference"
+    },
+    {
+      "a": "akina_reference",
+      "aabb_gap_m": 7000.831873254725,
+      "b": "akagi_p33"
+    },
+    {
+      "a": "akina_p33",
+      "aabb_gap_m": 11712.309612945397,
+      "b": "akagi_reference"
+    },
+    {
+      "a": "akina_p33",
+      "aabb_gap_m": 3933.4984411914875,
+      "b": "akagi_p33"
+    },
+    {
+      "a": "akagi_reference",
+      "aabb_gap_m": 8407.07447256257,
+      "b": "akagi_p33"
+    }
+  ],
+  "schema": "nsjt-p34-footprint-proposal/1",
+  "status": "Proposed analytic points; no native evidence"
+}

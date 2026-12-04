@@ -1,0 +1,21 @@
+{
+  "schema": "nsjt-p40r3-local-closure/1",
+  "seed": 4001,
+  "starting_geometry": "D:/NotSoJapanToge_Geodata/p40r2/layered_ownership03/unified_geometry.npz",
+  "starting_ownership": "D:/NotSoJapanToge_Geodata/p40r2/layered_ownership03/ownership_manifest.json",
+  "context": "D:/NotSoJapanToge_Geodata/p40/context01/context.json",
+  "reference_terrain": "D:/NotSoJapanToge_Geodata/p40r/terrain_seed05",
+  "reference_code_receipt": "D:/NotSoJapanToge_Geodata/p40r/seed05_code_receipt_during_build.json",
+  "coverage": "D:/NotSoJapanToge_Geodata/p40r2/coverage01",
+  "environment": "D:/NotSoJapanToge_Geodata/p40r/environment_qualified06",
+  "protected_baseline": "D:/NotSoJapanToge_Geodata/p35r/integrated01/not_so_japan_toge.zip",
+  "protected_baseline_sha256": "73e756d2a44d77745a150cc94b70bf42230dce06f4d5555413a33e6cdb7f3b0d",
+  "ordinary_local_domains_xy": [[-6530.0, -20.0, -6450.0, 60.0], [-6410.0, 1070.0, -6320.0, 1160.0]],
+  "local_tolerance_m": 2.0,
+  "maximum_local_passes": 8,
+  "maximum_local_added_triangles": 256,
+  "maximum_triangles": 600000,
+  "runtime_staging_authorized": false,
+  "runtime_launch_authorized": false,
+  "production_status": "Experimental local construction; physical gates remain mandatory"
+}

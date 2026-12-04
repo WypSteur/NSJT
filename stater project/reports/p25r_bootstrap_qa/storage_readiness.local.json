@@ -1,0 +1,31 @@
+{
+  "status": "Blocked for conditional Observation staging; empty Bootstrap isolation gate remains Passed",
+  "measured_utc": "2026-11-17T19:02:29.8038309Z",
+  "measurement": "Read-only Get-Volume C,D; separate native_context.local.json recorded bootstrap start context",
+  "current_free_bytes": {
+    "C": 562216960,
+    "D": 68271890432
+  },
+  "bootstrap_start_C_free_bytes": 574119936,
+  "pinned_package_bytes": 571784587,
+  "current_C_shortfall_for_ZIP_alone_bytes": 9567627,
+  "bootstrap_start_headroom_after_ZIP_alone_bytes": 2335349,
+  "fresh_profile": {
+    "files": 195,
+    "sum_file_bytes": 7860349
+  },
+  "historical_P25_completed_profile": {
+    "manifest": "reports/p25_candidate_review/completed_profile_retention.local.json",
+    "files": 1752,
+    "all_file_bytes": 792875793,
+    "zip_file_bytes": 571784205,
+    "non_zip_file_bytes": 221091588,
+    "limits": "Different completed session, not forecast or guaranteed future capacity requirement"
+  },
+  "recommendation": "Do not arm or stage Observation until user has independently freed adequate C-space and capacity is rechecked. Preserve old source/evidence/profiles. No automatic deletion, move, alternate profile or retry.",
+  "actions_performed": "Read-only volume/context/manifest inspection; no game start, staging, cleanup, arming or original QA overwrite",
+  "limits": [
+    "Disk free space is dynamic; values describe observation times only.",
+    "Source/engine/retention/protected verification passed independently; that does not establish storage readiness."
+  ]
+}

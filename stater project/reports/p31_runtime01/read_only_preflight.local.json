@@ -1,0 +1,16 @@
+{
+  "schema": "nsjt-read-only-preflight-result-1",
+  "date": "2026-11-19",
+  "command": "python tools/p31_runtime.py preflight reports/p31_runtime01/plan.local.json Bootstrap",
+  "exit_code": 0,
+  "status": "Read-only preflight Passed",
+  "phase": "Bootstrap",
+  "authorized": false,
+  "launch_budget": 0,
+  "profile_created": false,
+  "staged_or_launched": false,
+  "verified_source_archives": 13,
+  "verified_retained_files": 22550,
+  "protected_reference_files": 98,
+  "protected_reference_sha256": "53bd83ae0b111c4920fa33f88d009526a039b6597bab5eec5b0246e3cf574b29"
+}

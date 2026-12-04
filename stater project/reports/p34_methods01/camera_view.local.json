@@ -1,0 +1,104 @@
+{
+  "installed_lua": {
+    "lua/common/mathlib.lua": {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\common\\mathlib.lua",
+      "matches": [
+        {
+          "excerpt": "end\n\nfunction quatFromDir(dir, up)\n  local tmp = newLuaQuatxyzw(0, 0, 0, 1)\n  tmp:setFromDir(dir, up)\n  return tmp",
+          "line": 1159,
+          "needle": "function quatFromDir(dir, up)"
+        }
+      ],
+      "sha256": "0670f6f79a0268a8946034e2b956e299f0f92b22c81e6aeec133b82da9b1b47c",
+      "status": "Observed installed Lua consumer; native C++ implementation not supplied"
+    },
+    "lua/ge/extensions/core/camera.lua": {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\camera.lua",
+      "matches": [
+        {
+          "excerpt": "end\n\nlocal function setPosRot(pid, px, py, pz, rx, ry, rz, rw)\n  if not commands.isFreeCamera(pid) then return end\n  core_camera.setPosition(pid, vec3(px, py, pz))\n  if rx and ry and rz and rw then",
+          "line": 1761,
+          "needle": "local function setPosRot(pid, px, py, pz, rx, ry, rz, rw)"
+        },
+        {
+          "excerpt": "M.objectTeleported = objectTeleported   -- deprecated API, please use 'objectTeleported' directly, instead of using 'core_camera.objectTeleported'\nM.setGlobalCameraByName = setGlobalCameraByName\nM.setPosRot = setPosRot\nM.setSpeed = setSpeed\nM.getSpeed = getSpeed\nM.getLookBack = getLookBack",
+          "line": 2121,
+          "needle": "M.setPosRot = setPosRot"
+        }
+      ],
+      "sha256": "a95a24a1d95c98235d7dfa58978c413778e83f129a3abce1f0bc5a0039c168d0",
+      "status": "Observed installed Lua consumer; native C++ implementation not supplied"
+    },
+    "lua/ge/extensions/core/snapshot.lua": {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\snapshot.lua",
+      "matches": [
+        {
+          "excerpt": "\nlocal function load(data)\n  commands.setFreeCamera()\n  core_camera.setPosRot(0, data.camPos[1], data.camPos[2], data.camPos[3], data.camRot[1], data.camRot[2], data.camRot[3], data.camRot[4])\n  extensions.hook('onSnapshotLoad', data)\n  if core_modmanager.isReady() then",
+          "line": 8,
+          "needle": "commands.setFreeCamera()"
+        },
+        {
+          "excerpt": "\nlocal function save(data)\n  commands.setFreeCamera()\n  core_camera.setPosRot(0, data.camPos[1], data.camPos[2], data.camPos[3], data.camRot[1], data.camRot[2], data.camRot[3], data.camRot[4])\n  extensions.hook('onSnapshotLoad', data)\n  if core_modmanager.isReady() then",
+          "line": 17,
+          "needle": "commands.setFreeCamera()"
+        },
+        {
+          "excerpt": "local function load(data)\n  commands.setFreeCamera()\n  core_camera.setPosRot(0, data.camPos[1], data.camPos[2], data.camPos[3], data.camRot[1], data.camRot[2], data.camRot[3], data.camRot[4])\n  extensions.hook('onSnapshotLoad', data)\n  if core_modmanager.isReady() then\n    changeMap()",
+          "line": 9,
+          "needle": "core_camera.setPosRot(0, data.camPos[1]"
+        },
+        {
+          "excerpt": "local function save(data)\n  commands.setFreeCamera()\n  core_camera.setPosRot(0, data.camPos[1], data.camPos[2], data.camPos[3], data.camRot[1], data.camRot[2], data.camRot[3], data.camRot[4])\n  extensions.hook('onSnapshotLoad', data)\n  if core_modmanager.isReady() then\n    changeMap()",
+          "line": 18,
+          "needle": "core_camera.setPosRot(0, data.camPos[1]"
+        }
+      ],
+      "sha256": "37812d812362b2a590c9ed250571b468bfa3fe004e2b1ed06c2df10c94e83d98",
+      "status": "Observed installed Lua consumer; native C++ implementation not supplied"
+    },
+    "lua/ge/extensions/freeroam/bigMapMode.lua": {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\freeroam\\bigMapMode.lua",
+      "matches": [
+        {
+          "excerpt": "\nlocal xVector = vec3(1,0,0)\nlocal yVector = vec3(0,1,0)\nlocal zVector = vec3(0,0,1)\nlocal invisibleColor = ColorI(255,255,255,0)\nlocal pureWhite = ColorI(255,255,255,255)",
+          "line": 21,
+          "needle": "local yVector = vec3(0,1,0)"
+        },
+        {
+          "excerpt": "local function calculateCamPos()\n  local camMode = core_camera.getGlobalCameras()[cameraModeName]\n  bigMapCamRotation = quatFromDir(vec3(0,0,-1), yVector)\n  bigMapCamRotation = quatFromAxisAngle(xVector, -(90 - camMode.angle) / 180 * math.pi):__mul(bigMapCamRotation)\n  bigMapCamRotation = bigMapCamRotation:__mul(quatFromAxisAngle(zVector, camMode.rotAngle / 180 * math.pi))\n",
+          "line": 256,
+          "needle": "bigMapCamRotation = quatFromDir(vec3(0,0,-1), yVector)"
+        }
+      ],
+      "sha256": "180162359bb112bfc152c1214d93b68a1b6a45ef9c62a1970b7b282bd1971216",
+      "status": "Observed installed Lua consumer; native C++ implementation not supplied"
+    },
+    "lua/ge/server/commands.lua": {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\server\\commands.lua",
+      "matches": [
+        {
+          "excerpt": "\n-- function used by C++ side, if you rename or move, you need to edit C++ side too\nlocal function setFreeCamera(player)\n  local ctxId = core_camera.getContextIdForPlayer(player) -- nil = main view\n  core_camera.setContextCamera(ctxId, 'free') -- seeds the free cam with that view's current transform\n  core_camera.resetCamera(player)",
+          "line": 40,
+          "needle": "local function setFreeCamera(player)"
+        },
+        {
+          "excerpt": "M.onNodegrabStart = onNodegrabStart\nM.onNodegrabStop = onNodegrabStop\nM.setFreeCamera = setFreeCamera -- function used by C++ side, if you rename or move, you need to edit C++ side too\nM.setGameCamera = setGameCamera\nM.setCameraFree = setFreeCamera -- retrocompat\nM.setCameraPlayer = setGameCamera -- retrocompat",
+          "line": 239,
+          "needle": "M.setFreeCamera = setFreeCamera"
+        }
+      ],
+      "sha256": "c3142c4c9d4f8a0831678df9a921099f23c1099c4f0fe6eb98336463e5c49328",
+      "status": "Observed installed Lua consumer; native C++ implementation not supplied"
+    }
+  },
+  "operation": "Offline read-only source inspection. Proposed helper is a manual camera-state mutation, not a read-only logger.",
+  "proposed_sequence": [
+    "validate exact whitelist name and pinned point before any mutation",
+    "local q = quatFromDir(vec3(0,0,-1),vec3(0,1,0))",
+    "commands.setFreeCamera()",
+    "core_camera.setPosRot(0,x,y,planeZ+40,q.x,q.y,q.z,q.w)"
+  ],
+  "schema": "nsjt-p34-camera-method-evidence/1",
+  "scope": "Four pinned diagnostic terrain names only; rotated_only fringe point; fixed40m above plane hypothesis; no arbitrary coordinates, actor teleports, object/terrain changes, mission load or automatic execution. Runtime authorization remains a separate root gate.",
+  "status": "Observed installed Lua definitions and consumers; no runtime execution"
+}

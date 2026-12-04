@@ -1,0 +1,1073 @@
+{
+  "status": "Observed",
+  "runtime_verified": false,
+  "stages": [
+    {
+      "stage_id": "gameproject_akina_day_dry",
+      "archive": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_akina_day_dry.zip",
+      "archive_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "assets": [
+        {
+          "member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+          "sha256": "9cfbcfb0f6163cfa48055fa5abb18e4b8adbe03f4969ca5a97b9bc4d690edad0",
+          "source_record": {
+            "class": "TSStatic",
+            "__parent": "exported",
+            "collisionType": "Visible Mesh Final",
+            "decalType": "Visible Mesh Final",
+            "isRenderEnabled": false,
+            "playAmbient": false,
+            "shapeName": "/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_akina_dry_road_00_0a4b6d79_01ad46b0.dae",
+            "useInstanceRenderData": true,
+            "_member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+            "_line": 673
+          },
+          "bounds": {
+            "min_xyz": [
+              34.90603,
+              28.7843,
+              1130.0
+            ],
+            "max_xyz": [
+              97.22869,
+              87.24703,
+              1130.02
+            ]
+          },
+          "triangle_count": 40,
+          "slots": [
+            "MI_akina_dry_road_00"
+          ],
+          "node_paths": [
+            [
+              "base00",
+              "start01",
+              "node_a400"
+            ]
+          ],
+          "nonidentity_dae_node_transforms": 0,
+          "source_sample_vertical_hits": [
+            {
+              "triangle_index": 26,
+              "point": [
+                69.5515442,
+                58.9617691,
+                1130.02
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "barycentric": [
+                0.39197460363878955,
+                0.0062187296576072665,
+                0.6018066667036032
+              ]
+            }
+          ],
+          "road_cross_section": {
+            "right_edge": [
+              71.46366521179883,
+              56.89187249383359,
+              1130.02
+            ],
+            "left_edge": [
+              67.66454430614081,
+              61.0044717595252,
+              1130.02
+            ],
+            "horizontal_width_m": 5.59882062366486,
+            "surface_chord_width_m": 5.59882062366486,
+            "crossfall_radians": 0.0,
+            "triangle_indices": [
+              24,
+              25,
+              26,
+              27
+            ],
+            "disconnected_span_count": 1,
+            "lateral_unit": [
+              -0.678557353596942,
+              0.7345474238464899,
+              0.0
+            ]
+          }
+        },
+        {
+          "member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_akina_dry_roadline_00_579f59ef_516383a2.dae",
+          "sha256": "7d31a5e13783e1d488e2b1a8c50cb2f3de30e746ceb49d665d94ab7d916287ac",
+          "source_record": {
+            "class": "TSStatic",
+            "__parent": "exported",
+            "collisionType": "None",
+            "decalType": "None",
+            "isRenderEnabled": false,
+            "playAmbient": false,
+            "shapeName": "/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_akina_dry_roadline_00_579f59ef_516383a2.dae",
+            "useInstanceRenderData": true,
+            "_member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+            "_line": 733
+          },
+          "bounds": {
+            "min_xyz": [
+              34.80848,
+              28.67024,
+              1130.01
+            ],
+            "max_xyz": [
+              97.3432,
+              87.34383,
+              1130.03
+            ]
+          },
+          "triangle_count": 120,
+          "slots": [
+            "MI_akina_dry_roadline_00",
+            "MI_akina_dry_roadline_01"
+          ],
+          "node_paths": [
+            [
+              "base00",
+              "start01",
+              "node_a400"
+            ]
+          ],
+          "nonidentity_dae_node_transforms": 0,
+          "source_sample_vertical_hits": [
+            {
+              "triangle_index": 28,
+              "point": [
+                69.5515442,
+                58.961769100000005,
+                1130.03
+              ],
+              "normal": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "barycentric": [
+                0.20378002670977657,
+                0.4419697079572953,
+                0.35425026533292814
+              ]
+            }
+          ],
+          "road_cross_section": null
+        }
+      ],
+      "materials": [
+        {
+          "definition_id": "levels/gameproject_akina_day_dry/art/gameproject/unrealengine.materials.json#MI_akina_dry_road_00",
+          "member": "levels/gameproject_akina_day_dry/art/gameproject/unrealengine.materials.json",
+          "key": "MI_akina_dry_road_00",
+          "name": "MI_akina_dry_road_00",
+          "mapTo": "MI_akina_dry_road_00",
+          "class": "Material",
+          "groundType": "ASPHALT_OLD",
+          "groundmodelName": null,
+          "persistentId": null,
+          "definition_sha256": "3668ba8d4c8098e2d6812c8c3e103a7e05a1089531f37bf49abdcc5df2a6a95e",
+          "stage_root_normalized_sha256": "c7d8cbe05fb8374a9512259da0723f74f23c35016baa4a580428715d69b09743",
+          "file_references": [
+            {
+              "field": "/Stages/0/baseColorMap",
+              "reference": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_D_d.color.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_road_00_d_d.color.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_road_00_d_d.color.dds",
+                  "sha256": "71024f6f550658b154400d0b31871d8ace1a3d357aea8f0f2087f25883228fbe",
+                  "size_bytes": 5592580
+                }
+              ]
+            },
+            {
+              "field": "/Stages/0/normalMap",
+              "reference": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_N_n.normal.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_road_00_n_n.normal.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_road_00_n_n.normal.dds",
+                  "sha256": "9ab403189f4de4bf17f81997d5a815cd1c6eacc07cac192655226f7aa58b49b1",
+                  "size_bytes": 1398276
+                }
+              ]
+            },
+            {
+              "field": "/Stages/0/opacityMap",
+              "reference": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_D_o.data.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_road_00_d_o.data.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_road_00_d_o.data.dds",
+                  "sha256": "de64bbd2e537cda1fdcb2f3a7e75fd9970129507442077007646b9fa6d87ad07",
+                  "size_bytes": 2796364
+                }
+              ]
+            },
+            {
+              "field": "/Stages/0/roughnessMap",
+              "reference": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_road_00_C_r.data.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_road_00_c_r.data.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_road_00_c_r.data.dds",
+                  "sha256": "653c5a3742062becd7177089284414f7c5120826173673c451c95401787a7736",
+                  "size_bytes": 699212
+                }
+              ]
+            },
+            {
+              "field": "/Stages/1/baseColorMap",
+              "reference": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_crack_00_D_d.color.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_crack_00_d_d.color.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_crack_00_d_d.color.dds",
+                  "sha256": "28a6d4fac47056019e56b04c333efee3c68afe4ea710024891b723df30a470ec",
+                  "size_bytes": 5592580
+                }
+              ]
+            },
+            {
+              "field": "/Stages/1/normalMap",
+              "reference": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_crack_00_N_n.normal.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_crack_00_n_n.normal.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_crack_00_n_n.normal.dds",
+                  "sha256": "d41ffc2db049c501971715c0dadbc5145d1e4fecf10dc735361dc9c682957340",
+                  "size_bytes": 1398276
+                }
+              ]
+            },
+            {
+              "field": "/Stages/1/opacityMap",
+              "reference": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_crack_00_D_o.data.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_crack_00_d_o.data.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_crack_00_d_o.data.dds",
+                  "sha256": "6a776056bcbe9b9a7922b4279f45c1425d4322ec5581af5517ef1b83bb8ce7b2",
+                  "size_bytes": 2796364
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "definition_id": "levels/gameproject_akina_day_dry/art/gameproject/unrealengine.materials.json#MI_akina_dry_roadline_00",
+          "member": "levels/gameproject_akina_day_dry/art/gameproject/unrealengine.materials.json",
+          "key": "MI_akina_dry_roadline_00",
+          "name": "MI_akina_dry_roadline_00",
+          "mapTo": "MI_akina_dry_roadline_00",
+          "class": "Material",
+          "groundType": null,
+          "groundmodelName": null,
+          "persistentId": null,
+          "definition_sha256": "6154cdaf4865adda04a0209fb628f5788baf60514fd9292c96c5adcf273b623c",
+          "stage_root_normalized_sha256": "df177b2138211e63c027dcf25ee5120bfd0cc3e0409cb655a5d4fcf0a2c155d8",
+          "file_references": [
+            {
+              "field": "/Stages/0/baseColorMap",
+              "reference": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_00_D_d.color.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_00_d_d.color.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_00_d_d.color.dds",
+                  "sha256": "8ce1dda78d37b872c00bdddd31cc10e452ddac82b5ff4a7d414ebb34ab77e8bf",
+                  "size_bytes": 1398276
+                }
+              ]
+            },
+            {
+              "field": "/Stages/0/normalMap",
+              "reference": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_00_N_n.normal.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_00_n_n.normal.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_00_n_n.normal.dds",
+                  "sha256": "a6ad82d719e87d0b8594aa827e2ba1cc0c84c3dd23afa9e783af6cf2f6b0935c",
+                  "size_bytes": 1398276
+                }
+              ]
+            },
+            {
+              "field": "/Stages/0/opacityMap",
+              "reference": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_00_D_o.data.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_00_d_o.data.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_00_d_o.data.dds",
+                  "sha256": "e1a149058bfd4d63b3623f30d1575d53b656b764c2f5c5ebb35e3b799a249346",
+                  "size_bytes": 699212
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "definition_id": "levels/gameproject_akina_day_dry/art/gameproject/unrealengine.materials.json#MI_akina_dry_roadline_01",
+          "member": "levels/gameproject_akina_day_dry/art/gameproject/unrealengine.materials.json",
+          "key": "MI_akina_dry_roadline_01",
+          "name": "MI_akina_dry_roadline_01",
+          "mapTo": "MI_akina_dry_roadline_01",
+          "class": "Material",
+          "groundType": null,
+          "groundmodelName": null,
+          "persistentId": null,
+          "definition_sha256": "4c59a73aaaaafd7086c8065ba34645b569aa9f4c94273e0c170df38e4f4541f5",
+          "stage_root_normalized_sha256": "e14e466c9e5edc07e2a933673a1ae5fb137cdcd4a5a0abfeda8fb38bbb03f867",
+          "file_references": [
+            {
+              "field": "/Stages/0/baseColorMap",
+              "reference": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_01_D_d.color.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_01_d_d.color.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_01_d_d.color.dds",
+                  "sha256": "09d7d91f58b874d9ff9f60d12fa1b4698d1b36f060620b9521bd1961477bd81a",
+                  "size_bytes": 1398276
+                }
+              ]
+            },
+            {
+              "field": "/Stages/0/normalMap",
+              "reference": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_01_N_n.normal.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_01_n_n.normal.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_01_n_n.normal.dds",
+                  "sha256": "564eb40e59014ef18adda0a0ba68eb86a753408b0d9a4bccd69526118f4781c4",
+                  "size_bytes": 1398276
+                }
+              ]
+            },
+            {
+              "field": "/Stages/0/opacityMap",
+              "reference": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/akina/Texture/T_akina_dry_roadline_01_D_o.data.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_01_d_o.data.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akina_day_dry/art/gameproject/content/ind/assets/course/akina/texture/t_akina_dry_roadline_01_d_o.data.dds",
+                  "sha256": "57ca0814e8ba298de627bd2e8eeb4cc1c6721a716a4219d8514b9cd2d7ca4c15",
+                  "size_bytes": 699212
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_tsstatic_count": 1008,
+      "source_tsstatic_render_false_count": 1008,
+      "forest_road00_reference_found": false,
+      "controller_dry_state": {
+        "isWet_initial": 0,
+        "onClientStartMission_calls_setDryWetMaterials": false,
+        "onClientStartMission_lines": [
+          188,
+          233
+        ],
+        "dry_restore_preserves_recorded_groundType": true,
+        "dry_restore_lines": [
+          607,
+          615
+        ],
+        "runtime_actual_material_groundType": "Unknown"
+      },
+      "notes": [
+        "No separate visible roadway reference identified; all original TSStatics serialize isRenderEnabled:false, even scenery. Do not infer field engine semantics.",
+        "Roadline is a separate co-located asset and is retained. Akagi roadline collisionType Visible Mesh Final must not be changed to None.",
+        "A test-only render-enabled duplicate, if required, is generated scene metadata modification, not source reproduction."
+      ],
+      "separate_whole_stage_collision": {
+        "member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/collsision.dae",
+        "world_bounds": {
+          "min_xyz": [
+            104.31698399999993,
+            283.91039,
+            663.8893039999999
+          ],
+          "max_xyz": [
+            2010.8339839999999,
+            2326.56079,
+            1131.269904
+          ]
+        },
+        "road00_aabb_intersects": false,
+        "meaning": "Static AABB disjointness excludes whole-stage collision mesh from selected road00 patch; no engine contact claim."
+      },
+      "unique_texture_candidate_count": 13
+    },
+    {
+      "stage_id": "gameproject_akagi",
+      "archive": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_akagi.zip",
+      "archive_sha256": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "assets": [
+        {
+          "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_road_00_6a158619_61066039.dae",
+          "sha256": "fef2f5391337aee7ffa3f02fd1e50e1828c7f9b16347f6396b65352955cc6349",
+          "source_record": {
+            "class": "TSStatic",
+            "__parent": "exported",
+            "collisionType": "Visible Mesh Final",
+            "decalType": "Visible Mesh Final",
+            "isRenderEnabled": false,
+            "locked": true,
+            "playAmbient": false,
+            "shapeName": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_akagi_dry_road_00_6a158619_61066039.dae",
+            "useInstanceRenderData": true,
+            "_member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+            "_line": 1084
+          },
+          "bounds": {
+            "min_xyz": [
+              1983.58,
+              1835.29,
+              458.447
+            ],
+            "max_xyz": [
+              2001.18,
+              1972.03,
+              470.046
+            ]
+          },
+          "triangle_count": 816,
+          "slots": [
+            "MI_akagi_dry_road_00",
+            "MI_akagi_dry_road_01",
+            "MI_akagi_dry_road_02"
+          ],
+          "node_paths": [
+            [
+              "base00",
+              "start01",
+              "node_a400"
+            ]
+          ],
+          "nonidentity_dae_node_transforms": 0,
+          "source_sample_vertical_hits": [
+            {
+              "triangle_index": 124,
+              "point": [
+                1996.26392,
+                1900.34314,
+                463.2797963051174
+              ],
+              "normal": [
+                -0.0016659553246182437,
+                -0.09425805826663844,
+                0.9955464042648436
+              ],
+              "barycentric": [
+                0.7158324785133189,
+                0.2766212936260558,
+                0.007546227860625357
+              ]
+            }
+          ],
+          "road_cross_section": {
+            "right_edge": [
+              1992.2494050714781,
+              1900.1869329378403,
+              463.214012595285
+            ],
+            "left_edge": [
+              2000.6621599264622,
+              1900.514278020363,
+              463.19904536319524
+            ],
+            "horizontal_width_m": 8.419121038036579,
+            "surface_chord_width_m": 8.419134342148636,
+            "crossfall_radians": -0.001777764716105095,
+            "triangle_indices": [
+              124,
+              125,
+              138,
+              139,
+              380,
+              381,
+              498,
+              499,
+              574,
+              575,
+              738,
+              739
+            ],
+            "disconnected_span_count": 1,
+            "lateral_unit": [
+              0.9992438423175376,
+              0.038881146980047084,
+              0.0
+            ]
+          }
+        },
+        {
+          "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_akagi_dry_roadlinea_00_4d4fb694_1d232bd6.dae",
+          "sha256": "73978def71b06dfa272bcb76302a55e655f678326566ba550a2c266d25693ca8",
+          "source_record": {
+            "class": "TSStatic",
+            "__parent": "exported",
+            "collisionType": "Visible Mesh Final",
+            "decalType": "Visible Mesh Final",
+            "isRenderEnabled": false,
+            "locked": true,
+            "playAmbient": false,
+            "shapeName": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_akagi_dry_roadlineA_00_4d4fb694_1d232bd6.dae",
+            "useInstanceRenderData": true,
+            "_member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+            "_line": 1144
+          },
+          "bounds": {
+            "min_xyz": [
+              1984.66,
+              1835.515,
+              458.5122
+            ],
+            "max_xyz": [
+              1999.68,
+              1971.738,
+              470.0469
+            ]
+          },
+          "triangle_count": 683,
+          "slots": [
+            "MI_akagi_dry_roadLine_00"
+          ],
+          "node_paths": [
+            [
+              "base00",
+              "start01",
+              "node_a400"
+            ]
+          ],
+          "nonidentity_dae_node_transforms": 0,
+          "source_sample_vertical_hits": [
+            {
+              "triangle_index": 665,
+              "point": [
+                1996.26392,
+                1900.34314,
+                463.28960392254584
+              ],
+              "normal": [
+                -0.004591660615141028,
+                -0.09427104043204539,
+                0.9955359800573031
+              ],
+              "barycentric": [
+                0.13875800071930988,
+                0.2762711254943782,
+                0.584970873786312
+              ]
+            }
+          ],
+          "road_cross_section": null
+        }
+      ],
+      "materials": [
+        {
+          "definition_id": "levels/gameproject_akagi/art/gameproject/unrealengine.materials.json#MI_akagi_dry_roadLine_00",
+          "member": "levels/gameproject_akagi/art/gameproject/unrealengine.materials.json",
+          "key": "MI_akagi_dry_roadLine_00",
+          "name": "MI_akagi_dry_roadLine_00",
+          "mapTo": "MI_akagi_dry_roadLine_00",
+          "class": "Material",
+          "groundType": null,
+          "groundmodelName": null,
+          "persistentId": null,
+          "definition_sha256": "5cda89ce25eb89283af730cb792ab9d148617e62b6d5304d8c00e710ea45abbf",
+          "stage_root_normalized_sha256": "844b31d531c628064194daace3d3ca501e1934356c9f5c0a3a8a04a19bfe0c9a",
+          "file_references": [
+            {
+              "field": "/Stages/0/baseColorMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_roadLine_00_D_d.color.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_roadline_00_d_d.color.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_roadline_00_d_d.color.dds",
+                  "sha256": "839e4257f57abf5e89b952c2310bc482455fc1ec3e4c8f95821b98c9a1161338",
+                  "size_bytes": 1398276
+                }
+              ]
+            },
+            {
+              "field": "/Stages/0/normalMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_roadLine_00_N_n.normal.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_roadline_00_n_n.normal.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_roadline_00_n_n.normal.dds",
+                  "sha256": "d5b3203a9849b517a497c94cb5b39bd83ac09fc4a754bc1613ace047c07b97ea",
+                  "size_bytes": 1398276
+                }
+              ]
+            },
+            {
+              "field": "/Stages/0/opacityMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_roadLine_00_D_o.data.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_roadline_00_d_o.data.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_roadline_00_d_o.data.dds",
+                  "sha256": "236365b293408a43654f84ed9b255a7a8eccd1a547a8e13c1243ca7d790be0e9",
+                  "size_bytes": 699212
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "definition_id": "levels/gameproject_akagi/art/gameproject/unrealengine.materials.json#MI_akagi_dry_road_00",
+          "member": "levels/gameproject_akagi/art/gameproject/unrealengine.materials.json",
+          "key": "MI_akagi_dry_road_00",
+          "name": "MI_akagi_dry_road_00",
+          "mapTo": "MI_akagi_dry_road_00",
+          "class": "Material",
+          "groundType": "ASPHALT_OLD",
+          "groundmodelName": null,
+          "persistentId": null,
+          "definition_sha256": "03f351fd6d74f910bac7ba7fe2cfe6061e44dfcb5547ca768fa657a090f3c513",
+          "stage_root_normalized_sha256": "abb8fbe41d734cd32a625b57023cc3aa375110c2e05f56ec1609a536510d924b",
+          "file_references": [
+            {
+              "field": "/Stages/0/baseColorMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_00_D_d.color.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_00_d_d.color.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_00_d_d.color.dds",
+                  "sha256": "4d11c3b7edf013edeef3fd1d692c3b6e35e03b7f082dcf3f04f2f22757d83147",
+                  "size_bytes": 5592580
+                }
+              ]
+            },
+            {
+              "field": "/Stages/0/normalMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_00_N_n.normal.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_00_n_n.normal.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_00_n_n.normal.dds",
+                  "sha256": "f81e1a28dab46d52eafbf563b3d43562b9d21cb5f2abeee68319a24640590194",
+                  "size_bytes": 1398276
+                }
+              ]
+            },
+            {
+              "field": "/Stages/0/roughnessMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_00_C_r.data.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_00_c_r.data.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_00_c_r.data.dds",
+                  "sha256": "cd2e5f16d6906a1926db0b830b1773c94fba5f5f6bf57cdc46df13aae6fcc9d8",
+                  "size_bytes": 699212
+                }
+              ]
+            },
+            {
+              "field": "/Stages/1/baseColorMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_D_d.color.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_07_d_d.color.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_07_d_d.color.dds",
+                  "sha256": "74a7ae84273f6eeee516be073375e43da1ab48e3b994558274a4182cbc333c0c",
+                  "size_bytes": 5592580
+                }
+              ]
+            },
+            {
+              "field": "/Stages/1/normalMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_N_n.normal.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_07_n_n.normal.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_07_n_n.normal.dds",
+                  "sha256": "a0ad7740b3e7ae5a173e30bab34fc3917d3176d4d3c0a6b66d2a41e16f7f9bcf",
+                  "size_bytes": 1398276
+                }
+              ]
+            },
+            {
+              "field": "/Stages/1/opacityMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_mix.data.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_07_c_mix.data.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_07_c_mix.data.dds",
+                  "sha256": "a273cf268b955934958e38295e6491f50ad916bb11a922689fb1227b6ae57ef0",
+                  "size_bytes": 699212
+                }
+              ]
+            },
+            {
+              "field": "/Stages/1/roughnessMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_r.data.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_07_c_r.data.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_07_c_r.data.dds",
+                  "sha256": "43ee28a18a726cdd36d7a541a056864bf29a28368d18afc194c3492591a69d86",
+                  "size_bytes": 699212
+                }
+              ]
+            },
+            {
+              "field": "/Stages/2/baseColorMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_d.color.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_08_d_d.color.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_08_d_d.color.dds",
+                  "sha256": "a6dcc17c546ffe1bb88a280c511a81c76e9c5685da299a7ee64907735a379d6e",
+                  "size_bytes": 5592580
+                }
+              ]
+            },
+            {
+              "field": "/Stages/2/normalMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_n.normal.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_08_n.normal.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_08_n.normal.dds",
+                  "sha256": "81f26be792874dd0f4e027c4772c6e39120e14a377382c1f6f0043f0325dbdf7",
+                  "size_bytes": 1398276
+                }
+              ]
+            },
+            {
+              "field": "/Stages/2/opacityMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_o.data.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_08_d_o.data.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_08_d_o.data.dds",
+                  "sha256": "ef10bdc476e45cb8ea7f91716b9f67488b457e8504e3142431376be61bf13a4d",
+                  "size_bytes": 2796364
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "definition_id": "levels/gameproject_akagi/art/gameproject/unrealengine.materials.json#MI_akagi_dry_road_01",
+          "member": "levels/gameproject_akagi/art/gameproject/unrealengine.materials.json",
+          "key": "MI_akagi_dry_road_01",
+          "name": "MI_akagi_dry_road_01",
+          "mapTo": "MI_akagi_dry_road_01",
+          "class": "Material",
+          "groundType": "CONCRETE",
+          "groundmodelName": null,
+          "persistentId": null,
+          "definition_sha256": "88eaa88c196500ad4e50c476d1f7027e29581ec7dd816a12db103d1fda6cddfd",
+          "stage_root_normalized_sha256": "a16ac4f149919681518cc0cc206651395f65ace9dcac0e21b8f6225a822233d0",
+          "file_references": [
+            {
+              "field": "/Stages/0/baseColorMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_01_D_d.color.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_01_d_d.color.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_01_d_d.color.dds",
+                  "sha256": "cc0188f8ffec77eb5e95de348ae3a10f5c549edb6965f74cf16dd5c834561091",
+                  "size_bytes": 1398276
+                }
+              ]
+            },
+            {
+              "field": "/Stages/0/normalMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_01_N_n.normal.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_01_n_n.normal.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_01_n_n.normal.dds",
+                  "sha256": "67d42cd3d5bbba1e7a3825fe517645fa16b2afd19bb89b5d9660cee7e35a66b6",
+                  "size_bytes": 1398276
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "definition_id": "levels/gameproject_akagi/art/gameproject/unrealengine.materials.json#MI_akagi_dry_road_02",
+          "member": "levels/gameproject_akagi/art/gameproject/unrealengine.materials.json",
+          "key": "MI_akagi_dry_road_02",
+          "name": "MI_akagi_dry_road_02",
+          "mapTo": "MI_akagi_dry_road_02",
+          "class": "Material",
+          "groundType": "ASPHALT_OLD",
+          "groundmodelName": null,
+          "persistentId": null,
+          "definition_sha256": "22335a9e4c621a405bbb82e9ac35e2fca086eeee60bcf90eb513bc9530675a7b",
+          "stage_root_normalized_sha256": "8dce777252958c1bde44835d594b38f9d1778a6414183e19180c9c969bd4ef8b",
+          "file_references": [
+            {
+              "field": "/Stages/0/baseColorMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_02_D_d.color.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_02_d_d.color.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_02_d_d.color.dds",
+                  "sha256": "d3ce6d6f894b499a88ffa6f88efbb1aa09f32d5f5cedd6ee0b14fd3a4ab82766",
+                  "size_bytes": 5592580
+                }
+              ]
+            },
+            {
+              "field": "/Stages/0/normalMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_02_N_n.normal.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_02_n_n.normal.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_02_n_n.normal.dds",
+                  "sha256": "85383bf0ee5969c0b72e9cb0cf99d2cc8bdaf924ccc7e25810adc98c58580709",
+                  "size_bytes": 1398276
+                }
+              ]
+            },
+            {
+              "field": "/Stages/1/baseColorMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_D_d.color.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_07_d_d.color.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_07_d_d.color.dds",
+                  "sha256": "74a7ae84273f6eeee516be073375e43da1ab48e3b994558274a4182cbc333c0c",
+                  "size_bytes": 5592580
+                }
+              ]
+            },
+            {
+              "field": "/Stages/1/normalMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_N_n.normal.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_07_n_n.normal.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_07_n_n.normal.dds",
+                  "sha256": "a0ad7740b3e7ae5a173e30bab34fc3917d3176d4d3c0a6b66d2a41e16f7f9bcf",
+                  "size_bytes": 1398276
+                }
+              ]
+            },
+            {
+              "field": "/Stages/1/opacityMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_mix.data.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_07_c_mix.data.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_07_c_mix.data.dds",
+                  "sha256": "a273cf268b955934958e38295e6491f50ad916bb11a922689fb1227b6ae57ef0",
+                  "size_bytes": 699212
+                }
+              ]
+            },
+            {
+              "field": "/Stages/1/roughnessMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_07_C_r.data.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_07_c_r.data.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_07_c_r.data.dds",
+                  "sha256": "43ee28a18a726cdd36d7a541a056864bf29a28368d18afc194c3492591a69d86",
+                  "size_bytes": 699212
+                }
+              ]
+            },
+            {
+              "field": "/Stages/2/baseColorMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_d.color.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_08_d_d.color.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_08_d_d.color.dds",
+                  "sha256": "a6dcc17c546ffe1bb88a280c511a81c76e9c5685da299a7ee64907735a379d6e",
+                  "size_bytes": 5592580
+                }
+              ]
+            },
+            {
+              "field": "/Stages/2/normalMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_n.normal.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_08_n.normal.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_08_n.normal.dds",
+                  "sha256": "81f26be792874dd0f4e027c4772c6e39120e14a377382c1f6f0043f0325dbdf7",
+                  "size_bytes": 1398276
+                }
+              ]
+            },
+            {
+              "field": "/Stages/2/opacityMap",
+              "reference": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/Texture/T_road_08_D_o.data.png",
+              "resolution": "png-to-dds-candidate",
+              "candidates": [
+                "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_08_d_o.data.dds"
+              ],
+              "candidate_payloads": [
+                {
+                  "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/texture/t_road_08_d_o.data.dds",
+                  "sha256": "ef10bdc476e45cb8ea7f91716b9f67488b457e8504e3142431376be61bf13a4d",
+                  "size_bytes": 2796364
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source_tsstatic_count": 1354,
+      "source_tsstatic_render_false_count": 1354,
+      "forest_road00_reference_found": false,
+      "controller_dry_state": {
+        "isWet_initial": 0,
+        "onClientStartMission_calls_setDryWetMaterials": false,
+        "onClientStartMission_lines": [
+          179,
+          211
+        ],
+        "dry_restore_preserves_recorded_groundType": true,
+        "dry_restore_lines": [
+          455,
+          463
+        ],
+        "runtime_actual_material_groundType": "Unknown"
+      },
+      "notes": [
+        "No separate visible roadway reference identified; all original TSStatics serialize isRenderEnabled:false, even scenery. Do not infer field engine semantics.",
+        "Roadline is a separate co-located asset and is retained. Akagi roadline collisionType Visible Mesh Final must not be changed to None.",
+        "A test-only render-enabled duplicate, if required, is generated scene metadata modification, not source reproduction."
+      ],
+      "separate_whole_stage_collision": {
+        "member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/collision.dae",
+        "world_bounds": {
+          "min_xyz": [
+            331.83601,
+            -157.71260499999994,
+            27.843898999999993
+          ],
+          "max_xyz": [
+            2058.45491,
+            1786.654995,
+            457.66549899999995
+          ]
+        },
+        "road00_aabb_intersects": false,
+        "meaning": "Static AABB disjointness excludes whole-stage collision mesh from selected road00 patch; no engine contact claim."
+      },
+      "unique_texture_candidate_count": 17
+    }
+  ]
+}

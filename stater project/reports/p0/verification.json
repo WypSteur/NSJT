@@ -1,0 +1,39 @@
+{
+  "status": "Verified by test",
+  "python_version": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]",
+  "checks": {
+    "existing_test_suite_exit_zero": true,
+    "repeat_inventory_equal_except_timestamp": true,
+    "repeat_text_metadata_equal": true,
+    "no_supplemental_issues": true,
+    "observed_archive_and_map_counts": true,
+    "no_inventory_errors_or_path_flags": true,
+    "material_counts_reconcile": true,
+    "mesh_and_forest_counts_reconcile": true,
+    "material_namespace_counts_reconcile": true,
+    "terrain_payloads_equal_observed_hash": true,
+    "catalog_ids_unique": true,
+    "catalog_references_resolve": true,
+    "no_invented_endpoints_bounds_or_placements": true,
+    "catalog_exact_member_metadata_matches": true,
+    "source_archive_set_unchanged": true,
+    "source_bytes_and_sizes_unchanged": true,
+    "source_modification_times_unchanged": true,
+    "catalog_source_hashes_match_baseline": true
+  },
+  "all_checks_passed": true,
+  "material_conflict_counts": {
+    "repeated_material_names": 39,
+    "differing_definitions": 27,
+    "differing_after_stage_root_normalization": 14
+  },
+  "suite_command": "python -m unittest discover -s tests -v",
+  "suite_returncode": 0,
+  "suite_stdout": "",
+  "suite_stderr": "test_classification (test_audit_map_archives.AuditTests.test_classification) ... ok\ntest_inventory_conflicts_and_no_extraction (test_audit_map_archives.AuditTests.test_inventory_conflicts_and_no_extraction) ... ok\ntest_suspicious_path (test_audit_map_archives.AuditTests.test_suspicious_path) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.014s\n\nOK\n",
+  "limitations": [
+    "Local static checks only; BeamNG not run.",
+    "No full ZIP member decompression/integrity test.",
+    "Not a formal schema validator or generator test."
+  ]
+}

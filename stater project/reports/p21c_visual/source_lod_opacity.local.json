@@ -1,0 +1,240 @@
+{
+  "package_sha256": "7c3f27745c1af7d3f5e568f87dbe242dea1bcee25f7da76ac126d4254dd10ed0",
+  "runtime_verdict": "Unknown; no P2.1C launch authorized",
+  "schema": "p21c-visual-source-review-1",
+  "source_archives_preserved": true,
+  "sources": [
+    {
+      "archive": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_akina_day_dry.zip",
+      "archive_sha256": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "asset_units": {
+        "meter": "1",
+        "name": "meter"
+      },
+      "compiled_detail_selection": "Unknown: source nodes are not runtime detail readouts",
+      "extra_element_count": 0,
+      "geometries": [
+        {
+          "attributes": {
+            "id": "SM_comn_carG_00_47539089_31c6f84c-mesh",
+            "name": "SM_comn_carG_00_47539089_31c6f84c"
+          },
+          "primitives": [
+            {
+              "count": "486",
+              "kind": "triangles",
+              "material": "MI_Comn_car_A_00-material"
+            }
+          ]
+        }
+      ],
+      "material_definition": {
+        "Stages": [
+          {
+            "baseColorMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.png",
+            "normalMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.png",
+            "opacityMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_o.data.png",
+            "roughnessMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.png"
+          },
+          {},
+          {},
+          {}
+        ],
+        "class": "Material",
+        "mapTo": "MI_Comn_car_A_00",
+        "materialTag0": "unrealEngine",
+        "materialTag1": "car_killer",
+        "materialTag2": "unrealConv",
+        "name": "MI_Comn_car_A_00",
+        "translucentBlendOp": "None",
+        "version": 1.5
+      },
+      "namespaced_definition": {
+        "Stages": [
+          {
+            "baseColorMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.png",
+            "normalMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.png",
+            "opacityMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_o.data.png",
+            "roughnessMap": "/levels/GameProject_akina_day_dry/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.png"
+          },
+          {},
+          {},
+          {}
+        ],
+        "class": "Material",
+        "mapTo": "p21b_akina_MI_Comn_car_A_00",
+        "materialTag0": "unrealEngine",
+        "materialTag1": "car_killer",
+        "materialTag2": "unrealConv",
+        "name": "p21b_akina_MI_Comn_car_A_00",
+        "translucentBlendOp": "None",
+        "version": 1.5
+      },
+      "nodes": [
+        {
+          "attributes": {
+            "id": "base00",
+            "name": "base00",
+            "type": "NODE"
+          },
+          "geometry_instances": []
+        },
+        {
+          "attributes": {
+            "id": "start01",
+            "name": "start01",
+            "type": "NODE"
+          },
+          "geometry_instances": []
+        },
+        {
+          "attributes": {
+            "id": "node_a200",
+            "name": "node_a200",
+            "type": "NODE"
+          },
+          "geometry_instances": [
+            {
+              "name": "node_a200",
+              "url": "#SM_comn_carG_00_47539089_31c6f84c-mesh"
+            }
+          ]
+        },
+        {
+          "attributes": {
+            "id": "bb_autobillboard25",
+            "name": "bb_autobillboard25",
+            "type": "NODE"
+          },
+          "geometry_instances": []
+        }
+      ],
+      "opacity_visual_effect": "Unknown: declared field is not proof of shader contribution",
+      "pilot": "akina",
+      "same_stem_archive_members": [
+        "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_comn_carg_00_47539089_31c6f84c.dae"
+      ],
+      "shape_byte_count": 124354,
+      "shape_member": "levels/gameproject_akina_day_dry/art/gameproject/shapes/sm_comn_carg_00_47539089_31c6f84c.dae",
+      "shape_sha256": "fdad7aa0945b1f4d1faa442a1b185baa03dbb66178746b565dcff1b2c07216cc",
+      "source_equivalence_except_name_mapTo": true,
+      "up_axis": "Z_UP"
+    },
+    {
+      "archive": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\Initial D The Arcade Map Ports\\gameproject_akagi.zip",
+      "archive_sha256": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "asset_units": {
+        "meter": "1",
+        "name": "meter"
+      },
+      "compiled_detail_selection": "Unknown: source nodes are not runtime detail readouts",
+      "extra_element_count": 0,
+      "geometries": [
+        {
+          "attributes": {
+            "id": "SM_comn_carG_00_47539089_31c6f84c-mesh",
+            "name": "SM_comn_carG_00_47539089_31c6f84c"
+          },
+          "primitives": [
+            {
+              "count": "486",
+              "kind": "triangles",
+              "material": "MI_Comn_car_A_00-material"
+            }
+          ]
+        }
+      ],
+      "material_definition": {
+        "Stages": [
+          {
+            "baseColorMap": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.png",
+            "normalMap": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.png",
+            "roughnessMap": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.png"
+          },
+          {},
+          {},
+          {}
+        ],
+        "class": "Material",
+        "mapTo": "MI_Comn_car_A_00",
+        "materialTag0": "unrealEngine",
+        "materialTag1": "car_killer",
+        "materialTag2": "unrealConv",
+        "name": "MI_Comn_car_A_00",
+        "translucentBlendOp": "None",
+        "version": 1.5
+      },
+      "namespaced_definition": {
+        "Stages": [
+          {
+            "baseColorMap": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_D_d.color.png",
+            "normalMap": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_N_n.normal.png",
+            "roughnessMap": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/comn/Texture/T_car_A_00_C_r.data.png"
+          },
+          {},
+          {},
+          {}
+        ],
+        "class": "Material",
+        "mapTo": "p21b_akagi_MI_Comn_car_A_00",
+        "materialTag0": "unrealEngine",
+        "materialTag1": "car_killer",
+        "materialTag2": "unrealConv",
+        "name": "p21b_akagi_MI_Comn_car_A_00",
+        "translucentBlendOp": "None",
+        "version": 1.5
+      },
+      "nodes": [
+        {
+          "attributes": {
+            "id": "base00",
+            "name": "base00",
+            "type": "NODE"
+          },
+          "geometry_instances": []
+        },
+        {
+          "attributes": {
+            "id": "start01",
+            "name": "start01",
+            "type": "NODE"
+          },
+          "geometry_instances": []
+        },
+        {
+          "attributes": {
+            "id": "node_a200",
+            "name": "node_a200",
+            "type": "NODE"
+          },
+          "geometry_instances": [
+            {
+              "name": "node_a200",
+              "url": "#SM_comn_carG_00_47539089_31c6f84c-mesh"
+            }
+          ]
+        },
+        {
+          "attributes": {
+            "id": "bb_autobillboard25",
+            "name": "bb_autobillboard25",
+            "type": "NODE"
+          },
+          "geometry_instances": []
+        }
+      ],
+      "opacity_visual_effect": "Unknown: declared field is not proof of shader contribution",
+      "pilot": "akagi",
+      "same_stem_archive_members": [
+        "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_comn_carg_00_47539089_31c6f84c.dae"
+      ],
+      "shape_byte_count": 124354,
+      "shape_member": "levels/gameproject_akagi/art/gameproject/content/ind/assets/course/akagi/sm_comn_carg_00_47539089_31c6f84c.dae",
+      "shape_sha256": "9f18fd23e13dcff00258ad47c60bf81192802b554c68d78b4d1c2dc494037ce9",
+      "source_equivalence_except_name_mapTo": true,
+      "up_axis": "Z_UP"
+    }
+  ],
+  "status": "Verified by static inspection only",
+  "visual_plan_checks": "Passed: package/instances/positions/bands match immutable fixture"
+}

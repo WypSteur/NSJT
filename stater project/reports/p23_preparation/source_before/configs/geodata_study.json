@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "model_version": "p2-grid-diagnostic-1",
+  "study_id": "haruna_lake_south_4tiles",
+  "seed": 0,
+  "tile_layer": "dem5a_png",
+  "zoom": 15,
+  "tile_x": [29023, 29024],
+  "tile_y": [12813, 12814],
+  "coarsen_stride": 4,
+  "start_rc": [100, 8],
+  "goal_rc": [20, 119],
+  "endpoint_status": "Arbitrary diagnostic grid samples; no association to port geometry or approved world layout",
+  "osm_endpoint": "https://overpass-api.de/api/interpreter",
+  "osm_fallback_endpoint": "https://overpass.kumi.systems/api/interpreter",
+  "road_nearness_m": 35,
+  "urban_buffer_m": 20,
+  "variants": [
+    {"id": "shortest_land", "slope_weight": 0, "grade_weight": 0, "road_weight": 0, "urban_weight": 0},
+    {"id": "terrain_sensitive", "slope_weight": 8, "grade_weight": 40, "road_weight": 0, "urban_weight": 3},
+    {"id": "road_guided", "slope_weight": 5, "grade_weight": 25, "road_weight": 3, "urban_weight": 3}
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "status": "Passed static/read-only native preparation QA; no game start",
+  "plan_sha256": "52dae34c11ffbeb925186b73c58f0af45ff08b5ae42fff81c7d40769feb11ca9",
+  "plan_unchanged": true,
+  "authorization": {
+    "Bootstrap": false,
+    "Control": false,
+    "Pair": false
+  },
+  "launch_budget": {
+    "Bootstrap": 1,
+    "Control": 1,
+    "Pair": 1
+  },
+  "new_runtime_profile_and_sessions_absent": true,
+  "counts": {
+    "retention": 2441,
+    "toolchain": 173,
+    "engine_code": 21,
+    "source_archives": 13
+  },
+  "protected_files": 35,
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\WypSteur\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+        "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p23_runtime.py",
+        "preflight",
+        "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p23_runtime01\\plan.local.json",
+        "Bootstrap"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"phase\": \"Bootstrap\",\n  \"status\": \"Read-only preflight passed; no staging/launch\",\n  \"approval\": false,\n  \"runtime_acceptance\": \"Unknown\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\p23_native.ps1",
+        "-Phase",
+        "Bootstrap",
+        "-ValidateOnly",
+        "-PlanPath",
+        "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p23_runtime01\\plan.local.json"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"phase\": \"Bootstrap\",\n  \"status\": \"Read-only preflight passed; no staging/launch\",\n  \"approval\": false,\n  \"runtime_acceptance\": \"Unknown\"\n}\nRead-only validation; no runtime profile/session/staging/launch.\n",
+      "stderr": ""
+    }
+  ],
+  "runtime_acceptance": "Unknown; explicit renewed approval and native evidence required"
+}

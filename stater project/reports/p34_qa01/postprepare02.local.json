@@ -1,0 +1,90 @@
+{
+  "approval": null,
+  "authorization": {
+    "Bootstrap": false,
+    "Diagnostic": false
+  },
+  "capacity_current": {
+    "deficits_bytes": {},
+    "observed_free_bytes": {
+      "C:": 2502447104,
+      "D:": 63665999872
+    },
+    "package_already_staged": false,
+    "passed": true,
+    "policy": {
+      "cache_budget_bytes": 1073741824,
+      "evidence_budget_bytes": 268435456,
+      "system_reserve_bytes": 2147483648
+    },
+    "policy_status": "Declared engineering headroom, not measured official minimum",
+    "required_free_bytes": {
+      "C:": 2147483648,
+      "D:": 1342296916
+    },
+    "staged_or_launched": false
+  },
+  "capacity_preparation": {
+    "deficits_bytes": {},
+    "observed_free_bytes": {
+      "C:": 2503032832,
+      "D:": 63666028544
+    },
+    "package_already_staged": false,
+    "passed": true,
+    "policy": {
+      "cache_budget_bytes": 1073741824,
+      "evidence_budget_bytes": 268435456,
+      "system_reserve_bytes": 2147483648
+    },
+    "policy_status": "Declared engineering headroom, not measured official minimum",
+    "required_free_bytes": {
+      "C:": 2147483648,
+      "D:": 1342296916
+    },
+    "staged_or_launched": false
+  },
+  "code_pins": 14,
+  "historical_drift_counts": {
+    "added": 17,
+    "changed": 16,
+    "removed": 0
+  },
+  "install_root": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive",
+  "isolation_disjoint": true,
+  "launch_budget": {
+    "Bootstrap": 0,
+    "Diagnostic": 0
+  },
+  "logger": {
+    "destination": "D:\\NotSoJapanToge_Runtime\\terrain_transform01\\current\\lua\\ge\\extensions\\nsjtP34Terrain.lua",
+    "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\tools\\nsjtP34Terrain.lua",
+    "sha256": "ae886faae979b6e87a498365d64db01c8df8528d228233362f51b92acf4a221b"
+  },
+  "native_acceptance": "Unknown",
+  "normal_profile": "C:\\Users\\WypSteur\\AppData\\Local\\BeamNG\\BeamNG.drive\\current",
+  "operation": "Read-only post-preparation review; no profile/staging/game/rearming",
+  "package": {
+    "destination": "D:\\NotSoJapanToge_Runtime\\terrain_transform01\\current\\mods\\nsjt_p34_terrain.zip",
+    "path": "D:\\NotSoJapanToge_Geodata\\p34\\fixture03\\nsjt_p34_terrain.zip",
+    "sha256": "a21106817e6729684eff288b0fb211553fd8b3c8dce8d53731ba1756284d5bfa",
+    "size_bytes": 119636
+  },
+  "plan": "D:\\NotSoJapanToge_RuntimeEvidence\\p34_terrain02\\plan.local.json",
+  "plan_sha256": "e8e9e8144f344cd417e5ddc210de30fc9ebf4bf61f2aa856e98074bd29085edb",
+  "preparation_pins": 3,
+  "profile_exists": false,
+  "protected_current_files": 63,
+  "qa_record": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p34_qa01\\final_review03.local.json",
+  "qa_sha256": "fb6c21ee3619b6de83a6e5c1f3c7eb5e891826bff1ccf2867aa52d843e4e136a",
+  "read_only_bootstrap_preflight": {
+    "authorized": false,
+    "launch_budget": 0,
+    "phase": "Bootstrap",
+    "status": "Read-only preflight passed"
+  },
+  "scope_sha256": "31f40dad03eda933a9e9b822e80e6125ee024323726655b0e313f2ba056d6a81",
+  "sessions_exist": false,
+  "source_and_accepted_pins": 15,
+  "verdict": "Passed"
+}

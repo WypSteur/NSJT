@@ -1,0 +1,41 @@
+{
+  "status": "Verified by test: runtime evidence/integrity, not complete physical coverage",
+  "checks": {
+    "recorded_authorization_and_session": true,
+    "exact_executable_arguments_working_directory": true,
+    "version_and_d3d12_observed": true,
+    "exact_isolated_userpath_logged": true,
+    "akina_level_load_and_end_logged": true,
+    "only_akina_level_loaded": true,
+    "game_exit_zero_no_wrapper_failure": true,
+    "cloud_inactive_listener_disabled": true,
+    "source_staged_hashes_match_at_copy_and_exit": true,
+    "source_staged_hashes_still_match_now": true,
+    "all_13_original_archives_unchanged": true,
+    "only_active_akina_mod": true,
+    "source_log_copy_stable_and_hash_matched": true,
+    "successful_bootstrap_preserved": true,
+    "protected_file_contents_unchanged": true,
+    "only_permitted_ini_metadata_change": true,
+    "no_game_process_and_executable_unchanged": true,
+    "runtime_errors_recorded_not_hidden": true,
+    "no_screenshot_evidence_claimed": true,
+    "current_targeted_steam_launch_options_absent": true
+  },
+  "all_checks_passed": true,
+  "start_utc": "2026-11-06T10:14:28.2521102Z",
+  "end_utc": "2026-11-06T10:18:35.9239365Z",
+  "exit_code": 0,
+  "runtime_log_sha256": "add4dddf5aaf2f40e21b5225b619a069a20155bb033845de15d8b3771c145323",
+  "runtime_error_lines": 29,
+  "runtime_warning_lines": 39,
+  "user_report": [
+    "everything is ok",
+    "driving and crashing"
+  ],
+  "user_observation_scope": "User-reported driving/crash testing, overall OK; target/speed/positions not specified",
+  "known_exact_sample_coverage": 0,
+  "fully_verified_physical_baseline": false,
+  "new_game_launches_by_agent": 0,
+  "further_launch_authorized": false
+}

@@ -1,0 +1,628 @@
+{
+  "executable": {
+    "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\Bin64\\BeamNG.drive.x64.exe",
+    "sha256": "e3d05c05332676aa0b90c869b61002e9ab0aaee020a93611715ae7871a4c929a"
+  },
+  "installed_lua": {
+    "lua/ge/extensions/core/terrain.lua": {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\core\\terrain.lua",
+      "matches": [
+        {
+          "excerpt": "    local terrains = scenetree.findClassObjects(\"TerrainBlock\")\n    if next(terrains) then\n      terrain = scenetree.findObject(terrains[1])\n      terrainId = terrain:getId()\n    end\n  end",
+          "line": 14,
+          "needle": "terrain = scenetree.findObject(terrains[1])"
+        },
+        {
+          "excerpt": "  local terrain = getTerrain()\n  if terrain then\n    return terrain:getHeight(point)\n  end\nend\n",
+          "line": 24,
+          "needle": "return terrain:getHeight(point)"
+        },
+        {
+          "excerpt": "  local terrain = getTerrain()\n  if terrain then\n    return terrain:getNormal(point, true, true)\n  end\nend\n",
+          "line": 31,
+          "needle": "return terrain:getNormal(point, true, true)"
+        }
+      ],
+      "sha256": "39361d636d7414a3181e881766ea65868447cccdbfe692740dae21b3dc9f7f90",
+      "status": "Observed installed Lua consumer; native C++ implementation not supplied"
+    },
+    "lua/ge/extensions/editor/api/object.lua": {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\api\\object.lua",
+      "matches": [
+        {
+          "excerpt": "    if obj and obj.getTransform then\n      local mat = obj:getTransform()\n      local wPos = mat:getColumn(3)\n\n      selectionCentroid.x = selectionCentroid.x + wPos.x\n      selectionCentroid.y = selectionCentroid.y + wPos.y",
+          "line": 149,
+          "needle": "local wPos = mat:getColumn(3)"
+        },
+        {
+          "excerpt": "            elseif child.getTransform then\n              local mat = child:getTransform()\n              local wPos = mat:getColumn(3)\n\n              objectsCentroid.x = objectsCentroid.x + wPos.x\n              objectsCentroid.y = objectsCentroid.y + wPos.y",
+          "line": 1029,
+          "needle": "local wPos = mat:getColumn(3)"
+        }
+      ],
+      "sha256": "bedc5472416afc3f889ce3fb68ad9094ad46c1f765375899b6a6a77cf6e03e32",
+      "status": "Observed installed Lua consumer; native C++ implementation not supplied"
+    },
+    "lua/ge/extensions/editor/masterSpline/autoRoadGen.lua": {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\masterSpline\\autoRoadGen.lua",
+      "matches": [
+        {
+          "excerpt": "  local te = extensions.editor_terrainEditor.getTerrainEditor()\n  local extents = tb:getWorldBox():getExtents()\n  local cellSize = tb:getSquareSize()\n  local terrainX, terrainY = extents.x * 2, extents.y * 2\n  local cellInv = 1.0 / cellSize\n  local xRes, yRes = floor(terrainX * cellInv + 1), floor(terrainY * cellInv + 1)",
+          "line": 192,
+          "needle": "local cellSize = tb:getSquareSize()"
+        }
+      ],
+      "sha256": "dc590680075da1dac749cffb31deb7af95b3ae8fc526495ad4a08e87026c8956",
+      "status": "Observed installed Lua consumer; native C++ implementation not supplied"
+    },
+    "lua/ge/extensions/editor/roadArchitect/terraform.lua": {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\roadArchitect\\terraform.lua",
+      "matches": [
+        {
+          "excerpt": "  local te = terrainEditorApi and terrainEditorApi.getTerrainEditor and terrainEditorApi.getTerrainEditor()\n  if not te then\n    te = fallbackTerrainEditor or TerrainEditor()\n    fallbackTerrainEditor = te\n  end\n  if not tb then",
+          "line": 34,
+          "needle": "te = fallbackTerrainEditor or TerrainEditor()"
+        },
+        {
+          "excerpt": "    return\n  end\n  local extents = tb:getWorldBox():getExtents()\n  local center = tb:getWorldBox():getCenter()\n  local xHalf, yHalf = extents.x * 0.5, extents.y * 0.5\n  local tXMin, tXMax, tYMin, tYMax = center.x - xHalf, center.x + xHalf, center.y - yHalf, center.y + yHalf",
+          "line": 310,
+          "needle": "local extents = tb:getWorldBox():getExtents()"
+        },
+        {
+          "excerpt": "    return\n  end\n  local extents = tb:getWorldBox():getExtents()\n  local center = tb:getWorldBox():getCenter()\n  local xHalf, yHalf = extents.x * 0.5, extents.y * 0.5\n  local tXMin, tXMax, tYMin, tYMax = center.x - xHalf, center.x + xHalf, center.y - yHalf, center.y + yHalf",
+          "line": 460,
+          "needle": "local extents = tb:getWorldBox():getExtents()"
+        },
+        {
+          "excerpt": "    return {}\n  end\n  local extents = tb:getWorldBox():getExtents()\n  local center = tb:getWorldBox():getCenter()\n  local xHalf, yHalf = extents.x * 0.5, extents.y * 0.5\n  local tXMin, tXMax, tYMin, tYMax = center.x - xHalf, center.x + xHalf, center.y - yHalf, center.y + yHalf",
+          "line": 610,
+          "needle": "local extents = tb:getWorldBox():getExtents()"
+        },
+        {
+          "excerpt": "    return\n  end\n  local extents = tb:getWorldBox():getExtents()\n  local center = tb:getWorldBox():getCenter()\n  local xHalf, yHalf = extents.x * 0.5, extents.y * 0.5\n  local tXMin, tXMax, tYMin, tYMax = center.x - xHalf, center.x + xHalf, center.y - yHalf, center.y + yHalf",
+          "line": 640,
+          "needle": "local extents = tb:getWorldBox():getExtents()"
+        },
+        {
+          "excerpt": "    return\n  end\n  local extents = tb:getWorldBox():getExtents()\n  local center = tb:getWorldBox():getCenter()\n  local xHalf, yHalf = extents.x * 0.5, extents.y * 0.5\n  local tXMin, tXMax, tYMin, tYMax = center.x - xHalf, center.x + xHalf, center.y - yHalf, center.y + yHalf",
+          "line": 682,
+          "needle": "local extents = tb:getWorldBox():getExtents()"
+        },
+        {
+          "excerpt": "  -- Initialize the mask.\n  local gMin, gMax = Point2I(0, 0), Point2I(0, 0)\n  te:worldToGridByPoint2I(vec3(floor(max(tXMin, box.xMin)), floor(max(tYMin, box.yMin))), gMin, tb)\n  te:worldToGridByPoint2I(vec3(ceil(min(tXMax, box.xMax)), ceil(min(tYMax, box.yMax))), gMax, tb)\n  local bXMin, bXMax, bYMin, bYMax = gMin.x, gMax.x, gMin.y, gMax.y\n  local xSize, ySize = bXMax - bXMin, bYMax - bYMin",
+          "line": 323,
+          "needle": "te:worldToGridByPoint2I"
+        },
+        {
+          "excerpt": "  local gMin, gMax = Point2I(0, 0), Point2I(0, 0)\n  te:worldToGridByPoint2I(vec3(floor(max(tXMin, box.xMin)), floor(max(tYMin, box.yMin))), gMin, tb)\n  te:worldToGridByPoint2I(vec3(ceil(min(tXMax, box.xMax)), ceil(min(tYMax, box.yMax))), gMax, tb)\n  local bXMin, bXMax, bYMin, bYMax = gMin.x, gMax.x, gMin.y, gMax.y\n  local xSize, ySize = bXMax - bXMin, bYMax - bYMin\n",
+          "line": 324,
+          "needle": "te:worldToGridByPoint2I"
+        },
+        {
+          "excerpt": "  -- Initialize the mask.\n  local gMin, gMax = Point2I(0, 0), Point2I(0, 0)\n  te:worldToGridByPoint2I(vec3(floor(max(tXMin, box.xMin)), floor(max(tYMin, box.yMin))), gMin, tb)\n  te:worldToGridByPoint2I(vec3(ceil(min(tXMax, box.xMax)), ceil(min(tYMax, box.yMax))), gMax, tb)\n  local bXMin, bXMax, bYMin, bYMax = gMin.x, gMax.x, gMin.y, gMax.y\n  local xSize, ySize = bXMax - bXMin, bYMax - bYMin",
+          "line": 477,
+          "needle": "te:worldToGridByPoint2I"
+        },
+        {
+          "excerpt": "  local gMin, gMax = Point2I(0, 0), Point2I(0, 0)\n  te:worldToGridByPoint2I(vec3(floor(max(tXMin, box.xMin)), floor(max(tYMin, box.yMin))), gMin, tb)\n  te:worldToGridByPoint2I(vec3(ceil(min(tXMax, box.xMax)), ceil(min(tYMax, box.yMax))), gMax, tb)\n  local bXMin, bXMax, bYMin, bYMax = gMin.x, gMax.x, gMin.y, gMax.y\n  local xSize, ySize = bXMax - bXMin, bYMax - bYMin\n",
+          "line": 478,
+          "needle": "te:worldToGridByPoint2I"
+        },
+        {
+          "excerpt": "  -- Update the terrain block.\n  local gMin, gMax = Point2I(0, 0), Point2I(0, 0)\n  te:worldToGridByPoint2I(vec3(floor(tXMin), floor(tYMin)), gMin, tb)\n  te:worldToGridByPoint2I(vec3(ceil(tXMax), ceil(tYMax)), gMax, tb)\n  tb:updateGrid(vec3(gMin.x, gMin.y), vec3(gMax.x, gMax.y))\nend",
+          "line": 666,
+          "needle": "te:worldToGridByPoint2I"
+        },
+        {
+          "excerpt": "  local gMin, gMax = Point2I(0, 0), Point2I(0, 0)\n  te:worldToGridByPoint2I(vec3(floor(tXMin), floor(tYMin)), gMin, tb)\n  te:worldToGridByPoint2I(vec3(ceil(tXMax), ceil(tYMax)), gMax, tb)\n  tb:updateGrid(vec3(gMin.x, gMin.y), vec3(gMax.x, gMax.y))\nend\n",
+          "line": 667,
+          "needle": "te:worldToGridByPoint2I"
+        },
+        {
+          "excerpt": "  -- Initialize the mask.\n  local gMin, gMax = Point2I(0, 0), Point2I(0, 0)\n  te:worldToGridByPoint2I(vec3(tXMin, tYMin), gMin, tb)\n  te:worldToGridByPoint2I(vec3(tXMax, tYMax), gMax, tb)\n  local bXMin, bXMax, bYMin, bYMax = gMin.x, gMax.x, gMin.y, gMax.y\n  local xSize, ySize = bXMax - bXMin, bYMax - bYMin",
+          "line": 698,
+          "needle": "te:worldToGridByPoint2I"
+        },
+        {
+          "excerpt": "  local gMin, gMax = Point2I(0, 0), Point2I(0, 0)\n  te:worldToGridByPoint2I(vec3(tXMin, tYMin), gMin, tb)\n  te:worldToGridByPoint2I(vec3(tXMax, tYMax), gMax, tb)\n  local bXMin, bXMax, bYMin, bYMax = gMin.x, gMax.x, gMin.y, gMax.y\n  local xSize, ySize = bXMax - bXMin, bYMax - bYMin\n",
+          "line": 699,
+          "needle": "te:worldToGridByPoint2I"
+        },
+        {
+          "excerpt": "    for y = 0, ySize do\n      local gY = bYMin + y\n      local pWS = te:gridToWorldByPoint2I(Point2I(gX, gY), tb)\n      fixedMaskX[y] = 0\n      for tIdx in tree:queryNotNested(pWS.x, pWS.y, pWS.x, pWS.y) do\n        local z = intersectsUp_Quad_Barycentric(pWS, quads[tIdx])",
+          "line": 339,
+          "needle": "te:gridToWorldByPoint2I"
+        },
+        {
+          "excerpt": "    for y = 0, ySize do\n      local gY = bYMin + y\n      local pWS = te:gridToWorldByPoint2I(Point2I(gX, gY), tb)\n      fixedMaskX[y] = 0\n      for tIdx in tree:queryNotNested(pWS.x, pWS.y, pWS.x, pWS.y) do\n        local z = intersectsUp_Quad_Barycentric(pWS, quads[tIdx])",
+          "line": 493,
+          "needle": "te:gridToWorldByPoint2I"
+        },
+        {
+          "excerpt": "    for y = 0, ySize do\n      roadMaskX[y] = 0\n      local pWS = te:gridToWorldByPoint2I(Point2I(x, y), tb)\n      for tIdx in tree:queryNotNested(pWS.x, pWS.y, pWS.x, pWS.y) do\n        local z = intersectsUp_Quad_Barycentric(pWS, quads[tIdx])\n        if z then",
+          "line": 712,
+          "needle": "te:gridToWorldByPoint2I"
+        }
+      ],
+      "sha256": "06d7ef109e1ee0e6e275c2dc50f16d398e8d01b70bbf8ec203d34c5ab8c28b33",
+      "status": "Observed installed Lua consumer; native C++ implementation not supplied"
+    },
+    "lua/ge/extensions/editor/terrainEditor.lua": {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\editor\\terrainEditor.lua",
+      "matches": [
+        {
+          "excerpt": "  var.paintMaterialNamesArray = {}\n  local paintMaterialIndices = {}\n  local mtls = terrainBlock:getMaterials()\n\n  for k, mtl in ipairs(mtls) do\n    local mtlName = mtl:getInternalName()",
+          "line": 912,
+          "needle": "local mtls = terrainBlock:getMaterials()"
+        },
+        {
+          "excerpt": "          local terrainBlock = terrainBlockId and scenetree.findObjectById(terrainBlockId)\n          if terrainBlock and hit then\n            local height = terrainBlock:getHeight(vec3(hit.pos.x,hit.pos.y,0)) - terrainBlock:getPosition().z\n            editor.setPreference(\"terrainEditor.general.brushHeight\", height)\n            setBrushHeight()\n          end",
+          "line": 3066,
+          "needle": "terrainBlock:getHeight(vec3(hit.pos.x,hit.pos.y,0)) - terrainBlock:getPosition().z"
+        }
+      ],
+      "sha256": "ae6f745ee2221c371f1d316f01f9d4648b868bdc54249a9ac00422e666945250",
+      "status": "Observed installed Lua consumer; native C++ implementation not supplied"
+    },
+    "lua/ge/extensions/gameplay/util/routeGenerator.lua": {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\gameplay\\util\\routeGenerator.lua",
+      "matches": [
+        {
+          "excerpt": "  if terrain then\n    local worldBox = terrain:getWorldBox()\n    local minE = worldBox.minExtents\n    local maxE = worldBox.maxExtents\n    return vec3(\n      minE.x + math.random() * (maxE.x - minE.x),",
+          "line": 831,
+          "needle": "local minE = worldBox.minExtents"
+        },
+        {
+          "excerpt": "    local worldBox = terrain:getWorldBox()\n    local minE = worldBox.minExtents\n    local maxE = worldBox.maxExtents\n    return vec3(\n      minE.x + math.random() * (maxE.x - minE.x),\n      minE.y + math.random() * (maxE.y - minE.y),",
+          "line": 832,
+          "needle": "local maxE = worldBox.maxExtents"
+        }
+      ],
+      "sha256": "f0baff707219bc9872f397869cd50ce4e773688ea221df29765a81f7fa38f9c0",
+      "status": "Observed installed Lua consumer; native C++ implementation not supplied"
+    },
+    "lua/ge/extensions/ui/uiNavi.lua": {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\ui\\uiNavi.lua",
+      "matches": [
+        {
+          "excerpt": "  local terr = getObjectByClass(\"TerrainBlock\")\n  if terr then\n    local blockSize = terr:getWorldBlockSize()\n    local minimapImage = terr.minimapImage -- minimapImage is a BString\n    if minimapImage:startswith(\"/\") then\n      minimapImage = minimapImage:sub(2)",
+          "line": 359,
+          "needle": "local blockSize = terr:getWorldBlockSize()"
+        }
+      ],
+      "sha256": "83ff243d201184f1d7fb25fef7cde0b6f2f30abf0b10be394624f4bc2ed1802a",
+      "status": "Observed installed Lua consumer; native C++ implementation not supplied"
+    },
+    "lua/ge/extensions/util/screenshotCreator/vehicleSetup.lua": {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\util\\screenshotCreator\\vehicleSetup.lua",
+      "matches": [
+        {
+          "excerpt": "  local rayStart = vec3(position.x, position.y, position.z + groundProbeAbove)\n  local rayLength = groundProbeAbove + groundProbeBelow\n  local distance = tonumber(castRayStatic(rayStart, vec3(0, 0, -1), rayLength)) or rayLength\n  if distance >= 0 and distance < rayLength then\n    local groundHeight = rayStart.z - distance\n    if groundHeight <= position.z + groundHeightAboveTolerance",
+          "line": 32,
+          "needle": "tonumber(castRayStatic(rayStart, vec3(0, 0, -1), rayLength))"
+        },
+        {
+          "excerpt": "  local rayStart = vec3(center.x, center.y, top + groundProbeAbove)\n  local rayLength = top - bottom + groundProbeAbove + groundProbeBelow\n  local distance = tonumber(castRayStatic(rayStart, vec3(0, 0, -1), rayLength))\n  if distance and distance >= 0 and distance < rayLength then\n    return rayStart.z - distance\n  end",
+          "line": 55,
+          "needle": "tonumber(castRayStatic(rayStart, vec3(0, 0, -1), rayLength))"
+        },
+        {
+          "excerpt": "  local rayLength = top - bottom + groundProbeAbove + groundProbeBelow\n  local distance = tonumber(castRayStatic(rayStart, vec3(0, 0, -1), rayLength))\n  if distance and distance >= 0 and distance < rayLength then\n    return rayStart.z - distance\n  end\n  return bottom",
+          "line": 56,
+          "needle": "if distance and distance >= 0 and distance < rayLength then"
+        }
+      ],
+      "sha256": "9eb6b5a054039efc6fb57397a5d8922177ebd7560fa314907016cfaf535dde1a",
+      "status": "Observed installed Lua consumer; native C++ implementation not supplied"
+    },
+    "lua/ge/extensions/util/tileBake.lua": {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\extensions\\util\\tileBake.lua",
+      "matches": [
+        {
+          "excerpt": "local function scaledTransform(m, scale)\n  local out = MatrixF(true)\n  out:setColumn(0, m:getColumn(0))\n  out:setColumn(1, m:getColumn(1))\n  out:setColumn(2, m:getColumn(2))\n  out:setColumn(3, m:getColumn(3))",
+          "line": 60,
+          "needle": "out:setColumn(0, m:getColumn(0))"
+        },
+        {
+          "excerpt": "  local out = MatrixF(true)\n  out:setColumn(0, m:getColumn(0))\n  out:setColumn(1, m:getColumn(1))\n  out:setColumn(2, m:getColumn(2))\n  out:setColumn(3, m:getColumn(3))\n  out:scale(scale)",
+          "line": 61,
+          "needle": "out:setColumn(1, m:getColumn(1))"
+        },
+        {
+          "excerpt": "  out:setColumn(0, m:getColumn(0))\n  out:setColumn(1, m:getColumn(1))\n  out:setColumn(2, m:getColumn(2))\n  out:setColumn(3, m:getColumn(3))\n  out:scale(scale)\n  return out",
+          "line": 62,
+          "needle": "out:setColumn(2, m:getColumn(2))"
+        },
+        {
+          "excerpt": "  out:setColumn(1, m:getColumn(1))\n  out:setColumn(2, m:getColumn(2))\n  out:setColumn(3, m:getColumn(3))\n  out:scale(scale)\n  return out\nend",
+          "line": 63,
+          "needle": "out:setColumn(3, m:getColumn(3))"
+        },
+        {
+          "excerpt": "        local c = obj:getWorldBox():getCenter()\n        local tx, ty = math.floor(c.x / TILE_SIZE), math.floor(c.y / TILE_SIZE)\n        local m = scaledTransform(obj:getTransform(), obj:getScale())\n        local t = getTile(tx, ty)\n        table.insert(t.insts, { shape = shape, m = m })\n        t.statics = t.statics + 1",
+          "line": 78,
+          "needle": "scaledTransform(obj:getTransform(), obj:getScale())"
+        }
+      ],
+      "sha256": "a0f4b61c55b7459258acfdb86a0bd1e00e0e639d73cf47f83f21cef082497c21",
+      "status": "Observed installed Lua consumer; native C++ implementation not supplied"
+    },
+    "lua/ge/spawn.lua": {
+      "file": "D:\\SteamLibrary\\steamapps\\common\\BeamNG.drive\\lua\\ge\\spawn.lua",
+      "matches": [
+        {
+          "excerpt": "    local rayDir = randPoint - intendedPos\n    local rayLength = rayDir:length()\n    if castRayStatic(intendedPos, rayDir, rayLength) >= rayLength then\n      visibleToDirection = true\n    end\n    if castRayStatic(randPoint, -rayDir, rayLength) >= rayLength then",
+          "line": 193,
+          "needle": "if castRayStatic(intendedPos, rayDir, rayLength) >= rayLength then"
+        }
+      ],
+      "sha256": "f4d2b3d92e6430153e601ea3c9a32b2dcef6ce5921a98a35d2a8bfac8a562f4c",
+      "status": "Observed installed Lua consumer; native C++ implementation not supplied"
+    }
+  },
+  "operation": "Offline read-only evidence extraction; no runtime/staging/install/profile writes",
+  "placements": {
+    "file": "D:\\NotSoJapanToge_Geodata\\p33\\engineering03\\haruna_akagi_3_7500_3301\\placements.json",
+    "sha256": "4835309d293a870dc3e357afc3601124d628d9529e2d6dd7e1907f7148a6002e",
+    "value": {
+      "akagi": {
+        "scale": 1,
+        "schema": "nsjt-geographic-stage-placement/2",
+        "source_anchor_xy_m": [
+          0,
+          0
+        ],
+        "translation_xyz_m": [
+          -1937.9754357450165,
+          2682.166562877188,
+          688.008350025001
+        ],
+        "yaw_degrees": -0.7209316360563326
+      },
+      "akina": {
+        "scale": 1,
+        "schema": "nsjt-geographic-stage-placement/2",
+        "source_anchor_xy_m": [
+          0,
+          0
+        ],
+        "translation_xyz_m": [
+          -9440.535050117756,
+          49.0582584380536,
+          0
+        ],
+        "yaw_degrees": -0.2147142705823267
+      }
+    }
+  },
+  "schema": "nsjt-p34-method-evidence/1",
+  "source_stages": {
+    "akagi": {
+      "archive": "D:\\Initial D The Arcade Map Ports\\gameproject_akagi.zip",
+      "sha256_after": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "sha256_before": "8573b3f93ac05dd3aab333a59218518917544c6f3f0ec4fbcf1661bd207ff63f",
+      "source_qualified_default_witnesses": [
+        {
+          "omitted_fields": [
+            "position",
+            "rotationMatrix",
+            "scale"
+          ],
+          "record": {
+            "__parent": "exported",
+            "_line": 676,
+            "_member": "levels/gameproject_akagi/main/missiongroup/exported/items.level.json",
+            "class": "TSStatic",
+            "collisionType": "Visible Mesh Final",
+            "decalType": "None",
+            "isRenderEnabled": false,
+            "locked": true,
+            "playAmbient": false,
+            "shapeName": "/levels/GameProject_akagi/art/GameProject/Content/IND/Assets/COURSE/akagi/SM_akagi_dry_asset_00_50e4fc39_7910483f.dae",
+            "useInstanceRenderData": true
+          }
+        },
+        {
+          "omitted_fields": [
+            "rotationMatrix"
+          ],
+          "record": {
+            "__parent": "Level_objects",
+            "_line": 6,
+            "_member": "levels/gameproject_akagi/main/missiongroup/level_objects/items.level.json",
+            "class": "SFXEmitter",
+            "fadeInTime": 0,
+            "fadeOutTime": 0,
+            "is3D": false,
+            "isStreaming": true,
+            "locked": true,
+            "name": "Rain_Sound",
+            "numDrops": "0",
+            "position": [
+              -119.407692,
+              -42.3697281,
+              100.306946
+            ],
+            "scale": [
+              100,
+              100,
+              100
+            ],
+            "track": "amb_rain_medium",
+            "volume": 0
+          }
+        },
+        {
+          "omitted_fields": [
+            "position",
+            "rotationMatrix"
+          ],
+          "record": {
+            "__parent": "Level_objects",
+            "_line": 9,
+            "_member": "levels/gameproject_akagi/main/missiongroup/level_objects/items.level.json",
+            "class": "SFXEmitter",
+            "fadeInTime": 0,
+            "fadeOutTime": 0,
+            "filename": "/levels/gameproject_akagi/art/sound/rain_hard.mp3",
+            "is3D": false,
+            "isStreaming": true,
+            "locked": true,
+            "name": "thndr_rain",
+            "numDrops": "0",
+            "persistentId": "269cea0e-a6ed-499f-a874-a454f3cc4703",
+            "scale": [
+              100,
+              100,
+              100
+            ],
+            "sourceGroup": "AudioChannelEnvironment",
+            "volume": 0
+          }
+        },
+        {
+          "omitted_fields": [
+            "rotationMatrix"
+          ],
+          "record": {
+            "__parent": "Sound",
+            "_line": 1,
+            "_member": "levels/gameproject_akagi/main/missiongroup/sound/items.level.json",
+            "class": "SFXSpace",
+            "name": "SFXSpace_3",
+            "position": [
+              1971.37964,
+              1048.81726,
+              194.596344
+            ],
+            "scale": [
+              4000,
+              5000,
+              1000
+            ],
+            "soundAmbience": "Amb_WC_Forest"
+          }
+        },
+        {
+          "omitted_fields": [
+            "rotationMatrix"
+          ],
+          "record": {
+            "__parent": "Sound",
+            "_line": 2,
+            "_member": "levels/gameproject_akagi/main/missiongroup/sound/items.level.json",
+            "class": "SFXSpace",
+            "name": "SFXSpace_2",
+            "position": [
+              1971.37964,
+              1048.81726,
+              194.596344
+            ],
+            "scale": [
+              4000,
+              5000,
+              1000
+            ],
+            "soundAmbience": "Amb_EC_Forest_Sparse"
+          }
+        },
+        {
+          "omitted_fields": [
+            "rotationMatrix"
+          ],
+          "record": {
+            "__parent": "Sound",
+            "_line": 3,
+            "_member": "levels/gameproject_akagi/main/missiongroup/sound/items.level.json",
+            "class": "SFXSpace",
+            "name": "SFXSpace_1",
+            "position": [
+              1971.37964,
+              1048.81726,
+              194.596344
+            ],
+            "scale": [
+              4000,
+              5000,
+              1000
+            ],
+            "soundAmbience": "Amb_ATT_Mountain"
+          }
+        }
+      ],
+      "terrain_payload": {
+        "height_sample_count": 65536,
+        "layer_histogram": {
+          "0": 65536
+        },
+        "material_count": 1,
+        "material_names": [
+          "ASPHALT"
+        ],
+        "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104",
+        "size": 256,
+        "size_bytes": 196625,
+        "stored_height_u16_max": 16384,
+        "stored_height_u16_min": 16384,
+        "version": 9
+      },
+      "terrain_record": {
+        "__parent": "Level_objects",
+        "_line": 5,
+        "_member": "levels/gameproject_akagi/main/missiongroup/level_objects/items.level.json",
+        "class": "TerrainBlock",
+        "maxHeight": 0,
+        "name": "theTerrain",
+        "numDrops": "0",
+        "position": [
+          -752.116699,
+          3202.08301,
+          -155
+        ],
+        "rotationMatrix": [
+          0.999999881,
+          0,
+          0,
+          0,
+          0.999999821,
+          0,
+          0,
+          0,
+          0.999999881
+        ],
+        "squareSize": 14,
+        "terrainFile": "/levels/gameproject_akagi/terrain.ter",
+        "volume": "0"
+      }
+    },
+    "akina": {
+      "archive": "D:\\Initial D The Arcade Map Ports\\gameproject_akina_day_dry.zip",
+      "sha256_after": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "sha256_before": "77c4c49f70443f873c80d9c72af1a91ca44df4eca89817fd18d6e6d4d27d4b4e",
+      "source_qualified_default_witnesses": [
+        {
+          "omitted_fields": [
+            "position",
+            "rotationMatrix",
+            "scale"
+          ],
+          "record": {
+            "__parent": "exported",
+            "_line": 5,
+            "_member": "levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json",
+            "class": "TSStatic",
+            "collisionType": "Visible Mesh Final",
+            "decalType": "None",
+            "isRenderEnabled": false,
+            "playAmbient": false,
+            "shapeName": "/levels/GameProject_akina_day_dry/art/GameProject/shapes/SM_akina_dry_asset_02_4c6e6649_26d8625d.dae",
+            "useInstanceRenderData": true
+          }
+        },
+        {
+          "omitted_fields": [
+            "rotationMatrix"
+          ],
+          "record": {
+            "__parent": "Level_objects",
+            "_line": 6,
+            "_member": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/items.level.json",
+            "class": "SFXEmitter",
+            "fadeInTime": 0,
+            "fadeOutTime": 0,
+            "is3D": false,
+            "isStreaming": true,
+            "locked": true,
+            "name": "Rain_Sound",
+            "numDrops": "0",
+            "position": [
+              -119.407692,
+              -42.3697281,
+              100.306946
+            ],
+            "scale": [
+              100,
+              100,
+              100
+            ],
+            "track": "amb_rain_medium",
+            "volume": 0
+          }
+        },
+        {
+          "omitted_fields": [
+            "position",
+            "rotationMatrix"
+          ],
+          "record": {
+            "__parent": "Level_objects",
+            "_line": 9,
+            "_member": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/items.level.json",
+            "class": "SFXEmitter",
+            "fadeInTime": 0,
+            "fadeOutTime": 0,
+            "fileName": "/levels/gameproject_akina_day_dry/art/sound/rain_hard.mp3",
+            "is3D": false,
+            "isStreaming": true,
+            "locked": true,
+            "name": "thndr_rain",
+            "numDrops": "0",
+            "persistentId": "269cea0e-a6ed-499f-a874-a454f3cc4703",
+            "scale": [
+              100,
+              100,
+              100
+            ],
+            "sourceGroup": "AudioChannelEnvironment",
+            "volume": 0
+          }
+        }
+      ],
+      "terrain_payload": {
+        "height_sample_count": 65536,
+        "layer_histogram": {
+          "0": 65536
+        },
+        "material_count": 1,
+        "material_names": [
+          "ASPHALT"
+        ],
+        "sha256": "cec7446f08428f7dd5fb1bb06ccbfe4d0630c104f7e757ab3b519cef80a11104",
+        "size": 256,
+        "size_bytes": 196625,
+        "stored_height_u16_max": 16384,
+        "stored_height_u16_min": 16384,
+        "version": 9
+      },
+      "terrain_record": {
+        "__parent": "Level_objects",
+        "_line": 5,
+        "_member": "levels/gameproject_akina_day_dry/main/missiongroup/level_objects/items.level.json",
+        "class": "TerrainBlock",
+        "locked": true,
+        "maxHeight": 0,
+        "name": "theTerrain",
+        "numDrops": "0",
+        "position": [
+          -752.116699,
+          3202.08301,
+          0
+        ],
+        "rotationMatrix": [
+          0.999999881,
+          0,
+          0,
+          0,
+          0.999999821,
+          0,
+          0,
+          0,
+          0.999999881
+        ],
+        "squareSize": 14,
+        "terrainFile": "/levels/gameproject_akina_day_dry/terrain.ter",
+        "volume": "0"
+      }
+    }
+  }
+}

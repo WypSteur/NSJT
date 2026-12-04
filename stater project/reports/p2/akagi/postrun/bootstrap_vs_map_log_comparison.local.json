@@ -1,0 +1,1104 @@
+{
+  "new_issue_signatures": [
+    "D|inputHelper|           Failed to assign any FFB interface for action \"accelerate\" in vehicle 'sunburst2', vehicle ID 20411. Dumping the 2 binding candidates that were considered:",
+    "D|inputHelper|           Failed to assign any FFB interface for action \"brake\" in vehicle 'sunburst2', vehicle ID 20411. Dumping the 2 binding candidates that were considered:",
+    "E|GELua.lua| Simple Stack Trace:",
+    "E|GELua.lua| TorqueScriptLua.getVar is deprecated. Switch to VariableRegistry.get. Call was: TorqueScriptLua.getVar($pref::Shadows::disable)",
+    "E|GELua.lua| TorqueScriptLua.getVar is deprecated. Switch to VariableRegistry.get. Call was: TorqueScriptLua.getVar($pref::lightManager)",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 1101824; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 11272192; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 11321344; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 11370496; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 11431936; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 11481088; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 11501568; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 11550720; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13377536; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13426688; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13488128; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13565952; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13590528; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13639680; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13762560; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13770752; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13791232; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13819904; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13840384; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13844480; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 14876672; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15384576; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15433728; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15482880; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15589376; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15597568; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15646720; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15749120; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15863808; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15912960; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15978496; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 16056320; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 16076800; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 16134144; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 16154624; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 16179200; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 16191488; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 16211968; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 16232448; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 17973248; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18018304; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18239488; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18255872; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18259968; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18276352; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18280448; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18432000; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18452480; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18477056; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 20512768; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 20553728; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 20574208; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 21504000; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 25493504; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 25542656; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 25591808; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 25657344; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 25767936; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 25964544; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 25993216; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 26013696; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 26120192; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 26144768; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 26275840; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27131904; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27181056; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27598848; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27619328; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27639808; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27652096; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 2826240; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 28704768; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 28753920; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 28803072; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 28852224; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 28913664; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 28962816; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29044736; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29241344; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29270016; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29290496; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29417472; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29466624; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29491200; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29511680; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29532160; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29552640; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3092480; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31113216; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3112960; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31178752; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31227904; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31244288; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31248384; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31268864; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31318016; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3133440; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31338496; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31358976; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3137536; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31408128; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31420416; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31428608; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31449088; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31498240; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31518720; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31539200; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3153920; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31596544; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31604736; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31653888; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31719424; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3174400; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31920128; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 32055296; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 32075776; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 32096256; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3223552; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3235840; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3244032; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3284992; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 32972800; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3297280; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 32989184; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33009664; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33161216; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3338240; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33419264; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33431552; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33452032; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33472512; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33488896; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33492992; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33501184; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33505280; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33513472; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33521664; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33525760; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33533952; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33542144; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33546240; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33550336; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 4280320; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 4300800; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 4308992; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 4321280; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 4993024; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 4997120; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5046272; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5066752; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5087232; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5111808; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5136384; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5148672; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5156864; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5160960; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5177344; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5226496; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5226496; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5238784; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5246976; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5267456; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5275648; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5292032; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5296128; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5316608; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5316608; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5337088; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5357568; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5365760; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5386240; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5406720; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5406720; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5423104; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5427200; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5447680; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5455872; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5476352; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5496832; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5517312; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5537792; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5586944; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5607424; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5627904; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5652480; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5677056; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5681152; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5697536; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5718016; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5767168; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5783552; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5787648; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5808128; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5857280; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5877760; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5894144; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5910528; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 6037504; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 6086656; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 6152192; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 6230016; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 6246400; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 6430720; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 655360; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 6619136; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 663552; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 6672384; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 7086080; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.",
+    "W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive",
+    "W|clouds| VRT compressed noise requested but files are missing. Expected '/temp/art/clouds/volCloudNoise_BC5_mips.dds' and '/temp/art/clouds/volCloudDetail_BC4_mips.dds'. Falling back to procedural generation.",
+    "W|engine::TerrainMaterial::onAdd| TerrainMaterial::onAdd() - Internal name collision; 'ASPHALT' already exists!",
+    "W|transientPool| 'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope"
+  ],
+  "removed_issue_signatures": [
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments."
+  ],
+  "count_changes": {
+    "D|inputHelper|           Failed to assign any FFB interface for action \"accelerate\" in vehicle 'sunburst2', vehicle ID 20411. Dumping the 2 binding candidates that were considered:": {
+      "before": 0,
+      "after": 2
+    },
+    "D|inputHelper|           Failed to assign any FFB interface for action \"brake\" in vehicle 'sunburst2', vehicle ID 20411. Dumping the 2 binding candidates that were considered:": {
+      "before": 0,
+      "after": 2
+    },
+    "E|GELua.lua| Simple Stack Trace:": {
+      "before": 0,
+      "after": 2
+    },
+    "E|GELua.lua| TorqueScriptLua.getVar is deprecated. Switch to VariableRegistry.get. Call was: TorqueScriptLua.getVar($pref::Shadows::disable)": {
+      "before": 0,
+      "after": 1
+    },
+    "E|GELua.lua| TorqueScriptLua.getVar is deprecated. Switch to VariableRegistry.get. Call was: TorqueScriptLua.getVar($pref::lightManager)": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 1101824; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 11272192; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 11321344; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 11370496; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 11431936; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 11481088; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 11501568; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 11550720; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13377536; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13426688; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13488128; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13565952; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13590528; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13639680; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13762560; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13770752; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13791232; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13819904; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13840384; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 13844480; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 14876672; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15384576; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15433728; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15482880; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15589376; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15597568; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15646720; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15749120; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15863808; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15912960; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 15978496; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 16056320; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 16076800; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 16134144; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 16154624; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 16179200; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 16191488; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 16211968; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 16232448; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 17973248; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18018304; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18239488; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18255872; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18259968; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18276352; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18280448; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18432000; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18452480; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 18477056; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 20512768; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 20553728; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 20574208; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 21504000; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 25493504; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 25542656; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 25591808; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 25657344; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 25767936; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 25964544; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 25993216; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 26013696; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 26120192; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 26144768; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 26275840; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27131904; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27181056; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27598848; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27619328; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27639808; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27652096; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 2826240; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 28704768; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 28753920; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 28803072; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 28852224; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 28913664; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 28962816; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29044736; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29241344; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29270016; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29290496; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 2
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29417472; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29466624; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29491200; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29511680; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29532160; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29552640; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3092480; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31113216; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3112960; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31178752; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31227904; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31244288; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31248384; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31268864; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31318016; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3133440; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31338496; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31358976; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3137536; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31408128; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31420416; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31428608; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31449088; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31498240; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31518720; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31539200; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3153920; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31596544; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31604736; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31653888; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31719424; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3174400; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 31920128; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 32055296; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 32075776; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 32096256; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3223552; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3235840; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3244032; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3284992; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 32972800; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3297280; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 32989184; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33009664; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33161216; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 3338240; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33419264; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33431552; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 2
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33452032; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33472512; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 2
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33488896; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33492992; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33501184; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33505280; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33513472; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33521664; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33525760; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33533952; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33542144; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 3
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33546240; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33550336; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 4280320; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 4300800; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 4308992; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 4321280; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 4993024; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 4997120; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5046272; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5066752; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5087232; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5111808; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5136384; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5148672; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5156864; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5160960; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5177344; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5226496; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5226496; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5238784; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5246976; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5267456; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5275648; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5292032; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5296128; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5316608; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5316608; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5337088; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5357568; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5365760; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5386240; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5406720; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5406720; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5423104; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5427200; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5447680; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5455872; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5476352; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5496832; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5517312; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5537792; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5586944; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5607424; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5627904; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5652480; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5677056; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5681152; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5697536; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5718016; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5767168; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5783552; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5787648; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5808128; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5857280; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5877760; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5894144; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 5910528; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 6037504; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 6086656; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 6152192; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 6230016; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 6246400; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 6430720; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 655360; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 6619136; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 663552; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 6672384; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 7086080; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments.": {
+      "before": 1,
+      "after": 0
+    },
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.": {
+      "before": 0,
+      "after": 3
+    },
+    "W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive": {
+      "before": 0,
+      "after": 1
+    },
+    "W|clouds| VRT compressed noise requested but files are missing. Expected '/temp/art/clouds/volCloudNoise_BC5_mips.dds' and '/temp/art/clouds/volCloudDetail_BC4_mips.dds'. Falling back to procedural generation.": {
+      "before": 0,
+      "after": 1
+    },
+    "W|engine::TerrainMaterial::onAdd| TerrainMaterial::onAdd() - Internal name collision; 'ASPHALT' already exists!": {
+      "before": 0,
+      "after": 1
+    },
+    "W|transientPool| 'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope": {
+      "before": 0,
+      "after": 30
+    }
+  },
+  "acceptance": "Unknown: manual contextual assessment required"
+}

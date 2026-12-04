@@ -1,0 +1,54 @@
+{
+  "new_issue_signatures": [
+    "D|inputHelper|           Failed to assign any FFB interface for action \"accelerate\" in vehicle 'bx', vehicle ID 18226. Dumping the 2 binding candidates that were considered:",
+    "D|inputHelper|           Failed to assign any FFB interface for action \"brake\" in vehicle 'bx', vehicle ID 18226. Dumping the 2 binding candidates that were considered:",
+    "E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79657| Error: Failed to load image",
+    "E|cef_local| request_fail | reason=NOT_FOUND url=levels/japan_p21_probe/_preview.png",
+    "E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/japan_p21_probe/_preview.png | response: 404 - Not Found",
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.",
+    "W|GELua.core_licensePlateDesign.licensePlateDesign| could not find vehicles/common/licenseplates/japan_p21_probe/licensePlate-default.sktemplate.json",
+    "W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive"
+  ],
+  "removed_issue_signatures": [
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments."
+  ],
+  "count_changes": {
+    "D|inputHelper|           Failed to assign any FFB interface for action \"accelerate\" in vehicle 'bx', vehicle ID 18226. Dumping the 2 binding candidates that were considered:": {
+      "before": 0,
+      "after": 2
+    },
+    "D|inputHelper|           Failed to assign any FFB interface for action \"brake\" in vehicle 'bx', vehicle ID 18226. Dumping the 2 binding candidates that were considered:": {
+      "before": 0,
+      "after": 2
+    },
+    "E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79657| Error: Failed to load image": {
+      "before": 0,
+      "after": 1
+    },
+    "E|cef_local| request_fail | reason=NOT_FOUND url=levels/japan_p21_probe/_preview.png": {
+      "before": 0,
+      "after": 4
+    },
+    "E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/japan_p21_probe/_preview.png | response: 404 - Not Found": {
+      "before": 0,
+      "after": 4
+    },
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments.": {
+      "before": 1,
+      "after": 0
+    },
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.": {
+      "before": 0,
+      "after": 3
+    },
+    "W|GELua.core_licensePlateDesign.licensePlateDesign| could not find vehicles/common/licenseplates/japan_p21_probe/licensePlate-default.sktemplate.json": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive": {
+      "before": 0,
+      "after": 1
+    }
+  },
+  "acceptance": "Unknown: manual contextual assessment required"
+}

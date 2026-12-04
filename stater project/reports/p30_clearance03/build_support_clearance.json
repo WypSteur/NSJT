@@ -1,0 +1,283 @@
+{
+  "candidate_id": "conn_5e0e1e56d7608c906504",
+  "candidate_fingerprint": "67a65339203547ba35227de9f08aebb1697b22647311a5c13573f7e0027ec8cf",
+  "input_profile_fingerprint": "85d525113473a6b47256261179c25942f198601d4c834ed31b36b3a0ab2679e5",
+  "qualified_profile_fingerprint": "0d3b19d25ff4fb23fc18f07eab2e1961fa15cc6557cb5099cee4da62b66ad15a",
+  "profile_fingerprint": "0d3b19d25ff4fb23fc18f07eab2e1961fa15cc6557cb5099cee4da62b66ad15a",
+  "geometry_fingerprint": "747c0624ddac03bb4c7e570953e45ac8fb582c7f6f4d7ab572790025fa5f8dea",
+  "status": "Verified static generated geometry clearance",
+  "checks": {
+    "support_boundary_clear": true,
+    "closed_pier_volumes_clear": true,
+    "closed_girder_volumes_clear": true,
+    "actual_deck_surface_qualified": true,
+    "fingerprints_match": true
+  },
+  "anticipated_junction_contacts": [
+    {
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:732",
+      "triangle_pair_count": 47,
+      "contact_points_m": [
+        [
+          2073.92,
+          2123.205,
+          668.0044999999997
+        ],
+        [
+          2073.92,
+          2123.205,
+          668.0045
+        ],
+        [
+          2073.92,
+          2123.205,
+          668.0045000000051
+        ],
+        [
+          2073.9640381596114,
+          2123.5400470792038,
+          668.0059758734573
+        ],
+        [
+          2074.0276997687324,
+          2124.0243914837347,
+          668.0081093976548
+        ],
+        [
+          2074.274417142495,
+          2125.901443935472,
+          668.0163777636944
+        ],
+        [
+          2074.2744171424956,
+          2125.901443935472,
+          668.0163777636944
+        ],
+        [
+          2074.29,
+          2126.02,
+          668.0168999999999
+        ],
+        [
+          2074.29,
+          2126.02,
+          668.0169
+        ],
+        [
+          2074.2900000005243,
+          2126.0200000039904,
+          668.0169000000174
+        ],
+        [
+          2074.290009597465,
+          2126.0200730185525,
+          668.0169003190508
+        ],
+        [
+          2074.5193775035477,
+          2127.7651288445554,
+          668.0245252529585
+        ],
+        [
+          2074.519377503629,
+          2127.765128845175,
+          668.0245252529612
+        ],
+        [
+          2074.519377503629,
+          2127.7651288451784,
+          668.0245252521477
+        ],
+        [
+          2074.5326726052244,
+          2127.866279415425,
+          668.0249672244439
+        ],
+        [
+          2074.5544034824416,
+          2128.031610278578,
+          668.0256896292811
+        ],
+        [
+          2074.5544034824416,
+          2128.0316102785837,
+          668.0256896279514
+        ],
+        [
+          2074.5544034828426,
+          2128.031610281636,
+          668.0256896279647
+        ],
+        [
+          2074.66,
+          2128.835,
+          668.0292
+        ]
+      ],
+      "qualifications": [
+        {
+          "end": "start",
+          "qualification": "Exact named source road/roadside boundary contact",
+          "maximum_distance_m": 1.3298081590336302e-09
+        }
+      ]
+    },
+    {
+      "id": "akina:levels/gameproject_akina_day_dry/main/missiongroup/exported/items.level.json:871",
+      "triangle_pair_count": 8,
+      "contact_points_m": [
+        [
+          2073.92,
+          2123.205,
+          668.0045
+        ],
+        [
+          2074.66,
+          2128.835,
+          668.0292
+        ]
+      ],
+      "qualifications": [
+        {
+          "end": "start",
+          "qualification": "Exact named source road/roadside boundary contact",
+          "maximum_distance_m": 0.0
+        }
+      ]
+    },
+    {
+      "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:856",
+      "triangle_pair_count": 10,
+      "contact_points_m": [
+        [
+          6752.7679,
+          1972.03,
+          470.046
+        ]
+      ],
+      "qualifications": [
+        {
+          "end": "end",
+          "qualification": "Named bounded retained-source junction contact",
+          "outward_station_m": [
+            -0.004556659259401295,
+            -0.004556659259401295
+          ],
+          "height_above_section_m": [
+            0.0,
+            0.0
+          ],
+          "maximum_distance_m": 0.0
+        }
+      ]
+    },
+    {
+      "id": "akagi:levels/gameproject_akagi/main/missiongroup/exported/items.level.json:1084",
+      "triangle_pair_count": 98,
+      "contact_points_m": [
+        [
+          6744.5079,
+          1970.39,
+          469.951
+        ],
+        [
+          6744.9989,
+          1970.48,
+          469.997
+        ],
+        [
+          6744.9989,
+          1970.48,
+          469.99700000000007
+        ],
+        [
+          6744.9989,
+          1970.48,
+          469.99700000000047
+        ],
+        [
+          6745.7089,
+          1970.625,
+          470.0021
+        ],
+        [
+          6748.4628999999995,
+          1971.175,
+          470.019
+        ],
+        [
+          6748.4628999999995,
+          1971.175,
+          470.01900000000006
+        ],
+        [
+          6748.462926370375,
+          1971.1750052355076,
+          470.0190001629467
+        ],
+        [
+          6748.636883746519,
+          1971.2095422940981,
+          470.0200750732475
+        ],
+        [
+          6748.636883746561,
+          1971.2095422941065,
+          470.0200750732477
+        ],
+        [
+          6748.636883746561,
+          1971.209542294107,
+          470.020075073242
+        ],
+        [
+          6751.197899999999,
+          1971.718,
+          470.0359
+        ],
+        [
+          6751.5889,
+          1971.796,
+          470.0375999999998
+        ],
+        [
+          6751.5889,
+          1971.796,
+          470.0376
+        ],
+        [
+          6752.7679,
+          1972.03,
+          470.046
+        ]
+      ],
+      "qualifications": [
+        {
+          "end": "end",
+          "qualification": "Exact named source road/roadside boundary contact",
+          "maximum_distance_m": 5.7591669413914145e-12
+        }
+      ]
+    }
+  ],
+  "source_reports": {
+    "support_boundary.json": {
+      "sha256": "5bc00d6b0b9a4dc0d8cd79520a8faeed2e0a2444d869856a82d0259488491eb0"
+    },
+    "pier_solid.json": {
+      "sha256": "430d97cf3dbd1e932eb87d4f5a4a7b001643f500be46e1d93d540a4de97cc40b"
+    },
+    "girder_solid.json": {
+      "sha256": "5f2020971bc8e9ec6bb45641bb76cec729f5da27109634c0997ed801bc07a1d5"
+    },
+    "deck_surface_qualified_v2.json": {
+      "sha256": "31a7e509818f999531efc3699dee7c60aa8f8187e4066cb470a447628d00f3e7"
+    }
+  },
+  "native_contact": "Unknown; no BeamNG launch or tire-contact test performed",
+  "limits": [
+    "Source triangle geometry is conservative across authored LODs",
+    "Bounded original junction contacts are retained and require low-speed native assessment",
+    "Prototype viaduct dimensions and datum are generated design data, not structural certification"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "nsjt-p32-gameplay-qa-result/1",
+  "scope": "Offline rigid XYZ placement math and bounded gameplay-relief re-evaluation only",
+  "status": "Passed bounded static scope",
+  "automated_tests": {
+    "command": "D:\\NotSoJapanToge_Tools\\p32_geo_env\\Scripts\\python.exe -B -m unittest discover -s tests -p test_p32*.py -v",
+    "passed": 64,
+    "skipped": 0
+  },
+  "independent_analytic_check": "final03_check.json",
+  "independent_preservation_check": "preservation_check.json",
+  "preservation_checks_passed": 13,
+  "actual_road_triangles_checked": 1456,
+  "actual_forest_placements_checked": 69337,
+  "coupled_candidates_reproduced_exactly": 108,
+  "vertical_profiles_independently_accepted": 43,
+  "complete_drivable_alignments_accepted": 0,
+  "findings_resolved": [
+    "Analytic grade/curvature stationary points must be checked, not just dense samples",
+    "One-sided context/knot limits must be evaluated per piece, avoiding normalized-chainage rounding"
+  ],
+  "remaining_limits": [
+    "Horizontal alignments intentionally remain rejected cornered OSM polylines",
+    "Exact source-width/bank/tangent seams not generated or accepted",
+    "C1 vertical profile; C2 refinement remains a proposed next step",
+    "Complete source-stage/swept-width collision clearance unresolved",
+    "TerrainBlock yaw and omitted transform native defaults remain blocked",
+    "No runtime staging, game launch, physical-contact or performance acceptance"
+  ],
+  "native_status": "Not run",
+  "passed": true
+}

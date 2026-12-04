@@ -1,0 +1,20 @@
+{
+  "allowed_diagnostic_placement": "F8/F7 only onto disconnected Akagi patch during Pair",
+  "answer": "Approve Bootstrap + conditional Control and Pair",
+  "approved_starts": {
+    "Bootstrap": 1,
+    "Control": 1,
+    "Pair": 1
+  },
+  "conditions": "Review actual Bootstrap exit/isolation/renderer/empty mods/integrity before Control; review Control native evidence, recorded stock configuration and human support/rolling/steering/braking before Pair",
+  "excluded": "No original ZIP staging, additional mods, console/F11/Material Editor, completed/normal-profile/install/Steam/security/source changes, full stages, connectors or terrain; stop on failure, no retry/automatic transition",
+  "native_human_only": true,
+  "packages": {
+    "Control": "6e90b4d5e17022ae3f1e68bf792369bccc3de6e426259bd56c7ffcafba2bb980",
+    "Pair": "0072f835053fdb9c92b3eeaf57750b140c352ca81c56e6c5f227b72f735ba12a"
+  },
+  "profile": "C:\\Users\\WypSteur\\BeamNG_P23\\roads01",
+  "recorded_utc": "2026-11-08T22:23:14.217755+00:00",
+  "schema": "p23-explicit-user-approval-1",
+  "source_question_id": "call_f1e542e8515944038ddac231cd6e5aee"
+}

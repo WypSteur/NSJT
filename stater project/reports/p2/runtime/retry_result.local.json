@@ -1,0 +1,31 @@
+{
+  "status": "Observed issue",
+  "authorization_text": "Approve revised isolated baseline",
+  "revised_starts": 2,
+  "first_retry": {
+    "pid": 32244,
+    "exit_code": "Unknown",
+    "fresh_log": false,
+    "targetable_window": false
+  },
+  "attached_retry": {
+    "pid": 33200,
+    "exit_code": 50331652,
+    "end_utc": "2026-11-05T22:04:57.7227837Z"
+  },
+  "existing_log_sha256": "84c0f0f9d2379a32ed2b1d9a9797a3c99ff0205dab3ac078366d38a8f478ffc5",
+  "existing_log_matches_initial_failed_bootstrap": true,
+  "no_fresh_runtime_log": true,
+  "stage_mod_zip_count": 0,
+  "akagi_root_created": false,
+  "protected_retry_diff": {
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "registry_observation_changed": false,
+    "unchanged": true
+  },
+  "official_code_reference": "https://beamng.com/game/support/portal/technical/common-errors/",
+  "cause": "Unknown; no permissions, registry, install or security-policy changes attempted",
+  "stopped": true
+}

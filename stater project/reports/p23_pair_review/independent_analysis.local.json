@@ -1,0 +1,140 @@
+{
+  "status": "Independent read-only evidence checks",
+  "checks": {
+    "four_consumers": true,
+    "seven_definitions": true,
+    "consumer_shapes_collisions_targets": true,
+    "runtime_material_identity_provenance_ground": true,
+    "consumer_materials_match_definitions": true,
+    "37_native_texture_uses_exist": true,
+    "30_packaged_dds": true,
+    "37_native_texture_refs_match_manifest": true,
+    "37_manifest_payload_occurrences_hash_match": true,
+    "7_packaged_materials_match_manifest": true,
+    "only_four_scene_TSStatics": true,
+    "no_scene_terrain_or_groundplane": true,
+    "seven_new_screenshots_match_sources_and_copies": true,
+    "five_previous_screenshots_unchanged": true,
+    "preserved_control_log_matches": true,
+    "preserved_control_database_matches": true,
+    "pair_log_current_match": true,
+    "actual_stock_vehicle_logged": true,
+    "one_level_loaded_ended": true,
+    "native_exit_and_collection_clean": true,
+    "one_active_pair_zip_hash_size": true,
+    "archived_control_outside_mods_hash_size": true
+  },
+  "passed": 22,
+  "total": 22,
+  "consumer_summary": [
+    {
+      "name": "p23_akina_road",
+      "shapeName": "/levels/japan_p23_roads/art/canonical/mesh/cf0c9184b502cd4af50d035644d4f420cc90abc15a305c4c9122c65bfcefece5.dae",
+      "collisionType": "Visible Mesh Final",
+      "targets": [
+        "NSJT_MATERIAL_f350fadb6d0a4a80119909f5d06976a8af8ae5ad4f3d0999a51efed72d2c8b8e"
+      ],
+      "skin": "",
+      "renderEnabled": false
+    },
+    {
+      "name": "p23_akina_markings",
+      "shapeName": "/levels/japan_p23_roads/art/canonical/mesh/242ffe587acfdda095a34c7ff056f7bce81ab6bc78ab5d7f89810c77a71e678f.dae",
+      "collisionType": "None",
+      "targets": [
+        "NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558",
+        "NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f"
+      ],
+      "skin": "",
+      "renderEnabled": false
+    },
+    {
+      "name": "p23_akagi_road",
+      "shapeName": "/levels/japan_p23_roads/art/canonical/mesh/d96e0c49b872240627973715dbc7c40a4af962fd866b7503b37d3acbae301f3e.dae",
+      "collisionType": "Visible Mesh Final",
+      "targets": [
+        "NSJT_MATERIAL_35a630c1b4abdf733ced4d6e24baa58b5b342e4df6834a1a55302bc6e954a8e8",
+        "NSJT_MATERIAL_15536c05df912e193205dcb756a0cb6b2008bcce40d503adf4343f6a4d888a2a",
+        "NSJT_MATERIAL_09758fd08c1495717fa1c6d7c298ca69c215a4f906f9d32bec05caa3b283cb2d"
+      ],
+      "skin": "",
+      "renderEnabled": false
+    },
+    {
+      "name": "p23_akagi_markings",
+      "shapeName": "/levels/japan_p23_roads/art/canonical/mesh/e07a27d4b70f7cee1caef2ed1eb6c27f4c065ba670f38fec5930535f4d35ba35.dae",
+      "collisionType": "Visible Mesh Final",
+      "targets": [
+        "NSJT_MATERIAL_60d9a813758089aaaa495b2f33342ee504940a4b219d2b188e194877b9f51530"
+      ],
+      "skin": "",
+      "renderEnabled": false
+    }
+  ],
+  "definition_summary": [
+    {
+      "name": "NSJT_MATERIAL_f350fadb6d0a4a80119909f5d06976a8af8ae5ad4f3d0999a51efed72d2c8b8e",
+      "groundType": "ASPHALT_OLD",
+      "texture_uses": 7
+    },
+    {
+      "name": "NSJT_MATERIAL_dc6cb60554c28b0fcdf1a9bd7b77afd2226faeb478141cb6e6db1be15700a84f",
+      "groundType": "",
+      "texture_uses": 3
+    },
+    {
+      "name": "NSJT_MATERIAL_50ce357612f23ac6f2dc0010bf7bef5d8e7e6d8303e2eff6e5606d3e9cf73558",
+      "groundType": "",
+      "texture_uses": 3
+    },
+    {
+      "name": "NSJT_MATERIAL_35a630c1b4abdf733ced4d6e24baa58b5b342e4df6834a1a55302bc6e954a8e8",
+      "groundType": "ASPHALT_OLD",
+      "texture_uses": 10
+    },
+    {
+      "name": "NSJT_MATERIAL_09758fd08c1495717fa1c6d7c298ca69c215a4f906f9d32bec05caa3b283cb2d",
+      "groundType": "CONCRETE",
+      "texture_uses": 2
+    },
+    {
+      "name": "NSJT_MATERIAL_15536c05df912e193205dcb756a0cb6b2008bcce40d503adf4343f6a4d888a2a",
+      "groundType": "ASPHALT_OLD",
+      "texture_uses": 9
+    },
+    {
+      "name": "NSJT_MATERIAL_60d9a813758089aaaa495b2f33342ee504940a4b219d2b188e194877b9f51530",
+      "groundType": "",
+      "texture_uses": 3
+    }
+  ],
+  "errors": [
+    " 85.46866|E|cef_local| request_fail | reason=NOT_FOUND url=levels/japan_p23_roads/_preview.png",
+    " 85.46874|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/japan_p23_roads/_preview.png | response: 404 - Not Found",
+    " 85.59368|E|cef_local| request_fail | reason=NOT_FOUND url=levels/japan_p23_roads/_preview.png",
+    " 85.59419|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/japan_p23_roads/_preview.png | response: 404 - Not Found",
+    " 85.61514|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image",
+    " 88.07631|E|cef_local| request_fail | reason=NOT_FOUND url=levels/japan_p23_roads/_preview.png",
+    " 88.07637|E|engine::BNGCefClient::OnResourceResponse| MainGEUI | local://local/levels/japan_p23_roads/_preview.png | response: 404 - Not Found",
+    " 88.08175|E|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:79752| Error: Failed to load image"
+  ],
+  "warnings": [
+    "  0.81118|W|d3d12| swap chain init: hwnd client extent 1264x681 differs from target extent 1280x720, using client extent",
+    " 87.86493|W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.",
+    "101.84400|W|GELua.core_licensePlateDesign.licensePlateDesign| could not find vehicles/common/licenseplates/japan_p23_roads/licensePlate-default.sktemplate.json",
+    "102.72992|W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive"
+  ],
+  "error_classification": "8 selector preview/image E entries before level load; same classes as Control, 3 more occurrences. No E entries during loaded level or shutdown.",
+  "D3D12MA_shutdown_errors": 0,
+  "scene_class_counts": {
+    "SpawnSphere": 2,
+    "SimGroup": 4,
+    "LevelInfo": 1,
+    "ScatterSky": 1,
+    "TSStatic": 4
+  },
+  "source_history_engine_toolchain_stock_recheck": "PASS via p23_runtime read-only validators:13 archives,2441 history,21 engine,173 toolchain and stock archive/member",
+  "protected_snapshots": "35 files identical hashes/sizes; only allowed 85-byte version INI mtime delta; registry unchanged",
+  "metadata_discrepancy": "mod db stat.filesize=14790256 stale Control value, actual Pair bytes=39960312/hash0072f...5ba12a. No repair.",
+  "reviewer_check_note": "Initial reviewer text predicate for level-end did not match log syntax; corrected to actual *** Level ended: line. Native evidence unchanged."
+}

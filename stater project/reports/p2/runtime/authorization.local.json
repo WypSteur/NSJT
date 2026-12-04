@@ -1,0 +1,14 @@
+{
+  "status": "Observed",
+  "approved_actions": [
+    "Create two fresh isolation roots",
+    "Launch each root once to main menu and confirm effective userpath from local log, then close normally",
+    "Copy one hash-verified original source ZIP to each observed isolated userpath mods directory",
+    "Launch each source stage separately with baseline_argv; allow game-authored settings/caches/logs within isolation",
+    "Interactively inspect local rendering/contact/barriers and collect local screenshots/logs; source map Lua runs as part of normal loading",
+    "Compare protected controls before/after; stop on isolation mismatch or unexpected normal-profile change"
+  ],
+  "launch_budget": "up to four starts: bootstrap plus baseline for each stage; no connector/coexistence map",
+  "source": "Explicit user approval in chat",
+  "approval_text": "Approve isolated runtime baseline"
+}

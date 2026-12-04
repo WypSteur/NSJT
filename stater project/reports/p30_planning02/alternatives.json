@@ -1,0 +1,1790 @@
+{
+  "candidates": [
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "GeometryQualified_ClearancePending",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_a4ab5d51eeaf1ed8aaae",
+      "label": "direct",
+      "metrics": {
+        "dense_max_abs_grade": 0.10064952688224105,
+        "dense_max_horizontal_curvature_per_m": 0.0038438977717649195,
+        "dense_max_vertical_curvature_per_m": 0.0001232128814359755,
+        "dense_samples": 4678,
+        "elevation_change_m": -198.01834999999983,
+        "length_m": 4856.14040725126,
+        "max_abs_crossfall": 0.011332800109201764,
+        "max_bank_rate_radians_per_m": 0.0002652453801902381,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.39877097726921673,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 2430,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 5.1311725110251855e-05,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.010770867796631948,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 2430,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.10659224814459342,
+          "max_transverse_abs_crossfall": 0.09257064214142453
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Verified static sampled surface",
+        "violations": []
+      },
+      "technical_ranking_cost": 14723.699576329343,
+      "tension": 0.4,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [],
+      "waypoints": []
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "GeometryQualified_ClearancePending",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_5e0e1e56d7608c906504",
+      "label": "detour_500_1",
+      "metrics": {
+        "dense_max_abs_grade": 0.09592966864907368,
+        "dense_max_horizontal_curvature_per_m": 0.005472363048922016,
+        "dense_max_vertical_curvature_per_m": 0.00022329845294017723,
+        "dense_samples": 4785,
+        "elevation_change_m": -198.01834999999994,
+        "length_m": 4871.0226249834905,
+        "max_abs_crossfall": 0.01133280010920595,
+        "max_bank_rate_radians_per_m": 0.0002654903161253366,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.39999999999999936,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 2437,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 0.0002252344850129696,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.010872662791826193,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 2437,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.1065520015191223,
+          "max_transverse_abs_crossfall": 0.09265895251781942
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Verified static sampled surface",
+        "violations": []
+      },
+      "technical_ranking_cost": 13894.489592170623,
+      "tension": 0.4,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [],
+      "waypoints": [
+        [
+          4428.014404706642,
+          2548.3410073770456,
+          569.0076750000001
+        ]
+      ]
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "GeometryQualified_ClearancePending",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_87223c7a2e48a7770e07",
+      "label": "detour_500_-1",
+      "metrics": {
+        "dense_max_abs_grade": 0.10505569084104964,
+        "dense_max_horizontal_curvature_per_m": 0.010046025372939481,
+        "dense_max_vertical_curvature_per_m": 0.0003634695402917185,
+        "dense_samples": 4785,
+        "elevation_change_m": -198.01835000000017,
+        "length_m": 4899.069943378511,
+        "max_abs_crossfall": 0.011332800109203144,
+        "max_bank_rate_radians_per_m": 0.0002654888628085615,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.3824078996282002,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 2451,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 0.00021825567310132543,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.010867952478459127,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 2451,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.10877851647056716,
+          "max_transverse_abs_crossfall": 0.0926727675762126
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Verified static sampled surface",
+        "violations": []
+      },
+      "technical_ranking_cost": 15910.752008116113,
+      "tension": 0.4,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [],
+      "waypoints": [
+        [
+          4394.913495293356,
+          1548.888992622954,
+          569.0076750000001
+        ]
+      ]
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "GeometryQualified_ClearancePending",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_b2404d01c5d73a6f10f2",
+      "label": "detour_500_1",
+      "metrics": {
+        "dense_max_abs_grade": 0.09592966864907432,
+        "dense_max_horizontal_curvature_per_m": 0.0026259870754711014,
+        "dense_max_vertical_curvature_per_m": 0.000137046196911105,
+        "dense_samples": 4785,
+        "elevation_change_m": -198.01835,
+        "length_m": 4975.059348611141,
+        "max_abs_crossfall": 0.011332800109204741,
+        "max_bank_rate_radians_per_m": 0.0002654893173048632,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.69669644490867,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 2489,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 4.327377645731617e-05,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.011061247454117013,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 2489,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.10657450275326988,
+          "max_transverse_abs_crossfall": 0.09266982459911785
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Verified static sampled surface",
+        "violations": []
+      },
+      "technical_ranking_cost": 14145.380222093816,
+      "tension": 0.7,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [],
+      "waypoints": [
+        [
+          4428.014404706642,
+          2548.3410073770456,
+          569.0076750000001
+        ]
+      ]
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "GeometryQualified_ClearancePending",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_756734dab5203b293038",
+      "label": "detour_500_-1",
+      "metrics": {
+        "dense_max_abs_grade": 0.10640222018470723,
+        "dense_max_horizontal_curvature_per_m": 0.005747712759496063,
+        "dense_max_vertical_curvature_per_m": 0.0002709787305593642,
+        "dense_samples": 4785,
+        "elevation_change_m": -198.01835000000005,
+        "length_m": 5034.89614243861,
+        "max_abs_crossfall": 0.011332800109204101,
+        "max_bank_rate_radians_per_m": 0.00026548690711970715,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.5891334561554975,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 2519,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 4.188714790665861e-05,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.010918496133343586,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 2519,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.1083518001684738,
+          "max_transverse_abs_crossfall": 0.0926160715580265
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Verified static sampled surface",
+        "violations": []
+      },
+      "technical_ranking_cost": 16501.87700495694,
+      "tension": 0.7,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [],
+      "waypoints": [
+        [
+          4394.913495293356,
+          1548.888992622954,
+          569.0076750000001
+        ]
+      ]
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "GeometryQualified_ClearancePending",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_1a5b1789c52d976e8520",
+      "label": "direct",
+      "metrics": {
+        "dense_max_abs_grade": 0.10377692487784072,
+        "dense_max_horizontal_curvature_per_m": 0.0020649311122800827,
+        "dense_max_vertical_curvature_per_m": 8.473452608660796e-05,
+        "dense_samples": 4678,
+        "elevation_change_m": -198.01835000000005,
+        "length_m": 5069.124279703133,
+        "max_abs_crossfall": 0.011332800109202918,
+        "max_bank_rate_radians_per_m": 0.00026548536128740644,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.6491429328940874,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 2536,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 4.2457537643279855e-05,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.011168146020995133,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 2536,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.1065751984860415,
+          "max_transverse_abs_crossfall": 0.09268720378116346
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Verified static sampled surface",
+        "violations": []
+      },
+      "technical_ranking_cost": 15996.309056203685,
+      "tension": 0.7,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [],
+      "waypoints": []
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "GeometryQualified_ClearancePending",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_eaaa39070794ddaddfd6",
+      "label": "detour_500_1",
+      "metrics": {
+        "dense_max_abs_grade": 0.09592966864907461,
+        "dense_max_horizontal_curvature_per_m": 0.0020653781015227864,
+        "dense_max_vertical_curvature_per_m": 0.0001373134924187519,
+        "dense_samples": 4785,
+        "elevation_change_m": -198.0183500000001,
+        "length_m": 5105.267463067827,
+        "max_abs_crossfall": 0.011332800109204427,
+        "max_bank_rate_radians_per_m": 0.0002654667511252304,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.883142107058391,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 2554,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 3.759513508802004e-05,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.011386803464629941,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 2554,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.10656733835722396,
+          "max_transverse_abs_crossfall": 0.09271669127330984
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Verified static sampled surface",
+        "violations": []
+      },
+      "technical_ranking_cost": 14510.2247767281,
+      "tension": 1.0,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [],
+      "waypoints": [
+        [
+          4428.014404706642,
+          2548.3410073770456,
+          569.0076750000001
+        ]
+      ]
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "GeometryQualified_ClearancePending",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_d652d1c2d623e0bd8222",
+      "label": "detour_500_-1",
+      "metrics": {
+        "dense_max_abs_grade": 0.10825111583261596,
+        "dense_max_horizontal_curvature_per_m": 0.0051970500711029,
+        "dense_max_vertical_curvature_per_m": 0.00030445238393491373,
+        "dense_samples": 4785,
+        "elevation_change_m": -198.01834999999983,
+        "length_m": 5201.249691218072,
+        "max_abs_crossfall": 0.011332800109204342,
+        "max_bank_rate_radians_per_m": 0.00026546980044518274,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.6780450453039911,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 2602,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 3.832483293705329e-05,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.01135007563819216,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 2602,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.10979647868316131,
+          "max_transverse_abs_crossfall": 0.09271371791543909
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Verified static sampled surface",
+        "violations": []
+      },
+      "technical_ranking_cost": 17447.407692291563,
+      "tension": 1.0,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [],
+      "waypoints": [
+        [
+          4394.913495293356,
+          1548.888992622954,
+          569.0076750000001
+        ]
+      ]
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "GeometryQualified_ClearancePending",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_8afce08492a1df9d0497",
+      "label": "direct",
+      "metrics": {
+        "dense_max_abs_grade": 0.10867332424340868,
+        "dense_max_horizontal_curvature_per_m": 0.001797454962336283,
+        "dense_max_vertical_curvature_per_m": 9.553947745341011e-05,
+        "dense_samples": 4678,
+        "elevation_change_m": -198.0183499999995,
+        "length_m": 5331.352462538659,
+        "max_abs_crossfall": 0.011332800109203994,
+        "max_bank_rate_radians_per_m": 0.0002654492688630942,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.7677038493451388,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 2667,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 4.715119074904724e-05,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.011562972376895369,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 2667,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.10927120323242742,
+          "max_transverse_abs_crossfall": 0.09272803459068416
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Verified static sampled surface",
+        "violations": []
+      },
+      "technical_ranking_cost": 17930.78109230728,
+      "tension": 1.0,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [],
+      "waypoints": []
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "GeometryQualified_ClearancePending",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_84a107eb35c3a7974e8a",
+      "label": "detour_1200_1",
+      "metrics": {
+        "dense_max_abs_grade": 0.09592966864907525,
+        "dense_max_horizontal_curvature_per_m": 0.0033653299116482567,
+        "dense_max_vertical_curvature_per_m": 0.00021490271090968032,
+        "dense_samples": 5259,
+        "elevation_change_m": -198.01834999999994,
+        "length_m": 5365.718193627187,
+        "max_abs_crossfall": 0.01133280010920504,
+        "max_bank_rate_radians_per_m": 0.0002653193735769298,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.399999999999994,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 2684,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 0.00017193737909330426,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.012082509374372878,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 2684,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.10649939705869098,
+          "max_transverse_abs_crossfall": 0.09271817107329644
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Verified static sampled surface",
+        "violations": []
+      },
+      "technical_ranking_cost": 15265.631612593917,
+      "tension": 0.4,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [],
+      "waypoints": [
+        [
+          4451.185041295942,
+          3247.95741770491,
+          569.0076750000001
+        ]
+      ]
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "Rejected",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_0c7449521e2dddbe4fec",
+      "label": "detour_1200_-1",
+      "metrics": {
+        "dense_max_abs_grade": 0.1189352461767133,
+        "dense_max_horizontal_curvature_per_m": 0.014242510697394267,
+        "dense_max_vertical_curvature_per_m": 0.0005878477835780068,
+        "dense_samples": 5259,
+        "elevation_change_m": -198.0183500000001,
+        "length_m": 5432.087983922814,
+        "max_abs_crossfall": 0.011332800109204913,
+        "max_bank_rate_radians_per_m": 0.0002652145804191053,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.3373706328947214,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 2718,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 0.0001593037300880807,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.010774871949902157,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 2718,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.125087837682696,
+          "max_transverse_abs_crossfall": 0.09259741797559322
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Rejected",
+        "violations": [
+          {
+            "constraint": "max_strip_abs_grade",
+            "limit": 0.12,
+            "observed": 0.125087837682696
+          }
+        ]
+      },
+      "technical_ranking_cost": 21240.866587737906,
+      "tension": 0.4,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [
+        {
+          "constraint": "max_strip_abs_grade",
+          "limit": 0.12,
+          "observed": 0.125087837682696
+        }
+      ],
+      "waypoints": [
+        [
+          4371.742858704057,
+          849.2725822950895,
+          569.0076750000001
+        ]
+      ]
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "GeometryQualified_ClearancePending",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_34444815f92c76331b7b",
+      "label": "detour_1200_1",
+      "metrics": {
+        "dense_max_abs_grade": 0.09592966864907483,
+        "dense_max_horizontal_curvature_per_m": 0.0014656893864703879,
+        "dense_max_vertical_curvature_per_m": 0.00011506918168637973,
+        "dense_samples": 5259,
+        "elevation_change_m": -198.01835000000023,
+        "length_m": 5497.228431635183,
+        "max_abs_crossfall": 0.011332800109204762,
+        "max_bank_rate_radians_per_m": 0.00026547317290750517,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.6999999999999962,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 2750,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 3.395830344041665e-05,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.011303028612424871,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 2750,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.106567494499774,
+          "max_transverse_abs_crossfall": 0.09270991821551126
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Verified static sampled surface",
+        "violations": []
+      },
+      "technical_ranking_cost": 15619.602577384692,
+      "tension": 0.7,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [],
+      "waypoints": [
+        [
+          4451.185041295942,
+          3247.95741770491,
+          569.0076750000001
+        ]
+      ]
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "GeometryQualified_ClearancePending",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_f1e786ff8ed104c8f5b0",
+      "label": "detour_1200_1",
+      "metrics": {
+        "dense_max_abs_grade": 0.09592966864907532,
+        "dense_max_horizontal_curvature_per_m": 0.0012578238087815768,
+        "dense_max_vertical_curvature_per_m": 9.831106316838175e-05,
+        "dense_samples": 5259,
+        "elevation_change_m": -198.01835000000017,
+        "length_m": 5665.777816894565,
+        "max_abs_crossfall": 0.01133280010920459,
+        "max_bank_rate_radians_per_m": 0.00026528978891554936,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.9547445313120965,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 2834,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 4.020902256679345e-05,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.012787734515477463,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 2834,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.1065252694081018,
+          "max_transverse_abs_crossfall": 0.09270662768822581
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Verified static sampled surface",
+        "violations": []
+      },
+      "technical_ranking_cost": 16097.228970547189,
+      "tension": 1.0,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [],
+      "waypoints": [
+        [
+          4451.185041295942,
+          3247.95741770491,
+          569.0076750000001
+        ]
+      ]
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "GeometryQualified_ClearancePending",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_3e497caded831c4ca387",
+      "label": "detour_2400_1",
+      "metrics": {
+        "dense_max_abs_grade": 0.09592966864907287,
+        "dense_max_horizontal_curvature_per_m": 0.0036352836367319658,
+        "dense_max_vertical_curvature_per_m": 0.00021781717774974592,
+        "dense_samples": 6703,
+        "elevation_change_m": -198.01834999999994,
+        "length_m": 6897.503101222259,
+        "max_abs_crossfall": 0.011332800109203414,
+        "max_bank_rate_radians_per_m": 0.0002654065119776102,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.4,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 3450,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 8.505231186141962e-05,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.011815317246983115,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 3450,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.10654067591334998,
+          "max_transverse_abs_crossfall": 0.09273605612195297
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Verified static sampled surface",
+        "violations": []
+      },
+      "technical_ranking_cost": 19628.820383342045,
+      "tension": 0.4,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [],
+      "waypoints": [
+        [
+          4490.906132591885,
+          4447.29983540982,
+          569.0076750000001
+        ]
+      ]
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "GeometryQualified_ClearancePending",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_d41cf8a4fa6679f3ce1e",
+      "label": "detour_2400_1",
+      "metrics": {
+        "dense_max_abs_grade": 0.09592966864907461,
+        "dense_max_horizontal_curvature_per_m": 0.0020316752550878555,
+        "dense_max_vertical_curvature_per_m": 0.00010835657127287017,
+        "dense_samples": 6703,
+        "elevation_change_m": -198.01835000000005,
+        "length_m": 7135.30538685964,
+        "max_abs_crossfall": 0.011332800109204094,
+        "max_bank_rate_radians_per_m": 0.0002654595433928572,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.6966600348300706,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 3569,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 3.4869102430494514e-05,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.01146802543861285,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 3569,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.10656535650945508,
+          "max_transverse_abs_crossfall": 0.09272235359946625
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Verified static sampled surface",
+        "violations": []
+      },
+      "technical_ranking_cost": 20279.61781766901,
+      "tension": 0.7,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [],
+      "waypoints": [
+        [
+          4490.906132591885,
+          4447.29983540982,
+          569.0076750000001
+        ]
+      ]
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "GeometryQualified_ClearancePending",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_ca06ea0c9c7d46bb0897",
+      "label": "detour_2400_1",
+      "metrics": {
+        "dense_max_abs_grade": 0.09592966864907465,
+        "dense_max_horizontal_curvature_per_m": 0.0017393188042326823,
+        "dense_max_vertical_curvature_per_m": 7.891970388453227e-05,
+        "dense_samples": 6703,
+        "elevation_change_m": -198.01835000000028,
+        "length_m": 7436.331598989184,
+        "max_abs_crossfall": 0.011332800109204361,
+        "max_bank_rate_radians_per_m": 0.00026534227445540286,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.8938271195505046,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 3720,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 4.452738566513733e-05,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.010775979540642215,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 3720,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.10659463850848164,
+          "max_transverse_abs_crossfall": 0.09244991829836766
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Verified static sampled surface",
+        "violations": []
+      },
+      "technical_ranking_cost": 21131.900525799556,
+      "tension": 1.0,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [],
+      "waypoints": [
+        [
+          4490.906132591885,
+          4447.29983540982,
+          569.0076750000001
+        ]
+      ]
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "Rejected",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_8287cf2f0fe9a8c388c4",
+      "label": "detour_1200_-1",
+      "metrics": {
+        "dense_max_abs_grade": 0.12347246146943923,
+        "dense_max_horizontal_curvature_per_m": 0.009067076412620632,
+        "dense_max_vertical_curvature_per_m": 0.0004760033075532593,
+        "dense_samples": 5259,
+        "elevation_change_m": -198.0183500000001,
+        "length_m": 5638.823434632848,
+        "max_abs_crossfall": 0.011332800109204354,
+        "max_bank_rate_radians_per_m": 0.00026548014228364733,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.4866836406138641,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 2821,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 3.147403862943045e-05,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.010882144587600687,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 2821,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.12726791812824803,
+          "max_transverse_abs_crossfall": 0.09258788751790539
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Rejected",
+        "violations": [
+          {
+            "constraint": "max_strip_abs_grade",
+            "limit": 0.12,
+            "observed": 0.12726791812824803
+          }
+        ]
+      },
+      "technical_ranking_cost": 23017.533459648,
+      "tension": 0.7,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [
+        {
+          "constraint": "longitudinal_grade",
+          "limit": 0.12,
+          "observed": 0.12347246146943923
+        },
+        {
+          "constraint": "max_strip_abs_grade",
+          "limit": 0.12,
+          "observed": 0.12726791812824803
+        }
+      ],
+      "waypoints": [
+        [
+          4371.742858704057,
+          849.2725822950895,
+          569.0076750000001
+        ]
+      ]
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "Rejected",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_5d9e6cd92ee53f12ca9a",
+      "label": "detour_1200_-1",
+      "metrics": {
+        "dense_max_abs_grade": 0.12976085792602962,
+        "dense_max_horizontal_curvature_per_m": 0.008827890567782834,
+        "dense_max_vertical_curvature_per_m": 0.0005605520698129821,
+        "dense_samples": 5259,
+        "elevation_change_m": -198.01835000000023,
+        "length_m": 5893.7836728457905,
+        "max_abs_crossfall": 0.011332800109204542,
+        "max_bank_rate_radians_per_m": 0.0002652867561460147,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.5392734961987043,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 2948,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 4.1537645361682963e-05,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.012781172073897677,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 2948,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.1333772100738905,
+          "max_transverse_abs_crossfall": 0.09270532401581624
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Rejected",
+        "violations": [
+          {
+            "constraint": "max_strip_abs_grade",
+            "limit": 0.12,
+            "observed": 0.1333772100738905
+          }
+        ]
+      },
+      "technical_ranking_cost": 25925.273332019427,
+      "tension": 1.0,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [
+        {
+          "constraint": "longitudinal_grade",
+          "limit": 0.12,
+          "observed": 0.12976085792602962
+        },
+        {
+          "constraint": "max_strip_abs_grade",
+          "limit": 0.12,
+          "observed": 0.1333772100738905
+        }
+      ],
+      "waypoints": [
+        [
+          4371.742858704057,
+          849.2725822950895,
+          569.0076750000001
+        ]
+      ]
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "Rejected",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_cc695ba3192a5ad5e959",
+      "label": "detour_2400_-1",
+      "metrics": {
+        "dense_max_abs_grade": 0.1609034271853251,
+        "dense_max_horizontal_curvature_per_m": 0.016378098317893813,
+        "dense_max_vertical_curvature_per_m": 0.0010795263134396715,
+        "dense_samples": 6703,
+        "elevation_change_m": -198.01835000000005,
+        "length_m": 7409.347532308264,
+        "max_abs_crossfall": 0.011332800109204968,
+        "max_bank_rate_radians_per_m": 0.0002654504138412698,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.34540709661013275,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 3706,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 3.87504147643553e-05,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.01151786423862456,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 3706,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.170274854582517,
+          "max_transverse_abs_crossfall": 0.09272749226919755
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Rejected",
+        "violations": [
+          {
+            "constraint": "max_strip_abs_grade",
+            "limit": 0.12,
+            "observed": 0.170274854582517
+          }
+        ]
+      },
+      "technical_ranking_cost": 46569.819544150894,
+      "tension": 0.7,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [
+        {
+          "constraint": "longitudinal_grade",
+          "limit": 0.12,
+          "observed": 0.1609034271853251
+        },
+        {
+          "constraint": "max_strip_abs_grade",
+          "limit": 0.12,
+          "observed": 0.170274854582517
+        }
+      ],
+      "waypoints": [
+        [
+          4332.021767408114,
+          -350.0698354098208,
+          569.0076750000001
+        ]
+      ]
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "Rejected",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_3d6077163d7e02ab489e",
+      "label": "detour_2400_-1",
+      "metrics": {
+        "dense_max_abs_grade": 0.1800795833145396,
+        "dense_max_horizontal_curvature_per_m": 0.018008624445203108,
+        "dense_max_vertical_curvature_per_m": 0.0014175696583723306,
+        "dense_samples": 6703,
+        "elevation_change_m": -198.0183499999997,
+        "length_m": 7877.228421281586,
+        "max_abs_crossfall": 0.011332800109205175,
+        "max_bank_rate_radians_per_m": 0.00026547317447687176,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.3605935920833538,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 3940,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 4.580238995444693e-05,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.011328549606141042,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 3940,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.19143090233022597,
+          "max_transverse_abs_crossfall": 0.09270990162969908
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Rejected",
+        "violations": [
+          {
+            "constraint": "max_strip_abs_grade",
+            "limit": 0.12,
+            "observed": 0.19143090233022597
+          }
+        ]
+      },
+      "technical_ranking_cost": 59988.68240407549,
+      "tension": 1.0,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [
+        {
+          "constraint": "longitudinal_grade",
+          "limit": 0.12,
+          "observed": 0.1800795833145396
+        },
+        {
+          "constraint": "max_strip_abs_grade",
+          "limit": 0.12,
+          "observed": 0.19143090233022597
+        }
+      ],
+      "waypoints": [
+        [
+          4332.021767408114,
+          -350.0698354098208,
+          569.0076750000001
+        ]
+      ]
+    },
+    {
+      "elevation_provenance": "Generated design between measured port elevations",
+      "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+      "feasibility": "Rejected",
+      "from_port": "nsjt.port.akina.end.v1",
+      "id": "conn_ba8565ac8e7fe77eaf79",
+      "label": "detour_2400_-1",
+      "metrics": {
+        "dense_max_abs_grade": 0.1478458362600642,
+        "dense_max_horizontal_curvature_per_m": 0.022307908613295534,
+        "dense_max_vertical_curvature_per_m": 0.0011904724787556622,
+        "dense_samples": 6703,
+        "elevation_change_m": -198.01834999999994,
+        "length_m": 7026.161200411208,
+        "max_abs_crossfall": 0.011332800109204939,
+        "max_bank_rate_radians_per_m": 0.00026525709218849,
+        "max_width_m": 8.421770894533001,
+        "min_parametric_horizontal_speed": 0.25836821234900437,
+        "min_width_m": 5.678477796910093,
+        "sample_count": 3515,
+        "self_intersection_pairs": []
+      },
+      "native_acceptance": "Unknown",
+      "schema": "nsjt-connection-candidate-1",
+      "surface_verification": {
+        "joints": [
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 4.3943281096234074e-05,
+            "max_incident_source_normal_discontinuity_degrees": 7.283144600959981e-05,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akina.end.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 3
+          },
+          {
+            "float32_local_plus_origin_roundoff_bound_observed_m": 0.00016729705126499467,
+            "max_incident_source_normal_discontinuity_degrees": 0.010771112781031161,
+            "max_source_vertex_gap_m": 0.0,
+            "native_contact": "Unknown",
+            "normal_comparison": "Nearest incident generated transverse face versus retained source-triangle normal; no native claim",
+            "normal_samples_unknown": 0,
+            "port_id": "nsjt.port.akagi.start.v1",
+            "source_breakpoints_preserved": true,
+            "source_geometry_modified": false,
+            "source_vertices": 7
+          }
+        ],
+        "metrics": {
+          "cross_section_count": 3515,
+          "lateral_breakpoints": 8,
+          "max_strip_abs_grade": 0.16017917649909366,
+          "max_transverse_abs_crossfall": 0.09255901772099599
+        },
+        "native_contact": "Unknown",
+        "schema": "nsjt-connector-surface-verification-1",
+        "status": "Rejected",
+        "violations": [
+          {
+            "constraint": "max_strip_abs_grade",
+            "limit": 0.12,
+            "observed": 0.16017917649909366
+          }
+        ]
+      },
+      "technical_ranking_cost": 39140.88474654226,
+      "tension": 0.4,
+      "to_port": "nsjt.port.akagi.start.v1",
+      "unresolved_constraints": [
+        "source obstacle/forest/terrain clearance",
+        "exact full-width source seam",
+        "native collision/contact"
+      ],
+      "violations": [
+        {
+          "constraint": "longitudinal_grade",
+          "limit": 0.12,
+          "observed": 0.1478458362600642
+        },
+        {
+          "constraint": "horizontal_curvature",
+          "limit": 0.022222222222222223,
+          "observed": 0.022307908613295534
+        },
+        {
+          "constraint": "max_strip_abs_grade",
+          "limit": 0.12,
+          "observed": 0.16017917649909366
+        }
+      ],
+      "waypoints": [
+        [
+          4332.021767408114,
+          -350.0698354098208,
+          569.0076750000001
+        ]
+      ]
+    }
+  ],
+  "port_pair_rationale": "Measured lower Akina and upper Akagi terminals; matching native source chains and limited elevation difference",
+  "profile": {
+    "corridor_base_z_m": 0.0,
+    "cross_section_transition_m": 20.0,
+    "deck_depth_m": 0.35,
+    "design_rationale": "Declared prototype screening limits, not a public-road standard or proven vehicle safety threshold. Low-speed stock-car native acceptance remains required.",
+    "geographic_elevation_provenance": "Generated design elevations between measured source ports; no DEM claim",
+    "ground_type": "ASPHALT_OLD",
+    "id": "technical_two_lane_v1",
+    "lateral_clearance_m": 0.5,
+    "max_bank_rate_radians_per_m": 0.002,
+    "max_crossfall": 0.12,
+    "max_grade": 0.12,
+    "max_seam_normal_discontinuity_degrees": 3.0,
+    "min_horizontal_radius_m": 45.0,
+    "min_vertical_radius_m": 250.0,
+    "permissions": {
+      "bridge": true,
+      "generated_earthworks": true,
+      "source_barrier_removal": false,
+      "tunnel_excavation_in_sources": false
+    },
+    "pier_spacing_m": 60.0,
+    "road_category": "temporary mountain connector",
+    "sample_spacing_m": 2.0,
+    "schema": "nsjt-connections-1",
+    "seam_tolerance_m": 0.01,
+    "seed": 3001,
+    "shoulder_width_m": 2.0,
+    "support_end_setback_m": 20.0,
+    "support_mode": "technical_viaduct",
+    "transition_length_m": 80.0,
+    "vehicle_clearance_m": 4.5,
+    "weights": {
+      "curvature_squared": 400.0,
+      "grade_squared": 200.0,
+      "infrastructure": 0.2,
+      "length": 1.0
+    },
+    "width_m": 7.0
+  },
+  "schema": "nsjt-route-search-1",
+  "selection": "No route accepted until all static gates pass; no artistic layout selected"
+}

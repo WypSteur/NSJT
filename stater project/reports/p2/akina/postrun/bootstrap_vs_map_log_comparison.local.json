@@ -1,0 +1,294 @@
+{
+  "new_issue_signatures": [
+    "D|inputHelper|           Failed to assign any FFB interface for action \"accelerate\" in vehicle 'bx', vehicle ID 19395. Dumping the 2 binding candidates that were considered:",
+    "D|inputHelper|           Failed to assign any FFB interface for action \"brake\" in vehicle 'bx', vehicle ID 19395. Dumping the 2 binding candidates that were considered:",
+    "E|GELua.lua| Simple Stack Trace:",
+    "E|GELua.lua| TorqueScriptLua.getVar is deprecated. Switch to VariableRegistry.get. Call was: TorqueScriptLua.getVar($pref::Shadows::disable)",
+    "E|GELua.lua| TorqueScriptLua.getVar is deprecated. Switch to VariableRegistry.get. Call was: TorqueScriptLua.getVar($pref::lightManager)",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27066368; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27078656; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27099136; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27119616; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27140096; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27160576; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27209728; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27213824; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27230208; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27275264; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27324416; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29704192; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29724672; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29745152; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29765632; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29786112; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33030144; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33050624; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33071104; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33120256; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33140736; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33505280; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33525760; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33546240; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33550336; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty",
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.",
+    "W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive",
+    "W|GELua.ui_apps.| getUIAppsData() took too long: 424 ms. This probably needs optimization.",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal career_career: 70.69 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_camera: 192.13 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_manager: 153.67 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_partmgmt: 91.09 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_thumbnail: 67.23 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_markerInteraction: 70.76 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_missions_missionScreen: 77.19 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_traffic: 50.49 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_general: 66.20 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_tiles: 59.28 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gridSelector: 192.31 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_photomode: 70.51 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_providers_routeData_photomode: 76.49 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_routeLifecycleCallbacks: 171.64 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_photomode_session: 58.50 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_router: 189.53 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_uiStateManager: 224.55 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_vehicleSelector_general: 70.50 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal util_screenshotCreator_currentConfigThumbnail: 62.03 ms",
+    "W|clouds| VRT compressed noise requested but files are missing. Expected '/temp/art/clouds/volCloudNoise_BC5_mips.dds' and '/temp/art/clouds/volCloudDetail_BC4_mips.dds'. Falling back to procedural generation.",
+    "W|engine::TerrainMaterial::onAdd| TerrainMaterial::onAdd() - Internal name collision; 'ASPHALT' already exists!",
+    "W|libbeamng.:19395| [This extension is quite slow and should be optimized] onExtensionLoaded gameplayInterface: 71.69 ms",
+    "W|transientPool| 'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope"
+  ],
+  "removed_issue_signatures": [
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments."
+  ],
+  "count_changes": {
+    "D|inputHelper|           Failed to assign any FFB interface for action \"accelerate\" in vehicle 'bx', vehicle ID 19395. Dumping the 2 binding candidates that were considered:": {
+      "before": 0,
+      "after": 2
+    },
+    "D|inputHelper|           Failed to assign any FFB interface for action \"brake\" in vehicle 'bx', vehicle ID 19395. Dumping the 2 binding candidates that were considered:": {
+      "before": 0,
+      "after": 2
+    },
+    "E|GELua.lua| Simple Stack Trace:": {
+      "before": 0,
+      "after": 2
+    },
+    "E|GELua.lua| TorqueScriptLua.getVar is deprecated. Switch to VariableRegistry.get. Call was: TorqueScriptLua.getVar($pref::Shadows::disable)": {
+      "before": 0,
+      "after": 1
+    },
+    "E|GELua.lua| TorqueScriptLua.getVar is deprecated. Switch to VariableRegistry.get. Call was: TorqueScriptLua.getVar($pref::lightManager)": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27066368; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27078656; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27099136; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27119616; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27140096; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27160576; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27209728; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27213824; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27230208; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27275264; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 27324416; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29704192; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29724672; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29745152; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29765632; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 29786112; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33030144; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33050624; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33071104; Size: 49152; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33120256; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33140736; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33505280; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33525760; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33546240; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "E|d3d12ma| UNFREED ALLOCATION; Offset: 33550336; Size: 4096; PrivateData: 0000000000000000; Name: D3D12MA_Empty": {
+      "before": 0,
+      "after": 1
+    },
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'extensions.ui_router.navigate': got 1 argument(s), signature expects 2-3. Proceeding with provided arguments.": {
+      "before": 1,
+      "after": 0
+    },
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.": {
+      "before": 0,
+      "after": 4
+    },
+    "W|GELua.gameplay_achievement.startup| no online platform mapped; achievements inactive": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.ui_apps.| getUIAppsData() took too long: 424 ms. This probably needs optimization.": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal career_career: 70.69 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_camera: 192.13 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_manager: 153.67 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_partmgmt: 91.09 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_thumbnail: 67.23 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_markerInteraction: 70.76 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_missions_missionScreen: 77.19 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_traffic: 50.49 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_general: 66.20 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_tiles: 59.28 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gridSelector: 192.31 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_photomode: 70.51 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_providers_routeData_photomode: 76.49 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_routeLifecycleCallbacks: 171.64 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_photomode_session: 58.50 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_router: 189.53 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_uiStateManager: 224.55 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_vehicleSelector_general: 70.50 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal util_screenshotCreator_currentConfigThumbnail: 62.03 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|clouds| VRT compressed noise requested but files are missing. Expected '/temp/art/clouds/volCloudNoise_BC5_mips.dds' and '/temp/art/clouds/volCloudDetail_BC4_mips.dds'. Falling back to procedural generation.": {
+      "before": 0,
+      "after": 1
+    },
+    "W|engine::TerrainMaterial::onAdd| TerrainMaterial::onAdd() - Internal name collision; 'ASPHALT' already exists!": {
+      "before": 0,
+      "after": 1
+    },
+    "W|libbeamng.:19395| [This extension is quite slow and should be optimized] onExtensionLoaded gameplayInterface: 71.69 ms": {
+      "before": 0,
+      "after": 1
+    },
+    "W|transientPool| 'RenderTexTargetBinManager::RenderTargetTexture' was still live at the frame boundary, it was acquired outside any transient scope": {
+      "before": 0,
+      "after": 10
+    }
+  },
+  "acceptance": "Unknown: manual contextual assessment required"
+}

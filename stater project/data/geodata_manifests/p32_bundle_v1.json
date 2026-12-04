@@ -1,0 +1,116 @@
+{
+  "data_credit": "Processed by Not so Japan Toge from GSI elevation, MLIT N13_2024/L03-b_2021 and OpenStreetMap contributors; not an official source product.",
+  "environment": {
+    "executable": "D:\\NotSoJapanToge_Tools\\p32_geo_env\\Scripts\\python.exe",
+    "lockfile": "configs/p32_gis_requirements.lock.txt",
+    "lockfile_sha256": "8029a3ba113fd1810bb640756023c0c29a0515c0dfad95120e2181f8d3c34710",
+    "python": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]"
+  },
+  "observed_date": "2026-11-20",
+  "preservation": {
+    "accepted_baseline": "reports/p32_foundation01/accepted_baseline.local.json",
+    "source_relocation": "reports/p32_foundation01/source_relocation.local.json"
+  },
+  "private_store": "D:\\NotSoJapanToge_Geodata\\p32",
+  "products": {
+    "dem": {
+      "file": "D:\\NotSoJapanToge_Geodata\\p32\\processed\\dem_gsi_mercator.tif",
+      "ground_pixel_size_m_at_36_48": 7.682537080770222,
+      "max_m": 1827.0799560546875,
+      "mercator_pixel_size_m": 9.554628535647032,
+      "min_m": 60.540000915527344,
+      "nodata_pixels": 0,
+      "sha256": "5c24bec5a97d8d801455ab2aab446f0be9702a06a459ccf592415a4c17e7e1f1",
+      "shape": [
+        4096,
+        5632
+      ],
+      "source_manifest_sha256": "10d6478f740af366b8c625f73d89272990e4081a12bd403ef6dc62eec476076a",
+      "source_pixel_counts": {
+        "dem5a_png": 22941413,
+        "dem5b_png": 0,
+        "dem_png": 127259
+      },
+      "valid_pixels": 23068672,
+      "vertical": "GSI Japan elevation metres, not ellipsoidal. Per-tile epoch unencoded; no source-stage Z calibration."
+    },
+    "mlit": {
+      "N13_accuracy_horizontal_stddev_m": 25,
+      "bbox": [
+        138.8,
+        36.35,
+        139.25,
+        36.6
+      ],
+      "files": {
+        "L03-b-21_5438-jgd2011_GML.zip": {
+          "retained_features": 48000,
+          "source_features": 640000,
+          "source_sha256": "8ecbfddf0531bf302788cd883efcf764c9057c436f5f6dc0bb69844417a77f9e"
+        },
+        "L03-b-21_5439-jgd2011_GML.zip": {
+          "retained_features": 60000,
+          "source_features": 640000,
+          "source_sha256": "5766da28efe3a7df608c436ac5dd45c220374bf64daaaf99c6f221853f2af73e"
+        },
+        "N13-24_5438_GEOJSON.zip": {
+          "retained_features": 64821,
+          "source_features": 494908,
+          "source_sha256": "04ade38617641227000df86b58505fc8d8de92b848198f67b71d9b1ef7d42503"
+        },
+        "N13-24_5439_GEOJSON.zip": {
+          "retained_features": 120059,
+          "source_features": 1267863,
+          "source_sha256": "87f097712975ca3122bd7ba7894378d5d377e399ea368a1848b8e03887212a57"
+        }
+      },
+      "landuse_counts": {
+        "100": 8651,
+        "1000": 3489,
+        "1100": 2252,
+        "1600": 914,
+        "200": 18874,
+        "500": 53485,
+        "600": 346,
+        "700": 19091,
+        "901": 675,
+        "902": 223
+      },
+      "landuse_file": "D:\\NotSoJapanToge_Geodata\\p32\\processed\\mlit_landuse_2021.tif",
+      "landuse_nodata_cells": 0,
+      "landuse_resolution": "1/800degree longitude by1/1200degree latitude (official nominal100m mesh, not exact100x100m)",
+      "landuse_sha256": "209cedcf97a21592e5b433cff604f1edab103127ce360b0a7b7b07aee1e92fbe",
+      "landuse_shape": [
+        300,
+        360
+      ],
+      "landuse_source_cells": 108000,
+      "landuse_year": 2021,
+      "road_file": "D:\\NotSoJapanToge_Geodata\\p32\\processed\\mlit_roads.local.geojson",
+      "road_segments": 184683,
+      "road_sha256": "73559f1861b07f02092aa0a937124a3168e264df3f5f0b82c28b4fe335eabe99",
+      "road_year": 2024,
+      "schema": "nsjt-mlit-normalization-1"
+    },
+    "osm": {
+      "license": "ODbL1.0",
+      "query_sha256": "0729f60b2dba102b484f5b8e670108176bff6ea9cb6c323a9059f251d74a4914",
+      "raw_sha256": "bf6f9c638d9909e4329a198aec1daec7456a6d9df29bd1010fa98625425629f4",
+      "source_url": "https://www.openstreetmap.org/copyright"
+    }
+  },
+  "raw_audit": {
+    "file": "D:\\NotSoJapanToge_Geodata\\p32\\audit.json",
+    "payload_bytes": 232953981,
+    "payload_records": 614,
+    "sha256": "5f6d7e29a1e7b3254d5a069554f41ed9cb8e62d76ff2c11b213c3586aec62b15"
+  },
+  "readiness": "Partial static component only; no complete rotated world; no runtime authorization",
+  "schema": "nsjt-p32-geodata-bundle-1",
+  "study_bbox_lonlat": [
+    138.8,
+    36.35,
+    139.25,
+    36.6
+  ]
+}

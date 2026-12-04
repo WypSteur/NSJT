@@ -1,0 +1,24 @@
+# P2.4 complete Akina scene compiler
+
+Observed / Verified by static test — 2026-11-09. No runtime launch, runtime staging, source archive modification or installed-file modification.
+
+`tools/p24_scene.py::compile_scene(asset_paths, reference_names=None, level='not_so_japan_toge', source_archive=None)` reads the pinned original archive. It returns file bytes and a report without writing a package. Original scene records, not the preparation's materialized positions, are its input. The existing control preparation supplies the completeness assertion in tests; this work does not repeat a full asset audit.
+
+All 1,047 original scene records receive a source-member/line disposition, deterministic generated name/UUID and output-file/line identity. Original organizational parents are rebuilt as case-matched recursive SimGroup folders. Source records explicitly own the single `MissionGroup`, `theLevelInfo`, `PlayerDropPoints` and `theForest`; the ownership ledger identifies all four source records. Every other source object remains emitted. Unknown fields and all original transformation, scale, visibility, collision and AI node/width values remain unchanged except explicit identities and typed resource references.
+
+The TSStatic distribution is 350 `Visible Mesh Final`, 657 `None` and one omitted `collisionType`. The latter source object remains hidden from rendering, points through the supplied canonical resource mapping to the derivative of `collsision.dae`, and retains omission. Inspection of the pinned original DAE finds `colmesh-1` and the `road_invisible` material chain. This compiler does not edit any DAE or replace collision geometry. Both SpawnSpheres survive the internally duplicated original persistent ID with distinct deterministic UUIDs. Both spawn metadata references and the default spawn name resolve to their generated names. The single DecalRoad retains every original node and width and receives an explicit canonical material reference.
+
+All 694 source spatial position omissions remain omitted. No origin, identity matrix or unit object scale is inserted. Stage placement is translation `[0,0,0]`, yaw 0 and stage scale 1; per-object source transforms remain untouched. Installed Lua does not expose the native C++ JSON loader or class constructor defaults. The official object-format page describes possible fallback transforms, and TSStatic documentation recommends Collision Mesh, but neither proves omitted field behavior in installed 0.40.5. Those native default semantics remain Unknown; preserving the original omissions avoids introducing a guessed value.
+
+Every VFS-valued scene field is looked up using its exact original string, including original case and repeated slash spelling. Symbolic material, cubemap, datablock, audio and animation references require explicit `reference_names` mappings; an explicitly identical mapping represents a pinned identity. Missing mappings remain in the serialized record and create report blockers. Scene references resolve only when exactly one original source name identifies a target. Unresolved or ambiguous references create blockers without discarding a source record. The original `cloneOrigin:"clouds"` has no same-stage target and remains `UNRESOLVED_CLONE_PROVENANCE`; its native effect is Unknown. A complete package cannot silently waive that gap.
+
+Primary evidence:
+
+- [Official object files](https://documentation.beamng.com/modding/levels/level_formats/items/) describes JSONL and matching SimGroup folder recursion.
+- [Official TSStatic](https://documentation.beamng.com/modding/levels/level_classes/tsstatic/) documents shape/transform/collision fields; its recommended collision setting is not treated as proof of omission defaults.
+- Installed `D:/SteamLibrary/steamapps/common/BeamNG.drive/lua/ge/server/server.lua:194` looks up `theLevelInfo` during load cleanup.
+- Installed `lua/ge/spawn.lua:883` includes `PlayerDropPoints` in spawn discovery.
+- Installed `lua/ge/extensions/core/forest.lua:9–16` chooses the first Forest class object and caches its ID, supporting one manager.
+- Existing `build/p22/preparation02/control/manifest.json` supplies source class/count assertions; the pinned archive supplies original serialized fields and omissions.
+
+Verification command: `python -m unittest discover -s tests -p test_p24_scene.py -v` — **10 tests passed**. Coverage includes the actual source archive, deterministic unique identities, exact field/omission preservation, all recursive hierarchy records, both spawn references, AI nodes, dedicated collision chain, missing asset mappings, ambiguous/unresolved scene references, parent cycles and invalid output VFS rejection. Tests use synthetic canonical resource destinations for scene-contract isolation; they do not establish canonical asset payload completeness or BeamNG runtime compatibility.

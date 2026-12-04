@@ -1,0 +1,52 @@
+{
+  "scene_failures": [
+    {
+      "kind": "invalid_shape_detail_levels",
+      "line": "1880.01966|E|engine::SceneStaticManager::_rebuildNodes| Shape with invalid detail levels: /levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/deck.dae"
+    },
+    {
+      "kind": "invalid_shape_detail_levels",
+      "line": "1880.25862|E|engine::SceneStaticManager::_rebuildNodes| Shape with invalid detail levels: /levels/not_so_japan_toge/art/generated/connectors/conn_5e0e1e56d7608c906504/viaduct_support.dae"
+    }
+  ],
+  "continuous_crossing": "Failed",
+  "accepted": false,
+  "schema": "nsjt-p31-crossing-reviewed-1",
+  "reviewed_at_utc": "2026-11-19T10:29:58.294774+00:00",
+  "native_exit_code": 0,
+  "log_sha256": "aabaf120cea55d5e7960bb1f6696d00641ee745a33981070178ee01ebc38d739",
+  "screenshots": [
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p31_runtime01\\session_crossing01\\screenshots\\2026-11\\screenshot_2026-11-19_11-23-07.png",
+      "sha256": "559ffaa4a71ce130dbce279ce1dce3766fa1d0868e7b2001f5aa3e947a6424f6",
+      "size_bytes": 713077,
+      "source": "C:\\Users\\WypSteur\\BeamNG_P31\\connector01\\current\\screenshots\\2026-11\\screenshot_2026-11-19_11-23-07.png"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p31_runtime01\\session_crossing01\\screenshots\\2026-11\\screenshot_2026-11-19_11-23-16.png",
+      "sha256": "538db0835988f60a78f65c5d0c5e6d2cd2c9fa818218d6f4be8b5f2341697941",
+      "size_bytes": 647146,
+      "source": "C:\\Users\\WypSteur\\BeamNG_P31\\connector01\\current\\screenshots\\2026-11\\screenshot_2026-11-19_11-23-16.png"
+    },
+    {
+      "path": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\reports\\p31_runtime01\\session_crossing01\\screenshots\\2026-11\\screenshot_2026-11-19_11-23-24.png",
+      "sha256": "69c3df3e160cf6e1fc4229cd30da309b114f6da9b361c560d4ad3abdc5fced70",
+      "size_bytes": 443840,
+      "source": "C:\\Users\\WypSteur\\BeamNG_P31\\connector01\\current\\screenshots\\2026-11\\screenshot_2026-11-19_11-23-24.png"
+    }
+  ],
+  "source_archives_verified": 13,
+  "retained_files_verified": 22550,
+  "protected_bytes_verified": true,
+  "error_severity_lines": 275,
+  "shutdown_d3d12ma_error_lines": 273,
+  "user_report": "J'ai exec les LUA cmd mais regarde les screen, y a pas de route, impossible à conduire.",
+  "visual_observation": "All three collected screenshots show vehicle over blank surface/void with no visible generated road. Source scenery remains visible.",
+  "actual_material_draw_binding": "Unknown",
+  "native_tire_contact": "Unknown; no complete crossing",
+  "root_cause_status": "Native invalid-detail rejection observed for both generated shapes. Sole _a0 naming is leading specific cause; positive-LOD repair requires native verification.",
+  "original_collection_disposition": "Frozen TestFailures=[] only proved its narrower protocol; it missed invalid-detail errors and cannot establish acceptance.",
+  "original_evidence_modified": false,
+  "game_process_running": false,
+  "new_launch_authorized": false
+}

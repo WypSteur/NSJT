@@ -1,0 +1,158 @@
+{
+  "acceptance": "Unknown: manual contextual assessment required",
+  "count_changes": {
+    "D|inputHelper|           Failed to assign any FFB interface for action \"accelerate\" in vehicle 'vivace', vehicle ID 18256. Dumping the 2 binding candidates that were considered:": {
+      "after": 2,
+      "before": 0
+    },
+    "D|inputHelper|           Failed to assign any FFB interface for action \"accelerate\" in vehicle 'vivace', vehicle ID 18281. Dumping the 2 binding candidates that were considered:": {
+      "after": 0,
+      "before": 2
+    },
+    "D|inputHelper|           Failed to assign any FFB interface for action \"brake\" in vehicle 'vivace', vehicle ID 18256. Dumping the 2 binding candidates that were considered:": {
+      "after": 2,
+      "before": 0
+    },
+    "D|inputHelper|           Failed to assign any FFB interface for action \"brake\" in vehicle 'vivace', vehicle ID 18281. Dumping the 2 binding candidates that were considered:": {
+      "after": 0,
+      "before": 2
+    },
+    "W|CEF.MainGEUI#/ui/ui-vue/src/views/NotFound.vue:14796| Lua signature mismatch for 'freeroam_freeroamConfigurator.setSpawnPoint': got 4 argument(s), signature expects 3-3. Proceeding with provided arguments.": {
+      "after": 6,
+      "before": 1
+    },
+    "W|GELua.core_modmanager.initDB| mod vanished: /mods/japan_p21_probe_control.zip": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.ui_apps.| getUIAppsData() took too long: 402 ms. This probably needs optimization.": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal career_career: 66.26 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_camera: 181.47 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_manager: 149.12 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_partmgmt: 87.77 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_partmgmt: 95.18 ms": {
+      "after": 0,
+      "before": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_thumbnail: 64.85 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_thumbnail: 70.54 ms": {
+      "after": 0,
+      "before": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_markerInteraction: 68.60 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_missions_missionScreen: 74.68 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_general: 65.57 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_tiles: 58.35 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gridSelector: 186.88 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_photomode: 75.74 ms": {
+      "after": 0,
+      "before": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_providers_routeData_photomode: 81.50 ms": {
+      "after": 0,
+      "before": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_routeLifecycleCallbacks: 186.17 ms": {
+      "after": 0,
+      "before": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_photomode_session: 63.55 ms": {
+      "after": 0,
+      "before": 1
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_router: 177.07 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_uiStateManager: 211.56 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_vehicleSelector_general: 68.21 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal util_screenshotCreator_currentConfigThumbnail: 59.84 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal util_screenshotCreator_currentConfigThumbnail: 64.89 ms": {
+      "after": 0,
+      "before": 1
+    },
+    "W|libbeamng.:18256| [This extension is quite slow and should be optimized] onExtensionLoaded gameplayInterface: 64.19 ms": {
+      "after": 1,
+      "before": 0
+    },
+    "W|libbeamng.:18281| [This extension is quite slow and should be optimized] onExtensionLoaded gameplayInterface: 74.20 ms": {
+      "after": 0,
+      "before": 1
+    }
+  },
+  "new_issue_signatures": [
+    "D|inputHelper|           Failed to assign any FFB interface for action \"accelerate\" in vehicle 'vivace', vehicle ID 18256. Dumping the 2 binding candidates that were considered:",
+    "D|inputHelper|           Failed to assign any FFB interface for action \"brake\" in vehicle 'vivace', vehicle ID 18256. Dumping the 2 binding candidates that were considered:",
+    "W|GELua.core_modmanager.initDB| mod vanished: /mods/japan_p21_probe_control.zip",
+    "W|GELua.ui_apps.| getUIAppsData() took too long: 402 ms. This probably needs optimization.",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal career_career: 66.26 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_camera: 181.47 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_manager: 149.12 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_partmgmt: 87.77 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_thumbnail: 64.85 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_markerInteraction: 68.60 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal gameplay_missions_missionScreen: 74.68 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_general: 65.57 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gameplaySelector_tiles: 58.35 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_gridSelector: 186.88 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_router: 177.07 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_uiStateManager: 211.56 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_vehicleSelector_general: 68.21 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal util_screenshotCreator_currentConfigThumbnail: 59.84 ms",
+    "W|libbeamng.:18256| [This extension is quite slow and should be optimized] onExtensionLoaded gameplayInterface: 64.19 ms"
+  ],
+  "removed_issue_signatures": [
+    "D|inputHelper|           Failed to assign any FFB interface for action \"accelerate\" in vehicle 'vivace', vehicle ID 18281. Dumping the 2 binding candidates that were considered:",
+    "D|inputHelper|           Failed to assign any FFB interface for action \"brake\" in vehicle 'vivace', vehicle ID 18281. Dumping the 2 binding candidates that were considered:",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_partmgmt: 95.18 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal core_vehicle_thumbnail: 70.54 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_photomode: 75.74 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_providers_routeData_photomode: 81.50 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_pause_routeLifecycleCallbacks: 186.17 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal ui_photomode_session: 63.55 ms",
+    "W|GELua.| [This extension is quite slow and should be optimized] extensionLoadInternal util_screenshotCreator_currentConfigThumbnail: 64.89 ms",
+    "W|libbeamng.:18281| [This extension is quite slow and should be optimized] onExtensionLoaded gameplayInterface: 74.20 ms"
+  ]
+}

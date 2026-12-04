@@ -1,0 +1,57 @@
+{
+  "verdict": "Reviewed continuation code suitable for preparing renewed authorization; not runtime authorization",
+  "test_command": "python -m unittest discover -s tests -p test_p24r_candidate_resume.py -v",
+  "test_exit_code": 0,
+  "tests_output_sha256": "8f1669f4716dfa31727e1b75964d0b3ea28077f98cba9a339d9b3b7db2a4fdfe",
+  "reviewed_code_sha256": {
+    "tools\\p24r_candidate_resume.py": "2335731dd6c31542899ff4e52e85fd91d11ed89d1ae18f3c87b0148ce9b58ec8",
+    "tools\\p24r_native_candidate_v2.ps1": "90f2daafb883b43c15db8c9517d77f53f39703f6073a74f8b9cd26ac623955b1",
+    "tests\\test_p24r_candidate_resume.py": "bde213375eb823fa63926387c8dd4065755200dcacbbc1bc6b160e36419dbed6"
+  },
+  "original_pins_verified": {
+    "source_archives": 13,
+    "engine_records": 27,
+    "toolchain": 55,
+    "retention": 9905
+  },
+  "negative_inheritance_checks": [
+    {
+      "mutated_field": "source_archives",
+      "rejected": true,
+      "reason": "Original source archive pins must be inherited exactly"
+    },
+    {
+      "mutated_field": "engine_code",
+      "rejected": true,
+      "reason": "Original installed engine pins must be inherited exactly"
+    },
+    {
+      "mutated_field": "retention",
+      "rejected": true,
+      "reason": "Original retention/toolchain protection was dropped or changed: C:\\Users\\WypSteur\\BeamNG_P20R\\akagi01\\current\\beamng.log"
+    },
+    {
+      "mutated_field": "toolchain",
+      "rejected": true,
+      "reason": "Exact three continuation toolchain pins required"
+    }
+  ],
+  "historical_failed_closure_preserved": true,
+  "original_clean_closure_gate": "Blocked, not cleared or rewritten",
+  "review_findings": [
+    "Exception is hard-pinned to exact failed closure/log and reviewed French Property error after native exit0; other failures reject.",
+    "Same existing empty akina01 profile only; one Candidate gate, no new Bootstrap or retry; package/logger/default flags remain pinned.",
+    "Continuation must inherit all original source/engine pins exactly and all historical/toolchain retention pins; dropped lists reject.",
+    "Renewed approval record and one-start budget required; old plan gates are explicitly closed.",
+    "Native exit record precedes optional metrics; PSCustomObject sample fields and manual maxima avoid OrderedDictionary Measure-Object bug.",
+    "Actual extracted optional metric block tested with samples, no samples and injected summary failure; failure records Unknown without retry.",
+    "No failed historical exit or lost memory records reconstructed."
+  ],
+  "limitations": [
+    "Prepared final runtime02 plan/preflight must be reviewed by coordinator separately; this review does not grant approval.",
+    "Data-only PowerShell tests do not start BeamNG or establish successful native stage loading.",
+    "Optional measurement test declaration NativeExitEvidencePreserved is supported by separate exit-before-summary ordering check; no historical exit file is fabricated.",
+    "Historical discovery supplies preflight registry context; native wrapper takes fresh discovery/protected observations before staging.",
+    "No profile, plan, source, tool or game installation changed by this reviewer."
+  ]
+}

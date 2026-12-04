@@ -1,0 +1,859 @@
+[
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_e664f77e3d63d963d507",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "direct",
+    "waypoints": [],
+    "tension": 0.4,
+    "metrics": {
+      "dense_max_abs_grade": 0.10064952688224105,
+      "dense_max_horizontal_curvature_per_m": 0.0038438977717649195,
+      "dense_max_vertical_curvature_per_m": 0.0001232128814359755,
+      "dense_samples": 4678,
+      "min_parametric_horizontal_speed": 0.39877097726921673,
+      "length_m": 4856.14040725126,
+      "elevation_change_m": -198.01834999999983,
+      "max_abs_crossfall": 0.011332800109201764,
+      "max_bank_rate_radians_per_m": 0.0002652453801902381,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 2430,
+      "self_intersection_pairs": []
+    },
+    "violations": [],
+    "feasibility": "GeometryQualified_ClearancePending",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_af6a5b028a523aff1790",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_500_1",
+    "waypoints": [
+      [
+        4428.014404706642,
+        2548.3410073770456,
+        569.0076750000001
+      ]
+    ],
+    "tension": 0.4,
+    "metrics": {
+      "dense_max_abs_grade": 0.09592966864907368,
+      "dense_max_horizontal_curvature_per_m": 0.005472363048922016,
+      "dense_max_vertical_curvature_per_m": 0.00022329845294017723,
+      "dense_samples": 4785,
+      "min_parametric_horizontal_speed": 0.39999999999999936,
+      "length_m": 4871.0226249834905,
+      "elevation_change_m": -198.01834999999994,
+      "max_abs_crossfall": 0.01133280010920595,
+      "max_bank_rate_radians_per_m": 0.0002654903161253366,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 2437,
+      "self_intersection_pairs": []
+    },
+    "violations": [],
+    "feasibility": "GeometryQualified_ClearancePending",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_a8b186da52e08d708c39",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_500_-1",
+    "waypoints": [
+      [
+        4394.913495293356,
+        1548.888992622954,
+        569.0076750000001
+      ]
+    ],
+    "tension": 0.4,
+    "metrics": {
+      "dense_max_abs_grade": 0.10505569084104964,
+      "dense_max_horizontal_curvature_per_m": 0.010046025372939481,
+      "dense_max_vertical_curvature_per_m": 0.0003634695402917185,
+      "dense_samples": 4785,
+      "min_parametric_horizontal_speed": 0.3824078996282002,
+      "length_m": 4899.069943378511,
+      "elevation_change_m": -198.01835000000017,
+      "max_abs_crossfall": 0.011332800109203144,
+      "max_bank_rate_radians_per_m": 0.0002654888628085615,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 2451,
+      "self_intersection_pairs": []
+    },
+    "violations": [],
+    "feasibility": "GeometryQualified_ClearancePending",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_c78ee1f7e3a0f23d5d36",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_500_1",
+    "waypoints": [
+      [
+        4428.014404706642,
+        2548.3410073770456,
+        569.0076750000001
+      ]
+    ],
+    "tension": 0.7,
+    "metrics": {
+      "dense_max_abs_grade": 0.09592966864907432,
+      "dense_max_horizontal_curvature_per_m": 0.0026259870754711014,
+      "dense_max_vertical_curvature_per_m": 0.000137046196911105,
+      "dense_samples": 4785,
+      "min_parametric_horizontal_speed": 0.69669644490867,
+      "length_m": 4975.059348611141,
+      "elevation_change_m": -198.01835,
+      "max_abs_crossfall": 0.011332800109204741,
+      "max_bank_rate_radians_per_m": 0.0002654893173048632,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 2489,
+      "self_intersection_pairs": []
+    },
+    "violations": [],
+    "feasibility": "GeometryQualified_ClearancePending",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_b716486d6c7a1b2be538",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_500_-1",
+    "waypoints": [
+      [
+        4394.913495293356,
+        1548.888992622954,
+        569.0076750000001
+      ]
+    ],
+    "tension": 0.7,
+    "metrics": {
+      "dense_max_abs_grade": 0.10640222018470723,
+      "dense_max_horizontal_curvature_per_m": 0.005747712759496063,
+      "dense_max_vertical_curvature_per_m": 0.0002709787305593642,
+      "dense_samples": 4785,
+      "min_parametric_horizontal_speed": 0.5891334561554975,
+      "length_m": 5034.89614243861,
+      "elevation_change_m": -198.01835000000005,
+      "max_abs_crossfall": 0.011332800109204101,
+      "max_bank_rate_radians_per_m": 0.00026548690711970715,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 2519,
+      "self_intersection_pairs": []
+    },
+    "violations": [],
+    "feasibility": "GeometryQualified_ClearancePending",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_f63ea51b6d8093e8c475",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "direct",
+    "waypoints": [],
+    "tension": 0.7,
+    "metrics": {
+      "dense_max_abs_grade": 0.10377692487784072,
+      "dense_max_horizontal_curvature_per_m": 0.0020649311122800827,
+      "dense_max_vertical_curvature_per_m": 8.473452608660796e-05,
+      "dense_samples": 4678,
+      "min_parametric_horizontal_speed": 0.6491429328940874,
+      "length_m": 5069.124279703133,
+      "elevation_change_m": -198.01835000000005,
+      "max_abs_crossfall": 0.011332800109202918,
+      "max_bank_rate_radians_per_m": 0.00026548536128740644,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 2536,
+      "self_intersection_pairs": []
+    },
+    "violations": [],
+    "feasibility": "GeometryQualified_ClearancePending",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_ff58756f5acc00aa0807",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_500_1",
+    "waypoints": [
+      [
+        4428.014404706642,
+        2548.3410073770456,
+        569.0076750000001
+      ]
+    ],
+    "tension": 1.0,
+    "metrics": {
+      "dense_max_abs_grade": 0.09592966864907461,
+      "dense_max_horizontal_curvature_per_m": 0.0020653781015227864,
+      "dense_max_vertical_curvature_per_m": 0.0001373134924187519,
+      "dense_samples": 4785,
+      "min_parametric_horizontal_speed": 0.883142107058391,
+      "length_m": 5105.267463067827,
+      "elevation_change_m": -198.0183500000001,
+      "max_abs_crossfall": 0.011332800109204427,
+      "max_bank_rate_radians_per_m": 0.0002654667511252304,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 2554,
+      "self_intersection_pairs": []
+    },
+    "violations": [],
+    "feasibility": "GeometryQualified_ClearancePending",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_76c8924a3c96f2cfff70",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_500_-1",
+    "waypoints": [
+      [
+        4394.913495293356,
+        1548.888992622954,
+        569.0076750000001
+      ]
+    ],
+    "tension": 1.0,
+    "metrics": {
+      "dense_max_abs_grade": 0.10825111583261596,
+      "dense_max_horizontal_curvature_per_m": 0.0051970500711029,
+      "dense_max_vertical_curvature_per_m": 0.00030445238393491373,
+      "dense_samples": 4785,
+      "min_parametric_horizontal_speed": 0.6780450453039911,
+      "length_m": 5201.249691218072,
+      "elevation_change_m": -198.01834999999983,
+      "max_abs_crossfall": 0.011332800109204342,
+      "max_bank_rate_radians_per_m": 0.00026546980044518274,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 2602,
+      "self_intersection_pairs": []
+    },
+    "violations": [],
+    "feasibility": "GeometryQualified_ClearancePending",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_cd2aadabdc1c2cf26ec7",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "direct",
+    "waypoints": [],
+    "tension": 1.0,
+    "metrics": {
+      "dense_max_abs_grade": 0.10867332424340868,
+      "dense_max_horizontal_curvature_per_m": 0.001797454962336283,
+      "dense_max_vertical_curvature_per_m": 9.553947745341011e-05,
+      "dense_samples": 4678,
+      "min_parametric_horizontal_speed": 0.7677038493451388,
+      "length_m": 5331.352462538659,
+      "elevation_change_m": -198.0183499999995,
+      "max_abs_crossfall": 0.011332800109203994,
+      "max_bank_rate_radians_per_m": 0.0002654492688630942,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 2667,
+      "self_intersection_pairs": []
+    },
+    "violations": [],
+    "feasibility": "GeometryQualified_ClearancePending",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_d2e96be2e7001e9ae235",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_1200_1",
+    "waypoints": [
+      [
+        4451.185041295942,
+        3247.95741770491,
+        569.0076750000001
+      ]
+    ],
+    "tension": 0.4,
+    "metrics": {
+      "dense_max_abs_grade": 0.09592966864907525,
+      "dense_max_horizontal_curvature_per_m": 0.0033653299116482567,
+      "dense_max_vertical_curvature_per_m": 0.00021490271090968032,
+      "dense_samples": 5259,
+      "min_parametric_horizontal_speed": 0.399999999999994,
+      "length_m": 5365.718193627187,
+      "elevation_change_m": -198.01834999999994,
+      "max_abs_crossfall": 0.01133280010920504,
+      "max_bank_rate_radians_per_m": 0.0002653193735769298,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 2684,
+      "self_intersection_pairs": []
+    },
+    "violations": [],
+    "feasibility": "GeometryQualified_ClearancePending",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_4a54834f96b7ec8a2696",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_1200_-1",
+    "waypoints": [
+      [
+        4371.742858704057,
+        849.2725822950895,
+        569.0076750000001
+      ]
+    ],
+    "tension": 0.4,
+    "metrics": {
+      "dense_max_abs_grade": 0.1189352461767133,
+      "dense_max_horizontal_curvature_per_m": 0.014242510697394267,
+      "dense_max_vertical_curvature_per_m": 0.0005878477835780068,
+      "dense_samples": 5259,
+      "min_parametric_horizontal_speed": 0.3373706328947214,
+      "length_m": 5432.087983922814,
+      "elevation_change_m": -198.0183500000001,
+      "max_abs_crossfall": 0.011332800109204913,
+      "max_bank_rate_radians_per_m": 0.0002652145804191053,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 2718,
+      "self_intersection_pairs": []
+    },
+    "violations": [],
+    "feasibility": "GeometryQualified_ClearancePending",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_cffb2898d879e45c27be",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_1200_1",
+    "waypoints": [
+      [
+        4451.185041295942,
+        3247.95741770491,
+        569.0076750000001
+      ]
+    ],
+    "tension": 0.7,
+    "metrics": {
+      "dense_max_abs_grade": 0.09592966864907483,
+      "dense_max_horizontal_curvature_per_m": 0.0014656893864703879,
+      "dense_max_vertical_curvature_per_m": 0.00011506918168637973,
+      "dense_samples": 5259,
+      "min_parametric_horizontal_speed": 0.6999999999999962,
+      "length_m": 5497.228431635183,
+      "elevation_change_m": -198.01835000000023,
+      "max_abs_crossfall": 0.011332800109204762,
+      "max_bank_rate_radians_per_m": 0.00026547317290750517,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 2750,
+      "self_intersection_pairs": []
+    },
+    "violations": [],
+    "feasibility": "GeometryQualified_ClearancePending",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_9d5480ef8dea4eee07eb",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_1200_1",
+    "waypoints": [
+      [
+        4451.185041295942,
+        3247.95741770491,
+        569.0076750000001
+      ]
+    ],
+    "tension": 1.0,
+    "metrics": {
+      "dense_max_abs_grade": 0.09592966864907532,
+      "dense_max_horizontal_curvature_per_m": 0.0012578238087815768,
+      "dense_max_vertical_curvature_per_m": 9.831106316838175e-05,
+      "dense_samples": 5259,
+      "min_parametric_horizontal_speed": 0.9547445313120965,
+      "length_m": 5665.777816894565,
+      "elevation_change_m": -198.01835000000017,
+      "max_abs_crossfall": 0.01133280010920459,
+      "max_bank_rate_radians_per_m": 0.00026528978891554936,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 2834,
+      "self_intersection_pairs": []
+    },
+    "violations": [],
+    "feasibility": "GeometryQualified_ClearancePending",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_d45610438b2c08d66b96",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_2400_1",
+    "waypoints": [
+      [
+        4490.906132591885,
+        4447.29983540982,
+        569.0076750000001
+      ]
+    ],
+    "tension": 0.4,
+    "metrics": {
+      "dense_max_abs_grade": 0.09592966864907287,
+      "dense_max_horizontal_curvature_per_m": 0.0036352836367319658,
+      "dense_max_vertical_curvature_per_m": 0.00021781717774974592,
+      "dense_samples": 6703,
+      "min_parametric_horizontal_speed": 0.4,
+      "length_m": 6897.503101222259,
+      "elevation_change_m": -198.01834999999994,
+      "max_abs_crossfall": 0.011332800109203414,
+      "max_bank_rate_radians_per_m": 0.0002654065119776102,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 3450,
+      "self_intersection_pairs": []
+    },
+    "violations": [],
+    "feasibility": "GeometryQualified_ClearancePending",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_02bbd736b6f400a6bddf",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_2400_1",
+    "waypoints": [
+      [
+        4490.906132591885,
+        4447.29983540982,
+        569.0076750000001
+      ]
+    ],
+    "tension": 0.7,
+    "metrics": {
+      "dense_max_abs_grade": 0.09592966864907461,
+      "dense_max_horizontal_curvature_per_m": 0.0020316752550878555,
+      "dense_max_vertical_curvature_per_m": 0.00010835657127287017,
+      "dense_samples": 6703,
+      "min_parametric_horizontal_speed": 0.6966600348300706,
+      "length_m": 7135.30538685964,
+      "elevation_change_m": -198.01835000000005,
+      "max_abs_crossfall": 0.011332800109204094,
+      "max_bank_rate_radians_per_m": 0.0002654595433928572,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 3569,
+      "self_intersection_pairs": []
+    },
+    "violations": [],
+    "feasibility": "GeometryQualified_ClearancePending",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_c730f9fdd930b0fe23bf",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_2400_1",
+    "waypoints": [
+      [
+        4490.906132591885,
+        4447.29983540982,
+        569.0076750000001
+      ]
+    ],
+    "tension": 1.0,
+    "metrics": {
+      "dense_max_abs_grade": 0.09592966864907465,
+      "dense_max_horizontal_curvature_per_m": 0.0017393188042326823,
+      "dense_max_vertical_curvature_per_m": 7.891970388453227e-05,
+      "dense_samples": 6703,
+      "min_parametric_horizontal_speed": 0.8938271195505046,
+      "length_m": 7436.331598989184,
+      "elevation_change_m": -198.01835000000028,
+      "max_abs_crossfall": 0.011332800109204361,
+      "max_bank_rate_radians_per_m": 0.00026534227445540286,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 3720,
+      "self_intersection_pairs": []
+    },
+    "violations": [],
+    "feasibility": "GeometryQualified_ClearancePending",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_5d8bd50de463b41dd35d",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_1200_-1",
+    "waypoints": [
+      [
+        4371.742858704057,
+        849.2725822950895,
+        569.0076750000001
+      ]
+    ],
+    "tension": 0.7,
+    "metrics": {
+      "dense_max_abs_grade": 0.12347246146943923,
+      "dense_max_horizontal_curvature_per_m": 0.009067076412620632,
+      "dense_max_vertical_curvature_per_m": 0.0004760033075532593,
+      "dense_samples": 5259,
+      "min_parametric_horizontal_speed": 0.4866836406138641,
+      "length_m": 5638.823434632848,
+      "elevation_change_m": -198.0183500000001,
+      "max_abs_crossfall": 0.011332800109204354,
+      "max_bank_rate_radians_per_m": 0.00026548014228364733,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 2821,
+      "self_intersection_pairs": []
+    },
+    "violations": [
+      {
+        "constraint": "longitudinal_grade",
+        "observed": 0.12347246146943923,
+        "limit": 0.12
+      }
+    ],
+    "feasibility": "Rejected",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_4d053c046f943c2375d4",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_1200_-1",
+    "waypoints": [
+      [
+        4371.742858704057,
+        849.2725822950895,
+        569.0076750000001
+      ]
+    ],
+    "tension": 1.0,
+    "metrics": {
+      "dense_max_abs_grade": 0.12976085792602962,
+      "dense_max_horizontal_curvature_per_m": 0.008827890567782834,
+      "dense_max_vertical_curvature_per_m": 0.0005605520698129821,
+      "dense_samples": 5259,
+      "min_parametric_horizontal_speed": 0.5392734961987043,
+      "length_m": 5893.7836728457905,
+      "elevation_change_m": -198.01835000000023,
+      "max_abs_crossfall": 0.011332800109204542,
+      "max_bank_rate_radians_per_m": 0.0002652867561460147,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 2948,
+      "self_intersection_pairs": []
+    },
+    "violations": [
+      {
+        "constraint": "longitudinal_grade",
+        "observed": 0.12976085792602962,
+        "limit": 0.12
+      }
+    ],
+    "feasibility": "Rejected",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_3a30be6043a96f8f590f",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_2400_-1",
+    "waypoints": [
+      [
+        4332.021767408114,
+        -350.0698354098208,
+        569.0076750000001
+      ]
+    ],
+    "tension": 0.7,
+    "metrics": {
+      "dense_max_abs_grade": 0.1609034271853251,
+      "dense_max_horizontal_curvature_per_m": 0.016378098317893813,
+      "dense_max_vertical_curvature_per_m": 0.0010795263134396715,
+      "dense_samples": 6703,
+      "min_parametric_horizontal_speed": 0.34540709661013275,
+      "length_m": 7409.347532308264,
+      "elevation_change_m": -198.01835000000005,
+      "max_abs_crossfall": 0.011332800109204968,
+      "max_bank_rate_radians_per_m": 0.0002654504138412698,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 3706,
+      "self_intersection_pairs": []
+    },
+    "violations": [
+      {
+        "constraint": "longitudinal_grade",
+        "observed": 0.1609034271853251,
+        "limit": 0.12
+      }
+    ],
+    "feasibility": "Rejected",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_736a8c34cca63014dfb9",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_2400_-1",
+    "waypoints": [
+      [
+        4332.021767408114,
+        -350.0698354098208,
+        569.0076750000001
+      ]
+    ],
+    "tension": 1.0,
+    "metrics": {
+      "dense_max_abs_grade": 0.1800795833145396,
+      "dense_max_horizontal_curvature_per_m": 0.018008624445203108,
+      "dense_max_vertical_curvature_per_m": 0.0014175696583723306,
+      "dense_samples": 6703,
+      "min_parametric_horizontal_speed": 0.3605935920833538,
+      "length_m": 7877.228421281586,
+      "elevation_change_m": -198.0183499999997,
+      "max_abs_crossfall": 0.011332800109205175,
+      "max_bank_rate_radians_per_m": 0.00026547317447687176,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 3940,
+      "self_intersection_pairs": []
+    },
+    "violations": [
+      {
+        "constraint": "longitudinal_grade",
+        "observed": 0.1800795833145396,
+        "limit": 0.12
+      }
+    ],
+    "feasibility": "Rejected",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  },
+  {
+    "schema": "nsjt-connection-candidate-1",
+    "id": "conn_cec37941b224e8ebde17",
+    "from_port": "nsjt.port.akina.end.v1",
+    "to_port": "nsjt.port.akagi.start.v1",
+    "label": "detour_2400_-1",
+    "waypoints": [
+      [
+        4332.021767408114,
+        -350.0698354098208,
+        569.0076750000001
+      ]
+    ],
+    "tension": 0.4,
+    "metrics": {
+      "dense_max_abs_grade": 0.1478458362600642,
+      "dense_max_horizontal_curvature_per_m": 0.022307908613295534,
+      "dense_max_vertical_curvature_per_m": 0.0011904724787556622,
+      "dense_samples": 6703,
+      "min_parametric_horizontal_speed": 0.25836821234900437,
+      "length_m": 7026.161200411208,
+      "elevation_change_m": -198.01834999999994,
+      "max_abs_crossfall": 0.011332800109204939,
+      "max_bank_rate_radians_per_m": 0.00026525709218849,
+      "min_width_m": 5.678477796910093,
+      "max_width_m": 8.421770894533001,
+      "sample_count": 3515,
+      "self_intersection_pairs": []
+    },
+    "violations": [
+      {
+        "constraint": "longitudinal_grade",
+        "observed": 0.1478458362600642,
+        "limit": 0.12
+      },
+      {
+        "constraint": "horizontal_curvature",
+        "observed": 0.022307908613295534,
+        "limit": 0.022222222222222223
+      }
+    ],
+    "feasibility": "Rejected",
+    "native_acceptance": "Unknown",
+    "elevation_provenance": "Generated design between measured port elevations",
+    "environment_policy": "Explicit generated corridor; terrain and clearance gate pending",
+    "unresolved_constraints": [
+      "source obstacle/forest/terrain clearance",
+      "exact full-width source seam",
+      "native collision/contact"
+    ]
+  }
+]
