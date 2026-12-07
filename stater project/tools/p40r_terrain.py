@@ -248,8 +248,11 @@ def construct_from_boundaries(graph, target, *, config=None, bounds=None):
     from p40r5_adaptive import shared_arrangement
     from p40r5_constraints import solve_facets
     c={'maximum_triangles':600000,'maximum_component_triangles':24000,
-       'maximum_refinement_passes':4,'target_error_m':.10,'lp_seconds':30.}
+       'maximum_refinement_passes':4,'target_error_m':.10,'lp_seconds':30.,
+       'soft_fit_is_acceptance':True}
     c.update(config or {})
+    if type(c['soft_fit_is_acceptance'])is not bool:
+        raise ValueError('Explicit boolean soft-fit acceptance policy required')
     document=graph.seal() if isinstance(graph,CommonBoundaryGraph) else CommonBoundaryGraph.from_contract(graph).seal()
     nodes=document['vertices']; ids=[r['id'] for r in nodes]; lookup={key:i for i,key in enumerate(ids)}
     vertices=[np.asarray(r['xyz'],float) for r in nodes]; fixed=[r['fixed_height'] for r in nodes]
@@ -380,8 +383,9 @@ def construct_from_boundaries(graph, target, *, config=None, bounds=None):
             if not np.isfinite(target_centers).all():raise ValueError('Missing interior design data')
             bad=abs(target_centers-centers[:,2])>c['target_error_m']
             fit['maximum_centroid_design_error_m']=float(np.max(abs(target_centers-centers[:,2]),initial=0))
+            fit['soft_landscape_fit_is_hard_gate']=c['soft_fit_is_acceptance']
             last_valid=(np.asarray(vertices,float).copy(),faces.copy(),list(ids),iteration)
-            if not bad.any() or iteration==c['maximum_refinement_passes']:break
+            if not c['soft_fit_is_acceptance'] or not bad.any() or iteration==c['maximum_refinement_passes']:break
             if len(face_rows)+len(faces)+2*int(bad.sum())>c['maximum_triangles']:
                 raise ValueError('Unchanged global triangle cap exceeded')
             boundary_locked={tuple(sorted(edge)) for edge in segments}
@@ -401,7 +405,7 @@ def construct_from_boundaries(graph, target, *, config=None, bounds=None):
                     i=node(centers[j,:2]); point_local[i][2]=target_centers[j]
                     a,b,d=map(int,face);output.extend(((a,b,i),(b,d,i),(d,a,i)))
                 faces=np.asarray(output,int)
-        if bad.any():
+        if c['soft_fit_is_acceptance'] and bad.any():
             return unfinished_preview('Finite target-error goal not met within adaptive component budget')
         face_rows.extend(faces.tolist());branch_rows.extend([branch]*len(faces))
     v=np.asarray(vertices,float);t=np.asarray(face_rows,int)
@@ -434,6 +438,11 @@ def construct_from_boundaries(graph, target, *, config=None, bounds=None):
         'vertices':len(v),'triangles':len(t),'fit_history':history,'missing_required_edges':[],
         'protected_vertices_exact':all(np.array_equal(v[i],nodes[i]['xyz']) for i in range(len(nodes)) if nodes[i]['protected']),
         'qualification_scope':'Finite common-boundary topology, constrained chart fitting and sampled design accuracy only',
+        'fitting_policy':{'historical_generated_shape_is_immutable':False,
+            'sampled_soft_fit_is_acceptance':c['soft_fit_is_acceptance'],
+            'soft_target_error_m':c['target_error_m'],
+            'hard_constraints':['shared finite interfaces','protected XYZ','declared facet grade','explicit finite lower/upper caps'],
+            'landscape_acceptance':'Requires separate visible continuity and physical-clearance evidence'},
         'remaining_gates':['source/Forest/vehicle clearance','physical ownership','meaningful visual coverage','actual serialized partitions'],
         'native_ready':False,'original_geometry_changed':False}
     return result,report
