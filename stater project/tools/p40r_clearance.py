@@ -12,7 +12,8 @@ import shapely
 from p1_geometry import parse_dae
 from p35ri_geometry_qa import actual_points
 
-DATA=Path(r'D:\NotSoJapanToge_Geodata')
+from nsjt_paths import data_root
+DATA=data_root()
 BASE=DATA/'p35r/integrated01/not_so_japan_toge.zip'
 BASE_SHA='73e756d2a44d77745a150cc94b70bf42230dce06f4d5555413a33e6cdb7f3b0d'
 PREFIX='levels/not_so_japan_toge/'
@@ -91,6 +92,19 @@ def root_heights(points,root_z,root_frame=None):
     return ((p-root_frame['position'])@np.linalg.inv(np.asarray(root_frame['rotationMatrix']).reshape(3,3)))[:,2]
 
 class TerrainIndex:
+    @classmethod
+    def from_surface_registry(cls,registry,*,branch_ids,purpose='clearance'):
+        """Finite semantic adapter; the XY tree only accelerates 3D queries."""
+        patches=[]
+        for branch in sorted(set(branch_ids)):
+            patches.extend(registry.select(branch_id=branch,purpose=purpose))
+        if not patches:raise ValueError('No finite surfaces with the requested semantic disposition')
+        q=np.concatenate([p.triangles for p in patches])
+        result=cls(q.reshape(-1,3),np.arange(len(q)*3).reshape(-1,3))
+        result.semantic_surface_rows=[{'surface_id':p.surface_id,'branch_id':p.branch_id,
+            'source_facet_id':int(i),'consumer':p.consumer}for p in patches for i in p.facet_ids]
+        result.semantic_contract_sha256=registry.contract()['contract_sha256']
+        return result
     """Actual serialized triangle authority, not a reconstruction function."""
     def __init__(self,vertices,triangles):
         self.tri=np.asarray(vertices,float)[np.asarray(triangles,int)]

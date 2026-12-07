@@ -141,10 +141,12 @@ class VisibilityTests(unittest.TestCase):
     def test_supplementary_receipt_verifies_files_and_mesh_compiler_without_relabelling_timing(self):
         root=Path(r'D:\NotSoJapanToge_Geodata\p40r')
         receipt=root/'seed05_code_receipt_during_build.json'
-        compiler=load(receipt)['hashes'][str(Path(__file__).resolve().parents[1]/'tools/p40r_terrain.py')]
+        historical=load(receipt)['hashes']
+        compiler=next(pin for path,pin in historical.items() if Path(path).name=='p40r_terrain.py')
         report,pins=build_dependency_receipt(receipt,compiler)
         self.assertIn('During seed05',report['timing']);self.assertIn('not a pre-build',report['status'])
-        self.assertEqual(pins['p40r_geodata.py'],sha(Path(__file__).resolve().parents[1]/'tools/p40r_geodata.py'))
+        historical_geodata=next(Path(path) for path in historical if Path(path).name=='p40r_geodata.py')
+        self.assertEqual(pins['p40r_geodata.py'],sha(historical_geodata))
         with self.assertRaises(ValueError):build_dependency_receipt(receipt,'other compiler')
         with tempfile.TemporaryDirectory()as d:
             document=Path(d)/'receipt.json';value=load(receipt)

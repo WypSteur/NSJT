@@ -1,0 +1,24 @@
+{
+  "schema": "nsjt-terrain-v2-regression-inputs/1",
+  "purpose": "Actual representative source/boundary fixtures for the shared production constructor; historical interior connectivity is not an output mesh",
+  "source_anchor_metric_tolerance_m": 1e-7,
+  "source_roles": [
+    {"consumer": "p24_akina_592a4ef864f355e82a58", "branch_id": "source:akina:ground59", "role": "ground", "reviewed": true, "basis": "Retained finite source-function/contact review, not filename", "reference": "p40r6/interfaces_audit01/construction_decision.json"},
+    {"consumer": "p24_akina_7addbe3d38b4a39c1114", "branch_id": "source:akina:road59", "role": "road", "reviewed": true, "basis": "Retained finite source road/function/contact review, not filename", "reference": "p40r6/interfaces_audit01/construction_decision.json"},
+    {"consumer": "p24_akina_aa091da4d89f144b1394", "branch_id": "source:akina:raised59", "role": "obstacle", "reviewed": true, "basis": "Retained actual raised-surface contact review; not soil authority", "reference": "p40r6/interfaces_audit01/construction_decision.json"},
+    {"consumer": "p24_akina_c8d2f238ef8527474d13", "branch_id": "source:akina:roadside59", "role": "obstacle", "reviewed": true, "basis": "Conservative disposition of all192 actual roadside facets as clearance surfaces, not soil authority", "reference": "p40r6/interfaces_audit01/construction_decision.json"},
+    {"consumer": "p24_akina_fadba82c27312994c3e3", "branch_id": "source:akina:crossing-mountain04", "role": "ground", "facet_ids": [2129], "reviewed": true, "basis": "Actual finite source facet32893 in retained crossing02 source-branch evidence", "reference": "p40r3/branches01/branches.json"}
+  ],
+  "root_cap_report": "p40r7/joint07/report.json",
+  "frozen_road": {
+    "path": "p33/engineering03/haruna_akagi_3_7500_3301/geometry.npz",
+    "sha256": "eb967921872381d12de7649b41ee7f84d1e960ad1851454863737b03305eebed",
+    "role": "road",
+    "branch_id": "frozen:physical-road:top"
+  },
+  "cases": [
+    {"id": "crossing02", "path": "p40r5/adaptive12/geometry.npz", "sha256": "7c5a42de784a92e5c15b6d0216a55e10a4c21428576e635aa4513ac89993e5cb", "role_selector": 5, "expected_faces": 1753, "branch_id": "generated:crossing02:transition", "chart_policy": "world_xy", "maximum_grade": 1.0},
+    {"id": "sample1822", "path": "p40r6/interfaces12/geometry.npz", "sha256": "2428c4429418dac65e4bae8331783c7416dbb141678066755962df7a371db863", "role_selector": 5, "expected_faces": 1332, "branch_id": "generated:sample1822:soil", "chart_policy": "world_xy", "maximum_grade": 1.0},
+    {"id": "root141", "path": "p40r7/joint07/geometry.npz", "sha256": "c07156388a241a0643b76b241832497138c04efef51b9833c3049e38041ef389", "role_selector": 7, "expected_faces": 610, "branch_id": "generated:root141:finite-bank", "chart_policy": "require_injective_local_chart", "maximum_grade": 1.0}
+  ]
+}

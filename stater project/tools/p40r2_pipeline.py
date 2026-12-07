@@ -67,24 +67,35 @@ def update_environment(reference,terrain,geometry_review,output):
     if output.exists():raise ValueError('Fresh generated environment required')
     require_gates(geometry_review,GEOMETRY_GATES,terrain/'regional_geometry.npz')
     if sha(BASE)!=BASE_SHA:raise ValueError('Protected original world changed')
-    old=load(reference/'manifest.json');verified_files(reference,old);cfg=load(reference/'config.json');a=np.load(terrain/'regional_geometry.npz');sampler=HybridSampler(a['vertices'],a['triangles'],a['roles'],a['landuse'],a['source_lonlat'])
+    old=load(reference/'manifest.json');verified_files(reference,old);cfg=load(reference/'config.json');a=np.load(terrain/'regional_geometry.npz')
+    if 'branch_ids' not in a.files:raise ValueError('Production environment requires explicit terrain branches')
+    manifest=load(terrain/'manifest.json');contract_path=terrain/manifest.get('semantic_contract','semantic_contract.json')
+    if not contract_path.is_file() or manifest.get('semantic_contract_sha256')!=sha(contract_path):
+        raise ValueError('Hash-bound shared semantic terrain contract required')
+    sampler=HybridSampler(a['vertices'],a['triangles'],a['roles'],a['landuse'],a['source_lonlat'],branch_ids=a['branch_ids'],semantic_contract=load(contract_path))
     definitions=load(reference/'generated_managedItemData.json');ledger=load(reference/'generated_placement_ledger.json');by_record={(r['type'],r['record_index']):r for r in ledger};kept=[];removed=[];changed=[];files={}
     with zipfile.ZipFile(BASE)as archive:
         samples={key:top_samples(parse_dae(archive.read(d['shapeFile'].lstrip('/'))))for key,d in definitions.items()}
         for key in sorted(definitions):
             rows=lines((reference/'forest'/(key+'.forest4.json')).read_bytes());retained=[]
             for i,source_row in enumerate(rows,1):
-                row=copy.deepcopy(source_row);item=copy.deepcopy(by_record[(key,i)]);soil=sampler.sample([row['pos'][:2]])
+                row=copy.deepcopy(source_row);item=copy.deepcopy(by_record[(key,i)])
+                branch=item.get('terrain_branch_id')
+                if not branch:raise ValueError('Generated placement requires explicit terrain_branch_id; no highest/first-hit migration')
+                soil=sampler.sample([row['pos'][:2]],[branch])
                 if not soil['valid'][0]:removed.append({'id':item['id'],'reason':'No actual upward generated soil under root'});continue
-                row['pos'][2]=float(soil['z'][0]);world=samples[key]@np.asarray(row['rotationMatrix']).reshape(3,3)*row['scale']+row['pos'];top=sampler.sample(world[:,:2]);delta=top['z']-world[:,2];bad=top['valid']&(delta>.03)
+                row['pos'][2]=float(soil['z'][0]);world=samples[key]@np.asarray(row['rotationMatrix']).reshape(3,3)*row['scale']+row['pos'];top=sampler.sample(world[:,:2],[branch]*len(world));delta=top['z']-world[:,2];bad=top['valid']&(delta>.03)
                 if bad.any():removed.append({'id':item['id'],'reason':'Actual source top geometry buried by new serialized soil','maximum_top_burial_m':float(delta[bad].max())});continue
                 if row['pos'][2]!=source_row['pos'][2]:changed.append({'id':item['id'],'old_z':source_row['pos'][2],'new_z':row['pos'][2]})
                 retained.append(row);item.update(previous_record_index=i,record_index=len(retained),position=row['pos'],generated_terrain_normal=soil['normal'][0].tolist(),terrain_slope_degrees=float(soil['slope_degrees'][0]));kept.append(item)
             files['forest/'+key+'.forest4.json']=b''.join(encoded(r)for r in retained)
     # Clip only generated agricultural geometry; the source stages never enter
     # this clipping set. Native crop appearance/parcel artistry remain Unknown.
-    tri=sampler.v[sampler.t];norm=np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0]);norm/=np.linalg.norm(norm,axis=1)[:,None];allowed=np.isin(sampler.roles,(0,2,3,4))&(norm[:,2]>0)&(np.degrees(np.arccos(np.clip(norm[:,2],-1,1)))<=cfg['parcel_max_slope_degrees']);permitted=shapely.union_all(shapely.polygons(tri[allowed,:,:2]));parcels=load(reference/'agricultural_parcels.geojson');features=[]
+    tri=sampler.v[sampler.t];norm=np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0]);norm/=np.linalg.norm(norm,axis=1)[:,None];allowed=np.zeros(len(tri),bool);allowed[sampler.ids]=True;allowed&=(np.degrees(np.arccos(np.clip(norm[:,2],-1,1)))<=cfg['parcel_max_slope_degrees']);parcels=load(reference/'agricultural_parcels.geojson');features=[]
     for feature in parcels['features']:
+        branch=feature.get('properties',{}).get('terrain_branch_id')
+        if not branch:raise ValueError('Generated agricultural parcel requires an explicit terrain branch')
+        permitted=shapely.union_all(shapely.polygons(tri[allowed&(sampler.branches==branch),:,:2]))
         clipped=shape(feature['geometry']).intersection(permitted)
         if clipped.is_empty or clipped.area<1e-8:continue
         f=copy.deepcopy(feature);f['geometry']=mapping(clipped);f['properties']['area_m2']=float(clipped.area);features.append(f)

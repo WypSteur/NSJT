@@ -10,7 +10,7 @@ import numpy as np
 import shapely
 from scipy.spatial import Delaunay
 
-class HybridSampler:
+class LegacyUpperSurfaceSampler:
     def __init__(self,vertices,triangles,roles=None,landuse=None,lonlat=None,soil_roles=(0,2,3,4)):
         self.v=np.asarray(vertices,float);self.t=np.asarray(triangles,int)
         if not np.isfinite(self.v).all():raise ValueError('Nonfinite hybrid vertices')
@@ -35,6 +35,53 @@ class HybridSampler:
             multiplicity=np.bincount(query,minlength=n)
         return {'z':z,'normal':norm,'landuse_code':land,'source_lonlat':ll,'slope_degrees':np.degrees(np.arccos(np.clip(norm[:,2],-1,1))),'valid':np.isfinite(z),'triangle_id':owner,'candidate_count':multiplicity}
     def __call__(self,x,y=None):return self.sample(np.asarray(x,float)if y is None else np.column_stack((x,y)))
+
+class HybridSampler:
+    """Production branch-qualified soil using the existing finite sampler.
+
+    The historical highest-hit implementation is explicit evidence replay only.
+    Missing/ambiguous production branches are never filled from another sheet.
+    """
+    def __init__(self,vertices,triangles,roles=None,landuse=None,lonlat=None,
+                 soil_roles=(0,2,3,4),*,branch_ids=None,semantic_contract=None):
+        from p40r3_domains import BranchSoilSampler
+        self.v=np.asarray(vertices,float); self.t=np.asarray(triangles,int)
+        self.roles=np.zeros(len(self.t),int) if roles is None else np.asarray(roles,int)
+        self.land=np.zeros(len(self.v),int) if landuse is None else np.asarray(landuse,int)
+        self.lonlat=np.full((len(self.v),2),np.nan) if lonlat is None else np.asarray(lonlat,float)
+        if branch_ids is None:raise ValueError('Production soil requires explicit facet branches')
+        self.branches=np.asarray(branch_ids)
+        if self.roles.shape!=(len(self.t),) or self.land.shape!=(len(self.v),) or self.lonlat.shape!=(len(self.v),2):
+            raise ValueError('Typed terrain metadata must align with actual geometry')
+        mask=np.isin(self.roles,soil_roles)
+        from p40_export import mesh_fingerprint
+        if (semantic_contract is None or semantic_contract.get('schema')!='nsjt-generated-soil-contract/2'
+                or semantic_contract.get('geometry_fingerprint')!=mesh_fingerprint(self.v,self.t)):
+            raise ValueError('Production soil requires a semantic contract bound to actual geometry')
+        dispositions=semantic_contract.get('generated_branches',{})
+        if any(branch not in dispositions for branch in set(self.branches)):
+            raise ValueError('Every generated branch needs a semantic disposition')
+        mask &= np.array([dispositions[branch].get('qualified_soil') is True for branch in self.branches])
+        self._sampler=BranchSoilSampler(self.v,self.t,self.branches,mask)
+        self.normal=self._sampler.normal; self.ids=self._sampler.ids
+        self.polys=shapely.polygons(self.v[self.t[self.ids],:2]);self.coverage=shapely.union_all(self.polys)
+
+    def sample(self,xy,branch_ids=None):
+        xy=np.asarray(xy,float).reshape(-1,2)
+        if branch_ids is None:raise ValueError('Every production soil query needs an explicit branch')
+        result=self._sampler.sample(xy,branch_ids)
+        good=result['valid']; ti=result['triangle_id']; land=np.zeros(len(xy),int); ll=np.full((len(xy),2),np.nan)
+        for i in np.flatnonzero(good):
+            vertices=self.v[self.t[ti[i]]]; uv=np.linalg.solve((vertices[1:,:2]-vertices[0,:2]).T,xy[i]-vertices[0,:2]);weights=np.r_[1-uv.sum(),uv]
+            land[i]=self.land[self.t[ti[i],int(np.argmax(weights))]]
+            ll[i]=weights@self.lonlat[self.t[ti[i]]]
+        result.update(landuse_code=land,source_lonlat=ll,
+            slope_degrees=np.degrees(np.arccos(np.clip(result['normal'][:,2],-1,1))))
+        return result
+
+    def __call__(self,x,y=None,*,branch_ids=None):
+        return self.sample(np.asarray(x,float) if y is None else np.column_stack((x,y)),branch_ids)
+
 
 def vertex_metadata(vertices,reference_dir):
     """Retain the saved geographic mapping; classification remains reference data."""

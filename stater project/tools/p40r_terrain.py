@@ -147,7 +147,7 @@ def refine(xy,t,owners,field,config):
         xy,t,owners=split_edges(xy,t,owners,marked)
     return v,t,owners,history
 
-def generate(output,context_path,constraint_path,coverage_path,config=None):
+def legacy_generate(output,context_path,constraint_path,coverage_path,config=None):
     started=time.perf_counter();output=Path(output);c=dict(DEFAULT,**(config or {}));context=load(context_path)
     if output.exists():raise ValueError('Fresh successor terrain directory required')
     if sha(BASE)!=BASE_SHA:raise ValueError('Frozen world changed')
@@ -236,5 +236,310 @@ def generate(output,context_path,constraint_path,coverage_path,config=None):
     save(output/'build_metrics.json',{'elapsed_seconds':time.perf_counter()-started,'meaning':'Observed offline build time, excluded from deterministic geometry manifest'})
     return report
 
+def construct_from_boundaries(graph, target, *, config=None, bounds=None):
+    """Joint connected-domain construction from an already shared interface graph.
+
+    ``target(branch_id, world_xyz)`` supplies soft DESIGN elevations in the
+    domain's local third axis. It conveys no source ownership. Every protected
+    interface remains exact. Separate branches never compete by highest-hit.
+    ``bounds`` optionally supplies finite per-node lower/upper design caps.
+    """
+    from p40_interfaces import CommonBoundaryGraph
+    from p40r5_adaptive import shared_arrangement
+    from p40r5_constraints import solve_facets
+    c={'maximum_triangles':600000,'maximum_component_triangles':24000,
+       'maximum_refinement_passes':4,'target_error_m':.10,'lp_seconds':30.}
+    c.update(config or {})
+    document=graph.seal() if isinstance(graph,CommonBoundaryGraph) else CommonBoundaryGraph.from_contract(graph).seal()
+    nodes=document['vertices']; ids=[r['id'] for r in nodes]; lookup={key:i for i,key in enumerate(ids)}
+    vertices=[np.asarray(r['xyz'],float) for r in nodes]; fixed=[r['fixed_height'] for r in nodes]
+    protected=[r['protected'] for r in nodes]; face_rows=[]; branch_rows=[]; history=[]; required=[]
+    vertex_branches={key:set() for key in ids}
+    for row in document['domains']:
+        for ring in row['vertex_rings']:
+            for key in ring:vertex_branches[key].add(row['branch_id'])
+    if any(len(branches)>1 and not fixed[lookup[key]] for key,branches in vertex_branches.items()):
+        raise ValueError('Mutable shared interfaces across distinct branches require one joint chart; declare a common branch or fixed physical junction')
+    components=[]
+    for branch in sorted({r['branch_id'] for r in document['domains']}):
+        remaining={r['id']:r for r in document['domains'] if r['branch_id']==branch}
+        while remaining:
+            key=min(remaining); group=[remaining.pop(key)]
+            joined={key for r in group for ring in r['vertex_rings'] for key in ring}
+            while True:
+                attached=[key for key,row in remaining.items()
+                    if joined.intersection(key for ring in row['vertex_rings'] for key in ring)]
+                if not attached:break
+                for key in sorted(attached):
+                    row=remaining.pop(key);group.append(row)
+                    joined.update(key for ring in row['vertex_rings'] for key in ring)
+            components.append((branch,group))
+    for branch,domains in components:
+        frame=domains[0]['frame']; basis=np.asarray(frame['basis'],float); origin=np.asarray(frame['origin'],float)
+        if any(r['frame']!=frame for r in domains):
+            raise ValueError('One connected chart requires one explicit common local frame')
+        relevant=sorted({key for r in domains for ring in r['vertex_rings'] for key in ring})
+        # Stable translation improves predicates without altering protected XYZ.
+        frame_points=np.array([(np.asarray(vertices[lookup[key]])-origin)@basis.T for key in relevant])
+        offset=np.floor(frame_points[:,:2].min(0)/512.)*512.
+        xy_map={}; point_local={}; polygons=[]; segments=[]
+        for key in relevant:
+            i=lookup[key]; p=(vertices[i]-origin)@basis.T; xy=tuple(p[:2]-offset)
+            if xy in xy_map and xy_map[xy]!=i:
+                raise ValueError('Same chart has distinct vertex identities at the same XY; declare separate branches or a common junction')
+            xy_map[xy]=i; point_local[i]=np.r_[xy,p[2]]
+        for row in domains:
+            rings=[[point_local[lookup[key]][:2] for key in ring] for ring in row['vertex_rings']]
+            polygon=Polygon(rings[0],rings[1:])
+            if polygon.is_empty or not polygon.is_valid or polygon.area<=0:
+                raise ValueError('Invalid finite semantic domain boundary')
+            polygons.append(polygon)
+            for ring in row['vertex_rings']:
+                for a,b in zip(ring[:-1],ring[1:]):
+                    ia,ib=lookup[a],lookup[b]
+                    segments.append((ia,ib)); required.append((branch,tuple(sorted((ia,ib)))))
+        # Same-branch overlap is ambiguous ownership, not two stacked sheets.
+        for i,p in enumerate(polygons):
+            if any(p.intersection(q).area>0 for q in polygons[:i]):
+                raise ValueError('Overlapping soil domains require a unique owner or separate explicit height branches')
+        cells,_,_,_,arrangement=shared_arrangement(polygons,[],[],[],precision=None)
+        local_faces=[]
+        numerical=64*np.finfo(float).eps*max(1.,np.max(abs(frame_points)))
+        def node(xy):
+            key=tuple(map(float,xy))
+            if key in xy_map: return xy_map[key]
+            hard=[]
+            for a,b in segments:
+                aa,bb=point_local[a],point_local[b]; d=bb[:2]-aa[:2]; den=d@d
+                if not den: continue
+                u=float((np.array(key)-aa[:2])@d/den)
+                if -numerical<=u<=1+numerical and np.linalg.norm(np.array(key)-aa[:2]-u*d)<=numerical:
+                    if fixed[a] and fixed[b]: hard.append(float(aa[2]+u*(bb[2]-aa[2])))
+            if hard and np.ptp(hard)>max(numerical,1e-8):
+                raise ValueError('Same-branch boundary intersection has incompatible finite heights')
+            chart_xy=np.array(key)+offset; provisional=origin+np.r_[chart_xy,hard[0] if hard else 0.]@basis
+            label='generated/'+branch+'/'+'/'.join(float(x).hex() for x in provisional)
+            if label in lookup:raise ValueError('Disconnected chart generated identity collision; explicit physical branch/junction required')
+            i=len(vertices); xy_map[key]=i; lookup[label]=i; ids.append(label)
+            vertices.append(provisional); fixed.append(bool(hard)); protected.append(False)
+            point_local[i]=np.r_[key,hard[0] if hard else 0.]
+            return i
+        for cell in cells:
+            for triangle in shapely.get_parts(shapely.constrained_delaunay_triangles(cell)):
+                coords=np.asarray(triangle.exterior.coords)[:3]
+                face=[node(p) for p in coords]
+                first,second=coords[1]-coords[0],coords[2]-coords[0]
+                if first[0]*second[1]-first[1]*second[0]<0:face[1],face[2]=face[2],face[1]
+                local_faces.append(face)
+        faces=np.asarray(local_faces,int)
+        if not len(faces):raise ValueError('Finite domain produced no physical construction')
+        last_valid=None
+        def unfinished_preview(reason):
+            preview=None
+            if last_valid is not None:
+                previous_vertices,previous_faces,previous_ids,previous_iteration=last_valid
+                preview={'vertices':previous_vertices,'triangles':np.r_[np.asarray(face_rows,int).reshape(-1,3),previous_faces],
+                    'branch_ids':np.array(branch_rows+[branch]*len(previous_faces)),
+                    'vertex_ids':np.array(previous_ids)}
+            return preview,{'schema':'nsjt-boundary-first-construction/2','construction_qualified':False,
+                'failed_invariant':reason,'fit_history':history,'interface_graph_sha256':document['contract_sha256'],
+                'surface_registry_sha256':document['surface_registry_sha256'],'native_ready':False,
+                'engineering_preview_only':preview is not None,'complete_domain_coverage_qualified':False,
+                'preview_iteration':None if last_valid is None else previous_iteration,
+                'remaining_gates':['complete common-domain construction','source/Forest/vehicle clearance','physical ownership','meaningful visual coverage','actual serialized partitions']}
+        for iteration in range(int(c['maximum_refinement_passes'])+1):
+            if len(face_rows)+len(faces)>c['maximum_triangles']:
+                raise ValueError('Actual cumulative construction exceeds unchanged global triangle cap')
+            used,inverse=np.unique(faces,return_inverse=True); compact=inverse.reshape(-1,3)
+            local=np.array([point_local[int(i)] for i in used]); xy=local[:,:2]
+            world=np.array([origin+np.r_[p[:2]+offset,0.]@basis for p in local])
+            desired=np.asarray(target(branch,world),float)
+            if desired.shape!=(len(used),) or not np.isfinite(desired).all():
+                raise ValueError('Soft design reference missing; no cross-branch or zero-height fill')
+            fixed_values={j:float(local[j,2]) for j,i in enumerate(used) if fixed[int(i)]}
+            lower=upper=None
+            if bounds is not None:lower,upper=bounds(branch,world)
+            if len(faces)>c['maximum_component_triangles']:
+                raise ValueError('Connected construction exceeds bounded component solve budget; partition through shared interfaces first')
+            z,fit=solve_facets(xy,compact,desired,fixed_values,lower,upper,
+                maximum_grade=min(r['maximum_grade'] for r in domains),time_limit_seconds=c['lp_seconds'])
+            fit.update(branch_id=branch,iteration=iteration)
+            history.append(fit)
+            if z is None:
+                reason=('Optimization budget exhausted before design accuracy qualification'if fit.get('solver_status')==1
+                    else'Joint finite boundary/cap/gradient construction is unqualified in this declared chart')
+                return unfinished_preview(reason)
+            for j,i in enumerate(used):
+                i=int(i); point_local[i][2]=z[j]
+                if not protected[i]:vertices[i]=origin+np.r_[local[j,:2]+offset,z[j]]@basis
+            # Finite field-error samples guide conforming disposable interior
+            # edge refinement. The pre-established common boundary stays fixed.
+            centers=np.array([point_local[int(i)] for i in faces.ravel()]).reshape(-1,3,3).mean(1)
+            world_centers=origin+np.c_[centers[:,:2]+offset,np.zeros(len(centers))]@basis
+            target_centers=np.asarray(target(branch,world_centers),float)
+            if not np.isfinite(target_centers).all():raise ValueError('Missing interior design data')
+            bad=abs(target_centers-centers[:,2])>c['target_error_m']
+            fit['maximum_centroid_design_error_m']=float(np.max(abs(target_centers-centers[:,2]),initial=0))
+            last_valid=(np.asarray(vertices,float).copy(),faces.copy(),list(ids),iteration)
+            if not bad.any() or iteration==c['maximum_refinement_passes']:break
+            if len(face_rows)+len(faces)+2*int(bad.sum())>c['maximum_triangles']:
+                raise ValueError('Unchanged global triangle cap exceeded')
+            boundary_locked={tuple(sorted(edge)) for edge in segments}
+            marked={tuple(sorted((int(a),int(b)))) for face in faces[bad]
+                for a,b in zip(face,np.roll(face,-1)) if tuple(sorted((int(a),int(b)))) not in boundary_locked}
+            if marked:
+                remap={int(old):new for new,old in enumerate(used)}
+                newxy,newfaces,_=split_edges(xy,compact,np.zeros(len(compact),int),
+                    {tuple(sorted((remap[a],remap[b])))for a,b in marked})
+                global_nodes=list(map(int,used))
+                global_nodes.extend(node(p) for p in newxy[len(used):])
+                faces=np.asarray(global_nodes,int)[newfaces]
+            else:
+                output=[]
+                for j,face in enumerate(faces):
+                    if not bad[j]:output.append(face);continue
+                    i=node(centers[j,:2]); point_local[i][2]=target_centers[j]
+                    a,b,d=map(int,face);output.extend(((a,b,i),(b,d,i),(d,a,i)))
+                faces=np.asarray(output,int)
+        if bad.any():
+            return unfinished_preview('Finite target-error goal not met within adaptive component budget')
+        face_rows.extend(faces.tolist());branch_rows.extend([branch]*len(faces))
+    v=np.asarray(vertices,float);t=np.asarray(face_rows,int)
+    edges={branch:set() for branch in set(branch_rows)}
+    incidence={branch:{} for branch in set(branch_rows)}
+    for f,branch in zip(t,branch_rows):
+        for a,b in zip(f,np.roll(f,-1)):
+            edge=tuple(sorted((int(a),int(b))));edges[branch].add(edge)
+            incidence[branch][edge]=incidence[branch].get(edge,0)+1
+    overincident=[{'branch_id':branch,'edge':[ids[a],ids[b]],'incidence':count}
+        for branch,counts in incidence.items() for (a,b),count in counts.items() if count>2]
+    if overincident:
+        return None,{'schema':'nsjt-boundary-first-construction/2','construction_qualified':False,
+            'failed_invariant':'Generated common complex has nonmanifold edges','edges':overincident,'native_ready':False}
+    missing=[{'branch_id':branch,'edge':[ids[a],ids[b]]} for branch,(a,b) in sorted(set(required)) if (a,b) not in edges[branch]]
+    required_set=set(required)
+    new_open=[{'branch_id':branch,'edge':[ids[a],ids[b]]} for branch,counts in incidence.items()
+        for (a,b),count in counts.items() if count==1 and (branch,(a,b))not in required_set]
+    if new_open:
+        return None,{'schema':'nsjt-boundary-first-construction/2','construction_qualified':False,
+            'failed_invariant':'Actual triangulation leaves an unassigned internal open edge','edges':new_open,'native_ready':False}
+    # Export an actual mesh only if every required common edge survives CDT.
+    if missing:
+        return None,{'schema':'nsjt-boundary-first-construction/2','construction_qualified':False,
+            'failed_invariant':'Triangulation omitted a required explicit common edge','missing_edges':missing,
+            'fit_history':history,'native_ready':False}
+    result={'vertices':v,'triangles':t,'branch_ids':np.array(branch_rows),'vertex_ids':np.array(ids)}
+    report={'schema':'nsjt-boundary-first-construction/2','construction_qualified':True,
+        'interface_graph_sha256':document['contract_sha256'],'surface_registry_sha256':document['surface_registry_sha256'],
+        'vertices':len(v),'triangles':len(t),'fit_history':history,'missing_required_edges':[],
+        'protected_vertices_exact':all(np.array_equal(v[i],nodes[i]['xyz']) for i in range(len(nodes)) if nodes[i]['protected']),
+        'qualification_scope':'Finite common-boundary topology, constrained chart fitting and sampled design accuracy only',
+        'remaining_gates':['source/Forest/vehicle clearance','physical ownership','meaningful visual coverage','actual serialized partitions'],
+        'native_ready':False,'original_geometry_changed':False}
+    return result,report
+
+
+def generate(output,context_path,constraint_path=None,coverage_path=None,config=None):
+    """Production V2 requires the semantic registry and common boundary graph."""
+    from p40_interfaces import CommonBoundaryGraph
+    from p40_surfaces import SurfaceRegistry
+    from nsjt_paths import retained_path
+    cfg=dict(config or {}); context=load(context_path)
+    if context.get('schema')!='nsjt-p40-landscape-context/2':
+        raise ValueError('Projection-only legacy context is not qualified V2 soil ownership')
+    if not cfg.get('interface_contract') or not cfg.get('design_reference'):
+        raise ValueError('V2 requires explicit common interfaces and branch-qualified soft design reference')
+    registry_path=retained_path(context['semantic_surface_registry'])
+    registry=SurfaceRegistry.read(registry_path.parent)
+    contract=load(cfg['interface_contract']); graph=CommonBoundaryGraph.from_contract(contract)
+    if contract['surface_registry_sha256']!=registry.contract()['contract_sha256']:
+        raise ValueError('Boundary graph refers to another semantic registry')
+    from p40r3_domains import BranchSoilSampler
+    reference=np.load(cfg['design_reference']); sampler=BranchSoilSampler(reference['vertices'],reference['triangles'],reference['branch_ids'])
+    if any(row['frame']['basis']!=np.eye(3).tolist() or row['frame']['origin']!=[0.,0.,0.] for row in contract['domains']):
+        raise ValueError('This scalar design-reference adapter requires world-XYZ charts; explicit chart design data required for finite 3D banks')
+    def target(branch,world):
+        answer=sampler.sample(world[:,:2],[branch]*len(world))
+        if not answer['valid'].all():raise ValueError('Soft design branch missing or ambiguous')
+        return answer['z']
+    geometry,report=construct_from_boundaries(graph,target,config=cfg.get('construction'))
+    output=Path(output)
+    if output.exists():raise ValueError('Fresh V2 construction output required')
+    output.mkdir(parents=True);save(output/'construction.json',report)
+    save(output/'interface_graph.json',contract)
+    if geometry is not None:
+        name='regional_geometry.npz'if report['construction_qualified']else'engineering_preview.npz'
+        np.savez_compressed(output/name,**geometry)
+    return report
+
+
+def regression_constructions(inputs,output):
+    """Replay real boundary fixtures through the production constructor.
+
+    No old interior topology is adopted. A failed representative gate stops
+    regional promotion, environment generation and standalone packaging.
+    """
+    import shutil
+    from p40_interfaces import CommonBoundaryGraph
+    from p40_fixture_inputs import FiniteDesignReference
+    from nsjt_paths import retained_path
+    inputs,output=Path(inputs),Path(output)
+    if output.exists():raise ValueError('Fresh representative construction output required')
+    output.mkdir(parents=True);version=output/'execution_code';version.mkdir()
+    pins={}
+    for path in sorted(set([Path(__file__),*Path(__file__).parent.glob('p40*.py'),Path(__file__).parent/'nsjt_paths.py'])):
+        shutil.copyfile(path,version/path.name);pins[str(path)]=sha(path)
+    regression_config=ROOT/'configs/p40_v2_regressions.json'
+    shutil.copyfile(regression_config,version/regression_config.name);pins[str(regression_config)]=sha(regression_config)
+    source=load(inputs/'receipt.json');receipt={'schema':'nsjt-terrain-v2-representative-construction/2',
+        'input_receipt_sha256':sha(inputs/'receipt.json'),'execution_code':pins,'cases':[],
+        'source_or_frozen_road_changed':False,'native_ready':False,'complete_zip_created':False}
+    for case in source['cases']:
+        name=case['id'];folder=inputs/name;out=output/name;out.mkdir()
+        input_pins={str(p):sha(p)for p in folder.iterdir()if p.is_file()}
+        start=time.perf_counter()
+        if not (folder/'interface_graph.json').is_file():
+            result={'construction_qualified':False,'failed_invariant':case['topology']['failed_invariant'],
+                'practical_consequence':case['topology'].get('practical_consequence'),'native_ready':False}
+        else:
+            try:
+                graph=CommonBoundaryGraph.from_contract(load(folder/'interface_graph.json')).editable_successor()
+                simplification=graph.simplify_generated_chains(maximum_deviation_m=1e-4)
+                document=graph.seal();save(out/'interface_graph.json',document)
+                save(out/'generated_boundary_simplification.json',simplification)
+                cloud=np.load(folder/'soft_design_samples.npz');branch=str(cloud['branch_id'])
+                historical=retained_path(case['historical_input'],case['historical_sha256'])
+                with np.load(historical)as a:
+                    config=load(regression_config)
+                    selection=next(row['role_selector'] for row in config['cases'] if row['id']==name)
+                    target=FiniteDesignReference(a['vertices'],a['triangles'][a['roles']==selection],branch)
+                geometry,result=construct_from_boundaries(graph,target,config={'maximum_refinement_passes':6})
+                result['soft_design_reference']={'path':str(historical),'sha256':case['historical_sha256'],
+                    'use':'Finite historical design queries only; connectivity not prescribed to new mesh',
+                    'unusable_soft_facet_ids':target.unusable_soft_facet_ids,
+                    'physical_support_authority':False,'maximum_design_extension_m':target.extension}
+                if geometry is not None:
+                    geometry_filename='geometry.npz'if result['construction_qualified']else'engineering_preview.npz'
+                    np.savez_compressed(out/geometry_filename,**geometry)
+                    result['geometry_file']=geometry_filename;result['geometry_sha256']=sha(out/geometry_filename)
+            except (ValueError,np.linalg.LinAlgError)as error:
+                result={'construction_qualified':False,'failed_invariant':str(error),'native_ready':False,
+                    'exception_type':type(error).__name__,'no_tolerance_or_density_waiver':True}
+        result.update(id=name,input_hashes=input_pins,elapsed_seconds=time.perf_counter()-start)
+        if any(sha(p)!=pin for p,pin in input_pins.items()):raise ValueError('Frozen boundary fixture changed during construction')
+        save(out/'construction.json',result);receipt['cases'].append(result)
+    receipt['representative_constructions_passed']=all(r['construction_qualified']for r in receipt['cases'])
+    receipt['regional_promotion']='Requires physical/clearance/export qualification'if receipt['representative_constructions_passed']else'Blocked by actual representative construction'
+    if any(sha(p)!=pin for p,pin in pins.items()):raise ValueError('Construction code changed during execution')
+    save(output/'receipt.json',receipt)
+    return receipt
+
+
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--output',type=Path,required=True);p.add_argument('--context',type=Path,required=True);p.add_argument('--constraints',type=Path,required=True);p.add_argument('--coverage',type=Path,required=True);p.add_argument('--config',type=Path);a=p.parse_args();r=generate(a.output,a.context,a.constraints,a.coverage,None if a.config is None else load(a.config));print(json.dumps({k:r[k]for k in ['vertices','triangles','coverage_area_m2','sampled_error_gate']}))
+    p=argparse.ArgumentParser();p.add_argument('--output',type=Path,required=True);p.add_argument('--context',type=Path)
+    p.add_argument('--constraints',type=Path);p.add_argument('--coverage',type=Path);p.add_argument('--config',type=Path)
+    p.add_argument('--regression-inputs',type=Path);p.add_argument('--legacy-projection-evidence',action='store_true');a=p.parse_args()
+    if a.regression_inputs:r=regression_constructions(a.regression_inputs,a.output)
+    elif a.context:r=(legacy_generate if a.legacy_projection_evidence else generate)(a.output,a.context,a.constraints,a.coverage,None if a.config is None else load(a.config))
+    else:p.error('--context or --regression-inputs required')
+    print(json.dumps({k:r[k]for k in ('construction_qualified','representative_constructions_passed','regional_promotion','native_ready')if k in r}))

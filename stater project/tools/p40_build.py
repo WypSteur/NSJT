@@ -32,9 +32,10 @@ def ndjson(rows):
     """Native scene/forest records require one complete JSON object per line."""
     return b''.join(json.dumps(r,sort_keys=True,separators=(',',':'),allow_nan=False).encode('utf-8')+b'\n' for r in rows)
 
-def terrain_dae(world_vertices,triangles,material,label):
-    """Recenter geometry for precision; anchor generated UVs in world space."""
-    v=np.asarray(world_vertices,float);origin=v.mean(0)
+def terrain_dae(world_vertices,triangles,material,label,*,origin=None):
+    """Legacy replay uses its mean; V2 supplies one pre-partition chunk frame."""
+    v=np.asarray(world_vertices,float);origin=v.mean(0) if origin is None else np.asarray(origin,float)
+    if origin.shape!=(3,)or not np.isfinite(origin).all():raise ValueError('Finite explicit 3D mesh origin required')
     return textured_dae(v-origin,triangles,v[:,:2]/8.,material,label),origin
 
 def generated_binding(raw,mapping):
@@ -109,9 +110,14 @@ class Compiler:
             'isRenderEnabled':True,'collisionType':collision,'decalType':'None'})
         self.mapping.append({'role':label,'canonical_id':r['canonical_id'],'member':member,'scene':name})
         return r
-    def triangles(self,label,v,t,material,collision='None',parent='P40Terrain'):
+    def triangles(self,label,v,t,material,collision='None',parent='P40Terrain',*,export_context=None,chunk_id=None):
         v=np.asarray(v);t=np.asarray(t);used,inv=np.unique(t,return_inverse=True)
-        raw,origin=terrain_dae(v[used],inv.reshape(-1,3),material['runtime_name'],label)
+        if export_context is None:
+            if chunk_id is not None:raise ValueError('A V2 chunk requires its shared export contract')
+            raw,origin=terrain_dae(v[used],inv.reshape(-1,3),material['runtime_name'],label)
+        else:
+            if not np.array_equal(v,export_context.v):raise ValueError('Compiler vertices differ from V2 contract')
+            raw,origin=export_context.partition(label,t,material['runtime_name'],collision,chunk_id)
         self.extra_vertices+=len(used);self.extra_triangles+=len(t)
         if collision!='None':self.collision_triangles+=len(t)
         return self.mesh(label,raw,material,origin.tolist(),collision,parent)

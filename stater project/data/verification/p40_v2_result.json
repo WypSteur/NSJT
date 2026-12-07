@@ -1,0 +1,116 @@
+{
+  "schema": "nsjt-terrain-v2-result/2",
+  "status": "Blocked before regional promotion",
+  "date": "2026-12-07",
+  "implementation": [
+    "finite semantic surface registry with explicit activation/function evidence and unsupported-detail ledger",
+    "branch-qualified terrain and environment queries",
+    "shared interface graph established before connected-component triangulation",
+    "joint constrained height fitting and conforming generated-only refinement",
+    "strict actual material/collision export partitions with shared origins and declared precision models"
+  ],
+  "tests": {
+    "commands": [
+      "python -B -m unittest discover -s tests -p 'test_p40*.py' -v",
+      "python -B -m unittest discover -s tests -p test_nsjt_paths.py -v"
+    ],
+    "passed": 411,
+    "failed": 0,
+    "independent_adversarial_tests": 29,
+    "scope": "Offline regression; no native acceptance"
+  },
+  "representatives": [
+    {
+      "id": "crossing02",
+      "facets": 4179,
+      "complete_domain_coverage_qualified": false,
+      "maximum_sampled_soft_design_error_m": 1.0323107988663196,
+      "outcome": "Unqualified partial engineering mesh; subsequent solve exhausted 30-second budget, not physical infeasibility",
+      "serialized_float64": "Passed in declared export probe",
+      "local_float32": "Passed in declared export probe"
+    },
+    {
+      "id": "sample1822",
+      "facets": 5862,
+      "complete_domain_coverage_qualified": false,
+      "maximum_sampled_soft_design_error_m": 0.21905974261358097,
+      "outcome": "Unqualified partial engineering mesh; selected 0.10m sampled soft-design goal not attained",
+      "serialized_float64": "Passed in declared export probe",
+      "local_float32_collapsed_facets": 20,
+      "local_and_origin_float32_collapsed_facets": 23,
+      "precision_scope": "Conditional arithmetic stress in declared frames; native precision Unknown; not a proof for every possible origin"
+    },
+    {
+      "id": "root141",
+      "outcome": "No new mesh promoted",
+      "failed_invariant": "Complete common 3D boundary construction requires coupled shared-XYZ multi-chart support; the current connected-component scalar constructor cannot provide it",
+      "evidence_scope": "World-XY and one PCA chart independently shown noninjective; no general physical impossibility proven"
+    }
+  ],
+  "fundamental_remaining_invariant": "All required finite interfaces must share one continuous physically qualified generated complex without collapsing distinct height branches. This has not been achieved for the root141 bank.",
+  "practical_consequence": "No complete landscape ZIP or native runtime proposal. Preserve the functional world and stop this bounded V2 implementation without initiating a repair-milestone chain.",
+  "other_unqualified_gates": [
+    "complete connected-domain coverage",
+    "source, Forest and vehicle clearance",
+    "whole-world semantic role review and unresolved conservative-detail clearance",
+    "meaningful visual continuity",
+    "export-safe generated simplification for sample1822",
+    "branch-bound environment regeneration"
+  ],
+  "preservation": {
+    "original_archives_matched": 13,
+    "frozen_world_sha256": "73e756d2a44d77745a150cc94b70bf42230dce06f4d5555413a33e6cdb7f3b0d",
+    "original_forest_placements": 69337,
+    "source_world_road_modified": false,
+    "historical_failed_construction01_retained": true,
+    "native_launch_or_staging": false
+  },
+  "evidence_root": "NSJT_DATA_ROOT/p40_v2 (default: repository sibling NotSoJapanToge_Geodata/p40_v2)",
+  "evidence": [
+    {
+      "path": "fixture_inputs02/receipt.json",
+      "sha256": "937a2ae66d68dd1e62922a17d7bb0642a2ba1cf8ae87d14352b928098aaf61df"
+    },
+    {
+      "path": "construction02/receipt.json",
+      "sha256": "6988b7546601e9d4a87d43138810b129e7223652275f38b614804d2effba1c28"
+    },
+    {
+      "path": "export_construction02/receipt.json",
+      "sha256": "088fd552e9c334ff8cfefc5652b21f86912d0ff7a9dd95ea78158869c5bf2f3b"
+    },
+    {
+      "path": "export_construction02/failure_details.json",
+      "sha256": "d14cf10dde98078d4bbe813e7fca8348dcc47edd4be9a2535005d07d61ee1a30"
+    },
+    {
+      "path": "independent01/actual_construction02.json",
+      "sha256": "878c7fadb1743501357e870d5c0821ec75e0d911e18842c331db7ac735bdd2b4"
+    },
+    {
+      "path": "independent01/actual_export_construction02.json",
+      "sha256": "22838478c8fa14369553c8c6f733d4cf93d58b42c190d2d530248aa22f8f2e5e"
+    },
+    {
+      "path": "independent01/root141_chart_obstruction02.json",
+      "sha256": "1889b9507f7e8e2735252c3ab23d224a3e8ad9148d0cb63ea4271bde08ecf415"
+    },
+    {
+      "path": "verification01/receipt.json",
+      "sha256": "d7d9952f7e4ff8d06c11ddfb1c018cfbdf4c3bdb599a8c42dbf64e1569a4600e"
+    },
+    {
+      "path": "verification01/preservation.json",
+      "sha256": "7fbd569b4171396c44d12b2636e5b50ad810aed5be70b579161fad07e8c2df4a"
+    }
+  ],
+  "reproduction": {
+    "inputs": "python -B tools/p40_fixture_inputs.py --output <fresh-private-directory>",
+    "construction": "python -B tools/p40r_terrain.py --regression-inputs <fixture-input-directory> --output <fresh-private-directory>",
+    "failed_preview_determinism": "Budget-limited partial outputs are not promised repeat-identical; qualified construction tests exercise deterministic inputs and stable identities",
+    "private_data_required": true
+  },
+  "native_ready": false,
+  "complete_zip_created": false,
+  "runtime_approval_requested": false
+}

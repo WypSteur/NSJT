@@ -58,7 +58,9 @@ def shared_arrangement(parts,insetparts,partrefs,partparents,precision=1e-7):
     references remain the authority for the generated inset cells.
     """
     original=list(parts)+list(insetparts)
-    normalized=[shapely.set_precision(p,precision)for p in original]
+    # V2 preserves protected coordinates exactly; old snapshots explicitly use
+    # their original quantized generated-only construction mode.
+    normalized=list(original) if precision is None else [shapely.set_precision(p,precision)for p in original]
     linework=shapely.union_all([p.boundary for p in normalized],grid_size=precision)
     cells=list(shapely.get_parts(shapely.polygonize(shapely.get_parts(linework))))
     domain=shapely.union_all(normalized)
@@ -74,7 +76,8 @@ def shared_arrangement(parts,insetparts,partrefs,partparents,precision=1e-7):
         else:ring.append(cell)
     result=shapely.union_all(ring+inset)
     delta=float(result.symmetric_difference(domain).area)
-    if delta>precision*domain.length+precision**2:
+    budget=(64*np.finfo(float).eps*max(1.,max(map(abs,domain.bounds)))*max(1.,domain.length)) if precision is None else precision*domain.length+precision**2
+    if delta>budget:
         raise ValueError('Common generated arrangement loses finite construction coverage')
     return ring,inset,refs,parents,{'cells':len(ring)+len(inset),'coverage_difference_m2':delta,
         'normalization_area_change_m2':float(domain.symmetric_difference(shapely.union_all(original)).area)}

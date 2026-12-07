@@ -68,6 +68,14 @@ class SourceCache:
         self.defs=json.loads(self.archive.read('levels/not_so_japan_toge/art/forest/managedItemData.json'))
         self.cache={};self.local={};self.forest={}
     def close(self):self.archive.close()
+    def semantic_registry(self,reviewed_roles=(),*,consumers=None,names=None):
+        """One reviewed finite contract for construction/clearance consumers.
+
+        Cached all-detail payloads remain conservative candidates. Registration
+        cannot infer soil authority from a filename, AABB or material name.
+        """
+        from p40_surfaces import SurfaceRegistry
+        return SurfaceRegistry.from_source_cache(self,reviewed_roles,consumers=consumers,names=names)
     def get(self,consumer):
         if consumer in self.cache:return self.cache[consumer]
         if consumer in self.scene:

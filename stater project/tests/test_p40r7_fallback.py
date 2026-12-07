@@ -4,6 +4,7 @@ import numpy as np
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'tools'))
 from p40r7_fallback import finite_frontier_support,cut_frontier
 from p40_context import DATA,sha
+from nsjt_paths import retained_path
 
 def rectangle(x0,x1,z=0.):
     q=np.array([[x0,-1,z],[x1,-1,z],[x1,1,z],[x0,1,z]],float)
@@ -44,7 +45,8 @@ class ConservativeIsolation(unittest.TestCase):
         if not p.exists():self.skipTest('Private authored-scope fallback evidence required')
         r=json.loads(p.read_text());self.assertFalse(r['qualified'])
         nomination=DATA/'p40r7/domains03/authored_omitted_nomination.geojson'
-        self.assertEqual(r['inputs'][str(nomination)],sha(nomination))
+        matching=[pin for path,pin in r['inputs'].items() if retained_path(path)==nomination]
+        self.assertEqual(matching,[sha(nomination)])
         self.assertEqual(r['isolation_boundary_edges'],r['unsupported_isolation_edges'])
         self.assertGreater(r['unsupported_isolation_length_m'],5600.)
         self.assertFalse(r['fallback_root_contour_closed'])
