@@ -1,0 +1,91 @@
+{
+  "schema": "nsjt-project-cleanup-receipt/1",
+  "date": "2026-12-14",
+  "baseline_commit": "9f86c4704f23d2e1ed30697f5b28508cde06918c",
+  "status": "Verified",
+  "removed_files": 9701,
+  "removed_logical_bytes": 4455111824,
+  "removed_GiB": 4.149,
+  "categories": {
+    "unused-transferred-runtime-mirror": {
+      "files": 9262,
+      "bytes": 4222221181
+    },
+    "regenerable-cache": {
+      "files": 439,
+      "bytes": 232890643
+    }
+  },
+  "preservation": {
+    "retained_runtime_files_sha256_verified": 9262,
+    "original_archives_sha256_verified": 13,
+    "frozen_world_and_retained_pins_verified": 8,
+    "all_untargeted_inventory_files_size_and_mtime_unchanged": 64264,
+    "staged_changes_scope_verified": 18889
+  },
+  "git_hygiene": {
+    "private_directory_files_untracked": 18692,
+    "project_bytecode_files_untracked": 195,
+    "useful_private_data_retained_locally": true,
+    "history_rewritten": false,
+    "note": "Existing ignore rules now apply to private data, runtime evidence and local environments. Untracking does not erase historical Git objects."
+  },
+  "verification": [
+    {
+      "command": "python -B -m unittest discover -s tests -p test_nsjt_paths.py -v",
+      "passed": 3
+    },
+    {
+      "command": "python -B -m unittest discover -s tests -p test_p40*.py -v",
+      "passed": 494
+    },
+    {
+      "check": "Pinned target hashes and byte equality of the entire unused transfer mirror before deletion",
+      "passed": true
+    },
+    {
+      "check": "All planned deletions absent; original profiles and preservation pins rehashed afterwards",
+      "passed": true
+    }
+  ],
+  "scope_limits": [
+    "No original archives or unique asset libraries deleted",
+    "No real completed runtime profile deleted",
+    "No BeamNG installation or normal profile changes",
+    "No game staging or launch",
+    "No terrain code or milestone status changes"
+  ],
+  "restoration": {
+    "mirror_source": "D:/NotSoJapanToge_Runtime",
+    "method": "Copy the relative keeper paths pinned by SHA-256 in the private cleanup plan; caches are regenerable"
+  },
+  "evidence": {
+    "plan.local.json": {
+      "path": "D:\\NSJT\\NotSoJapanToge_RuntimeEvidence\\cleanup_20261214_01\\plan.local.json",
+      "sha256": "9d74fa01843aab312e62845c3fc21deed71bbffd0c46f0f748fc153136332998"
+    },
+    "execution.local.json": {
+      "path": "D:\\NSJT\\NotSoJapanToge_RuntimeEvidence\\cleanup_20261214_01\\execution.local.json",
+      "sha256": "97164640c513811eca09b4278c06446e3eb4bd288046ff1367e510b0f54daee2"
+    },
+    "postverification.local.json": {
+      "path": "D:\\NSJT\\NotSoJapanToge_RuntimeEvidence\\cleanup_20261214_01\\postverification.local.json",
+      "sha256": "0793bed90221af00dceeb2464771c698cefb99511418eaa138febda8fac5c8e9"
+    },
+    "terrain_tests.log": {
+      "path": "D:\\NSJT\\NotSoJapanToge_RuntimeEvidence\\cleanup_20261214_01\\terrain_tests.log",
+      "sha256": "1f8a066e93b4af064f5253108c2a7b908c4f47da3f3c84dc554620cc493cc873"
+    }
+  },
+  "disk_space": {
+    "before": {
+      "C:\\": 24765386752,
+      "D:\\": 22898958336
+    },
+    "after": {
+      "C:/": 24737255424,
+      "D:/": 27364257792
+    },
+    "note": "Observed free-space deltas may include unrelated system activity; removed bytes above are the verified logical file sizes."
+  }
+}
