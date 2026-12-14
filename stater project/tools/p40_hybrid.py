@@ -1,8 +1,10 @@
-"""V2 regional construction: scalar soil and explicitly finite 3D components.
+"""V2 regional construction from the frozen source world and geographic design.
 
 Original stage resources never enter the mutable vertex pool. Historical
 generated surfaces are reusable components/design guides, not immutable terrain
-targets. Every unresolved regional interface blocks standalone packaging.
+targets. The default builder creates new domains without inherited P4 facets.
+Legacy reconstruction requires an explicit option. Every unresolved regional
+interface blocks standalone packaging.
 """
 from __future__ import annotations
 import argparse,copy,hashlib,json
@@ -10,7 +12,7 @@ from pathlib import Path
 import numpy as np
 import shapely
 from shapely.geometry import shape,Polygon
-from p40_context import ROOT,DATA,BASE,BASE_SHA,load,save,sha
+from p40_context import ROOT,DATA,BASE,BASE_SHA,CANDIDATE,load,save,sha
 from p40_interfaces import CommonBoundaryGraph
 from p40_surfaces import SurfaceRegistry
 from p40r2_scenery import SourceCache
@@ -677,7 +679,7 @@ def mutable_reconstruction_plan(geometry,demand,registry,*,ordinary_face_ids=Non
         'neighbor_replacement_required_before_promotion':True,'native_ready':False}
 
 
-def geographic_design_reference():
+def geographic_design_reference(*,require_finite=True):
     """Reuse the retained positive mapping/DEM as generated design data only."""
     from scipy.spatial import Delaunay
     from nsjt_paths import retained_path
@@ -712,7 +714,7 @@ def geographic_design_reference():
         lambda xy:np.zeros(len(xy),int),candidate['frames'],reference,config=config)
     def sample(branch,world):
         result=field.sample(np.asarray(world)[:,:2])['z']
-        if not np.isfinite(result).all():raise ValueError('Retained geographic design data has missing elevations; no fabricated fill')
+        if require_finite and not np.isfinite(result).all():raise ValueError('Retained geographic design data has missing elevations; no fabricated fill')
         return result
     evidence={'use':'Generated gameplay-relief DESIGN, not source geometry or physical ownership',
         'input_hashes':{str(p):sha(p)for p in (mapping_path,terrain/'manifest.json',Path(config['design_dem_path']),Path(config['design_dem_manifest']),route_path,candidate_path)},
@@ -721,7 +723,7 @@ def geographic_design_reference():
     return sample,evidence
 
 
-def build(output):
+def build_retained_preparation(output):
     output=Path(output)
     if output.exists():raise ValueError('Fresh V2 hybrid output required')
     output.mkdir(parents=True)
@@ -1064,8 +1066,387 @@ def refresh_preparation(preparation,output):
     return result
 
 
+def fresh_boundary_graph(domain, source_loop, target, registry_hash, *, cell_size=512., maximum_grade=1.):
+    """New soil arrangement; no historical generated facets participate.
+
+    The finite road loop is a reviewed 3D interface to this explicitly declared
+    lower-soil branch, not an XY ownership classification of other source
+    geometry. Separate source heights are retained for downstream 3D clearance.
+    All cell boundaries are noded together before any cell is triangulated.
+    """
+    from p40r5_adaptive import shared_arrangement
+    from shapely.geometry import box
+    p=np.asarray(source_loop,float)
+    if p.ndim!=2 or p.shape[1]!=3 or not np.isfinite(p).all() or not np.array_equal(p[0],p[-1]):
+        raise ValueError('Closed finite source XYZ interface required')
+    road=Polygon(p[:,:2])
+    if not domain.is_valid or not road.is_valid or road.area<=0 or not domain.contains(road):
+        raise ValueError('Declared soil chart must contain one injective finite road boundary')
+    if not np.isfinite(cell_size) or cell_size<=0:raise ValueError('Positive construction-cell size required')
+    soil=domain.difference(road)
+    lo=np.floor(np.array(domain.bounds[:2])/cell_size)*cell_size
+    hi=np.ceil(np.array(domain.bounds[2:])/cell_size)*cell_size
+    parts=[]
+    for x in np.arange(lo[0],hi[0],cell_size):
+        for y in np.arange(lo[1],hi[1],cell_size):
+            clipped=soil.intersection(box(x,y,x+cell_size,y+cell_size))
+            parts.extend(g for g in shapely.get_parts(clipped)if g.geom_type=='Polygon'and g.area>0)
+    cells,_,_,_,arrangement=shared_arrangement(parts,[],[],[],precision=None)
+    cells.sort(key=lambda c:(c.bounds,c.wkb_hex))
+    # One branch and one exact identity per noded coordinate in that branch.
+    # This never welds different source branches or near-coincident vertices.
+    xy=sorted({tuple(v)for c in cells for r in [c.exterior,*c.interiors]for v in r.coords[:-1]})
+    provisional=np.c_[xy,np.zeros(len(xy))]
+    z=np.asarray(target('fresh:regional-soil',provisional),float)
+    if z.shape!=(len(xy),)or not np.isfinite(z).all():raise ValueError('Missing geographic design elevations')
+    segments=shapely.linestrings(np.stack((p[:-1,:2],p[1:,:2]),axis=1));tree=shapely.STRtree(segments)
+    graph=CommonBoundaryGraph(registry_hash);keys={};protected=0
+    roundoff=128*np.finfo(float).eps*max(1.,np.max(abs(p)))
+    for i,point in enumerate(xy):
+        heights=[];parents=[]
+        for segment in tree.query(shapely.Point(point),predicate='dwithin',distance=roundoff):
+            a,b=p[segment:segment+2];d=b[:2]-a[:2];u=float((np.array(point)-a[:2])@d/(d@d))
+            if not -roundoff<=u<=1+roundoff:continue
+            heights.append(float(a[2]+u*(b[2]-a[2])));parents.append(int(segment))
+        if heights and np.ptp(heights)>roundoff:
+            raise ValueError('Different finite road height branches cannot share this scalar junction')
+        key='fresh/soil/'+('/'.join(float(v).hex()for v in point));keys[point]=key
+        hard=bool(heights);protected+=hard
+        graph.add_vertex(key,[*point,heights[0]if hard else z[i]],protected=hard,
+            source={'kind':'frozen_road_finite_interface','segments':parents}if hard else
+                   {'kind':'generated_geographic_design','immutable':False})
+    edges={}
+    for ci,cell in enumerate(cells):
+        rings=[]
+        for ring in [cell.exterior,*cell.interiors]:
+            refs=[];coords=list(ring.coords)
+            for a,b in zip(coords,coords[1:]):
+                ka,kb=keys[tuple(a)],keys[tuple(b)];pair=tuple(sorted((ka,kb)))
+                if pair not in edges:
+                    identity='fresh/interface/'+hashlib.sha256(repr(pair).encode()).hexdigest()
+                    graph.add_interface(identity,pair,branches=['fresh:regional-soil'])
+                    edges[pair]=identity
+                refs.append((edges[pair],ka==pair[0]))
+            rings.append(refs)
+        graph.add_domain('fresh/domain/'+str(ci),'fresh:regional-soil',rings,maximum_grade=maximum_grade)
+    return graph,{'schema':'nsjt-fresh-soil-arrangement/2','new_domain_area_m2':float(soil.area),
+        'cells':len(cells),'common_vertices':len(xy),'road_interface_vertices':protected,
+        'shared_arrangement':arrangement,'historical_generated_faces_used':0,
+        'source_xy_projection_used_as_soil_ownership':False},soil
+
+
+def finite_transition_strip(first,second,first_ids,second_ids,*,identity):
+    """Explicit 3D band from paired common stations, without a scalar chart.
+
+    Both chains must already belong to the common XYZ interface arrangement.
+    No nearest-point pairing, resampling, source deformation or implicit
+    triangle welding takes place. Intersection/clearance are separate gates.
+    """
+    from p40_components import FiniteComponent
+    a,b=np.asarray(first,float),np.asarray(second,float)
+    if a.shape!=b.shape or a.ndim!=2 or a.shape[1]!=3 or len(a)<2:
+        raise ValueError('Two finite common-station XYZ chains required')
+    ids=tuple(first_ids)+tuple(second_ids)
+    if len(ids)!=2*len(a)or len(set(ids))!=len(ids):raise ValueError('Distinct explicit common vertex identities required')
+    v=np.r_[a,b];n=len(a);t=[]
+    for i in range(n-1):t.extend(((i,i+1,n+i+1),(i,n+i+1,n+i)))
+    t=np.asarray(t,int)
+    return FiniteComponent.from_selection(v,t,np.arange(len(t)),component_id=identity,
+        branch_id=identity+'/finite-3d',source_geometry_sha256=hashlib.sha256(v.tobytes()+t.tobytes()).hexdigest(),
+        local_qualification={'origin':'New generated finite 3D construction','clearance':'Unknown'},source_vertex_ids=ids,
+        face_attributes={'roles':np.full(len(t),'finite_transition'),'collision_enabled':np.ones(len(t),bool)})
+
+
+def fresh_source_contacts(geometry,registry,*,maximum_examples=24):
+    """Finite 3D contacts of new soil against all semantic candidate roles.
+
+    Disabled geometry remains a soft reference, even if it happens to cross.
+    Raised objects constrain clearance and never provide terrain elevations.
+    This bounded cached registry does not constitute full Forest enumeration.
+    """
+    from p40r_clearance import TerrainIndex,classify_contact
+    terrain=TerrainIndex(geometry['vertices'],geometry['triangles']);rows=[]
+    counts={'physical_critical':0,'visual_critical':0,'inactive_reference_surfaces_not_support':0,'checked_surfaces':0}
+    critical={'transverse interior/interior crossing','coplanar positive-area overlap'}
+    for patch in sorted(registry.surfaces.values(),key=lambda p:p.surface_id):
+        if patch.geometry_scope=='frozen_generated_road_top':continue
+        physical=patch.activation.get('collision_enabled')is not False
+        visual=patch.activation.get('render_enabled')is True
+        if not physical and not visual:
+            counts['inactive_reference_surfaces_not_support']+=1
+            continue
+        counts['checked_surfaces']+=1
+        result=terrain.compare_triangles(patch.triangles,burial_screen=False,include_all_pairs=True)
+        for source_face,face in result['all_contact_pairs']:
+            contact=classify_contact(patch.triangles[source_face],terrain.tri[face])
+            if contact['classification']not in critical:continue
+            counts['physical_critical'if physical else'visual_critical']+=1
+            if len(rows)<maximum_examples:rows.append({'surface':patch.surface_id,'consumer':patch.consumer,
+                'source_facet':int(patch.facet_ids[source_face]),'generated_face':int(face),
+                'role':patch.role,'physical':physical,'visual':visual,**contact})
+    return {'schema':'nsjt-fresh-finite-clearance/2',**counts,'examples':rows,
+        'physical_clearance':'Blocked'if counts['physical_critical']else'Unknown: complete scene/Forest and vehicle volume still required',
+        'inactive_geometry_used_as_support':False,'projection_only_test':False,
+        'coverage':'All finite potentially active roles in the hash-bound cached registry; not all Forest/scenery consumers'}
+
+
+def finite_clearance_limits(vertices,triangles,registry,*,clearance_m=.025,maximum_constraints=800000,
+                            branch_orders=None,road_interface=None,clearance_ramp_m=1.):
+    """Linear finite obstacle separation for an explicitly generated branch.
+
+    XY trees nominate pairs only. Exact projected intersection vertices and
+    finite source planes constrain the whole affine overlap. Vertical/folded
+    obstacles use their finite minimum elevation when passing below, never soil
+    height authority. An already separate upper branch stays above a source
+    sheet; an underlying protected plane cannot pull an upper road down.
+    Ordering is explicit per semantic branch, never independently chosen from
+    soft elevations for each triangle. Only reviewed obstacles/foundations get
+    a default lower-side clearance constraint. Unknown or ground/road branches
+    require explicit interface construction, not an invented lower-soil order.
+    """
+    from scipy.sparse import coo_matrix
+    if not np.isfinite(clearance_m)or clearance_m<0:raise ValueError('Nonnegative finite clearance required')
+    v=np.asarray(vertices,float);t=np.asarray(triangles,int);q=v[t];polys=shapely.polygons(q[:,:,:2])
+    tree=shapely.STRtree(polys);inverse=np.linalg.inv(np.stack((q[:,1,:2]-q[:,0,:2],q[:,2,:2]-q[:,0,:2]),axis=2))
+    orders=dict(branch_orders or {})
+    if any(value not in ('above','below')for value in orders.values()):raise ValueError('Explicit above/below branch separation required')
+    seam_tree=None
+    if road_interface is not None:
+        chain=np.asarray(road_interface,float)
+        if chain.ndim!=2 or chain.shape[1]!=3 or len(chain)<2 or clearance_ramp_m<=0:raise ValueError('Finite declared road interface and positive margin ramp required')
+        seam_tree=shapely.STRtree(shapely.linestrings(np.stack((chain[:-1,:2],chain[1:,:2]),axis=1)))
+    matrix_rows=[];matrix_cols=[];matrix_values=[];caps=[];checked=0;vertical=0;upper=0;source_ranges=[]
+    sources=[];pending=[]
+    for patch in sorted(registry.surfaces.values(),key=lambda p:p.surface_id):
+        if patch.geometry_scope=='frozen_generated_road_top'or patch.activation.get('collision_enabled')is False:continue
+        if patch.branch_id not in orders and not(patch.function_reviewed and patch.role in ('obstacle','foundation')):
+            pending.append({'surface':patch.surface_id,'branch_id':patch.branch_id,'consumer':patch.consumer,'role':patch.role,
+                'disposition':'Finite 3D clearance inspection retained; no implicit above/below or soil-height authority'})
+            continue
+        source=patch.triangles;checked+=len(source)
+        for start in range(0,len(source),1024):
+            a=source[start:start+1024];projected=shapely.convex_hull(shapely.multipoints(a[:,:,:2]))
+            si,gi=tree.query(projected,predicate='intersects')
+            if not len(si):continue
+            overlap=shapely.intersection(projected[si],polys[gi])
+            coords,part=shapely.get_coordinates(overlap,return_index=True)
+            if not len(coords):continue
+            source_ids=si[part];generated_ids=gi[part];actual=a[source_ids]
+            uv=np.einsum('nij,nj->ni',inverse[generated_ids],coords-q[generated_ids,0,:2])
+            weights=np.c_[1-uv.sum(1),uv]
+            normals=np.cross(actual[:,1]-actual[:,0],actual[:,2]-actual[:,0])
+            scale=np.linalg.norm(actual[:,1:]-actual[:,:1],axis=2).max(1)**2
+            scalar=abs(normals[:,2])>64*np.finfo(float).eps*scale
+            limit=actual[:,:,2].min(1)
+            limit[scalar]=actual[scalar,0,2]-np.sum((coords[scalar]-actual[scalar,0,:2])*normals[scalar,:2],axis=1)/normals[scalar,2]
+            vertical+=int((~scalar).sum())
+            sign=np.ones(len(coords));margin=np.full(len(coords),clearance_m)
+            if seam_tree is not None:
+                pairs,distance=seam_tree.query_nearest(shapely.points(coords),all_matches=False,return_distance=True)
+                gap=np.empty(len(coords));gap[pairs[0]]=distance
+                # This is generated clearance DESIGN, not a geometric weld or
+                # enlarged contact tolerance. The safety margin tapers to zero
+                # at the exact immutable road interface over a declared metre.
+                margin*=np.minimum(1.,gap/clearance_ramp_m)
+            if orders.get(patch.branch_id,'below')=='above':
+                if patch.role=='obstacle':raise ValueError('Raised obstacles cannot be buried as generated soil ownership')
+                limit[~scalar]=actual[~scalar,:,2].max(1)
+                sign[:]=-1;upper+=len(coords)
+            weights*=sign[:,None];limit*=sign
+            if len(caps)+len(coords)>maximum_constraints:raise ValueError('Finite lower-branch clearance exceeds declared bounded constraint budget')
+            first=len(caps);count=len(coords)
+            matrix_rows.extend(np.repeat(np.arange(first,first+count),3).tolist())
+            matrix_cols.extend(t[generated_ids].ravel().tolist());matrix_values.extend(weights.ravel().tolist())
+            caps.extend((limit-margin).tolist())
+            source_ranges.append({'first':first,'last':first+count,'consumer':patch.consumer,'role':patch.role})
+            if len(sources)<24:sources.append({'consumer':patch.consumer,'role':patch.role,'constraints_added':count})
+    matrix=coo_matrix((matrix_values,(matrix_rows,matrix_cols)),shape=(len(caps),len(v))).tocsr()
+    return (matrix,np.asarray(caps)),{'schema':'nsjt-finite-lower-branch-constraints/2','finite_source_facets':checked,
+        'constraints':len(caps),'vertical_obstacle_constraints':vertical,'upper_branch_constraints':upper,'clearance_m':clearance_m,
+        'branch_policy':'Explicit whole-branch upper/lower separation proposals; mixed boundaries require separate 3D qualification, not nearest/highest soil selection',
+        'branch_orders':orders,
+        'interfaces_without_implicit_height_order':pending,
+        'road_margin_ramp_m':clearance_ramp_m if seam_tree is not None else None,
+        'raised_obstacles_are_height_authorities':False,'source_examples':sources,'source_ranges':source_ranges}
+
+
+def bounded_geographic_design(reference,domain,*,spacing_m=256.,maximum_extension_m=1024.):
+    """Explicit generated halo design where retained DEM has no coverage.
+
+    Finite DEM-derived values are untouched. Missing elevations use a bounded
+    weighted local plane fitted to finite design samples. This supplies no
+    geographic measurements, source heights or physical ownership.
+    """
+    from scipy.spatial import cKDTree
+    if not np.isfinite([spacing_m,maximum_extension_m]).all()or min(spacing_m,maximum_extension_m)<=0:
+        raise ValueError('Positive finite generated design sampling bounds required')
+    lo=np.floor(np.array(domain.bounds[:2])/spacing_m)*spacing_m
+    hi=np.ceil(np.array(domain.bounds[2:])/spacing_m)*spacing_m
+    x,y=np.meshgrid(np.arange(lo[0],hi[0]+spacing_m,spacing_m),np.arange(lo[1],hi[1]+spacing_m,spacing_m))
+    points=np.c_[x.ravel(),y.ravel()];points=points[shapely.covers(domain,shapely.points(points))]
+    values=reference('fresh:regional-soil',np.c_[points,np.zeros(len(points))]);valid=np.isfinite(values)
+    points,values=points[valid],values[valid]
+    if len(points)<8:raise ValueError('Insufficient retained design support for a bounded halo')
+    tree=cKDTree(points)
+    evidence={'policy':'Generated local-plane halo, not DEM or source geometry; no raster altered',
+        'spacing_m':spacing_m,'maximum_extension_m':maximum_extension_m,
+        'finite_design_samples':len(points),'design_samples_sha256':hashlib.sha256(np.c_[points,values].tobytes()).hexdigest(),
+        'maximum_observed_extension_m':0.,'used':False}
+    def target(branch,world):
+        z=np.asarray(reference(branch,world),float).copy()
+        for i in np.flatnonzero(~np.isfinite(z)):
+            xy=world[i,:2];distance,index=tree.query(xy,k=8)
+            if distance[0]>maximum_extension_m:raise ValueError('Requested terrain exceeds bounded generated design halo')
+            a=np.c_[points[index]-xy,np.ones(8)];weight=1/np.maximum(distance,spacing_m/4)
+            coefficients,_,rank,_=np.linalg.lstsq(a*weight[:,None],values[index]*weight,rcond=None)
+            if rank!=3:raise ValueError('Generated halo has no finite two-dimensional design fit')
+            z[i]=coefficients[2];evidence['used']=True
+            evidence['maximum_observed_extension_m']=max(evidence['maximum_observed_extension_m'],float(distance[0]))
+        return z
+    return target,evidence
+
+
+def export_fresh_probe(geometry,output,*,cell_size=512.):
+    """Actual canonical material/collision partitions, explicitly NOT promoted.
+
+    A common deterministic origin prevents independently reconstructed shared
+    coordinates across partitions. All three precision models remain required.
+    Original assets are referenced from the preserved frozen library, not copied.
+    """
+    from p40_build import Compiler
+    from p40_export import ExportSession,mesh_fingerprint,SCHEMA
+    output=Path(output)
+    if output.exists():raise ValueError('Fresh export destination required')
+    output.mkdir(parents=True)
+    v=np.asarray(geometry['vertices']);t=np.asarray(geometry['triangles']);ids=list(map(str,geometry['vertex_ids']))
+    cells=np.floor(v[t,:2].mean(1)/cell_size).astype(int)
+    keys,owner=np.unique(cells,axis=0,return_inverse=True);order=np.argsort(owner,kind='stable');t=t[order];owner=owner[order]
+    compiler=Compiler();material=compiler.material('v2/fresh/soil',{'class':'Material','version':1.5,'groundType':'DIRT',
+        'Stages':[{'baseColorMap':'/levels/not_so_japan_toge/art/canonical/texture/ff680d48554ae0b98a51291a2051358bcf5c316f23dc7ecbf147d60415338c1c.color.png',
+                   'roughnessFactor':.95,'metallicFactor':0}]})
+    origin=np.floor(((v.min(0)+v.max(0))/2)/512)*512
+    names=['fresh/'+str(x)+'/'+str(y)for x,y in keys];chunks=[]
+    for i,name in enumerate(names):
+        selected=np.flatnonzero(owner==i)
+        chunks.append({'id':name,'origin':origin.tolist(),'triangle_range':[int(selected[0]),int(selected[-1]+1)]})
+    edge_chunks={}
+    for f,group in zip(t,owner):
+        for a,b in zip(f,np.roll(f,-1)):
+            edge_chunks.setdefault(tuple(sorted((ids[a],ids[b]))),set()).add(names[group])
+    interfaces=[{'vertex_ids':list(e),'chunks':sorted(cs)}for e,cs in sorted(edge_chunks.items())if len(cs)>1]
+    fingerprint=mesh_fingerprint(v,t)
+    contract={'schema':SCHEMA,'geometry_fingerprint':fingerprint,'vertex_ids':ids,
+        'qualification_mode':'export_probe','qualified_soil':{'status':'Unknown','geometry_fingerprint':fingerprint,
+            'evidence_sha256':hashlib.sha256(b'Fresh engineering geometry: mandatory source/visual gates not passed').hexdigest()},
+        'chunks':chunks,'interfaces':interfaces,'face_collisionType':['Visible Mesh Final']*len(t),
+        'face_material_roles':['soil']*len(t),'material_bindings':{'soil':[material['runtime_name']]},
+        'precision':{'required_models':['serialized_float64','local_float32','local_and_origin_float32'],
+                     'maximum_vertex_error_m':.002,'maximum_shared_vertex_gap_m':0.}}
+    session=ExportSession(v,t,contract);save(output/'contract.json',contract)
+    try:
+        for group,chunk in enumerate(chunks):
+            first,last=chunk['triangle_range']
+            compiler.triangles('v2/fresh/'+str(group),v,t[first:last],material,'Visible Mesh Final',
+                export_context=session,chunk_id=chunk['id'])
+        report=session.verify()
+    except ValueError as error:
+        report={'export_validity':'Blocked','failed_invariant':str(error),'qualification_mode':'export_probe',
+            'production_ready':False,'partitions_completed':len(session.partitions)}
+    for name,raw in compiler.files.items():
+        path=output/name;path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(raw)
+    save(output/'registry.json',compiler.registry.to_dict());save(output/'export.json',report)
+    return report
+
+
+def build(output,*,config=None):
+    """Fresh V2 production entry point from frozen P35, never P4 mesh ancestry."""
+    from p40_fixture_inputs import boundary_loops
+    from p40r_terrain import construct_from_boundaries
+    from p40_export import mesh_fingerprint
+    from scipy.spatial import ConvexHull
+    c={'cell_size_m':512.,'route_buffer_m':3500.,'maximum_grade':1.,'lp_seconds':60.,'finite_clearance_m':.025}
+    c.update(config or {})
+    output=Path(output)
+    if output.exists():raise ValueError('Fresh V2 landscape output required')
+    output.mkdir(parents=True)
+    if sha(BASE)!=BASE_SHA:raise ValueError('Frozen P35 world changed')
+    # This is an immutable-source geometry cache, not a P4 landscape mesh.
+    semantic_path=DATA/'p40_v2/hybrid_regional01/semantic_surfaces'
+    registry=SurfaceRegistry.read(semantic_path)
+    if not registry.activation_review.get('reviewed'):raise ValueError('Unreviewed source activation')
+    if any(p.geometry_scope not in ('conservative_all_declared_details','frozen_generated_road_top')for p in registry.surfaces.values()):
+        raise ValueError('Generated historical terrain must not enter the source registry')
+    # Retain both protected finite planes as separate lower source branches.
+    # Their exact prepared identities, rather than a filename guess, nominate
+    # these additional immutable consumers absent from the older source cache.
+    plane_path=DATA/'p35/planar01/proposed_scene.json';planes=load(plane_path);orders=dict(c.get('branch_orders',{}))
+    source_cache=SourceCache()
+    try:
+        for plane in planes:
+            name=plane['name'];original=source_cache.get(name);branch='protected:option-b:'+name
+            registry.register(name,original['triangles'],branch_id=branch,role='ground',record=original['record'],
+                evidence={'reviewed':True,'basis':'User-approved finite Option B plane preserved in the frozen world',
+                    'reference':str(plane_path),'reference_sha256':sha(plane_path)},provenance=original.get('provenance')or{})
+            # Preservation of the plane does not imply ownership of every
+            # height branch in its XY projection. Actual 3D contact is checked
+            # after construction; no global above/below order is inferred.
+    finally:source_cache.close()
+    if set(orders)-{p.branch_id for p in registry.surfaces.values()}:raise ValueError('Unknown configured finite source branch')
+    road_path=DATA/'p33/engineering03/haruna_akagi_3_7500_3301/geometry.npz'
+    road_pin=load(ROOT/'configs/p40_v2_regressions.json')['frozen_road']['sha256']
+    if sha(road_path)!=road_pin:raise ValueError('Frozen road changed')
+    road=dict(np.load(road_path));v,t=road['vertices'],road['triangles']
+    t=t[np.all(t<len(v)//2,axis=1)];normal=np.cross(v[t[:,1]]-v[t[:,0]],v[t[:,2]]-v[t[:,0]])
+    loops=boundary_loops(t[normal[:,2]>0])
+    if len(loops)!=1:raise ValueError('Frozen road needs explicit multibranch exterior interfaces')
+    reference,geographic=geographic_design_reference(require_finite=False)
+    mapping_path=DATA/'p40r/terrain_seed05/mapping.npz';world=np.load(mapping_path)['world']
+    hull=Polygon(world[ConvexHull(world).vertices]);candidate=load(CANDIDATE)
+    route=shapely.LineString([f['position'][:2]for f in candidate['frames']])
+    domain=hull.intersection(route.buffer(c['route_buffer_m'],quad_segs=8))
+    target,halo=bounded_geographic_design(reference,hull)
+    save(output/'geographic_design.json',geographic);save(output/'config.json',c)
+    # Preserve user-edited receipts rather than replacing them with new output.
+    graph,arrangement,soil=fresh_boundary_graph(domain,v[loops[0]],target,registry.contract()['contract_sha256'],
+        cell_size=c['cell_size_m'],maximum_grade=c['maximum_grade'])
+    save(output/'interface_graph.json',graph.seal());save(output/'arrangement.json',arrangement)
+    save(output/'domain.geojson',shapely.geometry.mapping(soil))
+    result={'schema':'nsjt-fresh-v2-landscape-result/2','production_basis':'Frozen functional P3.5R world, immutable source/road and geographic design data',
+        'source_world_sha256':BASE_SHA,'frozen_road_sha256':road_pin,'historical_generated_faces_used':0,
+        'config':c,'arrangement':arrangement,'native_ready':False,'complete_zip_created':False,
+        'runtime_proposal_created':False,'staging_or_native_launch':False}
+    def clearance(branch,vertices,faces):
+        limits,evidence=finite_clearance_limits(vertices,faces,registry,clearance_m=c['finite_clearance_m'],
+            branch_orders=orders,road_interface=v[loops[0]])
+        save(output/'finite_clearance_constraints.json',evidence)
+        from scipy.sparse import save_npz
+        save_npz(output/'finite_clearance_matrix.npz',limits[0]);np.save(output/'finite_clearance_caps.npy',limits[1])
+        return limits
+    geometry,proof=construct_from_boundaries(graph,target,config={'soft_fit_is_acceptance':False,
+        'maximum_refinement_passes':0,'maximum_component_triangles':24000,'lp_seconds':c['lp_seconds']},linear_constraints=clearance)
+    save(output/'construction.json',proof);result['construction']=proof
+    save(output/'generated_design_halo.json',halo)
+    if geometry is not None:
+        np.savez_compressed(output/'geometry.npz',**geometry)
+        result.update(triangles=len(geometry['triangles']),vertices=len(geometry['vertices']),
+            geometry_fingerprint=mesh_fingerprint(geometry['vertices'],geometry['triangles']))
+        contacts=fresh_source_contacts(geometry,registry);save(output/'source_contacts.json',contacts)
+        result['finite_source_clearance']=contacts
+        result['mandatory_gates']={'new_common_domain_construction':'Passed'if proof['construction_qualified']else'Blocked',
+            'physical_source_clearance':contacts['physical_clearance'],'whole_forest_vehicle_clearance':'Unknown',
+            'source_boundary_visual_continuity':'Unknown','actual_serialized_partitions':'Unknown','qualified_environment':'Unknown'}
+    result['status']='Blocked: mandatory physical and visual qualification incomplete'
+    result['smallest_missing_construction_capability']='Production extraction and joint reconstruction of the actual finite source/soil interfaces, with explicit height branches; the paired-chain 3D constructor is not yet attached to these real fronts.'
+    result['physical_consequence_if_promoted']='New soil may intersect or bury original collision/scenery surfaces despite unchanged source assets and exact road anchors.'
+    result['world_infeasibility_established']=False
+    if sha(BASE)!=BASE_SHA or sha(road_path)!=road_pin:raise ValueError('Immutable input changed during generation')
+    save(output/'result.json',result)
+    return result
+
+
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--output',type=Path,required=True);p.add_argument('--preparation',type=Path);p.add_argument('--refresh-preparation',type=Path)
+    p.add_argument('--legacy-preparation',action='store_true',help='Historical reconstruction evidence only; not the V2 production strategy')
     p.add_argument('--engineering-preview',action='store_true',help='Allow explicitly unqualified scalar preview, never a complete composition or runtime candidate');a=p.parse_args()
-    r=refresh_preparation(a.refresh_preparation,a.output)if a.refresh_preparation else construct_region(a.preparation,a.output,engineering_preview=a.engineering_preview)if a.preparation else build(a.output)
+    r=refresh_preparation(a.refresh_preparation,a.output)if a.refresh_preparation else construct_region(a.preparation,a.output,engineering_preview=a.engineering_preview)if a.preparation else build_retained_preparation(a.output)if a.legacy_preparation else build(a.output)
     print(json.dumps({'native_ready':r['native_ready'],'result':str(a.output)}))

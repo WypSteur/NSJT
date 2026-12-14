@@ -236,7 +236,7 @@ def legacy_generate(output,context_path,constraint_path,coverage_path,config=Non
     save(output/'build_metrics.json',{'elapsed_seconds':time.perf_counter()-started,'meaning':'Observed offline build time, excluded from deterministic geometry manifest'})
     return report
 
-def construct_from_boundaries(graph, target, *, config=None, bounds=None):
+def construct_from_boundaries(graph, target, *, config=None, bounds=None, linear_constraints=None):
     """Joint connected-domain construction from an already shared interface graph.
 
     ``target(branch_id, world_xyz)`` supplies soft DESIGN elevations in the
@@ -364,8 +364,15 @@ def construct_from_boundaries(graph, target, *, config=None, bounds=None):
             if bounds is not None:lower,upper=bounds(branch,world)
             if len(faces)>c['maximum_component_triangles']:
                 raise ValueError('Connected construction exceeds bounded component solve budget; partition through shared interfaces first')
+            constraint_world=world.copy()
+            # Preserve exact original anchor coordinates at the finite 3D
+            # constraint boundary; subtract/add chart offsets need not round
+            # back to the same binary representation of an immutable point.
+            for j,i in enumerate(used):
+                if protected[int(i)]:constraint_world[j]=vertices[int(i)]
+            extra=None if linear_constraints is None else linear_constraints(branch,constraint_world,compact)
             z,fit=solve_facets(xy,compact,desired,fixed_values,lower,upper,
-                maximum_grade=min(r['maximum_grade'] for r in domains),time_limit_seconds=c['lp_seconds'])
+                maximum_grade=min(r['maximum_grade'] for r in domains),time_limit_seconds=c['lp_seconds'],extra_linear=extra)
             fit.update(branch_id=branch,iteration=iteration)
             history.append(fit)
             if z is None:

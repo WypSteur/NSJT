@@ -1,0 +1,92 @@
+{
+  "actual_generated_landscape": {
+    "area_m2": 80868283.809962,
+    "cells": 381,
+    "common_domain_construction": "Passed",
+    "geometry_sha256": "9ff5cc22fdb098e9825263898b33e708109d3403ffa316a9c14ca238ea2b6663",
+    "historical_P4_facets_inherited": 0,
+    "repeat_arrays_and_npz_bytes_identical": true,
+    "road_anchor_vertices": 7552,
+    "triangles": 9953,
+    "vertices": 9634
+  },
+  "architecture": "V2 retained; default production no longer reconstructs historical P4 meshes",
+  "complete_zip_created": false,
+  "continued_from_commit": "9f86c4704f23d2e1ed30697f5b28508cde06918c",
+  "date": "2026-12-14",
+  "evidence": {
+    "actual_export01/export.json": "aa523fdb843c3afee3a1566ded7437d0afa220e833957d55070a9b832a393f4b",
+    "construction.json": "6113084a280c2117869d68bcb8d8ba8be2debc3161ee2f1aca82bb33d524e870",
+    "generated_design_halo.json": "58dcb93b8f11bd68bfdbef9c1479134d35b71bae4c4612fe0a7aa9bd725b4c4b",
+    "geometry.npz": "9ff5cc22fdb098e9825263898b33e708109d3403ffa316a9c14ca238ea2b6663",
+    "interface_graph.json": "90797a7d8ee5b20056a5036992827411112ad7970b03a6e322dc07a3f1d78815",
+    "result.json": "f51fe672b17df162c01ca88a2f57fd410192fdc90acbb490a0f14c791fc34ed4",
+    "source_contacts.json": "54cbddb75d728c03a3af7eb344172b4fcc4aa1065bb15ce1394f1978510475f0",
+    "verification.json": "a551b9a3117f32b65debeb12bc484ea2365997c5499d0b12a7783ead142fdb41"
+  },
+  "evidence_root": "D:\\NSJT\\NotSoJapanToge_Geodata\\p40_v2\\fresh_final01",
+  "existing_local_receipt_modified_by_this_work": false,
+  "export": {
+    "maximum_shared_vertex_gap_m": {
+      "local_and_origin_float32": 0.0,
+      "local_float32": 0.0,
+      "serialized_float64": 0.0
+    },
+    "required_models": [
+      "serialized_float64",
+      "local_float32",
+      "local_and_origin_float32"
+    ],
+    "scope": "Actual canonical material/collision export probe, not production or native acceptance",
+    "shared_edges": 700,
+    "status": "Passed"
+  },
+  "generated_design_extension": {
+    "maximum_actual_extension_m": 368.65789985281367,
+    "policy": "Generated local-plane halo, not DEM or source geometry; no raster altered",
+    "raster_or_real_elevation_modified": false
+  },
+  "generation_code_snapshot": "D:\\NSJT\\NotSoJapanToge_Geodata\\p40_v2\\fresh_final01\\execution_version",
+  "native_runtime_proposal_created": false,
+  "physical_limit": {
+    "automatic_XY_ownership_or_highest_soil_selection": false,
+    "candidate_source_surfaces_checked": 260,
+    "critical_candidate_triangle_pairs": 696,
+    "interpretation": "All-declared-detail finite 3D source candidates; not independent defect locations or measured native active collisions",
+    "pending_source_branch_interfaces": 251,
+    "practical_consequence": "Promoting the current engineering surface could cut through or bury original collision/scenery geometry.",
+    "reviewed_clearance_constraints": 1652,
+    "smallest_missing_capability": "Extract real exposed source/new-soil fronts, construct explicit finite 3D branch interfaces and jointly retriangulate the affected generated domains. The paired-chain 3D constructor exists but is not wired to these real fronts.",
+    "world_or_immutable_geometry_infeasibility_proved": false
+  },
+  "post_execution_code_change": "Only additional branch-config validation and explicit readiness-limit metadata; final targeted regression passed.",
+  "preservation": {
+    "frozen_world_sha256_verified": "73e756d2a44d77745a150cc94b70bf42230dce06f4d5555413a33e6cdb7f3b0d",
+    "new_asset_library_copy_created": false,
+    "original_archives_sha256_verified": 13,
+    "original_forest_placements_preserved_by_unchanged_zip": 69337,
+    "protected_option_b_planes_registered": 2,
+    "retained_pins_verified": 7
+  },
+  "remaining_mandatory_gates": [
+    "Full mixed-dimensional source/soil interface construction",
+    "Whole source/Forest/vehicle clearance",
+    "Meaningful source-boundary visual continuity",
+    "Qualified branch-bound environment generation",
+    "Independent final actual-landscape QA"
+  ],
+  "reproduction": "python -B tools/p40_hybrid.py --output <fresh-private-directory>; legacy historical preparation requires explicit --legacy-preparation",
+  "schema": "nsjt-fresh-v2-result/2",
+  "staging_or_native_launch": false,
+  "status": "Blocked: actual finite source/soil interfaces are not yet jointly constructed",
+  "tests": {
+    "commands": [
+      "python -B -m unittest discover -s tests -p test_p40*.py -v",
+      "python -B -m unittest discover -s tests -p test_nsjt_paths.py -v"
+    ],
+    "failed": 0,
+    "independent_review": "Read-only contract recommendations received; independent review of the final actual generated landscape remains uncompleted",
+    "passed": 507,
+    "scope": "Offline regression; separate deterministic array, actual XML export and preservation replays"
+  }
+}
