@@ -1,0 +1,49 @@
+{
+  "schema": "nsjt-desktop-build-cleanup-receipt/1",
+  "date": "2026-12-14",
+  "status": "Verified",
+  "action": "Relocate unique ignored legacy builds to the active D: project; retain legacy build paths by directory junction",
+  "files_relocated": 9617,
+  "relocated_logical_bytes": 10387628167,
+  "C_drive_logical_GiB_freed": 9.674,
+  "total_storage_saved_by_relocation": 0,
+  "source": "C:\\Users\\WypSteur\\Desktop\\Not so Japan Toge\\beamng-japan-codex-starter\\build",
+  "destination": "D:\\NSJT\\stater project\\build",
+  "byte_equal_before_source_removal": true,
+  "all_payload_hashes_verified_after_relocation": true,
+  "historical_paths_resolve_to_retained_payloads": true,
+  "frozen_world_registry_road_forest_and_history_pins_verified": 8,
+  "tests": {
+    "command": "python -B -m unittest discover -s tests -p test_nsjt_paths.py -v",
+    "passed": 3
+  },
+  "preserved": [
+    "All unique build payloads",
+    "Original map archives",
+    "Legacy source code and Git history",
+    "Historical reports",
+    "Runtime profiles and evidence",
+    "Normal BeamNG profile and installation"
+  ],
+  "no_game_launch_or_staging": true,
+  "asset_payloads_remain_git_ignored": true,
+  "free_bytes_before": {
+    "C:/": 24740548608,
+    "D:/": 27364274176
+  },
+  "free_bytes_after": {
+    "C:/": 35147276288,
+    "D:/": 16941383680
+  },
+  "free_space_note": "Relocation frees C: space and consumes D: space; measured free-space deltas may include unrelated system activity.",
+  "evidence": {
+    "plan.local.json": {
+      "path": "D:\\NSJT\\NotSoJapanToge_RuntimeEvidence\\cleanup_desktop_20261214_01\\plan.local.json",
+      "sha256": "b11317fdff809e8cceb48c6024c17fd584d1ea596c3cf67f6ff406536e77b44e"
+    },
+    "execution.local.json": {
+      "path": "D:\\NSJT\\NotSoJapanToge_RuntimeEvidence\\cleanup_desktop_20261214_01\\execution.local.json",
+      "sha256": "13ed5e6b51f72ea475f00024a5192573c417903c6dd0425e0bdffee402bca06b"
+    }
+  }
+}
