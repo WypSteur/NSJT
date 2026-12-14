@@ -75,12 +75,11 @@ class SoftDesignReference:
         self.origin=np.asarray(self.frame['origin']);self.basis=np.asarray(self.frame['basis'])
         local=(np.asarray(points)-self.origin)@self.basis.T
         xy,inverse=np.unique(local[:,:2],axis=0,return_inverse=True)
-        heights=[]
-        for i in range(len(xy)):
-            z=local[inverse==i,2]
-            if np.ptp(z)>1e-7:raise ValueError('Soft design point cloud has multiple heights in one declared chart')
-            heights.append(float(z.mean()))
-        self.points=xy;self.heights=np.asarray(heights);self.tree=cKDTree(xy)
+        lo=np.full(len(xy),np.inf);hi=np.full(len(xy),-np.inf)
+        np.minimum.at(lo,inverse,local[:,2]);np.maximum.at(hi,inverse,local[:,2])
+        if np.any(hi-lo>1e-7):raise ValueError('Soft design point cloud has multiple heights in one declared chart')
+        heights=np.bincount(inverse,weights=local[:,2])/np.bincount(inverse)
+        self.points=xy;self.heights=heights;self.tree=cKDTree(xy)
         self.interpolator=LinearNDInterpolator(xy,self.heights);self.extension=maximum_extension_m
 
     def __call__(self,branch,world):

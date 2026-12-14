@@ -274,6 +274,351 @@ def _regional(regional):
     return v,t,ids
 
 
+def _chain(mesh,chain):
+    """Explicit finite exterior chain; never infer its branch from XY."""
+    v,t,ids=_regional(mesh);lookup={key:i for i,key in enumerate(ids)}
+    chain=tuple(map(str,chain))
+    if len(chain)<2 or len(set(chain))!=len(chain) or any(key not in lookup for key in chain):
+        raise ValueError('Unique ordered existing interface vertex identities required')
+    indices=np.array([lookup[key]for key in chain],int);q=v[indices]
+    lengths=np.linalg.norm(np.diff(q,axis=0),axis=1)
+    if np.any(lengths==0):raise ValueError('Interface contains a zero-length finite edge')
+    selected=np.zeros(len(v),bool);selected[indices]=True
+    incidence={}
+    for face_id in np.flatnonzero(np.sum(selected[t],axis=1)>=2):
+        for a,b in zip(t[face_id],np.roll(t[face_id],-1)):
+            if selected[a]and selected[b]:
+                incidence.setdefault(tuple(sorted((int(a),int(b)))),[]).append((int(face_id),int(a),int(b)))
+    for a,b in zip(indices[:-1],indices[1:]):
+        if len(incidence.get(tuple(sorted((int(a),int(b)))),()))!=1:
+            raise ValueError('Declared interface is not an actual exterior edge chain')
+    return v,t,ids,indices,q,lengths,incidence
+
+
+def _roundoff_bound(points):
+    # This is an arithmetic error envelope for an explicitly paired interface,
+    # not a geometric/contact tolerance or a search radius. Nearby unpaired
+    # surfaces are never queried, grouped, welded or used as authority.
+    points=np.asarray(points,float)
+    return float(32*np.spacing(max(float(np.abs(points).max(initial=0)),1.)))
+
+
+def _locate_chain_points(points,backbone,lengths):
+    stations=np.r_[0.,np.cumsum(lengths)];bound=_roundoff_bound(np.r_[points,backbone])
+    result=[]
+    for p in points:
+        found=[]
+        for i,(a,b,length)in enumerate(zip(backbone[:-1],backbone[1:],lengths)):
+            d=b-a;u=float((p-a)@d/(length*length));foot=a+u*d
+            if -bound/length<=u<=1+bound/length and np.linalg.norm(p-foot)<=bound:
+                found.append(float(stations[i]+min(1.,max(0.,u))*length))
+        if not found:raise ValueError('Explicit paired interfaces do not describe the same finite 3D curve')
+        if max(found)-min(found)>bound:
+            raise ValueError('Self-crossing interface has ambiguous finite station identity')
+        # Exact backbone vertices carry their own exact station, so adjacent
+        # segment evaluation cannot create two near-coincident station IDs.
+        exact=np.flatnonzero(np.all(backbone==p,axis=1))
+        result.append(float(stations[int(exact[0])])if len(exact)==1 else min(found))
+    return np.asarray(result),stations,bound
+
+
+def _subdivide_interface_side(mesh,chain,stations,common_stations,common_xyz,common_ids,*,
+                              protected_vertex_ids,protected_face_ids):
+    v,t,ids,indices,q,lengths,incidence=_chain(mesh,chain)
+    vertices=v.copy();appended=[];identities=list(ids);lookup={key:i for i,key in enumerate(ids)}
+    protected=set(protected_vertex_ids);protected_faces=set(map(int,protected_face_ids))
+    if not protected<=set(ids):raise ValueError('Unknown protected vertex in generated interface side')
+    if any(i<0 or i>=len(t)for i in protected_faces):raise ValueError('Unknown protected face in generated interface side')
+    station_index={float(s):i for i,s in enumerate(common_stations)};common_indices=[]
+    existing={float(s):int(i)for s,i in zip(stations,indices)}
+    for s,p,key in zip(common_stations,common_xyz,common_ids):
+        index=existing.get(float(s))
+        if index is None:
+            if key in lookup:raise ValueError('Common identity aliases a different existing side vertex')
+            index=len(vertices)+len(appended);appended.append(p);identities.append(key);lookup[key]=index
+        else:
+            old_key=identities[index]
+            if old_key in protected and(old_key!=key or not np.array_equal(vertices[index],p)):
+                raise ValueError('Protected source/frozen anchor would change identity or XYZ')
+            if key in lookup and lookup[key]!=index:raise ValueError('Common identity aliases an unrelated existing vertex')
+            vertices[index]=p;identities[index]=key;lookup[key]=index
+        common_indices.append(index)
+    vv=np.vstack([vertices,np.asarray(appended).reshape(-1,3)])if appended else vertices;splits={};affected=set()
+    for a,b,sa,sb in zip(indices[:-1],indices[1:],stations[:-1],stations[1:]):
+        first,last=station_index[float(sa)],station_index[float(sb)]
+        if first>=last:raise ValueError('Side chain station order is not strictly increasing')
+        seq=common_indices[first:last+1];edge=tuple(sorted((int(a),int(b))))
+        if len(seq)>2:
+            face_id=incidence[edge][0][0]
+            if face_id in protected_faces:raise ValueError('Subdividing an immutable source/frozen face is forbidden')
+            splits[(int(a),int(b))]=seq;splits[(int(b),int(a))]=seq[::-1];affected.add(face_id)
+    # A canonical shared point can differ only within the arithmetic envelope.
+    # Rebuild every incident generated face, not just the nominated neighbor.
+    changed=np.flatnonzero(np.any(vv[:len(v)]!=v,axis=1))
+    if len(changed):
+        changed_mask=np.zeros(len(v),bool);changed_mask[changed]=True
+        affected.update(map(int,np.flatnonzero(np.any(changed_mask[t],axis=1))))
+        if affected&protected_faces:raise ValueError('Canonicalization would move an immutable incident face')
+    output=[];parents=[];block_start=0
+    for face_id in sorted(affected):
+        face=t[face_id]
+        if block_start<face_id:output.append(t[block_start:face_id]);parents.append(np.arange(block_start,face_id))
+        ring=[]
+        for a,b in zip(face,np.roll(face,-1)):
+            seq=splits.get((int(a),int(b)),[int(a),int(b)])
+            ring.extend(seq[:-1])
+        original=v[face];normal=np.cross(original[1]-original[0],original[2]-original[0]);size=np.linalg.norm(normal)
+        if size==0:raise ValueError('Cannot subdivide a degenerate incident generated face')
+        normal/=size;u=original[1]-original[0];u/=np.linalg.norm(u);w=np.cross(normal,u)
+        relative=vv[ring]-original[0];chart=np.c_[relative@u,relative@w]
+        if np.max(np.abs(relative@normal),initial=0)>_roundoff_bound(np.r_[original,vv[ring]]):
+            raise ValueError('Common subdivision does not lie on the finite incident facet')
+        polygon=shapely.Polygon(chart)
+        if not polygon.is_valid or polygon.area<=0:raise ValueError('Common interface produces an invalid incident facet ring')
+        mapping={tuple(p):int(i)for p,i in zip(chart,ring)}
+        if len(mapping)!=len(ring):raise ValueError('Subdivision is not representable in a local finite facet chart')
+        children=[]
+        for tri in shapely.get_parts(shapely.constrained_delaunay_triangles(polygon)):
+            try:child=[mapping[tuple(p)]for p in np.asarray(tri.exterior.coords)[:3]]
+            except KeyError as error:raise ValueError('Incident triangulator introduced an unauthorized vertex')from error
+            qchild=vv[child];cross=np.cross(qchild[1]-qchild[0],qchild[2]-qchild[0])
+            if float(cross@normal)<0:child[1],child[2]=child[2],child[1]
+            if np.linalg.norm(cross)<=16*np.finfo(float).eps*max(float(np.linalg.norm(qchild[1:]-qchild[:1],axis=1).max()),1.)**2:
+                raise ValueError('Common arrangement creates an export-unsafe finite microfacet; reconstruct its mutable neighborhood')
+            children.append(child)
+        child_edges=edge_incidence(children)
+        expected={tuple(sorted((int(a),int(b))))for a,b in zip(ring,ring[1:]+ring[:1])}
+        if {e for e,rows in child_edges.items()if len(rows)==1}!=expected or any(len(rows)>2 for rows in child_edges.values()):
+            raise ValueError('Incident retriangulation did not retain the complete common subdivision')
+        output.append(np.asarray(sorted(children),int));parents.append(np.full(len(children),face_id,int));block_start=face_id+1
+    if block_start<len(t):output.append(t[block_start:]);parents.append(np.arange(block_start,len(t)))
+    output=np.concatenate(output)if output else np.empty((0,3),int)
+    parents=np.concatenate(parents)if parents else np.empty(0,int)
+    result={k:value for k,value in mesh.items()if k not in ('vertices','triangles','vertex_ids','face_attributes','branch_ids','face_parent_indices','immediate_face_parent_indices')}
+    lineage=np.asarray(mesh.get('face_parent_indices',np.arange(len(t))),int)
+    if lineage.shape!=(len(t),):raise ValueError('One explicit retained parent lineage per generated face required')
+    result.update(vertices=vv,triangles=np.asarray(output,int),vertex_ids=np.asarray(identities),
+        face_parent_indices=lineage[parents],immediate_face_parent_indices=parents)
+    attributes={}
+    for key,value in mesh.get('face_attributes',{}).items():
+        value=np.asarray(value)
+        if value.ndim<1 or len(value)!=len(t):raise ValueError('One typed attribute per generated face required')
+        attributes[key]=value[parents]
+    result['face_attributes']=attributes
+    if 'branch_ids'in mesh:
+        branch=np.asarray(mesh['branch_ids'])
+        if branch.shape!=(len(t),):raise ValueError('One explicit branch identity per generated face required')
+        result['branch_ids']=branch[parents]
+    result['protected_vertex_ids']=tuple(sorted(protected))
+    # A protected face is unchanged and remains indexed through its lineage.
+    result['protected_face_ids']=tuple(i for i,parent in enumerate(parents)if parent in protected_faces)
+    return result,common_indices,{'input_faces':len(t),'output_faces':len(output),'retriangulated_input_faces':sorted(affected),
+        'inserted_vertices':len(vv)-len(v),'roundoff_canonicalized_generated_vertices':changed.tolist(),
+        'protected_anchors_preserved':all(identities[lookup[key]]==key and np.array_equal(vv[lookup[key]],v[ids.index(key)])for key in protected)}
+
+
+def construct_common_interface(left,right,*,interface_id,branch_id,left_chain,right_chain,
+                               protected_vertex_ids=None,protected_face_ids=None,allow_winding_reversal=True):
+    """Subdivide and retriangulate BOTH explicitly paired generated sides.
+
+    ``left_chain``/``right_chain`` are vertex IDs along actual exterior edges,
+    not proximity nominations. Their finite 3D polylines must be the same curve;
+    distributions and orientation may differ. The union of their stations is
+    constructed BEFORE either side is triangulated. Every replaced facet keeps
+    typed face attributes and parent lineage. Existing generated components are
+    mutable; only explicitly supplied source/frozen anchors/faces are protected.
+
+    Returns ``(new_left,new_right,contract)``. This is finite topology evidence,
+    never native, whole-clearance or export-model acceptance.
+    """
+    if not interface_id or not branch_id:raise ValueError('Stable branch-qualified interface identity required')
+    lv,lt,lids,li,lq,ll,le=_chain(left,left_chain);rv,rt,rids,ri,rq,rl,re=_chain(right,right_chain)
+    rs,ls,bound=_locate_chain_points(rq,lq,ll)
+    if len(rs)>1 and rs[-1]<rs[0]:right_chain=tuple(reversed(right_chain));rq=rq[::-1];rs=rs[::-1]
+    if np.any(np.diff(rs)<=0)or abs(rs[0])>bound or abs(rs[-1]-ls[-1])>bound:
+        raise ValueError('Paired interfaces have incompatible coverage/order; explicit finite subchains required')
+    # No chord is allowed to jump across a finite bend in the other side.
+    for a,b,sa,sb in zip(rq[:-1],rq[1:],rs[:-1],rs[1:]):
+        d=b-a;length=np.linalg.norm(d)
+        for p in lq[(ls>sa)&(ls<sb)]:
+            u=float((p-a)@d/(length*length))
+            if not 0<=u<=1 or np.linalg.norm(p-(a+u*d))>bound:
+                raise ValueError('Paired interface skips a finite 3D bend')
+    protected_vertex_ids=protected_vertex_ids or{};protected_face_ids=protected_face_ids or{}
+    lp=set(map(str,protected_vertex_ids.get('left',left.get('protected_vertex_ids',()))))
+    rp=set(map(str,protected_vertex_ids.get('right',right.get('protected_vertex_ids',()))))
+    if not lp<=set(lids)or not rp<=set(rids):raise ValueError('Unknown explicitly protected anchor')
+    entries=sorted([(float(s),'left',i,p)for i,(s,p)in enumerate(zip(ls,lq))]+
+                   [(float(s),'right',i,p)for i,(s,p)in enumerate(zip(rs,rq))],key=lambda row:(row[0],row[1],row[2]))
+    groups=[]
+    for row in entries:
+        # Compare with the first station, never transitive single-link welding.
+        if groups and row[0]-groups[-1][0][0]<=bound:groups[-1].append(row)
+        else:groups.append([row])
+    common_stations=[];common_xyz=[];common_ids=[];station_map={'left':{},'right':{}}
+    for group in groups:
+        anchors=[]
+        for s,side,i,p in group:
+            key=(tuple(left_chain)if side=='left'else tuple(right_chain))[i]
+            if key in(lp if side=='left'else rp):anchors.append((str(key),p))
+        if anchors:
+            key,p=anchors[0]
+            if any(k!=key or not np.array_equal(q,p)for k,q in anchors[1:]):
+                raise ValueError('Independent protected anchors cannot be renamed, moved or welded')
+            xyz=p.copy()
+        else:
+            # Prefer the exact left reference at a kink; otherwise retain the
+            # inserted right point, which passed finite segment qualification.
+            chosen=next((r for r in group if r[1]=='left'),group[0]);xyz=chosen[3].copy()
+            # Retain an explicit graph identity already at that station. A new
+            # per-interface hash would rename a shared junction again when the
+            # next declared edge is processed and invalidate the first chain.
+            key=str((tuple(left_chain)if chosen[1]=='left'else tuple(right_chain))[chosen[2]])
+        station=next((r[0]for r in group if r[1]=='left'),group[0][0])
+        common_stations.append(station);common_xyz.append(xyz);common_ids.append(key)
+        for s,side,i,p in group:station_map[side][i]=station
+    if len(set(common_ids))!=len(common_ids):raise ValueError('Ambiguous common XYZ identity on a folded/self-crossing chain')
+    common_stations=np.asarray(common_stations);common_xyz=np.asarray(common_xyz)
+    ls=np.array([station_map['left'][i]for i in range(len(ls))]);rs=np.array([station_map['right'][i]for i in range(len(rs))])
+    if np.any(np.diff(common_stations)<=0):raise ValueError('Common finite station arrangement is not strictly ordered')
+    a,ai,ap=_subdivide_interface_side(left,left_chain,ls,common_stations,common_xyz,common_ids,
+        protected_vertex_ids=lp,protected_face_ids=protected_face_ids.get('left',left.get('protected_face_ids',())))
+    b,bi,bp=_subdivide_interface_side(right,right_chain,rs,common_stations,common_xyz,common_ids,
+        protected_vertex_ids=rp,protected_face_ids=protected_face_ids.get('right',right.get('protected_face_ids',())))
+    # Query only faces incident to the declared common chain. Ordinary paired
+    # soil already has compatible winding; repeatedly building a world-size
+    # Python edge/adjacency table per interface would defeat regional reuse.
+    aedges=_chain(a,common_ids)[-1];bedges=_chain(b,common_ids)[-1];demands={};interface_faces=set()
+    for aa,ab,ba,bb in zip(ai[:-1],ai[1:],bi[:-1],bi[1:]):
+        lrows=aedges.get(tuple(sorted((aa,ab))),());rrows=bedges.get(tuple(sorted((ba,bb))),())
+        if len(lrows)!=1 or len(rrows)!=1:raise ValueError('Both reconstructed sides must contain every common exterior segment')
+        _,la,lb=lrows[0];face,ra,rb=rrows[0];want=int((la==aa)==(ra==ba))
+        demands.setdefault(face,set()).add(want);interface_faces.add(face)
+    # Propagate winding parity across the generated right neighborhood. Every
+    # shared subdivision is matched, not independently flipped in isolation.
+    flip=np.zeros(len(b['triangles']),bool)
+    if any(want for values in demands.values()for want in values):
+        adjacency=[[]for _ in b['triangles']]
+        for rows in edge_incidence(b['triangles']).values():
+            if len(rows)>2:raise ValueError('Reconstructed side has nonmanifold finite incidence')
+            if len(rows)==2:
+                (f,a0,b0),(g,c0,d0)=rows;parity=int(a0==c0 and b0==d0)
+                adjacency[f].append((g,parity));adjacency[g].append((f,parity))
+        visited=set()
+        for start in sorted(interface_faces):
+            if start in visited:continue
+            states={start:0};queue=[start]
+            while queue:
+                face=queue.pop();visited.add(face)
+                for other,parity in adjacency[face]:
+                    wanted=states[face]^parity
+                    if other in states and states[other]!=wanted:raise ValueError('Generated interface neighborhood is nonorientable')
+                    if other not in states:states[other]=wanted;queue.append(other)
+            roots={want^states[face]for face in states for want in demands.get(face,())}
+            if len(roots)!=1:raise ValueError('Common segments impose incompatible generated winding demands')
+            reverse=next(iter(roots))
+            for face,state in states.items():flip[face]=bool(state^reverse)
+    if flip.any()and not allow_winding_reversal:raise ValueError('Generated side needs winding reconstruction')
+    if any(flip[i]for i in b['protected_face_ids']):raise ValueError('Cannot reverse an immutable source/frozen face')
+    b['triangles'][flip]=b['triangles'][flip][:,[0,2,1]]
+    proof={'schema':'nsjt-common-generated-interface/2','interface_id':interface_id,'branch_id':branch_id,
+        'vertex_ids':common_ids,'xyz_m':common_xyz.tolist(),'sampled_vertex_ids':common_ids,
+        'subdivision_segments':len(common_ids)-1,'left':ap,'right':bp,'right_reversed_faces':np.flatnonzero(flip).tolist(),
+        'shared_xyz_exact':bool(np.array_equal(a['vertices'][ai],b['vertices'][bi])),
+        'both_sides_retriangulated':True,'arithmetic_roundoff_envelope_m':bound,
+        'point_or_xy_proximity_welding':False,'native_ready':False,'whole_clearance_qualified':False,
+        'export_precision_qualified':False,'identity_policy':'Explicit existing common-graph station IDs; prefer left, protected anchors take precedence'}
+    proof['left_vertex_aliases']={str(key):common_ids[int(np.flatnonzero(common_stations==station)[0])]
+        for key,station in zip(left_chain,ls)}
+    proof['right_vertex_aliases']={str(key):common_ids[int(np.flatnonzero(common_stations==station)[0])]
+        for key,station in zip(right_chain,rs)}
+    proof['contract_sha256']=digest(proof)
+    return a,b,proof
+
+
+def _declared_neighbor_chain(left,left_chain,right,right_face_ids):
+    """Derive finite exterior topology only inside nominated face lineage.
+
+    Full coverage is mandatory. A declared left segment ending inside an old
+    neighboring edge must first be grouped with adjacent common interfaces or
+    the reconstruction domain expanded; this helper does not invent a cut.
+    """
+    _,_,_,_,points,lengths,_=_chain(left,left_chain)
+    v,t,ids=_regional(right);lineage=np.asarray(right.get('face_parent_indices',np.arange(len(t))),int)
+    if lineage.shape!=(len(t),):raise ValueError('One explicit neighboring face lineage per generated face required')
+    nominations=set(map(int,right_face_ids))
+    if not nominations:raise ValueError('Actual source-graph generated neighbor face nominations required')
+    nominated=np.flatnonzero(np.isin(lineage,list(nominations)))
+    if not len(nominated):raise ValueError('Declared neighboring faces are absent after reconstruction')
+    candidates={tuple(sorted((int(a),int(b))))for f in t[nominated]for a,b in zip(f,np.roll(f,-1))}
+    mark=np.zeros(len(v),bool);mark[np.unique(t[nominated])]=True;incidence={}
+    for face_id in np.flatnonzero(np.sum(mark[t],axis=1)>=2):
+        for a,b in zip(t[face_id],np.roll(t[face_id],-1)):
+            key=tuple(sorted((int(a),int(b))))
+            if key in candidates:incidence.setdefault(key,[]).append(int(face_id))
+    selected=[];bound=_roundoff_bound(np.r_[points,v[np.unique(t[nominated])]])
+    total=float(lengths.sum())
+    for (a,b),faces in sorted(incidence.items()):
+        if len(faces)!=1:continue
+        try:stations,_,_= _locate_chain_points(v[[a,b]],points,lengths)
+        except ValueError:continue
+        start,end=sorted(map(float,stations))
+        if end-start<=bound:continue
+        # A long neighbor edge must not shortcut a kink in the new surface.
+        d=v[b]-v[a];size=np.linalg.norm(d);valid=True
+        ls=np.r_[0.,np.cumsum(lengths)]
+        for point in points[(ls>start)&(ls<end)]:
+            u=float((point-v[a])@d/(size*size))
+            if not 0<=u<=1 or np.linalg.norm(point-(v[a]+u*d))>bound:valid=False;break
+        if valid:selected.append((start,end,a,b)if stations[0]<stations[1]else(start,end,b,a))
+    selected.sort()
+    if not selected or abs(selected[0][0])>bound or abs(selected[-1][1]-total)>bound:
+        raise ValueError('Declared neighbors lack full finite 3D interface coverage; group common edges or expand mutable reconstruction')
+    chain=[selected[0][2],selected[0][3]];last=selected[0][1]
+    for start,end,a,b in selected[1:]:
+        if start<last-bound:raise ValueError('Declared neighbor lineage offers ambiguous overlapping height branches')
+        if abs(start-last)>bound or a!=chain[-1]:
+            raise ValueError('Declared neighbor interface is not one connected indexed finite chain')
+        chain.append(b);last=end
+    return [ids[i]for i in chain],{'nominated_parent_faces':sorted(nominations),
+        'actual_nominated_faces':nominated.tolist(),'candidate_edges':len(candidates),
+        'full_finite_neighbor_chain':True,'spatial_ownership_inferred':False}
+
+
+def reconcile_declared_interfaces(left,right,declarations,*,protected_vertex_ids=None,protected_face_ids=None):
+    """Build all declared common arrangements, retriangulating both sides.
+
+    Neighbor identities are source-graph face lineage, not filename/XY/nearest
+    nominations. The complete reconstruction domain must already be selected
+    and removed. Partial edge coverage rejects rather than leaving a T joint.
+    Multiple calls keep original face lineage and update only explicit common
+    vertex aliases; no global mesh/material/Forest asset is rebuilt.
+    """
+    a,b=left,right;proofs=[];left_aliases={};right_aliases={}
+    def resolve(key,aliases):
+        seen=set();key=str(key)
+        while key in aliases and aliases[key]!=key:
+            if key in seen:raise ValueError('Cyclic declared common vertex alias')
+            seen.add(key);key=aliases[key]
+        return key
+    for ordinal,declaration in enumerate(declarations):
+        lc=[resolve(key,left_aliases)for key in declaration['left_chain']]
+        if declaration.get('right_chain')is not None:
+            rc=[resolve(key,right_aliases)for key in declaration['right_chain']]
+            nomination={'explicit_neighbor_chain':True,'spatial_ownership_inferred':False}
+        else:rc,nomination=_declared_neighbor_chain(a,lc,b,declaration['right_face_ids'])
+        a,b,proof=construct_common_interface(a,b,interface_id=declaration['interface_id'],
+            branch_id=declaration['branch_id'],left_chain=lc,right_chain=rc,
+            protected_vertex_ids=protected_vertex_ids,
+            protected_face_ids=protected_face_ids if ordinal==0 else None)
+        left_aliases.update(proof['left_vertex_aliases']);right_aliases.update(proof['right_vertex_aliases'])
+        proof['neighbor_nomination']=nomination;proof.pop('contract_sha256');proof['contract_sha256']=digest(proof)
+        proofs.append(proof)
+    return a,b,{'schema':'nsjt-declared-generated-interface-construction/2','interfaces':proofs,
+        'left_vertex_aliases':left_aliases,'right_vertex_aliases':right_aliases,
+        'all_declared_common_subdivisions_constructed':True,'native_ready':False,'complete_region_qualified':False}
+
+
 def qualify_boundary(component,regional,*,bindings=None,registry=None,source_surface_ids=(),tolerance_m=1e-7):
     """Independent exact-ID topology plus actual finite 3D physical contacts."""
     v,t,ids=_regional(regional);bindings=dict(bindings or{});lookup={key:i for i,key in enumerate(ids)}

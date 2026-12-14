@@ -8,7 +8,7 @@ import numpy as np
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'tools'))
 from p40_components import (FiniteComponent,attach_component,qualify_boundary,
                             finite_cap_check,hybrid_interface_contract,orient_component_to_interfaces,
-                            component_boundary_graph)
+                            component_boundary_graph,construct_common_interface,reconcile_declared_interfaces,edge_incidence)
 from p40_surfaces import SurfaceRegistry
 from p40_interfaces import CommonBoundaryGraph
 
@@ -29,6 +29,93 @@ def regional():return {'vertices':np.array([[0.,0.,0.],[1.,0.,0.],[0.,1.,0.]]),
 
 
 class ComponentTests(unittest.TestCase):
+    @staticmethod
+    def interface_side(stations,side=1.,*,height=0.,prefix='a',vertical=False):
+        # A fan whose finite interface is actually present in indexed topology.
+        q=np.array([[s,0.,height]for s in stations]+[[.5,side,height]])
+        if vertical:q=q[:,[0,2,1]]
+        t=np.array([[i,i+1,len(stations)]for i in range(len(stations)-1)])
+        return {'vertices':q,'triangles':t,'vertex_ids':[prefix+str(i)for i in range(len(q))],
+                'face_attributes':{'material':[prefix]*len(t),'collision':[True]*len(t)},
+                'branch_ids':[prefix+'-branch']*len(t)}
+
+    def test_common_subdivision_retriangulates_both_generated_sides(self):
+        a=self.interface_side([0.,.5,1.],prefix='a');b=self.interface_side([0.,.25,.75,1.],-1.,prefix='b')
+        aa,bb,proof=construct_common_interface(a,b,interface_id='join',branch_id='ground',
+            left_chain=a['vertex_ids'][:-1],right_chain=b['vertex_ids'][:-1])
+        self.assertEqual(proof['subdivision_segments'],4);self.assertEqual(len(aa['triangles']),4);self.assertEqual(len(bb['triangles']),4)
+        self.assertTrue(proof['shared_xyz_exact']);self.assertTrue(proof['left']['retriangulated_input_faces'])
+        self.assertTrue(proof['right']['retriangulated_input_faces'])
+        self.assertEqual(len(aa['face_attributes']['material']),4);self.assertTrue(all(aa['face_attributes']['collision']))
+        for mesh in(aa,bb):
+            lookup={key:i for i,key in enumerate(mesh['vertex_ids'])};edges=edge_incidence(mesh['triangles'])
+            for x,y in zip(proof['vertex_ids'][:-1],proof['vertex_ids'][1:]):
+                self.assertEqual(len(edges[tuple(sorted((lookup[x],lookup[y])))]),1)
+        for key in('vertices','triangles'):self.assertFalse(np.shares_memory(aa[key],a[key]))
+        _,_,again=construct_common_interface(a,b,interface_id='join',branch_id='ground',
+            left_chain=a['vertex_ids'][:-1],right_chain=b['vertex_ids'][:-1])
+        self.assertEqual(proof,again)
+
+    def test_common_interface_handles_vertical_curve_and_reverse_order(self):
+        a=self.interface_side([0.,.5,1.],vertical=True,prefix='a')
+        b=self.interface_side([0.,.25,1.],-1.,vertical=True,prefix='b')
+        aa,bb,proof=construct_common_interface(a,b,interface_id='vertical',branch_id='bank',
+            left_chain=a['vertex_ids'][:-1],right_chain=list(reversed(b['vertex_ids'][:-1])))
+        self.assertTrue(proof['shared_xyz_exact']);self.assertEqual(len(aa['triangles']),3);self.assertEqual(len(bb['triangles']),3)
+        self.assertTrue(all(aa['vertices'][i,1]==0 for i in range(len(aa['vertices']))))
+
+    def test_common_interface_never_binds_different_height_branches(self):
+        a=self.interface_side([0.,1.],prefix='a');b=self.interface_side([0.,1.],-1.,height=3.,prefix='b')
+        with self.assertRaisesRegex(ValueError,'same finite 3D curve'):
+            construct_common_interface(a,b,interface_id='join',branch_id='ground',left_chain=['a0','a1'],right_chain=['b0','b1'])
+
+    def test_common_interface_preserves_protected_source_anchor_and_unrelated_vertices(self):
+        a=self.interface_side([0.,1.],prefix='a');b=self.interface_side([0.,.5,1.],-1.,prefix='b')
+        aa,bb,proof=construct_common_interface(a,b,interface_id='join',branch_id='ground',
+            left_chain=['a0','a1'],right_chain=['b0','b1','b2'],protected_vertex_ids={'left':['a0']})
+        self.assertEqual(proof['vertex_ids'][0],'a0');self.assertEqual(aa['vertex_ids'][2],'a2')
+        np.testing.assert_equal(aa['vertices'][0],a['vertices'][0]);np.testing.assert_equal(aa['vertices'][2],a['vertices'][2])
+        self.assertTrue(proof['left']['protected_anchors_preserved'])
+        with self.assertRaisesRegex(ValueError,'immutable'):
+            construct_common_interface(a,b,interface_id='join',branch_id='ground',
+                left_chain=['a0','a1'],right_chain=['b0','b1','b2'],protected_face_ids={'left':[0]})
+
+    def test_common_interface_requires_full_edge_coverage(self):
+        a=self.interface_side([0.,1.],prefix='a');b=self.interface_side([.25,.75],-1.,prefix='b')
+        with self.assertRaisesRegex(ValueError,'coverage'):
+            construct_common_interface(a,b,interface_id='join',branch_id='ground',left_chain=['a0','a1'],right_chain=['b0','b1'])
+
+    def test_common_interface_cannot_cut_across_a_3d_bend(self):
+        a={'vertices':np.array([[0.,0.,0.],[.5,0,.5],[1,0,0],[.5,1,.5]]),'triangles':np.array([[0,1,3],[1,2,3]]),'vertex_ids':['a','b','c','d']}
+        b=self.interface_side([0.,1.],-1.,prefix='b')
+        with self.assertRaisesRegex(ValueError,'bend'):
+            construct_common_interface(a,b,interface_id='join',branch_id='bank',left_chain=['a','b','c'],right_chain=['b0','b1'])
+
+    def test_declared_neighbor_derivation_preserves_original_face_lineage(self):
+        a=self.interface_side([0.,.5,1.],prefix='a');b=self.interface_side([0.,.25,.75,1.],-1.,prefix='b')
+        b['face_parent_indices']=np.array([41,42,43])
+        aa,bb,proof=reconcile_declared_interfaces(a,b,[{'interface_id':'join','branch_id':'ground',
+            'left_chain':['a0','a1','a2'],'right_face_ids':[41,42,43]}])
+        self.assertTrue(proof['all_declared_common_subdivisions_constructed'])
+        self.assertEqual(len(bb['triangles']),4);self.assertEqual(bb['face_parent_indices'].tolist(),[41,42,42,43])
+        self.assertEqual(proof['interfaces'][0]['neighbor_nomination']['nominated_parent_faces'],[41,42,43])
+        self.assertEqual(aa['vertex_ids'][:3].tolist(),a['vertex_ids'][:3])
+
+    def test_declared_neighbor_partialedge_must_expand_or_group_domain(self):
+        a=self.interface_side([.25,.75],prefix='a');b=self.interface_side([0.,1.],-1.,prefix='b')
+        with self.assertRaisesRegex(ValueError,'full finite 3D interface coverage'):
+            reconcile_declared_interfaces(a,b,[{'interface_id':'join','branch_id':'ground','left_chain':['a0','a1'],'right_face_ids':[0]}])
+
+    def test_shared_junction_ids_survive_sequential_declared_interfaces(self):
+        a=self.interface_side([0.,.5,1.],prefix='a');b=self.interface_side([0.,.25,.5,.75,1.],-1.,prefix='b')
+        aa,bb,proof=reconcile_declared_interfaces(a,b,[
+            {'interface_id':'first','branch_id':'ground','left_chain':['a0','a1'],'right_face_ids':[0,1]},
+            {'interface_id':'second','branch_id':'ground','left_chain':['a1','a2'],'right_face_ids':[2,3]}])
+        common=set(aa['vertex_ids'])&set(bb['vertex_ids'])
+        for row in proof['interfaces']:self.assertTrue(set(row['vertex_ids'])<=common)
+        self.assertEqual(proof['interfaces'][0]['vertex_ids'][-1],proof['interfaces'][1]['vertex_ids'][0])
+        self.assertEqual(len(aa['triangles']),4);self.assertEqual(len(bb['triangles']),4)
+
     def test_generated_rewinding_preserves_coordinates_and_attributes(self):
         v=np.array([[1.,0.,0.],[1,1,0],[0,1,0]])
         c=FiniteComponent.from_selection(v,np.array([[0,2,1]]),[0],component_id='rewind',branch_id='soil',

@@ -41,54 +41,262 @@ def finite_xy_interval(segment,triangle,tolerance=1e-7):
     if poly.area<=1e-12:return None
     return segment_triangle_interval(np.c_[p,np.zeros(2)],np.c_[q,np.zeros(3)],tolerance)
 
-def boundary_contract(domain,layers,scope,tolerance=1e-7):
+def _stable_finite_height(xy,triangle,edge_cache):
+    """Evaluate unchanged source PL geometry in a stable local frame.
+
+    An exact source corner is returned verbatim. Derived samples on an actual
+    finite source edge use its canonical endpoints, shared by adjacent facets.
+    Interior interpolation uses long-double local determinants. None of these
+    operations moves source XYZ or merges separate physical height branches.
+    """
+    p=np.asarray(xy,float);q=np.asarray(triangle,float)
+    exact=np.flatnonzero(np.all(q[:,:2]==p,axis=1))
+    if len(exact):
+        z=q[exact,2]
+        if np.ptp(z)!=0:raise ValueError('Scalar source facet has distinct vertices at one exact XY')
+        i=int(exact[0]);return float(z[0]),{'kind':'exact_source_vertex','source_xyz_m':q[i].tolist(),'xy_residual_m':0.}
+    roundoff=32*np.spacing(max(1.,float(np.max(np.abs(np.r_[p,q[:,:2].ravel()])))))
+    candidates=[]
+    for i,j in((0,1),(1,2),(2,0)):
+        pair=sorted((tuple(q[i]),tuple(q[j])));a,b=np.asarray(pair,np.longdouble)
+        d=b[:2]-a[:2];length=np.sqrt(d@d)
+        if length==0:continue
+        delta=p.astype(np.longdouble)-a[:2];u=(delta@d)/(length*length)
+        residual=float(np.linalg.norm(np.asarray(delta-u*d,float)))
+        if -roundoff/length<=u<=1+roundoff/length and residual<=roundoff:
+            key=(tuple(pair[0]),tuple(pair[1]),tuple(p))
+            if key not in edge_cache:edge_cache[key]=float(a[2]+u*(b[2]-a[2]))
+            candidates.append((residual,pair,edge_cache[key]))
+    if candidates:
+        residual,pair,z=min(candidates,key=lambda row:(row[0],row[1]))
+        return z,{'kind':'finite_source_edge_interpolation','source_edge_xyz_m':[list(x)for x in pair],
+            'xy_residual_m':residual,'arithmetic_roundoff_bound_m':float(roundoff)}
+    local=q.astype(np.longdouble)-q[0].astype(np.longdouble)
+    d=p.astype(np.longdouble)-q[0,:2].astype(np.longdouble)
+    determinant=local[1,0]*local[2,1]-local[1,1]*local[2,0]
+    if determinant==0:raise ValueError('Finite source facet has no scalar XY chart')
+    u=(d[0]*local[2,1]-d[1]*local[2,0])/determinant
+    w=(local[1,0]*d[1]-local[1,1]*d[0])/determinant
+    z=np.longdouble(q[0,2])+u*local[1,2]+w*local[2,2]
+    return float(z),{'kind':'finite_source_facet_interpolation','calculation':'local long-double determinant',
+        'barycentric_coordinates':[float(1-u-w),float(u),float(w)]}
+
+
+def boundary_contract(domain,layers,scope,tolerance=1e-7,*,topology_complete=False):
     """Node finite projected boundaries, retaining every distinct XYZ sheet."""
-    indexes=[]
+    scope_band=scope.boundary.buffer(tolerance)
+    indexes=[];edge_cache={}
     for kind,triangles,identities,hard in layers:
-        q=np.asarray(triangles);normal=np.cross(q[:,1]-q[:,0],q[:,2]-q[:,0]);eligible=abs(normal[:,2])>1e-10
+        q=np.asarray(triangles);normal=np.cross(q[:,1]-q[:,0],q[:,2]-q[:,0]);eligible=normal[:,2]!=0 if topology_complete else abs(normal[:,2])>1e-10
         ids=np.flatnonzero(eligible);polys=shapely.polygons(q[ids,:,:2]);indexes.append((kind,q,ids,shapely.STRtree(polys),identities,hard))
     rows=[];component=0
-    for poly in polygonal(domain):
+    parts=[p for p in shapely.get_parts(domain)if p.geom_type=='Polygon'and p.area>0]if topology_complete else polygonal(domain)
+    for poly in parts:
         rings=[poly.exterior]+list(poly.interiors)
         for ring_id,ring in enumerate(rings):
             xy=np.asarray(ring.coords)
             for a,b in zip(xy[:-1],xy[1:]):
                 segment=np.array([a,b]);d=b-a;length=np.linalg.norm(d)
-                if length<=1e-12:continue
+                if (length==0 if topology_complete else length<=1e-12):continue
                 line=shapely.LineString(segment);candidates=[];cuts=[0.,1.]
                 for kind,q,ids,tree,identities,hard in indexes:
                     for local in tree.query(line,predicate='dwithin',distance=tolerance):
-                        i=int(ids[local]);interval=finite_xy_interval(segment,q[i,:,:2],tolerance)
+                        i=int(ids[local]);projected=q[i,:,:2]
+                        clipped=line.intersection(shapely.Polygon(projected))
+                        if topology_complete:
+                            coordinates=shapely.get_coordinates(clipped)
+                            parameters=(coordinates-a)@d/(length*length)if len(coordinates)else np.empty(0)
+                            interval=[float(max(0.,parameters.min())),float(min(1.,parameters.max()))]if len(parameters)else None
+                            if interval is not None and interval[1]<=interval[0]:interval=None
+                        else:interval=finite_xy_interval(segment,projected,tolerance)
                         if not interval:continue
                         candidates.append((kind,i,interval,q[i],identities[i],hard))
                         # Noding uses actual finite facet corners/intersections,
                         # never the +/-metric acceptance band. Cutting at the
                         # band limit manufactures long unsupported slivers.
-                        projected=q[i,:,:2];u=(projected-a)@d/(length*length)
+                        u=(projected-a)@d/(length*length)
                         feet=a+u[:,None]*d
                         for parameter,gap in zip(u,np.linalg.norm(projected-feet,axis=1)):
-                            if gap<=tolerance and 0<parameter<1:cuts.append(float(parameter))
-                        clipped=line.intersection(shapely.Polygon(projected))
+                            if (gap==0 if topology_complete else gap<=tolerance)and 0<parameter<1:cuts.append(float(parameter))
                         if not clipped.is_empty:
                             for parameter in((shapely.get_coordinates(clipped)-a)@d/(length*length)):
                                 if 0<parameter<1:cuts.append(float(parameter))
                 cuts=sorted(set(cuts))
+                # Construct each finite XY node ONCE, retaining original ring
+                # endpoints exactly. No interval is dropped merely because its
+                # metric length is below a contact acceptance tolerance.
+                nodes={u:(a.copy()if u==0 else b.copy()if u==1 else a+u*d)for u in cuts}if topology_complete else None
                 for start,end in zip(cuts[:-1],cuts[1:]):
-                    if (end-start)*length<=tolerance:continue
-                    sub=np.array([a+start*d,a+end*d]);mid=(start+end)*.5;supports=[]
+                    if not topology_complete and (end-start)*length<=tolerance:continue
+                    sub=np.array([nodes[start],nodes[end]])if topology_complete else np.array([a+start*d,a+end*d])
+                    if topology_complete and np.array_equal(sub[0],sub[1]):continue
+                    mid=(start+end)*.5;supports=[]
                     for kind,i,iv,q,identity,hard in candidates:
-                        if iv[0]<=mid<=iv[1]:supports.append({'kind':kind,'identity':identity,'hard':hard,'height_endpoints_m':_barycentric(sub,q).tolist()})
+                        if iv[0]<=mid<=iv[1]:
+                            support={'kind':kind,'identity':identity,'hard':hard}
+                            if topology_complete:
+                                evaluated=[_stable_finite_height(p,q,edge_cache)for p in sub]
+                                support.update(height_endpoints_m=[row[0]for row in evaluated],
+                                    endpoint_provenance=[row[1]for row in evaluated],
+                                    finite_source_facet_xyz_m=q.tolist(),finite_interval_parameters=list(map(float,iv)),
+                                    noded_interval_parameters=[float(start),float(end)])
+                            else:support['height_endpoints_m']=_barycentric(sub,q).tolist()
+                            supports.append(support)
                     groups=[]
                     for support in supports:
-                        z=np.array(support['height_endpoints_m']);group=next((g for g in groups if np.max(abs(np.array(g['height_endpoints_m'])-z))<=tolerance),None)
+                        z=np.array(support['height_endpoints_m']);group=next((g for g in groups if(np.array_equal(g['height_endpoints_m'],z)if topology_complete else np.max(abs(np.array(g['height_endpoints_m'])-z))<=tolerance)),None)
                         if group is None:groups.append({'height_endpoints_m':z.tolist(),'supports':[support]})
                         else:group['supports'].append(support)
                     hardgroups=[g for g in groups if any(s['hard']for s in g['supports'])]
-                    onscope=shapely.LineString(sub).difference(scope.boundary.buffer(tolerance)).length<=tolerance
+                    onscope=shapely.LineString(sub).difference(scope_band).length<=tolerance
                     status='Multiple finite physical sheets; branch selection required'if len(hardgroups)>1 else'Unique finite physical height branch'if len(hardgroups)==1 else'Generated neighbor; releasable shared interface'if groups else'Authored landscape perimeter'if onscope else'Unsupported finite boundary'
-                    rows.append({'component':component,'ring':ring_id,'xy_m':sub.tolist(),'length_m':float((end-start)*length),'ownership':status,'on_authored_perimeter':bool(onscope),'branches':groups})
+                    row={'component':component,'ring':ring_id,'xy_m':sub.tolist(),
+                        'length_m':float(np.linalg.norm(sub[1]-sub[0])if topology_complete else(end-start)*length),
+                        'ownership':status,'on_authored_perimeter':bool(onscope),'branches':groups}
+                    if topology_complete:row.update(topology_complete=True,ring_segment_xy_m=segment.tolist(),
+                        ring_segment_interval_parameters=[float(start),float(end)],
+                        finite_nonzero_intervals_preserved=True,height_branch_merge_policy='Exact evaluated endpoint values only; no metric tolerance merge')
+                    rows.append(row)
         component+=1
     return rows
+
+
+def coalesce_generated_boundary(chain,*,source_contact_bound_m,protected_xyz=(),maximum_generated_boundary_deviation_m=0.):
+    """Remove disposable sampling cuts before constructing generated soil.
+
+    Input rows are a selected, joined finite ring: ``points`` is its current
+    2x3 generated contact edge, not immutable source geometry. Noding cuts on
+    one original ring segment can be replaced by one consistent finite edge
+    when they represent the same reviewed physical branch. Exact original
+    vertices, semantic transitions and retained-neighbor interfaces survive.
+
+    The caller supplies its EXISTING physical source-contact residual bound;
+    this function creates no geometric weld tolerance. Removed source-derived
+    samples must all satisfy that bound against the replacement. Source facets
+    and their exact XYZ remain untouched and recorded in support provenance.
+    Retained generated neighbors are not simplified here: both sides of those
+    interfaces require the common subdivision/retriangulation constructor.
+    """
+    if not np.isfinite(source_contact_bound_m)or source_contact_bound_m<0:
+        raise ValueError('Existing finite nonnegative physical contact bound required')
+    if not np.isfinite(maximum_generated_boundary_deviation_m)or maximum_generated_boundary_deviation_m<0:
+        raise ValueError('Finite nonnegative generated boundary design bound required')
+    protected={tuple(map(float,p))for p in protected_xyz}
+    rows=[]
+    for row in chain:
+        p=np.asarray(row['points'],float)
+        if p.shape!=(2,3)or not np.isfinite(p).all():raise ValueError('Selected finite joined boundary rows required')
+        if p[0,:2].tolist()==p[1,:2].tolist():raise ValueError('Finite scalar boundary edge requires nonzero XY extent')
+        clone=dict(row);clone['points']=p.copy();rows.append(clone)
+    if not rows:return [],{'input_edges':0,'output_edges':0,'removed_generated_sampling_vertices':0}
+    for row,nxt in zip(rows[:-1],rows[1:]):
+        if not np.array_equal(row['points'][1],nxt['points'][0]):
+            raise ValueError('Common XYZ joins must be established before generated boundary simplification')
+    def exact_anchor(row,endpoint):
+        point=row['points'][endpoint]
+        if tuple(point)in protected:return True
+        for support in row.get('contact_source_supports',[]):
+            provenance=support.get('endpoint_provenance',[])
+            if len(provenance)==2:
+                entry=provenance[endpoint]
+                if entry.get('kind')=='exact_source_vertex'and np.array_equal(point,entry.get('source_xyz_m')):return True
+        return False
+    def signature(row):
+        result=set()
+        for support in row.get('contact_source_supports',[]):
+            identity=support.get('identity')
+            if isinstance(identity,dict):
+                # Facet ordinals can change across a continuous source PL
+                # branch; source consumer/branch changes remain true semantic
+                # transitions and cannot be inferred away from matching Z.
+                semantic=(identity.get('surface_id'),identity.get('branch_id'))
+            else:semantic=(support.get('kind'),identity)
+            result.add((support.get('kind'),str(semantic)))
+        return tuple(sorted(result))
+    def can_join(first,last):
+        if 'ring_segment_xy_m'not in first or 'ring_segment_xy_m'not in last:return False,'No original finite segment provenance'
+        if not np.array_equal(first['ring_segment_xy_m'],last['ring_segment_xy_m']):
+            if maximum_generated_boundary_deviation_m==0 or first.get('immutable')or last.get('immutable'):
+                return False,'Physical source curve or retained generated design corner'
+        if bool(first.get('immutable'))!=bool(last.get('immutable'))or signature(first)!=signature(last):return False,'Physical branch/semantic transition'
+        if first.get('neighbor_faces')or last.get('neighbor_faces'):return False,'Retained neighbor requires two-sided reconstruction'
+        if first.get('protected_interface')or last.get('protected_interface')or first.get('retain_sampling')or last.get('retain_sampling'):
+            return False,'Declared required interface sampling'
+        if exact_anchor(first,1)or exact_anchor(last,0):return False,'Exact protected source anchor'
+        return True,None
+    def deviation(group):
+        points=np.array([group[0]['points'][0],*[r['points'][1]for r in group]],np.longdouble)
+        a,b=points[0],points[-1];d=b[:2]-a[:2];denominator=d@d
+        if denominator==0:return np.inf
+        stations=((points[:,:2]-a[:2])@d)/denominator
+        if np.any(np.diff(stations)<0):return np.inf
+        expected=a[2]+stations*(b[2]-a[2])
+        return float(np.max(np.abs(points[:,2]-expected)))
+    def spatial_deviation(group):
+        # All original samples in the proposed run are evaluated together.
+        # There is no transitive welding or accumulated simplification error.
+        points=np.array([group[0]['points'][0],*[r['points'][1]for r in group]],np.longdouble)
+        a,b=points[0],points[-1];delta=b-a;denominator=delta@delta
+        if denominator==0:return np.inf
+        stations=((points-a)@delta)/denominator
+        if np.any(np.diff(stations)<0):return np.inf
+        return float(np.linalg.norm(np.asarray(points-a-stations[:,None]*delta,float),axis=1).max(initial=0))
+    def combine(group,residual):
+        result=dict(group[0]);points=np.array([group[0]['points'][0],group[-1]['points'][1]])
+        result['points']=points;result['xy_m']=points[:,:2].tolist()
+        result['length_m']=float(np.linalg.norm(points[1,:2]-points[0,:2]))
+        if all('ring_segment_interval_parameters'in r for r in group):
+            result['ring_segment_interval_parameters']=[group[0]['ring_segment_interval_parameters'][0],group[-1]['ring_segment_interval_parameters'][1]]
+        supports=[];seen=set()
+        for row in group:
+            for support in row.get('contact_source_supports',[]):
+                key=json.dumps(support,sort_keys=True,separators=(',',':'))
+                if key not in seen:seen.add(key);supports.append(support)
+        result['contact_source_supports']=supports
+        same_segment=all(np.array_equal(group[0]['ring_segment_xy_m'],r['ring_segment_xy_m'])for r in group)
+        result['coalesced_generated_boundary']={'input_edges':len(group),'removed_sampling_vertices':len(group)-1,
+            'maximum_source_contact_residual_m':residual,'source_contact_bound_m':source_contact_bound_m,
+            'maximum_generated_spatial_deviation_m':spatial_deviation(group),
+            'source_payloads_changed':False,'original_ring_segment_preserved':same_segment,
+            'discarded_interval_holes':False,'retained_neighbor_mesh_unchanged':True}
+        return result
+    output=[];group=[rows[0]];maximum=0.;stops=collections.Counter();records=[]
+    for row in rows[1:]:
+        valid,reason=can_join(group[-1],row)
+        trial=group+[row]
+        residual=deviation(trial)if valid else np.inf
+        crosses_generated_corner=not all(np.array_equal(trial[0]['ring_segment_xy_m'],r['ring_segment_xy_m'])for r in trial)
+        if valid and crosses_generated_corner:
+            bound=min(maximum_generated_boundary_deviation_m,source_contact_bound_m)if row.get('immutable')else maximum_generated_boundary_deviation_m
+            if spatial_deviation(trial)>bound:
+                valid=False;reason='Generated boundary design/contact bound'
+        if valid and not row.get('immutable')and maximum_generated_boundary_deviation_m>0:
+            if spatial_deviation(trial)>maximum_generated_boundary_deviation_m:
+                valid=False;reason='Generated boundary design bound'
+        if valid and bool(row.get('immutable'))and residual>source_contact_bound_m:
+            valid=False;reason='Replacement exceeds existing finite source-contact bound'
+        if valid and not np.isfinite(residual):valid=False;reason='Finite segment station order is not representable'
+        if valid:group=trial;continue
+        residual=deviation(group);maximum=max(maximum,residual)
+        merged=combine(group,residual);output.append(merged)
+        if len(group)>1:records.append(merged['coalesced_generated_boundary'])
+        stops[reason]+=1;group=[row]
+    residual=deviation(group);maximum=max(maximum,residual);merged=combine(group,residual);output.append(merged)
+    if len(group)>1:records.append(merged['coalesced_generated_boundary'])
+    for row,nxt in zip(output[:-1],output[1:]):
+        if not np.array_equal(row['points'][1],nxt['points'][0]):raise ValueError('Boundary simplification introduced a finite interval hole')
+    # Keep the original chain if approximation would change its topology.
+    before=shapely.LineString([rows[0]['points'][0,:2],*[r['points'][1,:2]for r in rows]])
+    after=shapely.LineString([output[0]['points'][0,:2],*[r['points'][1,:2]for r in output]])
+    if before.is_simple and not after.is_simple:
+        return rows,{'input_edges':len(rows),'output_edges':len(rows),'removed_generated_sampling_vertices':0,
+            'rejected_reason':'Replacement would change finite boundary topology','native_ready':False}
+    return output,{'schema':'nsjt-generated-boundary-sampling-simplification/2','input_edges':len(rows),'output_edges':len(output),
+        'removed_generated_sampling_vertices':len(rows)-len(output),'maximum_replacement_height_residual_m':maximum,
+        'physical_source_contact_bound_m':source_contact_bound_m,'stopped_at':dict(stops),'coalesced_runs':records,
+        'generated_boundary_design_bound_m':maximum_generated_boundary_deviation_m,
+        'source_geometry_changed':False,'protected_original_anchors_preserved':True,
+        'historical_generated_samples_immutable':False,'native_ready':False,'export_precision_qualified':False}
 
 def extract_boundary(nomination,output):
     nomination=Path(nomination);output=Path(output);output.mkdir(parents=True,exist_ok=False)
